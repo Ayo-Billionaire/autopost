@@ -1,15 +1,15 @@
 {
 "on": true,
 "pool": {
-"motivation": 29,
+"motivation": 35,
 "opinion": 30,
-"lesson": 26,
-"builder": 25,
+"lesson": 30,
+"builder": 26,
 "buyers": 4
 },
-"pool_total": 114,
-"booked": 14,
-"next": "2026-11-28T17:00:00Z",
+"pool_total": 125,
+"booked": 13,
+"next": "2026-11-28T21:00:00Z",
 "missed": [],
 "problems": [],
 "rejected": [
@@ -162,7 +162,12 @@
 "N25112506",
 "L1304",
 "N25112518",
-"R26112603"
+"R26112603",
+"L0039",
+"L1511",
+"L0370",
+"L0648",
+"L0694"
 ],
 "recent": [
 "Before you hire someone for a task, do it yourself for a wee",
@@ -329,7 +334,19 @@
 "A daily job that rereads its whole database to avoid duplica",
 "Copying the example from a software company's own documentat",
 "A checker that reports nothing wrong may simply be skipping ",
-"In 13 of 190 public reviews of automation builders, the buye"
+"In 13 of 190 public reviews of automation builders, the buye",
+"When a helper makes a mistake with a customer, ask them what",
+"Not knowing how to write a sales email is a gap you can clos",
+"Without referrals, finding customers one message at a time f",
+"A slow week is the worst week to stop following up, because ",
+"Let a customer who leaves for a cheaper rival go politely an",
+"Write your next quote as though you expect a yes, with a sta",
+"You will never feel ready to chase an unpaid invoice, so sen",
+"Searching a scanned contract for a word and finding nothing ",
+"Before you spend money on a business idea, ask AI to attack ",
+"When AI reads a pricing page for you and reports the same li",
+"A figure you cannot find in your own download of the data is",
+"Check the size of a push to your GitHub backup before you se"
 ],
-"at": "2026-11-28T16:23:51.707Z"
+"at": "2026-11-28T19:23:53.145Z"
 }
