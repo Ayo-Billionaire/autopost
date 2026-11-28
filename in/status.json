@@ -1,15 +1,15 @@
 {
 "on": true,
 "pool": {
-"motivation": 35,
+"motivation": 34,
 "opinion": 30,
 "lesson": 30,
-"builder": 26,
-"buyers": 4
+"builder": 28,
+"buyers": 5
 },
-"pool_total": 125,
-"booked": 13,
-"next": "2026-11-28T21:00:00Z",
+"pool_total": 127,
+"booked": 14,
+"next": "2026-11-28T23:00:00Z",
 "missed": [],
 "problems": [],
 "rejected": [
@@ -167,7 +167,11 @@
 "L1511",
 "L0370",
 "L0648",
-"L0694"
+"L0694",
+"L0639",
+"L1321",
+"L1148",
+"R26112606"
 ],
 "recent": [
 "Before you hire someone for a task, do it yourself for a wee",
@@ -223,12 +227,12 @@
 "21 of 190 public reviews of automation sellers came from buy",
 "You will not win an argument with a customer about a bill, e",
 "Chase an old quote every morning before you do anything else",
+"n8n 2.49.6 makes the new expression engine give the same res",
 "There will never be a quiet month to raise your prices.\n\nTel",
 "Nobody has to give you permission to charge for the help peo",
 "Give customers one way to reach you and answer it well, rath",
 "Never let AI describe your business as the largest or the mo",
 "Blog lists of free business tools often disagree with the pr",
-"n8n 2.49.6 makes the new expression engine give the same res",
 "Answer an angry customer with a phone call rather than a lon",
 "If a customer needs several meetings before they buy, turn u",
 "Before you finish work today, write down the name of the fir",
@@ -346,7 +350,11 @@
 "Before you spend money on a business idea, ask AI to attack ",
 "When AI reads a pricing page for you and reports the same li",
 "A figure you cannot find in your own download of the data is",
-"Check the size of a push to your GitHub backup before you se"
+"Check the size of a push to your GitHub backup before you se",
+"Time each step of a slow AI tool before you swap in a faster",
+"If your web page keeps its desktop grid on a phone, look for",
+"Choose the model for a voice agent by its slowest replies, n",
+"In 3 of 190 public reviews of automation sellers, the buyer "
 ],
-"at": "2026-11-28T19:23:53.145Z"
+"at": "2026-11-28T22:23:51.950Z"
 }
