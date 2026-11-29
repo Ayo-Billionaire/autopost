@@ -128,7 +128,9 @@ def main():
         if m["likes"] >= 5000 and len(m["caption"]) > 80 and m["page"] not in SIGNAL_ONLY:
             sid = ("yt:" if m.get("youtube") else "ig:") + m["url"]; s = stories.get(sid, {"seen": NOW.isoformat()})
             s.update({"id": sid, "url": m["url"], "by": m["page"], "page": m["page"], "text": m["caption"], "at": m["at"],
-                      "likes": m["likes"] // 10 if m.get("youtube") else m["likes"], "views": m["likes"] if m.get("youtube") else None,  # a view is worth about a tenth of a like "replies_n": m.get("comments", 0), "source": "youtube" if m.get("youtube") else "instagram", "media": [m["media"]] if m.get("media") else []}); stories[sid] = s
+                      # a YouTube view is worth about a tenth of a like
+                      "likes": m["likes"] // 10 if m.get("youtube") else m["likes"], "views": m["likes"] if m.get("youtube") else None,
+                      "replies_n": m.get("comments", 0), "source": "youtube" if m.get("youtube") else "instagram", "media": [m["media"]] if m.get("media") else []}); stories[sid] = s
     for s in stories.values():
         tt = terms(s["text"])
         s["pages"] = sorted({m["page"] for m in ig if len(tt & terms(m["caption"])) >= 4 and m["page"] != s.get("page")})
