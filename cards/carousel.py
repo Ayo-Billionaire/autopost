@@ -21,7 +21,7 @@ WAVES = [
     "<path d='M0 1180 C300 1150 600 1120 1080 980 L1080 1350 L0 1350Z' fill='#c9d5f2'/>"
     "<path d='M330 1350 C560 1250 820 1140 1080 1050 L1080 1350Z' fill='#4d6ec4'/><path d='M560 1350 C760 1270 930 1200 1080 1150 L1080 1350Z' fill='#2f4c9e'/>",
 ]
-NUM = r"\b(\d[\d,.%]*|one|two|three|four|five|six|seven|eight|nine|ten|twenty|thirty|hundred|thousand|half)\b"
+NUM = r"(?<![\w$.])\$?\d(?:[\d,.]*\d)?%?"  # only real digits go coral ("every one", "a quick one" are not numbers)
 
 
 def sentences(text, split_one=True):
@@ -150,12 +150,15 @@ def single(post, out, b):
     """Ayo 2026-11-29: a short motivation or opinion post is ONE picture in the wave style (no slides, no paid picture)."""
     ss = sentences(post["text"], split_one=False)
     if not ss: raise ValueError("no sentences")
-    v = sum(map(ord, post["id"])) % 4  # spread the 4 backgrounds across days
+    v = sum(map(ord, post["id"])) % 3  # the 3 light backgrounds: on the deep blue wave the handle and last line were hard to read
     body = "".join(f"<span class='p'>{accent(x, i == 0)}</span>" for i, x in enumerate(ss))
     inner = (f"<div class='badge' style='top:110px;width:160px;height:160px'><img src='{(H/'avatar.png').as_uri()}'></div>"
              f"<div class='box' style='top:320px;bottom:150px;justify-content:center;text-align:center'><h2 id='t' style='font-size:130px'>{body}</h2></div>")
     doc, _ = page(v + 1, inner + f"<div class='foot' style='justify-content:center'><img src='{(H/'avatar.png').as_uri()}'>@ayo_deshina</div>")
-    why = []; shoot(b, out, post["id"], doc, why, "card")
+    why = []
+    for size in (130, 118, 108, 98, 90, 82):  # a word alone on the last line: try smaller letters before giving up
+        why = []; shoot(b, out, post["id"], doc.replace("font-size:130px", f"font-size:{size}px"), why, "card")
+        if not any("alone" in w for w in why): break
     return {"slides": 1, "images": [post["id"] + ".jpg"], "cover": "single", "why": why}
 
 
