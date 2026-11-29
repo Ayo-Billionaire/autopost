@@ -10,8 +10,19 @@ import datetime, json, os, re, time, urllib.parse, urllib.request
 
 NOW = datetime.datetime.now(datetime.timezone.utc)
 X_KEY, IG_TOKEN, IG_ID = os.environ.get("TWITTERAPI_IO_KEY"), os.environ.get("META_PAGE_TOKEN"), os.environ.get("META_IG_USER_ID")
-ACCOUNTS = ["OpenAI", "AnthropicAI", "claudeai", "GoogleDeepMind", "GoogleAI", "geminiapp", "sama", "sundarpichai", "perplexity_ai", "xai", "MistralAI", "AIatMeta", "elevenlabsio", "n8n_io", "make_hq", "zapier"]
-PAGES = ["theaiautomationsociety", "evolving.ai", "therundownai", "airesearches", "claudeai", "chatgpt", "openai"]
+# Ayo 2026-11-29 ("can we have more? ... leaders in other platforms like claude"): every handle checked live before adding.
+ACCOUNTS = ["OpenAI", "OpenAIDevs", "sama", "gdb", "kevinweil",                                   # OpenAI
+            "AnthropicAI", "claudeai", "DarioAmodei", "mikeyk", "bcherny", "alexalbert__",         # Anthropic / Claude (Boris Cherny = Claude Code)
+            "GoogleDeepMind", "GoogleAI", "geminiapp", "sundarpichai", "demishassabis", "OfficialLoganK",  # Google
+            "satyanadella", "mustafasuleyman",                                                     # Microsoft
+            "perplexity_ai", "AravSrinivas", "xai", "MistralAI", "AIatMeta", "karpathy",
+            "elevenlabsio", "n8n_io", "make_hq", "zapier", "wadefoster", "cursor_ai", "Replit", "NotionHQ", "HubSpot",  # tools owners use
+            "rowancheung", "mreflow",                                                              # AI news creators
+            "nateherk", "nicksaraev"]                                                              # competitors (signal only)
+PAGES = ["evolving.ai", "therundownai", "airesearches", "theaipage", "rowancheung", "godofprompt",     # big AI news pages
+         "claudeai", "anthropicai", "chatgpt", "openai", "googlegemini",                            # official brands
+         "theaiautomationsociety", "aiwithanushka", "liamottley"]                                   # competitors (signal only)
+SIGNAL_ONLY = {"theaiautomationsociety", "aiwithanushka", "liamottley", "nateherk", "nicksaraev"}  # never handed to the writer as a story
 OWNER = re.compile(r"business|customer|invoice|email|inbox|calendar|booking|sales|lead|crm|automat|agent|workflow|assistant|spreadsheet|sheets|voice|phone|chatgpt|claude|gemini|copilot|n8n|zapier|make\.com", re.I)
 NOISE = re.compile(r"politic|election|military|lawsuit|hiring|we.re hiring|job opening|podcast episode|live now|livestream|giveaway", re.I)
 MIN_LIKES = 300
@@ -28,10 +39,11 @@ def terms(t):
 
 def x_posts():
     since = int((NOW - datetime.timedelta(hours=24)).timestamp())
-    q = "(" + " OR ".join("from:" + a for a in ACCOUNTS) + f") -filter:replies since_time:{since}"
-    r = get("https://api.twitterapi.io/twitter/tweet/advanced_search?" + urllib.parse.urlencode({"query": q, "queryType": "Top"}), {"X-API-Key": X_KEY})
-    out = []
-    for t in r.get("tweets", []):
+    out, tweets = [], []
+    for i in range(0, len(ACCOUNTS), 13):  # a search takes a limited query length: 13 accounts per search
+        q = "(" + " OR ".join("from:" + a for a in ACCOUNTS[i:i + 13]) + f") -filter:replies since_time:{since}"
+        tweets += get("https://api.twitterapi.io/twitter/tweet/advanced_search?" + urllib.parse.urlencode({"query": q, "queryType": "Top"}), {"X-API-Key": X_KEY}).get("tweets", [])
+    for t in tweets:
         if (t.get("likeCount") or 0) < MIN_LIKES or NOISE.search(t.get("text", "")) or t.get("isReply"): continue
         a = t.get("author") or {}
         media = [m.get("media_url_https") for m in ((t.get("extendedEntities") or {}).get("media") or []) if m.get("media_url_https")]
@@ -75,7 +87,7 @@ def main():
     stories = {s["id"]: s for s in old.get("stories", []) if (NOW - datetime.datetime.fromisoformat(s["seen"])).total_seconds() < 4 * 86400}
     ig = ig_pages() if IG_TOKEN and IG_ID else old.get("ig", [])
     ran_x = False
-    if X_KEY and (NOW.hour in (1, 7, 13, 19) or not old.get("x_at")):
+    if X_KEY and (NOW.hour in (1, 7, 13, 19) or not old.get("x_at") or os.environ.get("FORCE_X")):
         try:
             for p in x_posts():
                 s = stories.get(p["id"], {"seen": NOW.isoformat()}); s.update(p); stories[p["id"]] = s
@@ -84,14 +96,14 @@ def main():
             print("x error", str(e)[:120])
     # big Instagram stories are candidates too (a story the big pages carry with 5,000+ likes); source = the page's post
     for m in ig:
-        if m["likes"] >= 5000 and len(m["caption"]) > 80:
+        if m["likes"] >= 5000 and len(m["caption"]) > 80 and m["page"] not in SIGNAL_ONLY:
             sid = "ig:" + m["url"]; s = stories.get(sid, {"seen": NOW.isoformat()})
             s.update({"id": sid, "url": m["url"], "by": m["page"], "page": m["page"], "text": m["caption"], "at": m["at"], "likes": m["likes"], "replies_n": m["comments"], "source": "instagram", "media": [m["media"]] if m.get("media") else []}); stories[sid] = s
     for s in stories.values():
         tt = terms(s["text"])
         s["pages"] = sorted({m["page"] for m in ig if len(tt & terms(m["caption"])) >= 4 and m["page"] != s.get("page")})
         s["score"] = round(min(s["likes"], 50000) / 2000 + min(s.get("replies_n", 0), 3000) / 300 + 3 * len(s["pages"]) + (8 if OWNER.search(s["text"]) else 0), 2)
-    top = sorted(stories.values(), key=lambda s: -s["score"])[:5]
+    top = sorted([s for s in stories.values() if (s.get("handle") or s.get("page")) not in SIGNAL_ONLY], key=lambda s: -s["score"])[:5]
     if ran_x:
         for s in top:
             if "top_replies" not in s and not s["id"].startswith("ig:"):
