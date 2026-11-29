@@ -25,12 +25,13 @@ PAGES = ["evolving.ai", "therundownai", "airesearches", "theaipage", "rowancheun
 SIGNAL_ONLY = {"theaiautomationsociety", "aiwithanushka", "liamottley", "nick_saraev", "duncanrogoff", "nateherk", "nicksaraev", "liamottley_"}  # never handed to the writer as a story
 # YouTube (free channel feeds, Ayo 2026-11-29 "add youtube too"); every channel id checked live. Make.com has no YouTube channel we could confirm.
 YT = {"Nate Herk": "UC2ojq-nuP8ceeHqiroeKhBA", "Nick Saraev": "UCbo-KbSjJDG6JWQ_MTZ_rNA", "Liam Ottley": "UCui4jxDaMb53Gdh-AZUTPAg",
-      "Duncan Rogoff": "UC37JpWP5PxLSma2lh79HU9A", "Jono Catliff": "UCnzxPyNnn8jk4bHFk3JUBhA",                       # competitors (signal only)
+      "Duncan Rogoff": "UC37JpWP5PxLSma2lh79HU9A", "Jono Catliff": "UCnzxPyNnn8jk4bHFk3JUBhA",
+      "Jack Roberts": "UCxVxcTULO9cFU6SB9qVaisQ",                                                                       # competitors (signal only); Jack = @Itssssss_Jack, 308K, Ayo 29 Nov
       "Matthew Berman": "UCawZsQWqfGSbCI5yjkdVkTA", "Matt Wolfe": "UChpleBmo18P08aKCIgti38g", "AI Explained": "UCNJ1Ymd5yFuUPtn21xtRbbw",
       "TheAIGRID": "UCbY9xX3_jW5c2fjlZVBI4cg",                                                                          # AI news
       "Anthropic": "UCrDwWp7EBBv4NwvScIpBDOA", "OpenAI": "UCXZCJLdBC09xxGZ6gcdrc6A", "Google DeepMind": "UCP7jMXSY2xbc3KCAE0MHQ-A",
       "n8n": "UCiHVTkJtWSdc9N3h0nUGWLg", "Zapier": "UCEvsxF4Z12vwpwDUaU02yiA"}                                         # official
-YT_SIGNAL = {"Nate Herk", "Nick Saraev", "Liam Ottley", "Duncan Rogoff", "Jono Catliff"}
+YT_SIGNAL = {"Nate Herk", "Nick Saraev", "Liam Ottley", "Duncan Rogoff", "Jono Catliff", "Jack Roberts"}
 OWNER = re.compile(r"business|customer|invoice|email|inbox|calendar|booking|sales|lead|crm|automat|agent|workflow|assistant|spreadsheet|sheets|voice|phone|chatgpt|claude|gemini|copilot|n8n|zapier|make\.com", re.I)
 NOISE = re.compile(r"politic|election|military|lawsuit|hiring|we.re hiring|job opening|podcast episode|live now|livestream|giveaway", re.I)
 MIN_LIKES = 300
