@@ -1,0 +1,106 @@
+"""AI news radar (Ayo 2026-11-29: "the meta check and twitterapi"). Runs in the feed job, never on the Mac.
+1. X (TwitterAPI.io, paid by Ayo, $0.15 per 1,000 tweets read): the last day of posts from the big AI accounts, replies left out,
+   kept only with real traction; the top replies under the best ones (for proof slides).
+2. Instagram (Meta Business Discovery, free): what the big AI pages (Nate Herk's page and others) posted in the last 2 days, with likes.
+3. Score: traction, how many big pages covered the same story, and whether a small business owner can use it. Top 5 go to in/radar.json,
+   which fetch.py adds to in/news.json for the writer. Everything here is already public.
+Budget: X is read at most 4 times a day (hours 1, 7, 13, 19 UTC) and replies only for new stories, about 300 tweets a day (about 5 cents).
+"""
+import datetime, json, os, re, time, urllib.parse, urllib.request
+
+NOW = datetime.datetime.now(datetime.timezone.utc)
+X_KEY, IG_TOKEN, IG_ID = os.environ.get("TWITTERAPI_IO_KEY"), os.environ.get("META_PAGE_TOKEN"), os.environ.get("META_IG_USER_ID")
+ACCOUNTS = ["OpenAI", "AnthropicAI", "claudeai", "GoogleDeepMind", "GoogleAI", "geminiapp", "sama", "sundarpichai", "perplexity_ai", "xai", "MistralAI", "AIatMeta", "elevenlabsio", "n8n_io", "make_hq", "zapier"]
+PAGES = ["theaiautomationsociety", "evolving.ai", "therundownai", "airesearches", "claudeai", "chatgpt", "openai"]
+OWNER = re.compile(r"business|customer|invoice|email|inbox|calendar|booking|sales|lead|crm|automat|agent|workflow|assistant|spreadsheet|sheets|voice|phone|chatgpt|claude|gemini|copilot|n8n|zapier|make\.com", re.I)
+NOISE = re.compile(r"politic|election|military|lawsuit|hiring|we.re hiring|job opening|podcast episode|live now|livestream|giveaway", re.I)
+MIN_LIKES = 300
+
+
+def get(url, headers=None, t=40):
+    with urllib.request.urlopen(urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0", **(headers or {})}), timeout=t) as r:
+        return json.loads(r.read())
+
+
+def terms(t):
+    return {w for w in re.findall(r"[a-z0-9][a-z0-9.\-]{3,}", t.lower()) if w not in {"this", "that", "with", "from", "your", "have", "just", "will", "they", "their", "what", "about", "into", "more", "than", "when", "here", "today", "https"}}
+
+
+def x_posts():
+    since = int((NOW - datetime.timedelta(hours=24)).timestamp())
+    q = "(" + " OR ".join("from:" + a for a in ACCOUNTS) + f") -filter:replies since_time:{since}"
+    r = get("https://api.twitterapi.io/twitter/tweet/advanced_search?" + urllib.parse.urlencode({"query": q, "queryType": "Top"}), {"X-API-Key": X_KEY})
+    out = []
+    for t in r.get("tweets", []):
+        if (t.get("likeCount") or 0) < MIN_LIKES or NOISE.search(t.get("text", "")) or t.get("isReply"): continue
+        a = t.get("author") or {}
+        media = [m.get("media_url_https") for m in ((t.get("extendedEntities") or {}).get("media") or []) if m.get("media_url_https")]
+        out.append({"id": t["id"], "url": f"https://x.com/{a.get('userName')}/status/{t['id']}", "by": a.get("name") or a.get("userName"), "handle": a.get("userName"),
+                    "avatar": (a.get("profilePicture") or "").replace("_normal", "_400x400"), "verified": bool(a.get("isBlueVerified")),
+                    "text": re.sub(r"\s*https://t\.co/\S+$", "", t.get("text", "")).strip(), "at": t.get("createdAt"), "likes": t.get("likeCount", 0),
+                    "replies_n": t.get("replyCount", 0), "views": t.get("viewCount", 0), "media": media[:4]})
+    return out
+
+
+def replies(tid):
+    r = get("https://api.twitterapi.io/twitter/tweet/replies?" + urllib.parse.urlencode({"tweetId": tid}), {"X-API-Key": X_KEY})
+    best = []
+    for t in r.get("tweets", []):
+        text = re.sub(r"^(@\w+\s*)+", "", t.get("text", "")).strip()
+        if len(text) < 25 or NOISE.search(text) or re.search(r"https?://", text) or (t.get("likeCount") or 0) < 3 or t.get("lang") not in ("en", None): continue
+        a = t.get("author") or {}
+        best.append({"user": a.get("userName"), "name": a.get("name"), "avatar": (a.get("profilePicture") or "").replace("_normal", "_400x400"),
+                     "verified": bool(a.get("isBlueVerified")), "text": text[:280], "likes": t.get("likeCount", 0), "at": t.get("createdAt")})
+    return sorted(best, key=lambda x: -x["likes"])[:3]
+
+
+def ig_pages():
+    out = []
+    for h in PAGES:
+        try:
+            f = f"business_discovery.username({h}){{followers_count,media.limit(12){{like_count,comments_count,permalink,timestamp,caption,media_type,media_url}}}}"
+            r = get(f"https://graph.facebook.com/v23.0/{IG_ID}?fields={urllib.parse.quote(f)}&access_token={IG_TOKEN}")
+            for m in r["business_discovery"]["media"]["data"]:
+                age = NOW - datetime.datetime.fromisoformat(m["timestamp"].replace("+0000", "+00:00"))
+                if age.total_seconds() < 48 * 3600:
+                    out.append({"page": h, "likes": m.get("like_count", 0), "comments": m.get("comments_count", 0), "url": m["permalink"], "caption": (m.get("caption") or "")[:600], "at": m["timestamp"], "media": m.get("media_url")})
+        except Exception as e:
+            print("ig skip", h, str(e)[:80])
+    return out
+
+
+def main():
+    try: old = json.load(open("in/radar.json"))
+    except Exception: old = {"stories": [], "ig": [], "x_at": None}
+    stories = {s["id"]: s for s in old.get("stories", []) if (NOW - datetime.datetime.fromisoformat(s["seen"])).total_seconds() < 4 * 86400}
+    ig = ig_pages() if IG_TOKEN and IG_ID else old.get("ig", [])
+    ran_x = False
+    if X_KEY and (NOW.hour in (1, 7, 13, 19) or not old.get("x_at")):
+        try:
+            for p in x_posts():
+                s = stories.get(p["id"], {"seen": NOW.isoformat()}); s.update(p); stories[p["id"]] = s
+            ran_x = True
+        except Exception as e:
+            print("x error", str(e)[:120])
+    # big Instagram stories are candidates too (a story the big pages carry with 5,000+ likes); source = the page's post
+    for m in ig:
+        if m["likes"] >= 5000 and len(m["caption"]) > 80:
+            sid = "ig:" + m["url"]; s = stories.get(sid, {"seen": NOW.isoformat()})
+            s.update({"id": sid, "url": m["url"], "by": m["page"], "page": m["page"], "text": m["caption"], "at": m["at"], "likes": m["likes"], "replies_n": m["comments"], "source": "instagram", "media": [m["media"]] if m.get("media") else []}); stories[sid] = s
+    for s in stories.values():
+        tt = terms(s["text"])
+        s["pages"] = sorted({m["page"] for m in ig if len(tt & terms(m["caption"])) >= 4 and m["page"] != s.get("page")})
+        s["score"] = round(min(s["likes"], 50000) / 2000 + min(s.get("replies_n", 0), 3000) / 300 + 3 * len(s["pages"]) + (8 if OWNER.search(s["text"]) else 0), 2)
+    top = sorted(stories.values(), key=lambda s: -s["score"])[:5]
+    if ran_x:
+        for s in top:
+            if "top_replies" not in s and not s["id"].startswith("ig:"):
+                try: s["top_replies"] = replies(s["id"])
+                except Exception as e: print("replies skip", s["id"], str(e)[:80]); s["top_replies"] = []
+    json.dump({"at": NOW.isoformat(), "x_at": NOW.isoformat() if ran_x else old.get("x_at"), "stories": list(stories.values()), "top": [s["id"] for s in top],
+               "ig": sorted(ig, key=lambda m: -m["likes"])[:30]}, open("in/radar.json", "w"), indent=0)
+    print("radar:", len(stories), "x stories,", len(ig), "big page posts, top:", [(s["by"], s["likes"], s["score"], s["pages"]) for s in top])
+
+
+if __name__ == "__main__":
+    main()

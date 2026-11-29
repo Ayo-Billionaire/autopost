@@ -30,6 +30,16 @@ for repo, by in (("anthropics/claude-code", "Claude Code"), ("n8n-io/n8n", "n8n"
             if r.get("prerelease") or len(r.get("body") or "") < 200: continue
             out.append({"url": r["html_url"], "by": by, "title": r["name"] or r["tag_name"], "at": r["published_at"], "kind": "builder", "text": f"{by} {r['tag_name']} published {r['published_at'][:10]}. " + re.sub(r"\s+", " ", r["body"])[:1700]}); break
     except Exception as e: print("skip", repo, str(e)[:60])
+# Ayo 2026-11-29: the AI news radar (radar.py: X through TwitterAPI.io + the big Instagram AI pages) adds its top stories
+try:
+    rd = json.load(open("in/radar.json")); have = {x["url"] for x in out}
+    for s in [s for s in rd["stories"] if s["id"] in rd["top"]]:
+        if s["url"] in have: continue
+        reacts = " ".join(f'@{r["user"]} replied: "{r["text"]}"' for r in s.get("top_replies", [])[:2])
+        src = "posted on X" if s.get("source") != "instagram" else f"carried by the Instagram page {s['by']}"
+        out.append({"url": s["url"], "by": s["by"], "title": s["text"][:140], "at": s["at"], "kind": "news", "radar": True,
+                    "text": (f"{s['by']} {src} ({s['likes']} likes): {s['text']} " + reacts)[:1800]})
+except Exception as e: print("radar skip", str(e)[:80])
 json.dump(out, open("in/news.json", "w"), indent=0); print(len(out), "pages")
 try: st = json.loads(get("https://noqode-scheduler.noqodepro.workers.dev/auto/status"))
 except Exception as e: st = {"problems": ["scheduler did not answer: " + str(e)[:80]], "on": None}

@@ -14,6 +14,18 @@ if todo:
     urls={d["id"]:d.get("url") for d in load_drafts()}
     # no source page: the post still gets its one wave picture (every X/Threads post also goes to Instagram, Ayo 29 Nov)
     jobs=[{**x,"mode":"proof","url":urls[x["id"]]} if x.get("proof") and urls.get(x["id"]) else {**x,"mode":"single"} for x in todo]
+    # a story the radar found on X or a big Instagram page: draw the real post and the real replies as cards (no page screenshot)
+    try:
+        rd={s["url"]:s for s in json.loads((H.parent/"in/radar.json").read_text())["stories"]}
+        for j in jobs:
+            s=rd.get(j.get("url"))
+            if not s: continue
+            ig=s.get("source")=="instagram"
+            j["mode"]="proof"; j["social"]={"name":s["by"],"handle":s.get("handle") or s["by"],"avatar":s.get("avatar"),"text":s["text"],
+                "meta":f'{s["likes"]:,} likes'+(" on Instagram" if ig else " on X"),"media":(s.get("media") or [None])[0],
+                "where":(f'{s["by"]} on Instagram' if ig else f'@{s.get("handle")} on X'),
+                "replies":[{"name":r["name"],"handle":r["user"],"avatar":r.get("avatar"),"text":r["text"],"meta":f'{r["likes"]:,} likes'} for r in s.get("top_replies",[])[:2]]}
+    except Exception as e: print("radar join skip",str(e)[:80])
     (H/"todo.json").write_text(json.dumps(jobs))
     subprocess.run([sys.executable,str(H/"carousel.py"),str(H/"todo.json"),str(H/"new")],check=False)
     for r in json.loads((H/"new/report.json").read_text()):

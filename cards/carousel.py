@@ -113,6 +113,10 @@ h2 mark{{background:linear-gradient(to bottom,transparent 8%,{PEACH} 8%,{PEACH} 
 .foot{{position:absolute;left:70px;right:70px;bottom:48px;display:flex;align-items:center;gap:16px;font-weight:700;font-size:24px;color:{NAVY}}}
 .foot img{{width:48px;height:48px;border-radius:50%;object-fit:cover;border:2px solid #7a93c8}}
 .foot .n{{margin-left:auto;opacity:.75;font-weight:600}}
+.card{{position:absolute;left:70px;right:70px;background:#fff;color:#0f1419;border-radius:28px;padding:44px 48px;box-shadow:0 20px 50px rgba(44,52,86,.22)}}
+.card .hd{{display:flex;align-items:center;gap:18px;margin-bottom:24px}} .card .hd img,.card .hd .av{{width:84px;height:84px;border-radius:50%;object-fit:cover;background:{BLUE};color:#fff;display:flex;align-items:center;justify-content:center;font-weight:800;font-size:36px}}
+.card .nm{{font-weight:800;font-size:38px}} .card .hn{{font-size:28px;color:#536471;font-weight:500}} .card .tx{{font-size:44px;line-height:1.36;font-weight:500;overflow:hidden}}
+.card .tx mark{{background:{PEACH};color:{NAVY};padding:2px 6px;border-radius:6px}} .card .meta{{margin-top:24px;font-size:26px;color:#536471;font-weight:600}}
 .pill{{background:{CORAL};color:#fff;font-weight:800;font-size:40px;letter-spacing:1px;padding:22px 70px;border-radius:999px;box-shadow:0 12px 30px rgba(185,71,55,.35)}}
 """
 FIT = """(id)=>{const e=document.getElementById(id),b=e.parentElement;let s=parseFloat(getComputedStyle(e).fontSize);
@@ -188,14 +192,38 @@ def receipt(b, url, target, out):
         return None, None
 
 
+def social_card(c, top, size=44, mark_first=True):
+    """A real X post or Instagram caption drawn as a card (the data comes from the radar; nothing is invented)."""
+    av = f"<img src='{html.escape(c['avatar'])}'>" if c.get("avatar") else f"<div class='av'>{html.escape((c.get('name') or '?')[0].upper())}</div>"
+    raw = re.sub(r"\s+", " ", c["text"]).strip()
+    if len(raw) > 300:  # end on a whole sentence, or a whole word with an ellipsis, never a line cut in half
+        cut = raw[:300]; end = max(cut.rfind(". "), cut.rfind("! "), cut.rfind("? "))
+        raw = cut[:end + 1] if end > 120 else cut[:cut.rfind(" ")] + "…"
+    tx = html.escape(raw)
+    if mark_first:  # highlight the first sentence, the claim the slide is about
+        m = re.match(r"(.+?[.!?])(\s|$)", tx)
+        if m and len(m.group(1)) < 220: tx = f"<mark>{m.group(1)}</mark>" + tx[len(m.group(1)):]
+    rp = f"<div class='hn' style='margin:-8px 0 14px'>Replying to <span style='color:#1D9BF0'>@{html.escape(c['reply_to'])}</span></div>" if c.get("reply_to") else ""
+    return (f"<div class='card' style='top:{top}px'><div class='hd'>{av}<div><div class='nm'>{html.escape(c.get('name') or '')}</div>"
+            f"<div class='hn'>@{html.escape(c.get('handle') or '')}</div></div></div>{rp}<div class='tx' style='font-size:{size}px;max-height:560px'>{tx}</div>"
+            f"<div class='meta'>{html.escape(c.get('meta') or '')}</div></div>")
+
+
 def proof(post, out, b):
     """Ayo 2026-11-29: posts with real material get a carousel with proof: cover with the source's own picture, the source page
     with the key line highlighted, the post's other sentences, Follow for more."""
-    ss = sentences(post["text"]); url = post["url"]
-    pic, cover = real_picture(url, out / (post["id"] + "-cover.jpg")); tried = [cover]
+    ss = sentences(post["text"]); url = post["url"]; soc = post.get("social")
+    if soc and soc.get("media"):  # the post's own picture (from X or the Instagram page) is the real picture
+        try:
+            f = out / (post["id"] + "-cover.jpg"); f.write_bytes(urllib.request.urlopen(urllib.request.Request(soc["media"], headers={"User-Agent": "Mozilla/5.0"}), timeout=60).read())
+            pic, cover = (f, "real") if f.stat().st_size > 20000 else (None, "source picture too small")
+        except Exception as e: pic, cover = None, "source picture error"
+    else:
+        pic, cover = real_picture(url, out / (post["id"] + "-cover.jpg"))
+    tried = [cover]
     if not pic: pic, cover = kie_cover(ss[0], out / f"{post['id']}-cover.jpg"); tried.append(cover)
     if not pic: cover = "text (" + "; ".join(tried) + ")"
-    rec, line = receipt(b, url, " ".join(ss), out / f"{post['id']}-receipt.png")
+    rec, line = (None, None) if soc else receipt(b, url, " ".join(ss), out / f"{post['id']}-receipt.png")
     av, site = (H / "avatar.png").as_uri(), urllib.parse.urlparse(url).netloc.replace("www.", "")
     real = cover == "real"
     def picture(h):
@@ -213,7 +241,11 @@ def proof(post, out, b):
                        "<div style='position:absolute;left:70px;width:940px;top:110px;height:110px;border-radius:24px 24px 0 0;background:linear-gradient(#fff,rgba(255,255,255,0))'></div>"
                        "<div style='position:absolute;left:70px;width:940px;top:1000px;height:110px;border-radius:0 0 24px 24px;background:linear-gradient(rgba(255,255,255,0),#fff)'></div>"
                        f"<p style='position:absolute;left:70px;top:1140px;font-size:30px;font-weight:600;color:{BLUE}'>{html.escape(site)}</p>", "proof"))
-    for x in ss[1:3]:  # at most 5 slides: the scheduler's run budget fits a 5 slide carousel on all three platforms in one run
+    if soc:  # Nate's proof: the real post, then what people replied (real replies only)
+        slides.append((social_card(soc, 300), "proof"))
+        for r in (soc.get("replies") or [])[:2]:
+            slides.append((social_card({**r, "reply_to": soc.get("handle")}, 380, 42, False), "proof"))
+    for x in ss[1:1 + max(0, 4 - len(slides))]:  # at most 5 slides: the scheduler's run budget fits a 5 slide carousel on all three platforms in one run
         slides.append((f"<div class='box' style='top:150px;bottom:190px'><h2 id='t' style='font-size:150px'>{accent(x)}</h2></div>", "point"))
     top = (picture(720) + f"<div class='badge' style='top:630px'><img src='{av}'></div>") if pic else f"<div class='badge' style='top:380px'><img src='{av}'></div>"
     y = 850 if pic else 640
