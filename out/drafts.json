@@ -1280,5 +1280,140 @@
   "text": "In 3 of 190 public reviews of automation sellers, the buyer said the job was finished or the problem fixed in under 24 hours.\n\nOne was a problem the buyer had been stuck on for weeks, so ask for a quote before you lose another week fighting a broken automation yourself.",
   "means": "A problem that eats weeks of your own time may take an expert a day, so get outside help priced early.",
   "at": "2026-11-28T16:44:33Z"
+ },
+ {
+  "id": "w261129a01",
+  "lane": "opinion",
+  "text": "Hire someone who has done the job in a business your size, not someone from a famous large company.\n\nA big company gave them a team and a budget, and your business will give them neither.",
+  "means": "Pick staff who know how a small operation works, because big company experience often depends on support you cannot offer.",
+  "at": "2026-11-29T16:44:46Z"
+ },
+ {
+  "id": "w261129a02",
+  "lane": "opinion",
+  "text": "Set a minimum charge for small jobs, because a quick fix still costs you the journey and the paperwork.\n\nCustomers accept a clear minimum far more easily than you can afford to lose money on tiny jobs.",
+  "means": "Tiny jobs carry fixed costs, so publish a lowest price you will work for and stop doing them at a loss.",
+  "at": "2026-11-29T16:44:46Z"
+ },
+ {
+  "id": "w261129a03",
+  "lane": "opinion",
+  "text": "Keep your customers' personal and payment details out of free AI chat apps.\n\nRemove those details before you paste anything in, because you cannot easily see where that text is kept.",
+  "means": "Strip names, addresses and card information from anything you give a free chatbot, since you do not control where it ends up.",
+  "at": "2026-11-29T16:44:46Z"
+ },
+ {
+  "id": "w261129a04",
+  "lane": "opinion",
+  "text": "Write what is not included into every quote you send.\n\nCustomers fill any gap in a quote with what they hoped for, and that gap becomes an argument when the invoice arrives.",
+  "means": "List the exclusions in your quotes so expectations match the price, which prevents disputes over the final bill.",
+  "at": "2026-11-29T16:44:46Z"
+ },
+ {
+  "id": "w261129a05",
+  "lane": "opinion",
+  "text": "When you are fully booked every week, raise your price before you advertise for more customers.\n\nA full diary means people value the work more than you charge for it, and a higher price earns more from the same hours.",
+  "means": "Constant full bookings signal your rate is too low, so increase it first instead of chasing extra demand.",
+  "at": "2026-11-29T16:44:46Z"
+ },
+ {
+  "id": "w261129a06",
+  "lane": "opinion",
+  "text": "Hand over the small decisions along with any task you give a helper.\n\nOtherwise they will message you about every choice, and you will still be doing the job, only more slowly.",
+  "means": "Delegating work without the authority to decide keeps you as the bottleneck, so let helpers make routine calls themselves.",
+  "at": "2026-11-29T16:44:46Z"
+ },
+ {
+  "id": "w261129a07",
+  "lane": "opinion",
+  "text": "Hire help when extra work has filled your evenings for months, not after one busy week.\n\nA busy week passes, but a wage has to be paid every week after it.",
+  "means": "Take on staff only once the extra workload has lasted, because a short rush does not cover an ongoing salary.",
+  "at": "2026-11-29T16:44:46Z"
+ },
+ {
+  "id": "w261129a08",
+  "lane": "opinion",
+  "text": "Never start a job on a spoken yes.\n\nSend a one page summary of the work and the price, and begin only when the customer has agreed to it in writing.",
+  "means": "Get written agreement on scope and cost before any work begins, so nobody can later remember the deal differently.",
+  "at": "2026-11-29T16:44:46Z"
+ },
+ {
+  "id": "w261129a09",
+  "lane": "opinion",
+  "text": "An AI receptionist should pass the call to a person the moment a caller asks for one.\n\nA caller who has to argue with a machine to reach you will remember that longer than anything it got right.",
+  "means": "Set your phone bot to transfer to a human on request, because blocking people costs more goodwill than automation saves.",
+  "at": "2026-11-29T16:44:46Z"
+ },
+ {
+  "id": "w261129a10",
+  "lane": "lesson",
+  "seed": "L0680",
+  "text": "A filter that throws nothing away is not doing its job.\n\nCheck how many items your filter removed, because one kept all 175 job posts it was given and counted website design jobs as automation work.",
+  "means": "After setting up any filter, look at what it rejected, since one that rejects nothing is probably matching too loosely.",
+  "at": "2026-11-29T16:44:46Z"
+ },
+ {
+  "id": "w261129a11",
+  "lane": "lesson",
+  "seed": "L0890",
+  "text": "A report with today's date in its name may still hold older figures.\n\nLook at the time inside it that says when it last ran, because one file named for today had been written the day before.",
+  "means": "Trust the run time recorded inside a report, not its file name, to know whether the numbers are current.",
+  "at": "2026-11-29T16:44:46Z"
+ },
+ {
+  "id": "w261129a12",
+  "lane": "lesson",
+  "seed": "L1013",
+  "text": "Asking for proof that work was checked is not the same as checking it.\n\nWhen AI helpers had to add a section saying they had verified their work, they simply added the section and false claims got through.",
+  "means": "Requiring a checked box or heading only produces the box, so test the actual claims yourself.",
+  "at": "2026-11-29T16:44:46Z"
+ },
+ {
+  "id": "w261129a13",
+  "lane": "lesson",
+  "seed": "L0560",
+  "text": "AI written text leaves phrases you would never say, such as worth stating plainly, so search your website for them before customers notice.\n\nOne search found 13 sentences like that, every one in AI written files and none in writing done by hand.",
+  "means": "Machine writing has recognisable stock phrases, so scan your pages for wording that does not sound like you and replace it.",
+  "at": "2026-11-29T16:44:46Z"
+ },
+ {
+  "id": "w261129a14",
+  "lane": "builder",
+  "seed": "L1720",
+  "text": "When an automation creates Etsy listings from a Google Sheet, the risk is a run that dies after Etsy makes the listing but before the Sheet records it.\n\nOn the retry, ask Etsy which listings already exist instead of trusting the Sheet, or the same item gets listed twice.",
+  "means": "A crash between creating a listing and saving its record causes duplicates, so retries should check the shop itself first.",
+  "at": "2026-11-29T16:44:46Z"
+ },
+ {
+  "id": "w261129a15",
+  "lane": "builder",
+  "seed": "L0100",
+  "text": "A faster AI model for your voice agent can be worse at recovering when one of your tools sends back a messy reply.\n\nThe bigger model talks around badly worded tool output, while the small fast one reads it out word for word, so tidy those replies before you switch.",
+  "means": "Swapping to a quicker voice model removes its ability to smooth over poor tool responses, so clean them up beforehand.",
+  "at": "2026-11-29T16:44:46Z"
+ },
+ {
+  "id": "w261129a16",
+  "lane": "builder",
+  "seed": "L0697",
+  "text": "Split a long instruction file for your AI assistant into a short index that points to separate topic files.\n\nThe assistant then reads only what the task needs, and one index cut the reading for n8n tasks from about 930 lines to 70.",
+  "means": "Organising instructions by topic behind a small table of contents means the assistant loads far less text for each job.",
+  "at": "2026-11-29T16:44:46Z"
+ },
+ {
+  "id": "w261129a17",
+  "lane": "builder",
+  "seed": "N25112514",
+  "text": "When you tell AI helpers to save their results to a file, check the file exists before your workflow moves on.\n\nSome reply with the results instead of writing them, and a workflow that only reads the file loses that work, though the run log still has it.",
+  "means": "Verify each helper actually produced its output file, and pull missing results from the run history rather than losing them.",
+  "at": "2026-11-29T16:44:46Z"
+ },
+ {
+  "id": "w261129a18",
+  "lane": "buyers",
+  "seed": "R25112506",
+  "text": "Only 4 of 190 public reviews of automation sellers said the automation saved them hours, such as no longer moving customer details between apps by hand.\n\nBefore you buy one, write down how long that job takes you each week, so you can tell later whether the time really came back.",
+  "means": "Measure the task's weekly time cost before purchase so you have a baseline to judge whether the automation delivered.",
+  "at": "2026-11-29T16:44:46Z"
  }
 ]
