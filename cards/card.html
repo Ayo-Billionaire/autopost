@@ -8,7 +8,7 @@
 <div class="c"><div class="who"><img src="avatar.png"><div><div class="name">Ayo Adesina</div><div class="handle">@ayo_deshina</div></div></div><div class="t"></div></div>
 <script>
 // Brand blues only: ground, text, handle. One size step for every card so a feed of them looks like one set.
-const C=[["#2C3456","#FFFFFF","#BCC4DB"],["#4D6AA7","#FFFFFF","#FFFFFF"],["#BCC4DB","#1C2240","#1C2240"],["#1C2240","#FFFFFF","#BCC4DB"],["#7A93C8","#1C2240","#1C2240"]],SIZES=[80,76,72],MARGIN=110;
+const C=[["#2C3456","#FFFFFF","#BCC4DB"],["#4D6AA7","#FFFFFF","#FFFFFF"],["#BCC4DB","#1C2240","#1C2240"],["#1C2240","#FFFFFF","#BCC4DB"],["#7A93C8","#1C2240","#1C2240"]],SIZES=[80,76,72,66,60,56],MARGIN=110;
 const $=(q)=>document.querySelector(q);
 window.setup=async(p)=>{const[bg,fg,h]=C[p.colour%C.length],c=$(".c"),t=$(".t");c.style.background=bg;c.style.color=fg;$(".handle").style.color=h;
  t.replaceChildren(...p.text.split("\n\n").map((x)=>{const e=document.createElement("p");e.textContent=x;return e}));

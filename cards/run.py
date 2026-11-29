@@ -9,7 +9,6 @@ load=lambda n,d:json.loads((O/n).read_text()) if (O/n).exists() else d
 plan=get("/meta/plan");rep=load("report.json",[]);seen=load("seen.json",{})
 todo=[x for x in plan if not any(r["id"]==x["id"] and r.get("text")==x["text"] for r in rep)]
 if todo:
-    # Ayo 2026-11-29: the flat blue card is retired; motivation and opinion posts are ONE picture in the new wave style (carousel.py single mode)
     # Ayo 2026-11-29: posts with a source page (news, builder) get a proof carousel; the source link lives in the writer's out/drafts.json
     urls={d["id"]:d.get("url") for d in load_drafts()}
     # no source page: the post still gets its one wave picture (every X/Threads post also goes to Instagram, Ayo 29 Nov)
@@ -26,9 +25,23 @@ if todo:
                 "where":(f'{s["by"]} on Instagram' if ig else f'@{s.get("handle")} on X'),
                 "replies":[{"name":r["name"],"handle":r["user"],"avatar":r.get("avatar"),"text":r["text"],"meta":f'{r["likes"]:,} likes'} for r in s.get("top_replies",[])[:2]]}
     except Exception as e: print("radar join skip",str(e)[:80])
-    (H/"todo.json").write_text(json.dumps(jobs))
-    subprocess.run([sys.executable,str(H/"carousel.py"),str(H/"todo.json"),str(H/"new")],check=False)
-    for r in json.loads((H/"new/report.json").read_text()):
+    # Ayo 2026-11-29 ("what I wanted was for the AI news to have the format of nate herk"): one-picture posts go back to the
+    # rotating 5-colour card (render.py + card.html); only proof posts (news, tool pages, radar stories) are wave carousels
+    single=[j for j in jobs if j["mode"]=="single"];proof=[j for j in jobs if j["mode"]!="single"]
+    col=load("colour.json",{"n":0})
+    for j in single: j["colour"]=col["n"];col["n"]+=1
+    (O/"colour.json").write_text(json.dumps(col))
+    import shutil;shutil.rmtree(H/"new",ignore_errors=True);(H/"new").mkdir()
+    reps=[]
+    if proof:
+        (H/"todo.json").write_text(json.dumps(proof))
+        subprocess.run([sys.executable,str(H/"carousel.py"),str(H/"todo.json"),str(H/"new")],check=False)
+        if (H/"new/report.json").exists(): reps+=json.loads((H/"new/report.json").read_text())
+    if single:
+        (H/"todo.json").write_text(json.dumps(single))
+        subprocess.run([sys.executable,str(H/"render.py"),str(H/"todo.json"),str(H/"new")],check=False)
+        if (H/"new/report.json").exists(): reps+=json.loads((H/"new/report.json").read_text())
+    for r in reps:
         t=next(x for x in todo if x["id"]==r["id"]);r.update(text=t["text"],at=int(time.time()));rep=[x for x in rep if x["id"]!=r["id"]]+[r];seen.pop(r["id"],None)
         if r["ok"]:
             for n in r.get("images") or [f"{r['id']}.jpg"]: (O/n).write_bytes((H/f"new/{n}").read_bytes())

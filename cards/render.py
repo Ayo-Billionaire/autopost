@@ -1,4 +1,4 @@
-"""Still cards. python3 render.py posts.json outdir. Each post: {id, lane, text, colour}. Only motivation and opinion become cards. A card that fails its layout check is not written."""
+"""Still cards. python3 render.py posts.json outdir. Each post: {id, lane, text, colour}. Ayo 2026-11-29: every one-picture post uses this colour card (5 brand blues, rotating); only news and tool posts get the wave carousel. A card that fails its layout check is not written."""
 import json,sys,pathlib
 from playwright.sync_api import sync_playwright
 H=pathlib.Path(__file__).resolve().parent;posts=json.load(open(sys.argv[1]));O=pathlib.Path(sys.argv[2]);O.mkdir(parents=True,exist_ok=True);rep=[]
@@ -7,7 +7,6 @@ with sync_playwright() as p:
     for x in posts:
         r={"id":x["id"],"lane":x["lane"],"ok":False}
         try:
-            if x["lane"] not in ("motivation","opinion"): raise ValueError("not a card post")
             g=b.new_page(viewport={"width":1080,"height":1350},device_scale_factor=2);g.goto((H/"card.html").as_uri());s=g.evaluate("p=>setup(p)",x);r.update(s)
             if not s["ok"] or not s["font"] or s["photo"]<300: r["ok"]=False;raise ValueError(", ".join(s["why"]) or "font or photo missing")
             g.screenshot(path=str(O/f"{x['id']}.jpg"),type="jpeg",quality=92);g.close()
