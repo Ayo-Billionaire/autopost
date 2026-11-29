@@ -2,14 +2,14 @@
 "on": true,
 "pool": {
 "builder": 28,
-"motivation": 34,
+"motivation": 33,
 "opinion": 26,
 "lesson": 28,
 "buyers": 3
 },
-"pool_total": 119,
+"pool_total": 118,
 "booked": 14,
-"next": "2026-11-29T15:00:00Z",
+"next": "2026-11-29T19:00:00Z",
 "missed": [],
 "problems": [],
 "rejected": [
@@ -242,8 +242,8 @@
 "Never let AI describe your business as the largest or the mo",
 "Choose one AI assistant for your whole business and learn it",
 "Of 11 public reviews that gave an automation seller 4 or low",
-"n8n 2.49.6 makes the new expression engine give the same res",
 "You will not win an argument with a customer about a bill, e",
+"n8n 2.49.6 makes the new expression engine give the same res",
 "Nobody has to give you permission to charge for the help peo",
 "Answer an angry customer with a phone call rather than a lon",
 "If a customer needs several meetings before they buy, turn u",
@@ -362,5 +362,5 @@
 "Choose the model for a voice agent by its slowest replies, n",
 "In 3 of 190 public reviews of automation sellers, the buyer "
 ],
-"at": "2026-11-29T14:20:55.886Z"
+"at": "2026-11-29T16:23:57.118Z"
 }
