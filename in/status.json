@@ -3,13 +3,13 @@
 "pool": {
 "builder": 28,
 "motivation": 33,
-"opinion": 26,
-"lesson": 28,
+"opinion": 35,
+"lesson": 31,
 "buyers": 3
 },
-"pool_total": 118,
-"booked": 14,
-"next": "2026-11-29T19:00:00Z",
+"pool_total": 130,
+"booked": 13,
+"next": "2026-11-29T23:00:00Z",
 "missed": [],
 "problems": [],
 "rejected": [
@@ -171,7 +171,10 @@
 "L0639",
 "L1321",
 "L1148",
-"R26112606"
+"R26112606",
+"L0680",
+"L0890",
+"L1013"
 ],
 "recent": [
 "Before you hire someone for a task, do it yourself for a wee",
@@ -360,7 +363,19 @@
 "Time each step of a slow AI tool before you swap in a faster",
 "If your web page keeps its desktop grid on a phone, look for",
 "Choose the model for a voice agent by its slowest replies, n",
-"In 3 of 190 public reviews of automation sellers, the buyer "
+"In 3 of 190 public reviews of automation sellers, the buyer ",
+"Hire someone who has done the job in a business your size, n",
+"Set a minimum charge for small jobs, because a quick fix sti",
+"Keep your customers' personal and payment details out of fre",
+"Write what is not included into every quote you send.\n\nCusto",
+"When you are fully booked every week, raise your price befor",
+"Hand over the small decisions along with any task you give a",
+"Hire help when extra work has filled your evenings for month",
+"Never start a job on a spoken yes.\n\nSend a one page summary ",
+"An AI receptionist should pass the call to a person the mome",
+"A filter that throws nothing away is not doing its job.\n\nChe",
+"A report with today's date in its name may still hold older ",
+"Asking for proof that work was checked is not the same as ch"
 ],
-"at": "2026-11-29T16:23:57.118Z"
+"at": "2026-11-29T19:24:14.543Z"
 }
