@@ -12,10 +12,8 @@ if todo:
     # Ayo 2026-11-29: the flat blue card is retired; motivation and opinion posts are ONE picture in the new wave style (carousel.py single mode)
     # Ayo 2026-11-29: posts with a source page (news, builder) get a proof carousel; the source link lives in the writer's out/drafts.json
     urls={d["id"]:d.get("url") for d in load_drafts()}
-    jobs=[{**x,"mode":"proof","url":urls.get(x["id"])} if x.get("proof") else {**x,"mode":"single"} for x in todo]
-    for x in [j for j in jobs if j["mode"]=="proof" and not j["url"]]:
-        rep=[r for r in rep if r["id"]!=x["id"]]+[{"id":x["id"],"lane":x.get("lane"),"ok":False,"text":x["text"],"slides":0,"images":[],"why":["no source page"],"at":int(time.time())}]
-    jobs=[j for j in jobs if j["mode"]=="single" or j["url"]]
+    # no source page: the post still gets its one wave picture (every X/Threads post also goes to Instagram, Ayo 29 Nov)
+    jobs=[{**x,"mode":"proof","url":urls[x["id"]]} if x.get("proof") and urls.get(x["id"]) else {**x,"mode":"single"} for x in todo]
     (H/"todo.json").write_text(json.dumps(jobs))
     subprocess.run([sys.executable,str(H/"carousel.py"),str(H/"todo.json"),str(H/"new")],check=False)
     for r in json.loads((H/"new/report.json").read_text()):

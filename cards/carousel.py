@@ -213,7 +213,7 @@ def proof(post, out, b):
                        "<div style='position:absolute;left:70px;width:940px;top:110px;height:110px;border-radius:24px 24px 0 0;background:linear-gradient(#fff,rgba(255,255,255,0))'></div>"
                        "<div style='position:absolute;left:70px;width:940px;top:1000px;height:110px;border-radius:0 0 24px 24px;background:linear-gradient(rgba(255,255,255,0),#fff)'></div>"
                        f"<p style='position:absolute;left:70px;top:1140px;font-size:30px;font-weight:600;color:{BLUE}'>{html.escape(site)}</p>", "proof"))
-    for x in ss[1:4]:
+    for x in ss[1:3]:  # at most 5 slides: the scheduler's run budget fits a 5 slide carousel on all three platforms in one run
         slides.append((f"<div class='box' style='top:150px;bottom:190px'><h2 id='t' style='font-size:150px'>{accent(x)}</h2></div>", "point"))
     top = (picture(720) + f"<div class='badge' style='top:630px'><img src='{av}'></div>") if pic else f"<div class='badge' style='top:380px'><img src='{av}'></div>"
     y = 850 if pic else 640
