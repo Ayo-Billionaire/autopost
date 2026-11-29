@@ -358,5 +358,129 @@
   "why": [],
   "text": "Stop giving discounts to win a first job.\n\nThe customer who came for the low price expects it on the next job too, and raising it then feels like a broken promise.",
   "at": 1795948644
+ },
+ {
+  "id": "w261125b21",
+  "lane": "builder",
+  "ok": true,
+  "slides": 1,
+  "images": [
+   "w261125b21.jpg"
+  ],
+  "cover": "single",
+  "why": [],
+  "text": "When an AI voice agent must open every call with the same words, set them as its fixed first message instead of a rule in the prompt.\n\nIn one test, an agent followed the prompt rule for its opening only 1 time in 8.",
+  "at": 1795957195
+ },
+ {
+  "id": "w261127b15",
+  "lane": "news",
+  "ok": true,
+  "slides": 4,
+  "images": [
+   "w261127b15-1.jpg",
+   "w261127b15-2.jpg",
+   "w261127b15-3.jpg",
+   "w261127b15-4.jpg"
+  ],
+  "cover": "text (source page has no picture; no KIE_API_KEY)",
+  "proof_line": " Describe a workflow in Claude, and Make creates the scenario, connects to the required apps, and runs it.",
+  "why": [],
+  "text": "Make.com now has a plugin for Claude, so you describe a regular job in plain words and it builds the scenario, links the apps and runs it.\n\nIt works on every Make.com plan, in Claude Chat, Cowork and Claude Code.",
+  "at": 1795957195
+ },
+ {
+  "id": "w261126a22",
+  "lane": "buyers",
+  "ok": true,
+  "slides": 1,
+  "images": [
+   "w261126a22.jpg"
+  ],
+  "cover": "single",
+  "why": [],
+  "text": "21 of 190 public reviews of automation sellers came from buyers hiring the same seller again, and every one of those 21 scored 4.7 or higher out of 5.\n\nWhen you choose a builder, ask how many of their customers have come back for a second job.",
+  "at": 1795957195
+ },
+ {
+  "id": "w261125b22",
+  "lane": "builder",
+  "ok": true,
+  "slides": 3,
+  "images": [
+   "w261125b22-1.jpg",
+   "w261125b22-2.jpg",
+   "w261125b22-3.jpg"
+  ],
+  "cover": "real",
+  "proof_line": null,
+  "why": [],
+  "text": "n8n 2.49.6 makes the new expression engine give the same results as the old one for base64, urlEncode and format.\n\nSo if those expressions gave you different output on the newer engine, update n8n and run the workflow again to check.",
+  "at": 1795957195
+ },
+ {
+  "id": "w261125b17",
+  "lane": "lesson",
+  "ok": true,
+  "slides": 1,
+  "images": [
+   "w261125b17.jpg"
+  ],
+  "cover": "single",
+  "why": [],
+  "text": "Never let AI describe your business as the largest or the most experienced unless you can point to where that is true.\n\nRead every AI written page for boasts like these, because one wrong claim makes a customer doubt everything else you say.",
+  "at": 1795957195
+ },
+ {
+  "id": "w261125c07",
+  "lane": "opinion",
+  "ok": true,
+  "slides": 1,
+  "images": [
+   "w261125c07.jpg"
+  ],
+  "cover": "single",
+  "why": [],
+  "text": "Answer your own phone for the first month of any new service you sell.\n\nThe questions customers ask in that month become the training for whoever you hire to take the calls later.",
+  "at": 1795957195
+ },
+ {
+  "id": "w261125b18",
+  "lane": "lesson",
+  "ok": true,
+  "slides": 1,
+  "images": [
+   "w261125b18.jpg"
+  ],
+  "cover": "single",
+  "why": [],
+  "text": "Blog lists of free business tools often disagree with the prices on the companies' own websites.\n\nCheck the price on the company's own pricing page before you choose, because that is the price you will actually be charged.",
+  "at": 1795957195
+ },
+ {
+  "id": "w261125c16",
+  "lane": "builder",
+  "ok": true,
+  "slides": 1,
+  "images": [
+   "w261125c16.jpg"
+  ],
+  "cover": "single",
+  "why": [],
+  "text": "When an n8n step is only an HTTP call to an image or AI model API, test your fix by sending that exact request straight to the API.\n\nYou learn whether the fix works without paying for another full run of the workflow.",
+  "at": 1795957195
+ },
+ {
+  "id": "w261125c08",
+  "lane": "opinion",
+  "ok": true,
+  "slides": 1,
+  "images": [
+   "w261125c08.jpg"
+  ],
+  "cover": "single",
+  "why": [],
+  "text": "Add a rush fee to any job a customer wants sooner than your normal turnaround.\n\nThe evenings you give up to finish it early have a cost, and customers who truly need speed will pay it.",
+  "at": 1795957195
  }
 ]
