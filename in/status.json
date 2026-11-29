@@ -1,14 +1,14 @@
 {
 "on": true,
 "pool": {
-"builder": 28,
 "motivation": 33,
 "opinion": 35,
-"lesson": 31,
-"buyers": 3
+"lesson": 32,
+"builder": 31,
+"buyers": 4
 },
-"pool_total": 130,
-"booked": 13,
+"pool_total": 135,
+"booked": 14,
 "next": "2026-11-29T23:00:00Z",
 "missed": [],
 "problems": [],
@@ -174,7 +174,13 @@
 "R26112606",
 "L0680",
 "L0890",
-"L1013"
+"L1013",
+"L0560",
+"L1720",
+"L0100",
+"L0697",
+"N25112514",
+"R25112506"
 ],
 "recent": [
 "Before you hire someone for a task, do it yourself for a wee",
@@ -375,7 +381,13 @@
 "An AI receptionist should pass the call to a person the mome",
 "A filter that throws nothing away is not doing its job.\n\nChe",
 "A report with today's date in its name may still hold older ",
-"Asking for proof that work was checked is not the same as ch"
+"Asking for proof that work was checked is not the same as ch",
+"AI written text leaves phrases you would never say, such as ",
+"When an automation creates Etsy listings from a Google Sheet",
+"A faster AI model for your voice agent can be worse at recov",
+"Split a long instruction file for your AI assistant into a s",
+"When you tell AI helpers to save their results to a file, ch",
+"Only 4 of 190 public reviews of automation sellers said the "
 ],
-"at": "2026-11-29T19:24:14.543Z"
+"at": "2026-11-29T22:16:26.284Z"
 }
