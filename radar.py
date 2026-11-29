@@ -21,8 +21,8 @@ ACCOUNTS = ["OpenAI", "OpenAIDevs", "sama", "gdb", "kevinweil",                 
             "nateherk", "nicksaraev"]                                                              # competitors (signal only)
 PAGES = ["evolving.ai", "therundownai", "airesearches", "theaipage", "rowancheung", "godofprompt",     # big AI news pages
          "claudeai", "anthropicai", "chatgpt", "openai", "googlegemini",                            # official brands
-         "theaiautomationsociety", "aiwithanushka", "liamottley"]                                   # competitors (signal only)
-SIGNAL_ONLY = {"theaiautomationsociety", "aiwithanushka", "liamottley", "nateherk", "nicksaraev"}  # never handed to the writer as a story
+         "theaiautomationsociety", "aiwithanushka", "liamottley", "nick_saraev"]                    # competitors (signal only)
+SIGNAL_ONLY = {"theaiautomationsociety", "aiwithanushka", "liamottley", "nick_saraev", "nateherk", "nicksaraev"}  # never handed to the writer as a story
 OWNER = re.compile(r"business|customer|invoice|email|inbox|calendar|booking|sales|lead|crm|automat|agent|workflow|assistant|spreadsheet|sheets|voice|phone|chatgpt|claude|gemini|copilot|n8n|zapier|make\.com", re.I)
 NOISE = re.compile(r"politic|election|military|lawsuit|hiring|we.re hiring|job opening|podcast episode|live now|livestream|giveaway", re.I)
 MIN_LIKES = 300
