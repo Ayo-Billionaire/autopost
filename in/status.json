@@ -1,14 +1,14 @@
 {
 "on": true,
 "pool": {
-"motivation": 33,
-"opinion": 27,
+"builder": 28,
+"motivation": 34,
+"opinion": 26,
 "lesson": 28,
-"builder": 27,
-"buyers": 5
+"buyers": 3
 },
-"pool_total": 120,
-"booked": 13,
+"pool_total": 119,
+"booked": 14,
 "next": "2026-11-29T15:00:00Z",
 "missed": [],
 "problems": [],
@@ -235,6 +235,15 @@
 "Blog lists of free business tools often disagree with the pr",
 "When an n8n step is only an HTTP call to an image or AI mode",
 "Add a rush fee to any job a customer wants sooner than your ",
+"7 of 190 public reviews of automation sellers praised the se",
+"There will never be a quiet month to raise your prices.\n\nTel",
+"When an n8n step is only an HTTP call to an image or AI mode",
+"Make.com now has a plugin for Claude, so you describe a regu",
+"Never let AI describe your business as the largest or the mo",
+"Choose one AI assistant for your whole business and learn it",
+"Of 11 public reviews that gave an automation seller 4 or low",
+"n8n 2.49.6 makes the new expression engine give the same res",
+"You will not win an argument with a customer about a bill, e",
 "Nobody has to give you permission to charge for the help peo",
 "Answer an angry customer with a phone call rather than a lon",
 "If a customer needs several meetings before they buy, turn u",
@@ -242,7 +251,6 @@
 "Spend time with owners whose businesses are a size bigger th",
 "A lost quote tells you something, so ask the customer what m",
 "If you keep getting customers you do not enjoy working with,",
-"Choose one AI assistant for your whole business and learn it",
 "Put your working hours in the first email you send any new c",
 "Hand a new helper a whole job from start to finish, not just",
 "When you ask an AI to redo a draft, give it every correction",
@@ -295,7 +303,6 @@
 "A new automated test that passes the first time you run it h",
 "Before you pay for a real test of an AI automation, run ever",
 "An AI voice agent named an office the caller never mentioned",
-"7 of 190 public reviews of automation sellers praised the se",
 "When the same problem comes up in every team meeting, stop s",
 "Before you add a new service, write one sentence saying why ",
 "Sell the smallest useful version of your service first, such",
@@ -313,7 +320,6 @@
 "When an AI image or video API gives you a link to your file,",
 "If your web app uses single key shortcuts, make the handler ",
 "A filter that blanks every message containing an angle brack",
-"Of 11 public reviews that gave an automation seller 4 or low",
 "Write every promise you make to a customer into your calenda",
 "Hand your bookkeeping to someone else long before you hand o",
 "Put an end date on every quote you send.\n\nA quote with no en",
@@ -356,5 +362,5 @@
 "Choose the model for a voice agent by its slowest replies, n",
 "In 3 of 190 public reviews of automation sellers, the buyer "
 ],
-"at": "2026-11-29T13:23:53.687Z"
+"at": "2026-11-29T13:56:34.200Z"
 }
