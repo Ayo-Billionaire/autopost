@@ -2,14 +2,14 @@
 "on": true,
 "pool": {
 "motivation": 34,
-"opinion": 30,
 "lesson": 30,
+"opinion": 29,
 "builder": 28,
 "buyers": 5
 },
-"pool_total": 127,
-"booked": 14,
-"next": "2026-11-28T23:00:00Z",
+"pool_total": 126,
+"booked": 13,
+"next": "2026-11-29T03:00:00Z",
 "missed": [],
 "problems": [],
 "rejected": [
@@ -228,9 +228,9 @@
 "You will not win an argument with a customer about a bill, e",
 "Chase an old quote every morning before you do anything else",
 "n8n 2.49.6 makes the new expression engine give the same res",
+"Give customers one way to reach you and answer it well, rath",
 "There will never be a quiet month to raise your prices.\n\nTel",
 "Nobody has to give you permission to charge for the help peo",
-"Give customers one way to reach you and answer it well, rath",
 "Never let AI describe your business as the largest or the mo",
 "Blog lists of free business tools often disagree with the pr",
 "Answer an angry customer with a phone call rather than a lon",
@@ -356,5 +356,5 @@
 "Choose the model for a voice agent by its slowest replies, n",
 "In 3 of 190 public reviews of automation sellers, the buyer "
 ],
-"at": "2026-11-28T22:23:51.950Z"
+"at": "2026-11-29T01:23:53.480Z"
 }
