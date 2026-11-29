@@ -228,21 +228,6 @@
   "at": 1795725735
  },
  {
-  "id": "w261125b13",
-  "lane": "opinion",
-  "ok": false,
-  "why": [
-   "too tall"
-  ],
-  "size": 72,
-  "font": true,
-  "photo": 432,
-  "margin": 92,
-  "error": "too tall",
-  "text": "Start with a boring automation, like sending the invoice the moment a job is marked done, before you pay for an AI chatbot on your website.\n\nThe invoice brings in money every week, while the chatbot mostly answers questions you could have put on a page.",
-  "at": 1795866132
- },
- {
   "id": "w261125a02",
   "lane": "motivation",
   "ok": true,
@@ -482,5 +467,18 @@
   "why": [],
   "text": "Add a rush fee to any job a customer wants sooner than your normal turnaround.\n\nThe evenings you give up to finish it early have a cost, and customers who truly need speed will pay it.",
   "at": 1795957195
+ },
+ {
+  "id": "w261125b13",
+  "lane": "opinion",
+  "ok": true,
+  "slides": 1,
+  "images": [
+   "w261125b13.jpg"
+  ],
+  "cover": "single",
+  "why": [],
+  "text": "Start with a boring automation, like sending the invoice the moment a job is marked done, before you pay for an AI chatbot on your website.\n\nThe invoice brings in money every week, while the chatbot mostly answers questions you could have put on a page.",
+  "at": 1795959160
  }
 ]
