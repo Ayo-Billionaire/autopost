@@ -2,14 +2,14 @@
 "on": true,
 "pool": {
 "motivation": 34,
-"lesson": 30,
-"opinion": 29,
+"lesson": 29,
+"opinion": 28,
 "builder": 28,
 "buyers": 5
 },
-"pool_total": 126,
-"booked": 13,
-"next": "2026-11-29T03:00:00Z",
+"pool_total": 124,
+"booked": 14,
+"next": "2026-11-29T05:00:00Z",
 "missed": [],
 "problems": [],
 "rejected": [
@@ -229,9 +229,10 @@
 "Chase an old quote every morning before you do anything else",
 "n8n 2.49.6 makes the new expression engine give the same res",
 "Give customers one way to reach you and answer it well, rath",
+"Never let AI describe your business as the largest or the mo",
+"Answer your own phone for the first month of any new service",
 "There will never be a quiet month to raise your prices.\n\nTel",
 "Nobody has to give you permission to charge for the help peo",
-"Never let AI describe your business as the largest or the mo",
 "Blog lists of free business tools often disagree with the pr",
 "Answer an angry customer with a phone call rather than a lon",
 "If a customer needs several meetings before they buy, turn u",
@@ -239,7 +240,6 @@
 "Spend time with owners whose businesses are a size bigger th",
 "A lost quote tells you something, so ask the customer what m",
 "If you keep getting customers you do not enjoy working with,",
-"Answer your own phone for the first month of any new service",
 "Add a rush fee to any job a customer wants sooner than your ",
 "Choose one AI assistant for your whole business and learn it",
 "Put your working hours in the first email you send any new c",
@@ -356,5 +356,5 @@
 "Choose the model for a voice agent by its slowest replies, n",
 "In 3 of 190 public reviews of automation sellers, the buyer "
 ],
-"at": "2026-11-29T01:23:53.480Z"
+"at": "2026-11-29T04:23:57.538Z"
 }
