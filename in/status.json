@@ -1,15 +1,15 @@
 {
 "on": true,
 "pool": {
-"motivation": 34,
+"motivation": 33,
 "lesson": 29,
 "opinion": 28,
 "builder": 28,
 "buyers": 5
 },
-"pool_total": 124,
-"booked": 14,
-"next": "2026-11-29T05:00:00Z",
+"pool_total": 123,
+"booked": 13,
+"next": "2026-11-29T09:00:00Z",
 "missed": [],
 "problems": [],
 "rejected": [
@@ -356,5 +356,5 @@
 "Choose the model for a voice agent by its slowest replies, n",
 "In 3 of 190 public reviews of automation sellers, the buyer "
 ],
-"at": "2026-11-29T04:23:57.538Z"
+"at": "2026-11-29T07:23:53.510Z"
 }
