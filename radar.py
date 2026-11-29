@@ -23,6 +23,14 @@ PAGES = ["evolving.ai", "therundownai", "airesearches", "theaipage", "rowancheun
          "claudeai", "anthropicai", "chatgpt", "openai", "googlegemini",                            # official brands
          "theaiautomationsociety", "aiwithanushka", "liamottley", "nick_saraev", "duncanrogoff"]   # competitors (signal only)
 SIGNAL_ONLY = {"theaiautomationsociety", "aiwithanushka", "liamottley", "nick_saraev", "duncanrogoff", "nateherk", "nicksaraev", "liamottley_"}  # never handed to the writer as a story
+# YouTube (free channel feeds, Ayo 2026-11-29 "add youtube too"); every channel id checked live. Make.com has no YouTube channel we could confirm.
+YT = {"Nate Herk": "UC2ojq-nuP8ceeHqiroeKhBA", "Nick Saraev": "UCbo-KbSjJDG6JWQ_MTZ_rNA", "Liam Ottley": "UCui4jxDaMb53Gdh-AZUTPAg",
+      "Duncan Rogoff": "UC37JpWP5PxLSma2lh79HU9A", "Jono Catliff": "UCnzxPyNnn8jk4bHFk3JUBhA",                       # competitors (signal only)
+      "Matthew Berman": "UCawZsQWqfGSbCI5yjkdVkTA", "Matt Wolfe": "UChpleBmo18P08aKCIgti38g", "AI Explained": "UCNJ1Ymd5yFuUPtn21xtRbbw",
+      "TheAIGRID": "UCbY9xX3_jW5c2fjlZVBI4cg",                                                                          # AI news
+      "Anthropic": "UCrDwWp7EBBv4NwvScIpBDOA", "OpenAI": "UCXZCJLdBC09xxGZ6gcdrc6A", "Google DeepMind": "UCP7jMXSY2xbc3KCAE0MHQ-A",
+      "n8n": "UCiHVTkJtWSdc9N3h0nUGWLg", "Zapier": "UCEvsxF4Z12vwpwDUaU02yiA"}                                         # official
+YT_SIGNAL = {"Nate Herk", "Nick Saraev", "Liam Ottley", "Duncan Rogoff", "Jono Catliff"}
 OWNER = re.compile(r"business|customer|invoice|email|inbox|calendar|booking|sales|lead|crm|automat|agent|workflow|assistant|spreadsheet|sheets|voice|phone|chatgpt|claude|gemini|copilot|n8n|zapier|make\.com", re.I)
 NOISE = re.compile(r"politic|election|military|lawsuit|hiring|we.re hiring|job opening|podcast episode|live now|livestream|giveaway", re.I)
 MIN_LIKES = 300
@@ -81,11 +89,31 @@ def ig_pages():
     return out
 
 
+def yt_videos():
+    import xml.etree.ElementTree as ET
+    ns = {"a": "http://www.w3.org/2005/Atom", "m": "http://search.yahoo.com/mrss/", "y": "http://www.youtube.com/xml/schemas/2015"}
+    out = []
+    for name, cid in YT.items():
+        try:
+            with urllib.request.urlopen(urllib.request.Request(f"https://www.youtube.com/feeds/videos.xml?channel_id={cid}", headers={"User-Agent": "Mozilla/5.0"}), timeout=30) as r:
+                root = ET.fromstring(r.read())
+            for e in root.findall("a:entry", ns)[:6]:
+                at = e.find("a:published", ns).text
+                if (NOW - datetime.datetime.fromisoformat(at)).total_seconds() > 48 * 3600: continue
+                g = e.find("m:group", ns); st = g.find("m:community/m:statistics", ns); th = g.find("m:thumbnail", ns)
+                out.append({"page": name, "likes": int(st.get("views", 0)) if st is not None else 0, "url": e.find("a:link", ns).get("href"),
+                            "caption": (e.find("a:title", ns).text + ". " + ((g.find("m:description", ns).text or "")[:400])), "at": at,
+                            "media": th.get("url") if th is not None else None, "youtube": True})
+        except Exception as ex:
+            print("yt skip", name, str(ex)[:60])
+    return out
+
+
 def main():
     try: old = json.load(open("in/radar.json"))
     except Exception: old = {"stories": [], "ig": [], "x_at": None}
     stories = {s["id"]: s for s in old.get("stories", []) if (NOW - datetime.datetime.fromisoformat(s["seen"])).total_seconds() < 4 * 86400}
-    ig = ig_pages() if IG_TOKEN and IG_ID else old.get("ig", [])
+    ig = (ig_pages() if IG_TOKEN and IG_ID else [x for x in old.get("ig", []) if not x.get("youtube")]) + yt_videos()
     ran_x = False
     if X_KEY and (NOW.hour in (1, 7, 13, 19) or not old.get("x_at") or os.environ.get("FORCE_X")):
         try:
@@ -96,9 +124,11 @@ def main():
             print("x error", str(e)[:120])
     # big Instagram stories are candidates too (a story the big pages carry with 5,000+ likes); source = the page's post
     for m in ig:
+        if m.get("youtube") and (m["page"] in YT_SIGNAL or m["likes"] < 20000): continue   # YouTube: views, not likes; 20,000+ views from news or official channels
         if m["likes"] >= 5000 and len(m["caption"]) > 80 and m["page"] not in SIGNAL_ONLY:
-            sid = "ig:" + m["url"]; s = stories.get(sid, {"seen": NOW.isoformat()})
-            s.update({"id": sid, "url": m["url"], "by": m["page"], "page": m["page"], "text": m["caption"], "at": m["at"], "likes": m["likes"], "replies_n": m["comments"], "source": "instagram", "media": [m["media"]] if m.get("media") else []}); stories[sid] = s
+            sid = ("yt:" if m.get("youtube") else "ig:") + m["url"]; s = stories.get(sid, {"seen": NOW.isoformat()})
+            s.update({"id": sid, "url": m["url"], "by": m["page"], "page": m["page"], "text": m["caption"], "at": m["at"],
+                      "likes": m["likes"] // 10 if m.get("youtube") else m["likes"], "views": m["likes"] if m.get("youtube") else None,  # a view is worth about a tenth of a like "replies_n": m.get("comments", 0), "source": "youtube" if m.get("youtube") else "instagram", "media": [m["media"]] if m.get("media") else []}); stories[sid] = s
     for s in stories.values():
         tt = terms(s["text"])
         s["pages"] = sorted({m["page"] for m in ig if len(tt & terms(m["caption"])) >= 4 and m["page"] != s.get("page")})
