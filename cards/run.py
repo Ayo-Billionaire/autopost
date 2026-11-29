@@ -6,8 +6,9 @@ load=lambda n,d:json.loads((O/n).read_text()) if (O/n).exists() else d
 plan=get("/meta/plan");rep=load("report.json",[]);seen=load("seen.json",{})
 todo=[x for x in plan if not any(r["id"]==x["id"] and r.get("text")==x["text"] for r in rep)]
 if todo:
-    (H/"todo.json").write_text(json.dumps(todo))
-    subprocess.run([sys.executable,str(H/"render.py"),str(H/"todo.json"),str(H/"new")],check=False)
+    # Ayo 2026-11-29: the flat blue card is retired; motivation and opinion posts are ONE picture in the new wave style (carousel.py single mode)
+    (H/"todo.json").write_text(json.dumps([{**x,"mode":"single"} for x in todo]))
+    subprocess.run([sys.executable,str(H/"carousel.py"),str(H/"todo.json"),str(H/"new")],check=False)
     for r in json.loads((H/"new/report.json").read_text()):
         t=next(x for x in todo if x["id"]==r["id"]);r.update(text=t["text"],at=int(time.time()));rep=[x for x in rep if x["id"]!=r["id"]]+[r];seen.pop(r["id"],None)
         if r["ok"]: (O/f"{r['id']}.jpg").write_bytes((H/f"new/{r['id']}.jpg").read_bytes())

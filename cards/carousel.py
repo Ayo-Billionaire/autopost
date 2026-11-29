@@ -1,0 +1,226 @@
+"""Carousels in the approved wave style (Ayo 2026-11-29: "Ensure that all future carousels follow this new style"; replaces the flat blue cards).
+python3 carousel.py posts.json outdir. Each post: {id, lane, text}. Text is already public on X and Threads.
+Slides: 1 cover (picture + photo badge + the first sentence as the headline), one slide per next sentence (at most 4), last slide "FOLLOW FOR MORE".
+Cover picture: kie.ai Seedream when KIE_API_KEY is set (about 7 credits, $0.035); if it fails or there is no key, a text cover. Never stops posting.
+Backgrounds: the 4 wave styles from Ayo's reference picture, shuffled per slide. A slide that fails its layout check fails the whole carousel.
+Writes <id>-1.jpg ... <id>-N.jpg and report.json rows {id, lane, ok, slides, cover, text, why}.
+"""
+import json, os, re, sys, pathlib, time, urllib.request, urllib.parse, html
+from playwright.sync_api import sync_playwright
+
+H = pathlib.Path(__file__).resolve().parent
+NAVY, CORAL, PEACH, BLUE = "#2c3456", "#b94737", "#ffd7c2", "#4d6aa7"
+BASE = "background:linear-gradient(160deg,#f7f8fe 0%,#eef1fb 55%,#e6ebf8 100%)"
+WAVES = [
+    "<path d='M0 1010 C260 930 470 1000 680 1090 C840 1160 960 1170 1080 1130 L1080 1350 L0 1350Z' fill='#dce4f7'/>"
+    "<path d='M0 1110 C240 1040 460 1110 660 1190 C820 1250 960 1250 1080 1215 L1080 1350 L0 1350Z' fill='#b9c8ee'/>"
+    "<path d='M0 1215 C220 1165 430 1220 640 1280 C800 1325 950 1320 1080 1295 L1080 1350 L0 1350Z' fill='#8aa2dd'/>",
+    "<path d='M600 0 C760 70 900 150 1080 160 L1080 0Z' fill='#dfe6f8'/><path d='M820 0 C900 50 990 85 1080 90 L1080 0Z' fill='#c3d0f0'/>"
+    "<path d='M560 1350 C760 1290 930 1230 1080 1120 L1080 1350Z' fill='#e2e8f8'/>",
+    "<path d='M-100 380 C300 300 700 520 1180 420 L1180 470 C700 580 300 360 -100 450Z' fill='#ffffff' opacity='.55'/>",
+    "<path d='M0 1180 C300 1150 600 1120 1080 980 L1080 1350 L0 1350Z' fill='#c9d5f2'/>"
+    "<path d='M330 1350 C560 1250 820 1140 1080 1050 L1080 1350Z' fill='#4d6ec4'/><path d='M560 1350 C760 1270 930 1200 1080 1150 L1080 1350Z' fill='#2f4c9e'/>",
+]
+NUM = r"\b(\d[\d,.%]*|one|two|three|four|five|six|seven|eight|nine|ten|twenty|thirty|hundred|thousand|half)\b"
+
+
+def sentences(text, split_one=True):
+    t = re.sub(r"(\s#\w+)+\s*$", "", text.strip())
+    parts = [p.strip() for p in re.split(r"(?<=[.!?])\s+(?=[A-Z\"“])", re.sub(r"\s*\n+\s*", " ", t)) if p.strip()]
+    if split_one and len(parts) == 1:  # one sentence: the hook goes on the cover, the reason on slide 2, every word kept in order
+        m = re.match(r"(.+?,)\s((?:because|but|so)\s.+)$", parts[0])
+        if m: parts = [m.group(1), m.group(2)]
+    return parts
+
+
+def accent(s, cover=False):
+    s = html.escape(s).replace(",", "<span class='c'>,</span>")
+    s = re.sub(NUM, lambda m: f"<em>{m.group(0)}</em>", s, flags=re.I)
+    if not cover:  # the clause after but / because / so carries the point: peach highlight
+        s = re.sub(r"(,?\s(?:but|because|so)\s)(.+?)([.!?]?)$", lambda m: f"{m.group(1).rstrip()} <mark>{m.group(2).strip()}{m.group(3)}</mark>", s, count=1)
+    return s
+
+
+def real_picture(url, out):
+    """The picture the source page itself shows (og:image / twitter:image). Free. None when the page has none or it is too small."""
+    try:
+        page = urllib.request.urlopen(urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0"}), timeout=30).read(600000).decode("utf8", "ignore")
+        m = re.search(r'<meta[^>]+(?:property|name)=["\'](?:og:image|twitter:image)["\'][^>]+content=["\']([^"\']+)', page) or \
+            re.search(r'<meta[^>]+content=["\']([^"\']+)["\'][^>]+(?:property|name)=["\'](?:og:image|twitter:image)["\']', page)
+        if not m: return None, "source page has no picture"
+        img = urllib.request.urlopen(urllib.request.Request(urllib.parse.urljoin(url, html.unescape(m.group(1))), headers={"User-Agent": "Mozilla/5.0"}), timeout=60).read()
+        if len(img) < 20000: return None, "source picture too small"
+        out.write_bytes(img); return out, "real"
+    except Exception as e:
+        return None, "source picture error: " + str(e)[:100]
+
+
+KIE_CAP = int(os.environ.get("KIE_DAILY_CAP", "5"))  # Ayo 2026-11-29 "i dont want wasting of kie AI credits": at most 5 paid covers a day
+def kie_allowed():
+    f = H / "out" / "kie_log.json"; log = json.loads(f.read_text()) if f.exists() else {}
+    day = time.strftime("%Y-%m-%d", time.gmtime()); return log.get(day, 0) < KIE_CAP, f, log, day
+
+
+def kie_cover(sentence, out):
+    ok_, f, log, day = kie_allowed()
+    if not ok_: return None, f"kie daily cap of {KIE_CAP} reached"
+    r = _kie(sentence, out)
+    if r[0]: log[day] = log.get(day, 0) + 1; f.parent.mkdir(exist_ok=True); f.write_text(json.dumps(dict(list(log.items())[-30:])))
+    return r
+
+
+def _kie(sentence, out):
+    key = os.environ.get("KIE_API_KEY")
+    if not key: return None, "no KIE_API_KEY"
+    prompt = ("Photorealistic editorial photograph for a small business owner's social media post about this idea: \"" + sentence + "\". "
+              "Show one real scene that fits the idea: a small business owner at work in a shop, studio, office or at a desk, natural warm light, "
+              "shallow depth of field, calm and premium. Absolutely no text, no letters, no words, no numbers, no logos, no signs, no screens with writing.")
+    try:
+        body = json.dumps({"model": "seedream/5-pro-text-to-image", "input": {"prompt": prompt, "aspect_ratio": "4:3", "quality": "basic"}}).encode()
+        r = json.load(urllib.request.urlopen(urllib.request.Request("https://api.kie.ai/api/v1/jobs/createTask", data=body, method="POST",
+                      headers={"Authorization": "Bearer " + key, "Content-Type": "application/json"}), timeout=60))
+        tid = (r.get("data") or {}).get("taskId")
+        if not tid: return None, "kie refused: " + json.dumps(r)[:120]
+        for _ in range(30):
+            time.sleep(6)
+            d = json.load(urllib.request.urlopen(urllib.request.Request("https://api.kie.ai/api/v1/jobs/recordInfo?taskId=" + tid, headers={"Authorization": "Bearer " + key}), timeout=60))["data"]
+            if d.get("state") == "success":
+                url = json.loads(d["resultJson"])["resultUrls"][0]
+                out.write_bytes(urllib.request.urlopen(url, timeout=120).read()); return out, "kie"
+            if d.get("state") in ("fail", "failed", "error"): return None, "kie failed: " + str(d.get("failMsg"))[:120]
+        return None, "kie timed out"
+    except Exception as e:
+        return None, "kie error: " + str(e)[:120]
+
+
+CSS = f"""
+@font-face{{font-family:Anton;src:url('{(H/'fonts/Anton-Regular.ttf').as_uri()}')}}
+@font-face{{font-family:Inter;src:url('{(H/'fonts/Inter.ttf').as_uri()}')}}
+*{{margin:0;padding:0;box-sizing:border-box}}
+html,body{{width:1080px;height:1350px;overflow:hidden}}
+body{{position:relative;font-family:Inter;color:{NAVY}}}
+.bg{{position:absolute;inset:0;{BASE}}} svg.w{{position:absolute;inset:0}}
+.media{{position:absolute;left:0;top:0;width:1080px;object-fit:cover}}
+.real{{position:absolute;left:70px;width:940px;object-fit:contain;border-radius:24px;background:#fff;box-shadow:0 20px 50px rgba(44,52,86,.22)}}
+.fade{{position:absolute;left:0;width:1080px;height:260px;background:linear-gradient(to bottom,rgba(247,248,254,0),#f7f8fe)}}
+.badge{{position:absolute;left:50%;transform:translateX(-50%);width:180px;height:180px;border-radius:50%;border:6px solid #f7f8fe;overflow:hidden;box-shadow:0 10px 40px rgba(44,52,86,.35)}}
+.badge img{{width:100%;height:100%;object-fit:cover}}
+.box{{position:absolute;left:70px;right:70px;display:flex;flex-direction:column;justify-content:center}}
+h1{{text-wrap:balance;font-family:Anton;font-weight:400;text-transform:uppercase;line-height:1.14;letter-spacing:.5px;width:100%}}
+h1 em,h2 em{{font-style:normal;color:{CORAL}}} .p{{display:block;text-wrap:balance}} .p+.p{{margin-top:.55em}} .c{{margin-right:.08em}}
+h2{{text-wrap:balance;font-family:Anton;font-weight:400;text-transform:uppercase;line-height:1.28;letter-spacing:.4px;width:100%}}
+h2 mark{{background:linear-gradient(to bottom,transparent 8%,{PEACH} 8%,{PEACH} 92%,transparent 92%);color:{NAVY};padding:0 .12em;box-decoration-break:clone;-webkit-box-decoration-break:clone}}
+.foot{{position:absolute;left:70px;right:70px;bottom:48px;display:flex;align-items:center;gap:16px;font-weight:700;font-size:24px;color:{NAVY}}}
+.foot img{{width:48px;height:48px;border-radius:50%;object-fit:cover;border:2px solid #7a93c8}}
+.foot .n{{margin-left:auto;opacity:.75;font-weight:600}}
+.pill{{background:{CORAL};color:#fff;font-weight:800;font-size:40px;letter-spacing:1px;padding:22px 70px;border-radius:999px;box-shadow:0 12px 30px rgba(185,71,55,.35)}}
+"""
+FIT = """(id)=>{const e=document.getElementById(id),b=e.parentElement;let s=parseFloat(getComputedStyle(e).fontSize);
+while((e.scrollHeight>b.clientHeight||e.scrollWidth>b.clientWidth)&&s>40){s-=2;e.style.fontSize=s+'px';}
+return {size:s,fits:e.scrollHeight<=b.clientHeight&&e.scrollWidth<=b.clientWidth}}"""
+
+
+ORPHAN = """()=>{const t=document.getElementById('t');const blocks=t.querySelectorAll('.p').length?[...t.querySelectorAll('.p')]:[t];
+for(const b of blocks){const r=document.createRange();r.selectNodeContents(b);const rs=[...r.getClientRects()];const rows={};
+for(const x of rs){const k=Math.round(x.top/10);rows[k]=Math.max(rows[k]||0,0)+x.width;}const w=Object.keys(rows).sort((a,b)=>a-b).map(k=>rows[k]);
+if(w.length>1&&w[w.length-1]<0.3*Math.max(...w))return true;}return false;}"""
+
+
+def page(i, inner):
+    v = (i - 1) % 4
+    return (f"<!doctype html><html><head><meta charset='utf-8'><style>{CSS}</style></head><body><div class='bg'></div>"
+            f"<svg class='w' width='1080' height='1350' viewBox='0 0 1080 1350'>{WAVES[v]}</svg>{inner}</body></html>"), v
+
+
+def foot(i, n, v):
+    col = "color:#ffffff;opacity:.95" if v == 3 else ""
+    return f"<div class='foot'><img src='{(H/'avatar.png').as_uri()}'>@ayo_deshina<span class='n' style='{col}'>{i}/{n}</span></div>"
+
+
+def shoot(b, out, name, doc, why, label):
+    hf = out / (name + ".html"); hf.write_text(doc)
+    g = b.new_page(viewport={"width": 1080, "height": 1350}); g.goto(hf.as_uri()); g.evaluate("document.fonts.ready"); g.wait_for_timeout(200)
+    if not g.evaluate("document.fonts.check('40px Anton')"): why.append(f"{label}: Anton font missing")
+    if g.query_selector("#t") and not g.evaluate(FIT, "t")["fits"]: why.append(f"{label}: text does not fit")
+    if g.query_selector("#t") and g.evaluate(ORPHAN): why.append(f"{label}: a word sits alone on the last line")
+    g.screenshot(path=str(out / (name + ".jpg")), type="jpeg", quality=92); g.close(); hf.unlink()
+
+
+def single(post, out, b):
+    """Ayo 2026-11-29: a short motivation or opinion post is ONE picture in the wave style (no slides, no paid picture)."""
+    ss = sentences(post["text"], split_one=False)
+    if not ss: raise ValueError("no sentences")
+    v = sum(map(ord, post["id"])) % 4  # spread the 4 backgrounds across days
+    body = "".join(f"<span class='p'>{accent(x, i == 0)}</span>" for i, x in enumerate(ss))
+    inner = (f"<div class='badge' style='top:110px;width:160px;height:160px'><img src='{(H/'avatar.png').as_uri()}'></div>"
+             f"<div class='box' style='top:320px;bottom:150px;justify-content:center;text-align:center'><h2 id='t' style='font-size:130px'>{body}</h2></div>")
+    doc, _ = page(v + 1, inner + f"<div class='foot' style='justify-content:center'><img src='{(H/'avatar.png').as_uri()}'>@ayo_deshina</div>")
+    why = []; shoot(b, out, post["id"], doc, why, "card")
+    return {"slides": 1, "images": [post["id"] + ".jpg"], "cover": "single", "why": why}
+
+
+def build(post, out, b):
+    if post.get("mode") == "single": return single(post, out, b)
+    ss = sentences(post["text"])
+    if not ss: raise ValueError("no sentences")
+    body = ss[1:5]
+    n = 2 + len(body)
+    # Ayo 2026-11-29: the real picture from the news or post first; kie.ai only when there is none; text cover if both fail
+    pic, cover, tried = None, "off", []
+    if post.get("picture", True):
+        if post.get("url"):
+            pic, cover = real_picture(post["url"], out / f"{post['id']}-cover.jpg"); tried.append(cover)
+        if not pic:
+            pic, cover = kie_cover(ss[0], out / f"{post['id']}-cover.jpg"); tried.append(cover)
+        if not pic: cover = "text (" + "; ".join(tried) + ")"
+    av = (H / "avatar.png").as_uri()
+    slides = []
+    # 1 cover
+    real = cover == "real"
+    # a real picture often carries its own text: show it whole as a card, never cropped
+    def picture(h):
+        return (f"<img class='real' style='top:70px;height:{h - 140}px' src='{pic.as_uri()}'>" if real
+                else f"<img class='media' style='height:{h}px' src='{pic.as_uri()}'><div class='fade' style='top:{h - 260}px'></div>")
+    if pic:
+        inner = (picture(640) +
+                 f"<div class='badge' style='top:550px'><img src='{av}'></div>"
+                 f"<div class='box' style='top:770px;bottom:150px;justify-content:center;text-align:center'><h1 id='t' style='font-size:96px'>{accent(ss[0], True)}</h1></div>")
+    else:
+        inner = (f"<div class='badge' style='top:150px'><img src='{av}'></div>"
+                 f"<div class='box' style='top:380px;bottom:170px;justify-content:center;text-align:center'><h1 id='t' style='font-size:140px'>{accent(ss[0], True)}</h1></div>")
+    slides.append((inner, True))
+    for s in body:
+        slides.append((f"<div class='box' style='top:150px;bottom:190px'><h2 id='t' style='font-size:150px'>{accent(s)}</h2></div>", False))
+    top = (picture(720) +
+           f"<div class='badge' style='top:630px'><img src='{av}'></div>") if pic else f"<div class='badge' style='top:380px'><img src='{av}'></div>"
+    y = 850 if pic else 640
+    slides.append((top + f"<div style='position:absolute;left:0;right:0;top:{y}px;display:flex;flex-direction:column;align-items:center;gap:60px'>"
+                   f"<h1 style='font-size:120px;text-align:center'>Follow for <em>more</em></h1><div class='pill'>@ayo_deshina</div></div>", None))
+    names, why = [], []
+    for i, (inner, is_cover) in enumerate(slides, 1):
+        doc, v = page(i, inner + (foot(i, n, (i - 1) % 4) if is_cover is False else ""))
+        hf = out / f"{post['id']}-{i}.html"; hf.write_text(doc)
+        g = b.new_page(viewport={"width": 1080, "height": 1350}); g.goto(hf.as_uri()); g.evaluate("document.fonts.ready"); g.wait_for_timeout(200)
+        if not g.evaluate("document.fonts.check('40px Anton')"): why.append(f"slide {i}: Anton font missing")
+        if g.query_selector("#t"):
+            f = g.evaluate(FIT, "t")
+            if not f["fits"]: why.append(f"slide {i}: text does not fit")
+        nm = f"{post['id']}-{i}.jpg"; g.screenshot(path=str(out / nm), type="jpeg", quality=92); g.close(); hf.unlink(); names.append(nm)
+    return {"slides": len(names), "images": names, "cover": cover, "why": why}
+
+
+if __name__ == "__main__":
+    posts = json.load(open(sys.argv[1])); O = pathlib.Path(sys.argv[2]); O.mkdir(parents=True, exist_ok=True); rep = []
+    with sync_playwright() as p:
+        try: b = p.chromium.launch(channel=os.environ.get("CHROME_CHANNEL", "chrome"))  # the GitHub runner has Chrome, like the old render.py
+        except Exception: b = p.chromium.launch()
+        for x in posts:
+            r = {"id": x["id"], "lane": x.get("lane"), "ok": False}
+            try:
+                r.update(build(x, O, b)); r["ok"] = not r["why"]
+            except Exception as e:
+                r["why"] = [str(e)[:160]]
+            rep.append(r); print(r["id"], r["ok"], r.get("slides"), r.get("cover"), r.get("why"), flush=True)
+        b.close()
+    json.dump(rep, open(O / "report.json", "w"), indent=1)
+    sys.exit(0 if any(r["ok"] for r in rep) else 1)
