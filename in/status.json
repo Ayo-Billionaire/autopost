@@ -2,14 +2,14 @@
 "on": true,
 "pool": {
 "motivation": 33,
-"lesson": 29,
 "opinion": 28,
-"builder": 28,
+"lesson": 28,
+"builder": 27,
 "buyers": 5
 },
-"pool_total": 123,
-"booked": 13,
-"next": "2026-11-29T09:00:00Z",
+"pool_total": 121,
+"booked": 14,
+"next": "2026-11-29T11:00:00Z",
 "missed": [],
 "problems": [],
 "rejected": [
@@ -232,8 +232,9 @@
 "Never let AI describe your business as the largest or the mo",
 "Answer your own phone for the first month of any new service",
 "There will never be a quiet month to raise your prices.\n\nTel",
-"Nobody has to give you permission to charge for the help peo",
 "Blog lists of free business tools often disagree with the pr",
+"When an n8n step is only an HTTP call to an image or AI mode",
+"Nobody has to give you permission to charge for the help peo",
 "Answer an angry customer with a phone call rather than a lon",
 "If a customer needs several meetings before they buy, turn u",
 "Before you finish work today, write down the name of the fir",
@@ -248,7 +249,6 @@
 "A blank box in an AI writing template does not stay blank, b",
 "Once someone corrects a generated document by hand, running ",
 "A shortened copy of a long note can hide the part that matte",
-"When an n8n step is only an HTTP call to an image or AI mode",
 "Telling Claude Opus to avoid a generic look only swaps one d",
 "An expired GitHub token can be worse than no token, because ",
 "When an AI coding agent tells you its git mistake cannot be ",
@@ -356,5 +356,5 @@
 "Choose the model for a voice agent by its slowest replies, n",
 "In 3 of 190 public reviews of automation sellers, the buyer "
 ],
-"at": "2026-11-29T07:23:53.510Z"
+"at": "2026-11-29T10:23:52.863Z"
 }
