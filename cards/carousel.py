@@ -140,7 +140,7 @@ def foot(i, n, v):
 def shoot(b, out, name, doc, why, label):
     hf = out / (name + ".html"); hf.write_text(doc)
     g = b.new_page(viewport={"width": 1080, "height": 1350}); g.goto(hf.as_uri()); g.evaluate("document.fonts.ready"); g.wait_for_timeout(200)
-    if not g.evaluate("document.fonts.check('40px Anton')"): why.append(f"{label}: Anton font missing")
+    if g.query_selector("h1,h2") and not g.evaluate("document.fonts.check('40px Anton')"): why.append(f"{label}: Anton font missing")
     if g.query_selector("#t") and not g.evaluate(FIT, "t")["fits"]: why.append(f"{label}: text does not fit")
     if g.query_selector("#t") and g.evaluate(ORPHAN): why.append(f"{label}: a word sits alone on the last line")
     g.screenshot(path=str(out / (name + ".jpg")), type="jpeg", quality=92); g.close(); hf.unlink()
@@ -162,8 +162,73 @@ def single(post, out, b):
     return {"slides": 1, "images": [post["id"] + ".jpg"], "cover": "single", "why": why}
 
 
+RECEIPT_JS = """(target) => {
+ const words = (t) => new Set(t.toLowerCase().match(/[a-z0-9]{4,}/g) || []);
+ const want = words(target); let best = null, score = 0;
+ const w = document.createTreeWalker(document.body, NodeFilter.SHOW_TEXT);
+ while (w.nextNode()) { const n = w.currentNode; const el = n.parentElement; if (!el || el.closest('nav,header,footer,script,style')) continue;
+  for (const s of n.data.split(/(?<=[.!?])\\s+/)) { if (s.length < 25 || s.length > 220) continue;
+   let k = 0; for (const x of words(s)) if (want.has(x)) k++; if (k > score) { score = k; best = {n, s}; } } }
+ if (!best || score < 2) return null;
+ const i = best.n.data.indexOf(best.s), r = document.createRange(); r.setStart(best.n, i); r.setEnd(best.n, i + best.s.length);
+ const m = document.createElement('mark'); m.style.cssText = 'background:#ffd7c2;color:inherit;padding:0 3px;border-radius:4px';
+ r.surroundContents(m); m.scrollIntoView({block:'center'}); return {score, text: best.s}; }"""
+
+
+def receipt(b, url, target, out):
+    """Screenshot of the source page at phone width with the sentence closest to the post highlighted (Nate's proof slide). Free."""
+    try:
+        g = b.new_page(viewport={"width": 430, "height": 760}, device_scale_factor=2.2, is_mobile=True,
+                       user_agent="Mozilla/5.0 (iPhone; CPU iPhone OS 18_0 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.0 Mobile/15E148 Safari/604.1")
+        g.goto(url, wait_until="domcontentloaded", timeout=45000); g.wait_for_timeout(3500)
+        hit = g.evaluate(RECEIPT_JS, target); g.wait_for_timeout(500)
+        if hit: g.screenshot(path=str(out))
+        g.close(); return (out if hit else None), (hit or {}).get("text")
+    except Exception as e:
+        return None, None
+
+
+def proof(post, out, b):
+    """Ayo 2026-11-29: posts with real material get a carousel with proof: cover with the source's own picture, the source page
+    with the key line highlighted, the post's other sentences, Follow for more."""
+    ss = sentences(post["text"]); url = post["url"]
+    pic, cover = real_picture(url, out / (post["id"] + "-cover.jpg")); tried = [cover]
+    if not pic: pic, cover = kie_cover(ss[0], out / f"{post['id']}-cover.jpg"); tried.append(cover)
+    if not pic: cover = "text (" + "; ".join(tried) + ")"
+    rec, line = receipt(b, url, " ".join(ss), out / f"{post['id']}-receipt.png")
+    av, site = (H / "avatar.png").as_uri(), urllib.parse.urlparse(url).netloc.replace("www.", "")
+    real = cover == "real"
+    def picture(h):
+        return (f"<img class='real' style='top:70px;height:{h - 140}px' src='{pic.as_uri()}'>" if real
+                else f"<img class='media' style='height:{h}px' src='{pic.as_uri()}'><div class='fade' style='top:{h - 260}px'></div>")
+    slides = []
+    if pic:
+        slides.append((picture(640) + f"<div class='badge' style='top:550px'><img src='{av}'></div>"
+                       f"<div class='box' style='top:770px;bottom:150px;justify-content:center;text-align:center'><h1 id='t' style='font-size:96px'>{accent(ss[0], True)}</h1></div>", "cover"))
+    else:
+        slides.append((f"<div class='badge' style='top:150px'><img src='{av}'></div>"
+                       f"<div class='box' style='top:380px;bottom:170px;justify-content:center;text-align:center'><h1 id='t' style='font-size:140px'>{accent(ss[0], True)}</h1></div>", "cover"))
+    if rec:
+        slides.append((f"<img class='real' style='top:110px;height:1000px;object-fit:cover;object-position:center' src='{rec.as_uri()}'>"
+                       "<div style='position:absolute;left:70px;width:940px;top:110px;height:110px;border-radius:24px 24px 0 0;background:linear-gradient(#fff,rgba(255,255,255,0))'></div>"
+                       "<div style='position:absolute;left:70px;width:940px;top:1000px;height:110px;border-radius:0 0 24px 24px;background:linear-gradient(rgba(255,255,255,0),#fff)'></div>"
+                       f"<p style='position:absolute;left:70px;top:1140px;font-size:30px;font-weight:600;color:{BLUE}'>{html.escape(site)}</p>", "proof"))
+    for x in ss[1:4]:
+        slides.append((f"<div class='box' style='top:150px;bottom:190px'><h2 id='t' style='font-size:150px'>{accent(x)}</h2></div>", "point"))
+    top = (picture(720) + f"<div class='badge' style='top:630px'><img src='{av}'></div>") if pic else f"<div class='badge' style='top:380px'><img src='{av}'></div>"
+    y = 850 if pic else 640
+    slides.append((top + f"<div style='position:absolute;left:0;right:0;top:{y}px;display:flex;flex-direction:column;align-items:center;gap:60px'>"
+                   f"<h1 style='font-size:120px;text-align:center'>Follow for <em>more</em></h1><div class='pill'>@ayo_deshina</div></div>", "follow"))
+    n, names, why = len(slides), [], []
+    for i, (inner, kind) in enumerate(slides, 1):
+        doc, v = page(i, inner + (foot(i, n, (i - 1) % 4) if kind in ("proof", "point") else ""))
+        shoot(b, out, f"{post['id']}-{i}", doc, why, f"slide {i}"); names.append(f"{post['id']}-{i}.jpg")
+    return {"slides": n, "images": names, "cover": cover, "proof_line": line, "why": why}
+
+
 def build(post, out, b):
     if post.get("mode") == "single": return single(post, out, b)
+    if post.get("mode") == "proof": return proof(post, out, b)
     ss = sentences(post["text"])
     if not ss: raise ValueError("no sentences")
     body = ss[1:5]

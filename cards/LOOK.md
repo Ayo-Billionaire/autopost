@@ -10,3 +10,12 @@ Write "ok" only if all of these are true:
 5. The English is correct. Two sentences joined by only a comma is a fail. Any mention of politics, religion, a client name, a price promise or an invented event is a fail.
 
 Otherwise write "bad: " and the reason in under 15 words. Never write ok for a picture you did not open. Change only cards/out/seen.json.
+
+## Carousels (rows with "images", Ayo 2026-11-29)
+A row whose "images" list has more than one file is a carousel. Open EVERY file in the list. Write "ok" only if all of these are true:
+1. Slide 1 (cover): the first sentence of the text as the headline, word for word, with a picture above it that belongs to the story (the source page's own picture or a photo) and Ayo's round photo on the seam. No stray text inside a generated photo.
+2. The proof slide (if present): a real web page in a white card, with one highlighted line that says the same thing as the post, and the site name in small blue letters under it. Cut lines at the top and bottom fade out.
+3. Every next slide holds the next sentence of the text, word for word, with at most one peach highlight.
+4. The last slide says FOLLOW FOR MORE with @ayo_deshina in a coral pill. Nothing else.
+5. Rules 2, 4 and 5 above apply to every slide. Slide numbers in the corner count up with no gap.
+Write the verdict once for the row id (seen.json key = the row id).
