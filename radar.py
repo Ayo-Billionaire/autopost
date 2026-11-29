@@ -35,6 +35,14 @@ YT_SIGNAL = {"Nate Herk", "Nick Saraev", "Liam Ottley", "Duncan Rogoff", "Jono C
 OWNER = re.compile(r"business|customer|invoice|email|inbox|calendar|booking|sales|lead|crm|automat|agent|workflow|assistant|spreadsheet|sheets|voice|phone|chatgpt|claude|gemini|copilot|n8n|zapier|make\.com", re.I)
 NOISE = re.compile(r"politic|election|military|lawsuit|hiring|we.re hiring|job opening|podcast episode|live now|livestream|giveaway", re.I)
 MIN_LIKES = 300
+# Ayo 2026-11-29 ("do what is best"): the writer only turns a story into news when people can use something new, so the radar ranks
+# launches first. Gossip, rumours and opinion pieces ("reportedly", "says", viral clips) never reach the writer. Tool and lab accounts
+# get a lower likes floor, because a real n8n or Make launch rarely reaches 300 likes.
+LAUNCH = re.compile(r"introduc|(just|today|we|officially|have|has) launch|launch(ed|ing|es) (today|now|a |an |our |the |in |for )|now available|now live|rolling out|roll(ed|s)? out|you can now|available (today|now|to)|just shipped|we.?re shipping|new feature|is here|out now|released|releasing|new in |beta|open to (all|everyone)|free (for|to) (all|everyone)|upgrade|update[ds]? (to|the|our)", re.I)
+GOSSIP = re.compile(r"reportedly|rumou?r|says we|singularity|viral|going viral|beyond amazing|insane|leak|lawsuit|incident|hack|breach|stock|valuation|billion|data cent", re.I)
+TOOL_ACCOUNTS = {"OpenAI", "OpenAIDevs", "AnthropicAI", "claudeai", "GoogleDeepMind", "GoogleAI", "geminiapp", "OfficialLoganK", "perplexity_ai", "xai",
+                 "MistralAI", "AIatMeta", "elevenlabsio", "n8n_io", "make_hq", "zapier", "cursor_ai", "Replit", "NotionHQ", "HubSpot", "bcherny", "alexalbert__"}
+TOOL_MIN_LIKES = 60
 
 
 def get(url, headers=None, t=40):
@@ -53,7 +61,8 @@ def x_posts():
         q = "(" + " OR ".join("from:" + a for a in ACCOUNTS[i:i + 13]) + f") -filter:replies since_time:{since}"
         tweets += get("https://api.twitterapi.io/twitter/tweet/advanced_search?" + urllib.parse.urlencode({"query": q, "queryType": "Top"}), {"X-API-Key": X_KEY}).get("tweets", [])
     for t in tweets:
-        if (t.get("likeCount") or 0) < MIN_LIKES or NOISE.search(t.get("text", "")) or t.get("isReply"): continue
+        a0 = (t.get("author") or {}).get("userName")
+        if (t.get("likeCount") or 0) < (TOOL_MIN_LIKES if a0 in TOOL_ACCOUNTS else MIN_LIKES) or NOISE.search(t.get("text", "")) or t.get("isReply"): continue
         a = t.get("author") or {}
         media = [m.get("media_url_https") for m in ((t.get("extendedEntities") or {}).get("media") or []) if m.get("media_url_https")]
         out.append({"id": t["id"], "url": f"https://x.com/{a.get('userName')}/status/{t['id']}", "by": a.get("name") or a.get("userName"), "handle": a.get("userName"),
@@ -135,8 +144,11 @@ def main():
     for s in stories.values():
         tt = terms(s["text"])
         s["pages"] = sorted({m["page"] for m in ig if len(tt & terms(m["caption"])) >= 4 and m["page"] != s.get("page")})
-        s["score"] = round(min(s["likes"], 50000) / 2000 + min(s.get("replies_n", 0), 3000) / 300 + 3 * len(s["pages"]) + (8 if OWNER.search(s["text"]) else 0), 2)
-    top = sorted([s for s in stories.values() if (s.get("handle") or s.get("page")) not in SIGNAL_ONLY], key=lambda s: -s["score"])[:5]
+        s["score"] = round(min(s["likes"], 50000) / 2000 + min(s.get("replies_n", 0), 3000) / 300 + 3 * len(s["pages"]) + (8 if OWNER.search(s["text"]) else 0)
+                           + (15 if LAUNCH.search(s["text"]) else 0) + (10 if (s.get("handle") or s.get("page")) in TOOL_ACCOUNTS | {"claudeai", "anthropicai", "chatgpt", "openai", "googlegemini", "Anthropic", "OpenAI", "Google DeepMind", "n8n", "Zapier"} else 0), 2)
+        s["launch"] = bool(LAUNCH.search(s["text"])) and not GOSSIP.search(s["text"])
+    # only launch stories go to the writer; the rest stay in radar.json as signal
+    top = sorted([s for s in stories.values() if s["launch"] and (s.get("handle") or s.get("page")) not in SIGNAL_ONLY], key=lambda s: -s["score"])[:5]
     if ran_x:
         for s in top:
             if "top_replies" not in s and not s["id"].startswith("ig:"):
