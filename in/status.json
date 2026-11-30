@@ -2,13 +2,13 @@
 "on": true,
 "pool": {
 "motivation": 33,
-"opinion": 34,
 "lesson": 31,
 "builder": 31,
+"opinion": 33,
 "buyers": 4
 },
-"pool_total": 133,
-"booked": 13,
+"pool_total": 132,
+"booked": 14,
 "next": "2026-11-30T11:00:00Z",
 "missed": [],
 "problems": [],
@@ -255,6 +255,7 @@
 "n8n 2.49.6 makes the new expression engine give the same res",
 "Put your working hours in the first email you send any new c",
 "When you ask an AI to redo a draft, give it every correction",
+"Hand a new helper a whole job from start to finish, not just",
 "Nobody has to give you permission to charge for the help peo",
 "Answer an angry customer with a phone call rather than a lon",
 "If a customer needs several meetings before they buy, turn u",
@@ -262,7 +263,6 @@
 "Spend time with owners whose businesses are a size bigger th",
 "A lost quote tells you something, so ask the customer what m",
 "If you keep getting customers you do not enjoy working with,",
-"Hand a new helper a whole job from start to finish, not just",
 "A blank box in an AI writing template does not stay blank, b",
 "Once someone corrects a generated document by hand, running ",
 "A shortened copy of a long note can hide the part that matte",
@@ -389,5 +389,5 @@
 "When you tell AI helpers to save their results to a file, ch",
 "Only 4 of 190 public reviews of automation sellers said the "
 ],
-"at": "2026-11-30T07:24:02.627Z"
+"at": "2026-11-30T10:23:59.902Z"
 }
