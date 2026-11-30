@@ -2,14 +2,14 @@
 "on": true,
 "pool": {
 "motivation": 33,
-"opinion": 35,
+"opinion": 34,
 "lesson": 32,
 "builder": 31,
 "buyers": 4
 },
-"pool_total": 135,
+"pool_total": 134,
 "booked": 14,
-"next": "2026-11-29T23:00:00Z",
+"next": "2026-11-30T03:00:00Z",
 "missed": [],
 "problems": [],
 "rejected": [
@@ -253,6 +253,7 @@
 "Of 11 public reviews that gave an automation seller 4 or low",
 "You will not win an argument with a customer about a bill, e",
 "n8n 2.49.6 makes the new expression engine give the same res",
+"Put your working hours in the first email you send any new c",
 "Nobody has to give you permission to charge for the help peo",
 "Answer an angry customer with a phone call rather than a lon",
 "If a customer needs several meetings before they buy, turn u",
@@ -260,7 +261,6 @@
 "Spend time with owners whose businesses are a size bigger th",
 "A lost quote tells you something, so ask the customer what m",
 "If you keep getting customers you do not enjoy working with,",
-"Put your working hours in the first email you send any new c",
 "Hand a new helper a whole job from start to finish, not just",
 "When you ask an AI to redo a draft, give it every correction",
 "A blank box in an AI writing template does not stay blank, b",
@@ -389,5 +389,5 @@
 "When you tell AI helpers to save their results to a file, ch",
 "Only 4 of 190 public reviews of automation sellers said the "
 ],
-"at": "2026-11-29T22:24:06.727Z"
+"at": "2026-11-30T01:24:03.239Z"
 }
