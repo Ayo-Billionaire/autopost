@@ -5,11 +5,11 @@
 "lesson": 31,
 "builder": 31,
 "opinion": 33,
-"buyers": 4
+"buyers": 3
 },
-"pool_total": 132,
+"pool_total": 131,
 "booked": 14,
-"next": "2026-11-30T11:00:00Z",
+"next": "2026-11-30T15:00:00Z",
 "missed": [],
 "problems": [],
 "rejected": [
@@ -256,6 +256,7 @@
 "Put your working hours in the first email you send any new c",
 "When you ask an AI to redo a draft, give it every correction",
 "Hand a new helper a whole job from start to finish, not just",
+"Across 190 reviews that buyers left for automation builders,",
 "Nobody has to give you permission to charge for the help peo",
 "Answer an angry customer with a phone call rather than a lon",
 "If a customer needs several meetings before they buy, turn u",
@@ -344,7 +345,6 @@
 "On a phone menu, make the language key work however many tim",
 "Wait before you test a fresh deploy against a real booking s",
 "Two queued GitHub Actions runs that both save their results ",
-"Across 190 reviews that buyers left for automation builders,",
 "Open your backup and check the date of the newest copy, rath",
 "When you ban one bad habit in your AI assistant's instructio",
 "A change that lifts one score for your AI writing can quietl",
@@ -389,5 +389,5 @@
 "When you tell AI helpers to save their results to a file, ch",
 "Only 4 of 190 public reviews of automation sellers said the "
 ],
-"at": "2026-11-30T10:23:59.902Z"
+"at": "2026-11-30T13:24:10.318Z"
 }
