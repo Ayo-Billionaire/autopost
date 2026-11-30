@@ -515,5 +515,17 @@
   "margin": 170,
   "text": "Across 190 reviews that buyers left for automation builders, 5 praised the builder for explaining the work clearly, and 2 of those 5 knew little about technology.\n\nSo before you hire one, ask them to describe one part of your current setup in plain words.",
   "at": 1796049715
+ },
+ {
+  "id": "w261125c17",
+  "lane": "builder",
+  "ok": true,
+  "why": [],
+  "size": 80,
+  "font": true,
+  "photo": 432,
+  "margin": 178,
+  "text": "Telling Claude Opus to avoid a generic look only swaps one default design for another.\n\nName the exact defaults you want gone in your brief, so it knows what to change.",
+  "at": 1796071339
  }
 ]
