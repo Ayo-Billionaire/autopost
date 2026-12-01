@@ -4,11 +4,11 @@
 "opinion": 35,
 "motivation": 29,
 "lesson": 30,
-"builder": 30,
+"builder": 29,
 "buyers": 2
 },
-"pool_total": 126,
-"booked": 13,
+"pool_total": 125,
+"booked": 14,
 "next": "2026-12-01T23:00:00Z",
 "missed": [],
 "problems": [
@@ -279,6 +279,7 @@
 "Before you finish work today, write down the name of the fir",
 "Make.com will charge 10 credits for every search its AI Web ",
 "Google Antigravity, the Google app for coding with AI agents",
+"An expired GitHub token can be worse than no token, because ",
 "Hand a new helper a whole job from start to finish, not just",
 "Quote a fixed price for the job rather than an hourly rate, ",
 "Put your working hours in the first email you send any new c",
@@ -288,7 +289,6 @@
 "If you keep getting customers you do not enjoy working with,",
 "Once someone corrects a generated document by hand, running ",
 "A shortened copy of a long note can hide the part that matte",
-"An expired GitHub token can be worse than no token, because ",
 "When an AI coding agent tells you its git mistake cannot be ",
 "Read the first quote you ever sent a customer, because it sh",
 "One big customer who pays most of your bills feels safe righ",
@@ -406,5 +406,5 @@
 "When you tell AI helpers to save their results to a file, ch",
 "Only 4 of 190 public reviews of automation sellers said the "
 ],
-"at": "2026-12-01T19:24:14.965Z"
+"at": "2026-12-01T22:24:06.353Z"
 }
