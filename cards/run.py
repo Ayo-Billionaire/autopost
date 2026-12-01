@@ -65,6 +65,7 @@ try:
         if res["ok"]:
             song=songs[mc["n"]%len(songs)]; mc["n"]+=1
             r.update(reel=res["reel"],reel_sheet=res["sheet"],reel_s=res["seconds"],audio_id=song["audio_id"],song=f'{song["artist"]} - {song["title"]}')
+            seen.pop(r["id"],None)  # the second look must open the Reel's frames too before the scheduler takes it (pictures already booked stay)
         else: print("reel refused",r["id"],res["why"])
     (O/"music_n.json").write_text(json.dumps(mc))
 except Exception as e: print("reel step error",str(e)[:200])
