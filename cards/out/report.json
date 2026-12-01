@@ -371,22 +371,6 @@
   "at": 1795957195
  },
  {
-  "id": "w261125b22",
-  "lane": "builder",
-  "ok": true,
-  "slides": 3,
-  "images": [
-   "w261125b22-1.jpg",
-   "w261125b22-2.jpg",
-   "w261125b22-3.jpg"
-  ],
-  "cover": "real",
-  "proof_line": null,
-  "why": [],
-  "text": "n8n 2.49.6 makes the new expression engine give the same results as the old one for base64, urlEncode and format.\n\nSo if those expressions gave you different output on the newer engine, update n8n and run the workflow again to check.",
-  "at": 1795957195
- },
- {
   "id": "w261125b17",
   "lane": "lesson",
   "ok": true,
@@ -539,5 +523,30 @@
   "margin": 178,
   "text": "Quote a fixed price for the job rather than an hourly rate, because your customer is buying the result and not your time.\n\nAn hourly rate also punishes you for getting faster at your own work.",
   "at": 1796092940
+ },
+ {
+  "id": "w261126a08",
+  "lane": "opinion",
+  "ok": true,
+  "why": [],
+  "size": 80,
+  "font": true,
+  "photo": 432,
+  "margin": 131,
+  "text": "Do not pay for an automation of a job your team still does in different ways.\n\nAgree on one way to do it by hand first, or the automation will just repeat the confusion faster.",
+  "at": 1796094230
+ },
+ {
+  "id": "w261125b22",
+  "lane": "builder",
+  "ok": true,
+  "why": [],
+  "size": 72,
+  "font": true,
+  "photo": 432,
+  "margin": 134,
+  "text": "n8n 2.49.6 makes the new expression engine give the same results as the old one for base64, urlEncode and format.\n\nSo if those expressions gave you different output on the newer engine, update n8n and run the workflow again to check.",
+  "at": 1796094230,
+  "fallback": true
  }
 ]
