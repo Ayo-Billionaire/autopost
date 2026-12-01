@@ -695,5 +695,66 @@
   "reel_s": 7.0,
   "audio_id": "307510742037619",
   "song": "Yosi Mesbah - You Got My Back (Instrumental)"
+ },
+ {
+  "id": "w261201b01",
+  "lane": "news",
+  "ok": true,
+  "slides": 4,
+  "images": [
+   "w261201b01-1.jpg",
+   "w261201b01-2.jpg",
+   "w261201b01-3.jpg",
+   "w261201b01-4.jpg"
+  ],
+  "cover": "real",
+  "proof_line": " Runs that read little and answer in a line, such as looking up a single detail, cost up to 10 credits more, because the search charge makes up most of what they use.",
+  "why": [],
+  "text": "Make.com will charge 10 credits for every search its AI Web Search module runs, from the 10th of December.\n\nText gets cheaper at the same time, so long research runs cost less, but a quick lookup of one detail can cost up to 10 credits more.",
+  "at": 1796146973,
+  "reel": "w261201b01-reel.mp4",
+  "reel_sheet": "w261201b01-reel-sheet.jpg",
+  "reel_s": 14.5,
+  "audio_id": "1440075050575812",
+  "song": "Clark - Si Supieras (Instrumental)"
+ },
+ {
+  "id": "w261201b02",
+  "lane": "news",
+  "ok": true,
+  "slides": 4,
+  "images": [
+   "w261201b02-1.jpg",
+   "w261201b02-2.jpg",
+   "w261201b02-3.jpg",
+   "w261201b02-4.jpg"
+  ],
+  "cover": "real",
+  "proof_line": "Together, they give builders one place to run long-horizon coding, testing, and multi-agent workflows across the Antigravity desktop app, command-line interface (CLI), and IDE extensions.",
+  "why": [],
+  "text": "Google Antigravity, the Google app for coding with AI agents, now has new features called Orchestrator, /swarm and Remote Agents.\n\nThey let several Gemini 4 models share one long coding job, from planning to testing, in the desktop app, the command line and code editor add ons.",
+  "at": 1796146973,
+  "reel": "w261201b02-reel.mp4",
+  "reel_sheet": "w261201b02-reel-sheet.jpg",
+  "reel_s": 14.5,
+  "audio_id": "750168916679326",
+  "song": "Brent Bourgeois - Piano For A Fallen World"
+ },
+ {
+  "id": "w261125c03",
+  "lane": "motivation",
+  "ok": true,
+  "why": [],
+  "size": 80,
+  "font": true,
+  "photo": 432,
+  "margin": 131,
+  "text": "Before you finish work today, write down the name of the first customer you will contact tomorrow.\n\nYou will start the morning with a sales message instead of a slow hour deciding what to do.",
+  "at": 1796146973,
+  "reel": "w261125c03-reel.mp4",
+  "reel_sheet": "w261125c03-reel-sheet.jpg",
+  "reel_s": 7.0,
+  "audio_id": "2301778509958269",
+  "song": "Julia Gartha - Let Me Love You (feat. Ariza)"
  }
 ]
