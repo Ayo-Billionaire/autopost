@@ -20,3 +20,6 @@ A row whose "images" list has more than one file is a carousel. Open EVERY file 
 5. Rules 2, 4 and 5 above apply to every slide. Slide numbers in the corner count up with no gap.
 6. Fail (Ayo 2026-12-01, the Make.com carousel went live with these): page chrome on a screenshot (buttons, menus, cookie or consent bars, "Rate our" widgets), two page elements overlapping, a screenshot line cut by the card's bottom edge without a fade, a proof card that opens mid sentence with no fade, double spaces between words, the same picture on two slides, a big empty band on a text slide.
 Write the verdict once for the row id (seen.json key = the row id).
+
+## Reels (rows with "reel", Ayo 2026-12-01: Instagram gets each card as a Reel with music)
+If the row has "reel_sheet", also open cards/out/<reel_sheet> (one frame a second of the Reel). Write "ok" only if every frame shows the same slides as the pictures, in order, whole and sharp in the middle of the frame, the bands above and below are plain colour with no smudge or stray picture, and no frame is black or blank.

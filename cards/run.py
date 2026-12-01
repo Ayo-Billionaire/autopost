@@ -51,8 +51,26 @@ if todo:
         t=next(x for x in todo if x["id"]==r["id"]);r.update(text=t["text"],at=int(time.time()),**({"fallback":True} if t.get("fallback") else {}));rep=[x for x in rep if x["id"]!=r["id"]]+[r];seen.pop(r["id"],None)
         if r["ok"]:
             for n in r.get("images") or [f"{r['id']}.jpg"]: (O/n).write_bytes((H/f"new/{n}").read_bytes())
+# Ayo 2026-12-01: Instagram gets every card and carousel as a Reel with an Instagram library song (cards: 0 views, Reels: some).
+# Every drawn row still planned gets <id>-reel.mp4 + a song id; the scheduler fetches it for Instagram only.
+plan_ids={x["id"] for x in plan}
+try:
+    sys.path.insert(0,str(H)); import reel as _reel
+    songs=json.loads((H/"music.json").read_text()); mc=load("music_n.json",{"n":0})
+    for r in rep:
+        if not r.get("ok") or r["id"] not in plan_ids or r.get("reel"): continue
+        files=[O/n for n in (r.get("images") or [f"{r['id']}.jpg"])]
+        if not all(f.exists() for f in files): continue
+        res=_reel.build(O,r["id"],files)
+        if res["ok"]:
+            song=songs[mc["n"]%len(songs)]; mc["n"]+=1
+            r.update(reel=res["reel"],reel_sheet=res["sheet"],reel_s=res["seconds"],audio_id=song["audio_id"],song=f'{song["artist"]} - {song["title"]}')
+        else: print("reel refused",r["id"],res["why"])
+    (O/"music_n.json").write_text(json.dumps(mc))
+except Exception as e: print("reel step error",str(e)[:200])
 for r in [x for x in rep if time.time()-x["at"]>21*86400]:
-    for n in r.get("images") or [f"{r['id']}.jpg"]: (O/n).unlink(missing_ok=True)
+    for n in (r.get("images") or [f"{r['id']}.jpg"])+[r.get("reel"),r.get("reel_sheet")]:
+        if n: (O/n).unlink(missing_ok=True)
 rep=[x for x in rep if time.time()-x["at"]<=21*86400]
 (O/"report.json").write_text(json.dumps(rep,indent=1,ensure_ascii=False))
 (O/"seen.json").write_text(json.dumps({k:v for k,v in seen.items() if any(r["id"]==k for r in rep)},indent=1))
