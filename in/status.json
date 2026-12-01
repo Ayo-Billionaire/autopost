@@ -1,14 +1,14 @@
 {
 "on": true,
 "pool": {
-"opinion": 34,
+"opinion": 33,
 "motivation": 30,
 "lesson": 30,
 "builder": 30,
 "buyers": 3
 },
-"pool_total": 127,
-"booked": 13,
+"pool_total": 126,
+"booked": 14,
 "next": "2026-12-01T11:00:00Z",
 "missed": [],
 "problems": [],
@@ -398,5 +398,5 @@
 "When you tell AI helpers to save their results to a file, ch",
 "Only 4 of 190 public reviews of automation sellers said the "
 ],
-"at": "2026-12-01T07:24:10.428Z"
+"at": "2026-12-01T10:24:08.108Z"
 }
