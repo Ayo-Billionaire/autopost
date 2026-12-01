@@ -46,7 +46,9 @@ except Exception as e: st = {"problems": ["scheduler did not answer: " + str(e)[
 json.dump(st, open("in/status.json", "w"), indent=0)
 try:
     last = max(x["at"] for x in json.load(open("out/drafts.json")) if x.get("at"))
-    if st.get("on") and now - datetime.datetime.fromisoformat(last.replace("Z", "+00:00")) > datetime.timedelta(days=3): st["problems"].append("the writer has not added a draft for 3 days")
+    # Ayo 2026-12-01: a full pool means the writer is right to add nothing, so only a quiet writer AND under 3 days of stock (6 a day) is a problem
+    if st.get("on") and now - datetime.datetime.fromisoformat(last.replace("Z", "+00:00")) > datetime.timedelta(days=3) and st.get("pool_total", 0) < 18:
+        st["problems"].append(f"the writer has not added a draft for 3 days and only {st.get('pool_total', 0)} posts are left in stock")
 except ValueError: pass
 print("problems:", st["problems"])
 try: a = json.load(open("in/alert.json"))
