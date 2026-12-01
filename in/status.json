@@ -2,14 +2,14 @@
 "on": true,
 "pool": {
 "opinion": 33,
-"motivation": 30,
+"motivation": 29,
 "lesson": 30,
 "builder": 30,
 "buyers": 2
 },
-"pool_total": 125,
+"pool_total": 124,
 "booked": 14,
-"next": "2026-12-01T15:00:00Z",
+"next": "2026-12-01T19:00:00Z",
 "missed": [],
 "problems": [
 "news slot 2026-11-30T15:00:00Z went out without news (it was opinion)",
@@ -275,9 +275,9 @@
 "Google is adding a setting that keeps your future activity i",
 "Hand a new helper a whole job from start to finish, not just",
 "In 13 of 190 public reviews of automation builders, the buye",
+"Before you finish work today, write down the name of the fir",
 "Put your working hours in the first email you send any new c",
 "Choose one AI assistant for your whole business and learn it",
-"Before you finish work today, write down the name of the fir",
 "Spend time with owners whose businesses are a size bigger th",
 "A lost quote tells you something, so ask the customer what m",
 "If you keep getting customers you do not enjoy working with,",
@@ -401,5 +401,5 @@
 "When you tell AI helpers to save their results to a file, ch",
 "Only 4 of 190 public reviews of automation sellers said the "
 ],
-"at": "2026-12-01T13:24:08.684Z"
+"at": "2026-12-01T16:24:03.255Z"
 }
