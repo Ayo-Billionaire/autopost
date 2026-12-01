@@ -286,7 +286,12 @@
   "cover": "single",
   "why": [],
   "text": "Answer an angry customer with a phone call rather than a longer written reply.\n\nMost anger in a message comes from how it was read, and your voice fixes that faster than more careful words.",
-  "at": 1795948644
+  "at": 1795948644,
+  "reel": "w261125c01-reel.mp4",
+  "reel_sheet": "w261125c01-reel-sheet.jpg",
+  "reel_s": 7.0,
+  "audio_id": "440588108234177",
+  "song": "The.Wav - Long Walks"
  },
  {
   "id": "w261125c02",
@@ -299,7 +304,12 @@
   "cover": "single",
   "why": [],
   "text": "If a customer needs several meetings before they buy, turn up to every one with the same care.\n\nA slow yes pays exactly the same invoice as a quick one.",
-  "at": 1795948644
+  "at": 1795948644,
+  "reel": "w261125c02-reel.mp4",
+  "reel_sheet": "w261125c02-reel-sheet.jpg",
+  "reel_s": 7.0,
+  "audio_id": "2185456801802676",
+  "song": "Sugartapes - Head In The Clouds"
  },
  {
   "id": "w261125b10",
@@ -376,7 +386,12 @@
   "ok": true,
   "text": "Never let AI describe your business as the largest or the most experienced unless you can point to where that is true.\n\nRead every AI written page for boasts like these, because one wrong claim makes a customer doubt everything else you say.",
   "at": 1795985879,
-  "style": "colour"
+  "style": "colour",
+  "reel": "w261125b17-reel.mp4",
+  "reel_sheet": "w261125b17-reel-sheet.jpg",
+  "reel_s": 7.0,
+  "audio_id": "1004757262558654",
+  "song": "ill Think in ink - Highlight Reel"
  },
  {
   "id": "w261125c07",
@@ -450,7 +465,12 @@
   "ok": true,
   "text": "Of 11 public reviews that gave an automation seller 4 or lower out of 5, 4 described back and forth or a seller who missed what the buyer asked for.\n\nSo write down what you want before the first call and ask the builder to repeat it back.",
   "at": 1795985879,
-  "style": "colour"
+  "style": "colour",
+  "reel": "w261127a20-reel.mp4",
+  "reel_sheet": "w261127a20-reel-sheet.jpg",
+  "reel_s": 7.0,
+  "audio_id": "9759056157508092",
+  "song": "Giulio Cercato - Good Day"
  },
  {
   "id": "w261125c10",
@@ -474,7 +494,12 @@
   "photo": 432,
   "margin": 131,
   "text": "When you ask an AI to redo a draft, give it every correction you have made so far, plus the draft you turned down.\n\nPass on only your newest complaint and it fixes that one while the earlier mistakes come back.",
-  "at": 1796017314
+  "at": 1796017314,
+  "reel": "w261125c12-reel.mp4",
+  "reel_sheet": "w261125c12-reel-sheet.jpg",
+  "reel_s": 7.0,
+  "audio_id": "1033455569449469",
+  "song": "LAVLO - Peace"
  },
  {
   "id": "w261125c11",
@@ -498,7 +523,12 @@
   "photo": 432,
   "margin": 170,
   "text": "Across 190 reviews that buyers left for automation builders, 5 praised the builder for explaining the work clearly, and 2 of those 5 knew little about technology.\n\nSo before you hire one, ask them to describe one part of your current setup in plain words.",
-  "at": 1796049715
+  "at": 1796049715,
+  "reel": "w261127b16-reel.mp4",
+  "reel_sheet": "w261127b16-reel-sheet.jpg",
+  "reel_s": 7.0,
+  "audio_id": "995532988724544",
+  "song": "MrMusik Man - Color Moka (Instrumental)"
  },
  {
   "id": "w261125c17",
@@ -510,7 +540,12 @@
   "photo": 432,
   "margin": 178,
   "text": "Telling Claude Opus to avoid a generic look only swaps one default design for another.\n\nName the exact defaults you want gone in your brief, so it knows what to change.",
-  "at": 1796071339
+  "at": 1796071339,
+  "reel": "w261125c17-reel.mp4",
+  "reel_sheet": "w261125c17-reel-sheet.jpg",
+  "reel_s": 7.0,
+  "audio_id": "1113703370042149",
+  "song": "TrackTribe - Smooth Afternoon"
  },
  {
   "id": "w261126a07",
@@ -522,7 +557,12 @@
   "photo": 432,
   "margin": 178,
   "text": "Quote a fixed price for the job rather than an hourly rate, because your customer is buying the result and not your time.\n\nAn hourly rate also punishes you for getting faster at your own work.",
-  "at": 1796092940
+  "at": 1796092940,
+  "reel": "w261126a07-reel.mp4",
+  "reel_sheet": "w261126a07-reel-sheet.jpg",
+  "reel_s": 7.0,
+  "audio_id": "157334058355816",
+  "song": "Kiri T - Pretty Thing"
  },
  {
   "id": "w261126a08",
@@ -534,7 +574,12 @@
   "photo": 432,
   "margin": 131,
   "text": "Do not pay for an automation of a job your team still does in different ways.\n\nAgree on one way to do it by hand first, or the automation will just repeat the confusion faster.",
-  "at": 1796094230
+  "at": 1796094230,
+  "reel": "w261126a08-reel.mp4",
+  "reel_sheet": "w261126a08-reel-sheet.jpg",
+  "reel_s": 7.0,
+  "audio_id": "1510916952374752",
+  "song": "Tash - The Signs"
  },
  {
   "id": "w261125b22",
@@ -547,7 +592,12 @@
   "margin": 134,
   "text": "n8n 2.49.6 makes the new expression engine give the same results as the old one for base64, urlEncode and format.\n\nSo if those expressions gave you different output on the newer engine, update n8n and run the workflow again to check.",
   "at": 1796094230,
-  "fallback": true
+  "fallback": true,
+  "reel": "w261125b22-reel.mp4",
+  "reel_sheet": "w261125b22-reel-sheet.jpg",
+  "reel_s": 7.0,
+  "audio_id": "1440685156697944",
+  "song": "d.higgs - Proud (Instrumental)"
  },
  {
   "id": "w261201a01",
