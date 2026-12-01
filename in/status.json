@@ -5,13 +5,16 @@
 "motivation": 30,
 "lesson": 30,
 "builder": 30,
-"buyers": 3
+"buyers": 2
 },
-"pool_total": 126,
+"pool_total": 125,
 "booked": 14,
-"next": "2026-12-01T11:00:00Z",
+"next": "2026-12-01T15:00:00Z",
 "missed": [],
-"problems": [],
+"problems": [
+"news slot 2026-11-30T15:00:00Z went out without news (it was opinion)",
+"news slot 2026-12-01T07:00:00Z went out without news (it was opinion)"
+],
 "rejected": [
 {
 "id": "planted-pol",
@@ -271,6 +274,7 @@
 "Claude announced on X that Projects are now in beta, an earl",
 "Google is adding a setting that keeps your future activity i",
 "Hand a new helper a whole job from start to finish, not just",
+"In 13 of 190 public reviews of automation builders, the buye",
 "Put your working hours in the first email you send any new c",
 "Choose one AI assistant for your whole business and learn it",
 "Before you finish work today, write down the name of the fir",
@@ -362,7 +366,6 @@
 "A daily job that rereads its whole database to avoid duplica",
 "Copying the example from a software company's own documentat",
 "A checker that reports nothing wrong may simply be skipping ",
-"In 13 of 190 public reviews of automation builders, the buye",
 "When a helper makes a mistake with a customer, ask them what",
 "Not knowing how to write a sales email is a gap you can clos",
 "Without referrals, finding customers one message at a time f",
@@ -398,5 +401,5 @@
 "When you tell AI helpers to save their results to a file, ch",
 "Only 4 of 190 public reviews of automation sellers said the "
 ],
-"at": "2026-12-01T10:24:08.108Z"
+"at": "2026-12-01T13:24:08.684Z"
 }
