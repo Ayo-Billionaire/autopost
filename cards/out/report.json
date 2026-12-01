@@ -564,41 +564,12 @@
   "proof_line": ": local reviews now follow the root REVIEW.md on your repository's default branch",
   "why": [],
   "text": "Claude Code can now follow your own rules when it reviews your code.\n\nSince the 30th of November, a review run on your computer reads the review rules file at the root of your repository's default branch, so you decide what it checks.",
-  "at": 1796103755
- },
- {
-  "id": "w261201a02",
-  "lane": "news",
-  "ok": true,
-  "slides": 4,
-  "images": [
-   "w261201a02-1.jpg",
-   "w261201a02-2.jpg",
-   "w261201a02-3.jpg",
-   "w261201a02-4.jpg"
-  ],
-  "cover": "text (source picture too small; no KIE_API_KEY)",
-  "proof_line": null,
-  "why": [],
-  "text": "Claude announced on X that Projects are now in beta, an early test version, on its Team and Enterprise plans.\n\nYou give Claude a large job, such as answering a tender or moving code to a new system, and it splits the work into threads that run at the same time.",
-  "at": 1796103755
- },
- {
-  "id": "w261201a03",
-  "lane": "news",
-  "ok": true,
-  "slides": 4,
-  "images": [
-   "w261201a03-1.jpg",
-   "w261201a03-2.jpg",
-   "w261201a03-3.jpg",
-   "w261201a03-4.jpg"
-  ],
-  "cover": "real",
-  "proof_line": "With this update, you can keep your Search Services History on and opt out of having your future activity in Search services (including Google Search, Maps, and Shopping) used to train generative AI models.",
-  "why": [],
-  "text": "Google is adding a setting that keeps your future activity in Search, Maps and Shopping out of the training of its generative AI models.\n\nYou can leave your Search Services History switched on and still opt out, and the setting is rolling out worldwide over the coming months.",
-  "at": 1796103755
+  "at": 1796103755,
+  "reel": "w261201a01-reel.mp4",
+  "reel_sheet": "w261201a01-reel-sheet.jpg",
+  "reel_s": 14.5,
+  "audio_id": "4268095403410066",
+  "song": "Ecklectic Music - Greasy Gears"
  },
  {
   "id": "w261125c13",
@@ -610,6 +581,47 @@
   "photo": 432,
   "margin": 131,
   "text": "A blank box in an AI writing template does not stay blank, because the AI may fill it with a story it made up.\n\nWhen a template asks ChatGPT to write about you, fill in every part it reads from.",
-  "at": 1796103755
+  "at": 1796103755,
+  "reel": "w261125c13-reel.mp4",
+  "reel_sheet": "w261125c13-reel-sheet.jpg",
+  "reel_s": 7.0,
+  "audio_id": "316600080514131",
+  "song": "Alan Avry - Speed"
+ },
+ {
+  "id": "w261201a02",
+  "lane": "news",
+  "ok": true,
+  "why": [],
+  "size": 66,
+  "font": true,
+  "photo": 432,
+  "margin": 170,
+  "text": "Claude announced on X that Projects are now in beta, an early test version, on its Team and Enterprise plans.\n\nYou give Claude a large job, such as answering a tender or moving code to a new system, and it splits the work into threads that run at the same time.",
+  "at": 1796107938,
+  "fallback": true,
+  "reel": "w261201a02-reel.mp4",
+  "reel_sheet": "w261201a02-reel-sheet.jpg",
+  "reel_s": 7.0,
+  "audio_id": "871757270197013",
+  "song": "Makana - Scent of Sakura"
+ },
+ {
+  "id": "w261201a03",
+  "lane": "news",
+  "ok": true,
+  "why": [],
+  "size": 66,
+  "font": true,
+  "photo": 432,
+  "margin": 170,
+  "text": "Google is adding a setting that keeps your future activity in Search, Maps and Shopping out of the training of its generative AI models.\n\nYou can leave your Search Services History switched on and still opt out, and the setting is rolling out worldwide over the coming months.",
+  "at": 1796107938,
+  "fallback": true,
+  "reel": "w261201a03-reel.mp4",
+  "reel_sheet": "w261201a03-reel-sheet.jpg",
+  "reel_s": 7.0,
+  "audio_id": "761736589642441",
+  "song": "Afro Sound Machine - Be Happy (Instrumental)"
  }
 ]
