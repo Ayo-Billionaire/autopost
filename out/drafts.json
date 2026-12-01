@@ -1439,5 +1439,21 @@
   "text": "Google is adding a setting that keeps your future activity in Search, Maps and Shopping out of the training of its generative AI models.\n\nYou can leave your Search Services History switched on and still opt out, and the setting is rolling out worldwide over the coming months.",
   "means": "Owners who want their searches kept away from Google's AI training can look for the new choice on their history page as it arrives.",
   "at": "2026-12-01T04:42:28Z"
+ },
+ {
+  "id": "w261201b01",
+  "lane": "news",
+  "url": "https://help.make.com/make-ai-credit-usage-and-models-update-on-dec-10",
+  "text": "Make.com will charge 10 credits for every search its AI Web Search module runs, from the 10th of December.\n\nText gets cheaper at the same time, so long research runs cost less, but a quick lookup of one detail can cost up to 10 credits more.",
+  "means": "Anyone using that Make.com module for small one line lookups should expect bigger bills soon, while heavy research jobs will get cheaper.",
+  "at": "2026-12-01T16:42:20Z"
+ },
+ {
+  "id": "w261201b02",
+  "lane": "news",
+  "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-antigravity-varun-mohan/",
+  "text": "Google Antigravity, the Google app for coding with AI agents, now has new features called Orchestrator, /swarm and Remote Agents.\n\nThey let several Gemini 4 models share one long coding job, from planning to testing, in the desktop app, the command line and code editor add ons.",
+  "means": "People who build software with AI can now hand a bigger piece of work to a team of Google models inside one app instead of guiding each step.",
+  "at": "2026-12-01T16:42:20Z"
  }
 ]
