@@ -527,5 +527,17 @@
   "margin": 178,
   "text": "Telling Claude Opus to avoid a generic look only swaps one default design for another.\n\nName the exact defaults you want gone in your brief, so it knows what to change.",
   "at": 1796071339
+ },
+ {
+  "id": "w261126a07",
+  "lane": "opinion",
+  "ok": true,
+  "why": [],
+  "size": 80,
+  "font": true,
+  "photo": 432,
+  "margin": 178,
+  "text": "Quote a fixed price for the job rather than an hourly rate, because your customer is buying the result and not your time.\n\nAn hourly rate also punishes you for getting faster at your own work.",
+  "at": 1796092940
  }
 ]
