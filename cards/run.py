@@ -7,6 +7,12 @@ def load_drafts():
     return json.loads(f.read_text()) if f.exists() else []
 load=lambda n,d:json.loads((O/n).read_text()) if (O/n).exists() else d
 plan=get("/meta/plan");rep=load("report.json",[]);seen=load("seen.json",{})
+# Ayo 2026-12-01: a carousel the second look called bad left the post with no picture, so it skipped Instagram, Facebook and LinkedIn.
+# Now a bad carousel is redrawn once as the plain colour card, the look checks it again, and the post still goes out everywhere.
+for x in plan:
+    r=next((r for r in rep if r["id"]==x["id"] and r.get("text")==x["text"]),None)
+    if r and len(r.get("images") or [])>1 and str(seen.get(x["id"],"")).startswith("bad") and not r.get("fallback"):
+        rep=[q for q in rep if q is not r]; seen.pop(x["id"],None); x["fallback"]=True; x.pop("proof",None)
 todo=[x for x in plan if not any(r["id"]==x["id"] and r.get("text")==x["text"] for r in rep)]
 if todo:
     # Ayo 2026-11-29: posts with a source page (news, builder) get a proof carousel; the source link lives in the writer's out/drafts.json
@@ -18,7 +24,7 @@ if todo:
         rd={s["url"]:s for s in json.loads((H.parent/"in/radar.json").read_text())["stories"]}
         for j in jobs:
             s=rd.get(j.get("url"))
-            if not s: continue
+            if not s or j.get("fallback"): continue
             ig=s.get("source")=="instagram"
             j["mode"]="proof"; j["social"]={"name":s["by"],"handle":s.get("handle") or s["by"],"avatar":s.get("avatar"),"text":s["text"],
                 "meta":f'{s["likes"]:,} likes'+(" on Instagram" if ig else " on X"),"media":(s.get("media") or [None])[0],
@@ -42,7 +48,7 @@ if todo:
         subprocess.run([sys.executable,str(H/"render.py"),str(H/"todo.json"),str(H/"new")],check=False)
         if (H/"new/report.json").exists(): reps+=json.loads((H/"new/report.json").read_text())
     for r in reps:
-        t=next(x for x in todo if x["id"]==r["id"]);r.update(text=t["text"],at=int(time.time()));rep=[x for x in rep if x["id"]!=r["id"]]+[r];seen.pop(r["id"],None)
+        t=next(x for x in todo if x["id"]==r["id"]);r.update(text=t["text"],at=int(time.time()),**({"fallback":True} if t.get("fallback") else {}));rep=[x for x in rep if x["id"]!=r["id"]]+[r];seen.pop(r["id"],None)
         if r["ok"]:
             for n in r.get("images") or [f"{r['id']}.jpg"]: (O/n).write_bytes((H/f"new/{n}").read_bytes())
 for r in [x for x in rep if time.time()-x["at"]>21*86400]:
