@@ -1415,5 +1415,29 @@
   "text": "Only 4 of 190 public reviews of automation sellers said the automation saved them hours, such as no longer moving customer details between apps by hand.\n\nBefore you buy one, write down how long that job takes you each week, so you can tell later whether the time really came back.",
   "means": "Measure the task's weekly time cost before purchase so you have a baseline to judge whether the automation delivered.",
   "at": "2026-11-29T16:44:46Z"
+ },
+ {
+  "id": "w261201a01",
+  "lane": "news",
+  "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.333",
+  "text": "Claude Code can now follow your own rules when it reviews your code.\n\nSince the 30th of November, a review run on your computer reads the review rules file at the root of your repository's default branch, so you decide what it checks.",
+  "means": "Developers using Claude Code can keep their review standards in one file, and local reviews will apply them automatically from now on.",
+  "at": "2026-12-01T04:42:28Z"
+ },
+ {
+  "id": "w261201a02",
+  "lane": "news",
+  "url": "https://x.com/claudeai/status/2127510153205608636",
+  "text": "Claude announced on X that Projects are now in beta, an early test version, on its Team and Enterprise plans.\n\nYou give Claude a large job, such as answering a tender or moving code to a new system, and it splits the work into threads that run at the same time.",
+  "means": "Businesses on those paid Claude plans can hand over one big piece of work and have it handled in parallel parts rather than step by step.",
+  "at": "2026-12-01T04:42:28Z"
+ },
+ {
+  "id": "w261201a03",
+  "lane": "news",
+  "url": "https://blog.google/products-and-platforms/products/search/search-services-history-controls/",
+  "text": "Google is adding a setting that keeps your future activity in Search, Maps and Shopping out of the training of its generative AI models.\n\nYou can leave your Search Services History switched on and still opt out, and the setting is rolling out worldwide over the coming months.",
+  "means": "Owners who want their searches kept away from Google's AI training can look for the new choice on their history page as it arrives.",
+  "at": "2026-12-01T04:42:28Z"
  }
 ]
