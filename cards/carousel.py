@@ -267,6 +267,20 @@ def social_card(c, top, size=44, mark_first=True):
             f"<div class='meta'>{html.escape(c.get('meta') or '')}</div></div>")
 
 
+def post_cover(b, soc, out):
+    """Ayo 2026-12-01 gap (d): an X or Instagram story with no picture of its own got a text cover, LOOK refused it, and it always
+    fell back to the colour card. The real post itself, drawn as a card (radar data, nothing invented), is now the cover picture. Free."""
+    try:
+        doc, _ = page(1, "<style>.card{box-shadow:none!important;border-radius:0!important}</style>" + social_card(soc, 40))  # no shadow, square corners: the frame is rounded already; both showed as a line under the cover
+        hf = out.parent / (out.stem + "-post.html"); hf.write_text(doc)
+        g = b.new_page(viewport={"width": 1080, "height": 1350}, device_scale_factor=1.5); g.goto(hf.as_uri()); g.evaluate("document.fonts.ready"); g.wait_for_timeout(200)
+        bb = g.query_selector(".card").bounding_box()  # 2 px inside every edge: the scaled edge rows showed the pale page as a line
+        g.screenshot(path=str(out), type="jpeg", quality=92, clip={"x": bb["x"] + 2, "y": bb["y"] + 2, "width": bb["width"] - 4, "height": bb["height"] - 4}); g.close(); hf.unlink()
+        return (out, "real") if out.exists() and out.stat().st_size > 20000 else (None, "post card too small")
+    except Exception as e:
+        return None, "post card error: " + str(e)[:80]
+
+
 def proof(post, out, b):
     """Ayo 2026-11-29: posts with real material get a carousel with proof: cover with the source's own picture, the source page
     with the key line highlighted, the post's other sentences, Follow for more."""
@@ -280,6 +294,9 @@ def proof(post, out, b):
         pic, cover = real_picture(url, out / (post["id"] + "-cover.jpg"))
     tried = [cover]
     if not pic and not soc: pic, cover = page_top(b, url, out / f"{post['id']}-cover.jpg"); tried.append(cover)
+    post_on_cover = False
+    if not pic and soc and soc.get("text"):
+        pic, cover = post_cover(b, soc, out / f"{post['id']}-cover.jpg"); tried.append(cover); post_on_cover = bool(pic)
     if not pic: pic, cover = kie_cover(ss[0], out / f"{post['id']}-cover.jpg"); tried.append(cover)
     if not pic: cover = "text (" + "; ".join(tried) + ")"
     rec, line = (None, None) if soc else receipt(b, url, " ".join(ss), out / f"{post['id']}-receipt.png")
@@ -301,7 +318,7 @@ def proof(post, out, b):
                        "<div style='position:absolute;left:70px;width:940px;top:1000px;height:110px;border-radius:0 0 24px 24px;background:linear-gradient(rgba(255,255,255,0),#fff)'></div>"
                        f"<p style='position:absolute;left:70px;top:1140px;font-size:30px;font-weight:600;color:{BLUE}'>{html.escape(site)}</p>", "proof"))
     if soc:  # Nate's proof: the real post, then what people replied (real replies only)
-        slides.append((social_card(soc, 300), "proof"))
+        if not post_on_cover: slides.append((social_card(soc, 300), "proof"))  # the cover already shows the post: replies only
         for r in (soc.get("replies") or [])[:2]:
             slides.append((social_card({**r, "reply_to": soc.get("handle")}, 380, 42, False), "proof"))
     for x in ss[1:1 + max(0, 4 - len(slides))]:  # at most 5 slides: the scheduler's run budget fits a 5 slide carousel on all three platforms in one run
