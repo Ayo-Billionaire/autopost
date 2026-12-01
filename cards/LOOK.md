@@ -18,4 +18,5 @@ A row whose "images" list has more than one file is a carousel. Open EVERY file 
 3. Every next slide holds the next sentence of the text, word for word, with at most one peach highlight.
 4. The last slide says FOLLOW FOR MORE with @ayo_deshina in a coral pill. Nothing else.
 5. Rules 2, 4 and 5 above apply to every slide. Slide numbers in the corner count up with no gap.
+6. Fail (Ayo 2026-12-01, the Make.com carousel went live with these): page chrome on a screenshot (buttons, menus, cookie or consent bars, "Rate our" widgets), two page elements overlapping, a screenshot line cut by the card's bottom edge without a fade, a proof card that opens mid sentence with no fade, double spaces between words, the same picture on two slides, a big empty band on a text slide.
 Write the verdict once for the row id (seen.json key = the row id).

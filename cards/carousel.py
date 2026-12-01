@@ -107,7 +107,7 @@ body{{position:relative;font-family:Inter;color:{NAVY}}}
 .badge img{{width:100%;height:100%;object-fit:cover}}
 .box{{position:absolute;left:70px;right:70px;display:flex;flex-direction:column;justify-content:center}}
 h1{{text-wrap:balance;font-family:Anton;font-weight:400;text-transform:uppercase;line-height:1.14;letter-spacing:.5px;width:100%}}
-h1 em,h2 em{{font-style:normal;color:{CORAL}}} .p{{display:block;text-wrap:balance}} .p+.p{{margin-top:.55em}} .c{{margin-right:.08em}}
+h1 em,h2 em{{font-style:normal;color:{CORAL}}} .p{{display:block;text-wrap:balance}} .p+.p{{margin-top:.55em}} .c{{margin-right:.02em}}
 h2{{text-wrap:balance;font-family:Anton;font-weight:400;text-transform:uppercase;line-height:1.28;letter-spacing:.4px;width:100%}}
 h2 mark{{background:linear-gradient(to bottom,transparent 8%,{PEACH} 8%,{PEACH} 92%,transparent 92%);color:{NAVY};padding:0 .12em;box-decoration-break:clone;-webkit-box-decoration-break:clone}}
 .foot{{position:absolute;left:70px;right:70px;bottom:48px;display:flex;align-items:center;gap:16px;font-weight:700;font-size:24px;color:{NAVY}}}
@@ -179,13 +179,71 @@ RECEIPT_JS = """(target) => {
  r.surroundContents(m); m.scrollIntoView({block:'center'}); return {score, text: best.s}; }"""
 
 
+# Ayo 2026-12-01: the Make.com proof slide went out covered by a cookie banner. Before any page screenshot, press the
+# banner's own accept button, then hide anything still pinned over the page (fixed or sticky boxes, dialogs).
+CLEAR_JS = """() => {
+ const words = /^(accept( all)?( cookies)?|allow( all)?|agree|i agree|understood|got it|ok|okay|close|dismiss|continue|accept & close)$/i;
+ for (const el of document.querySelectorAll('button,a,[role=button],input[type=button],input[type=submit]')) {
+   const t = (el.innerText || el.value || el.getAttribute('aria-label') || '').trim();
+   if (t && t.length < 30 && words.test(t)) { try { el.click(); } catch (e) {} }
+ }
+ for (const el of document.querySelectorAll('body *')) {
+   const cs = getComputedStyle(el);
+   if ((cs.position === 'fixed' || cs.position === 'sticky') && el.offsetHeight > 40 && el.offsetHeight < innerHeight * 0.6 && el.offsetTop > innerHeight * 0.25) el.style.setProperty('display', 'none', 'important');
+   const id = ((el.id || '') + ' ' + (el.className && el.className.baseVal === undefined ? el.className : '')).toLowerCase();
+   if (/cookie|consent|gdpr|onetrust|cmp-|truste|osano|didomi/.test(id)) el.style.setProperty('display', 'none', 'important');
+ }
+ document.documentElement.style.overflow = 'auto'; document.body.style.overflow = 'auto';
+}"""
+
+def clear_page(g):
+    try: g.evaluate(CLEAR_JS); g.wait_for_timeout(800); g.evaluate(CLEAR_JS); g.wait_for_timeout(300)
+    except Exception: pass
+
+
+# Ayo 2026-12-01: the cover screenshot showed Make's "Rate our Help Center" button sitting on its "Copy" button.
+# Hide small page widgets (buttons, inputs, icons, menus) so the picture is the article only.
+CHROME_JS = """() => {
+ for (const el of document.querySelectorAll('button,[role=button],input,select,iframe')) el.style.setProperty('display','none','important');
+ for (const el of document.querySelectorAll('body *')) {
+   const cs = getComputedStyle(el), tag = ((el.id || '') + ' ' + (el.className || '').toString()).toLowerCase();
+   // small pinned widgets anywhere (feedback, rating, chat buttons such as Make's tally-widget-button), and known widget names
+   if ((cs.position === 'fixed' || cs.position === 'sticky') && el.offsetWidth < 420 && el.offsetHeight < 140) el.style.setProperty('display','none','important');
+   if (/tally|intercom|crisp|drift|hubspot-messages|feedback|rating|chat-widget|launcher/.test(tag)) el.style.setProperty('display','none','important');
+   const t = (el.innerText || '').trim();
+   if (t && t.length < 40 && el.offsetWidth < 520 && /^(rate our|copy|share|feedback|was this|print|edit)/i.test(t)) el.style.setProperty('visibility','hidden','important');
+ }
+}"""
+# the y of the last whole text line above a frame height, so no line is cut in half by the card edge
+CUT_JS = """(h) => {
+ let cut = h; const w = document.createTreeWalker(document.body, NodeFilter.SHOW_TEXT);
+ while (w.nextNode()) { const n = w.currentNode; if (!n.textContent.trim()) continue;
+   const r = document.createRange(); r.selectNodeContents(n);
+   for (const b of r.getClientRects()) if (b.top < h && b.bottom > h - 2) cut = Math.min(cut, Math.floor(b.top) - 6); }
+ return Math.max(240, cut);
+}"""
+
+def page_top(b, url, out):
+    """Ayo 2026-12-01: a news cover with no picture is not allowed. When the source page has no picture of its own, the cover
+    shows the top of the source page itself (its title and header), screenshotted after the cookie banner is cleared. Free."""
+    try:
+        g = b.new_page(viewport={"width": 820, "height": 520}, device_scale_factor=2.4)
+        g.goto(url, wait_until="domcontentloaded", timeout=45000); g.wait_for_timeout(3000); clear_page(g)
+        g.evaluate(CHROME_JS); g.wait_for_timeout(2500); clear_page(g); g.evaluate(CHROME_JS); g.evaluate("window.scrollTo(0,0)"); g.wait_for_timeout(300)  # late widgets (Make's rating frame loads after 3 s)
+        # end the picture on a whole line: clip just above the first text line that the frame would cut
+        cut = g.evaluate(CUT_JS, 430); g.screenshot(path=str(out), type="jpeg", quality=90, clip={"x": 0, "y": 0, "width": 820, "height": cut}); g.close()
+        return (out, "real") if out.exists() and out.stat().st_size > 20000 else (None, "page top too small")
+    except Exception as e:
+        return None, "page top error: " + str(e)[:80]
+
+
 def receipt(b, url, target, out):
     """Screenshot of the source page at phone width with the sentence closest to the post highlighted (Nate's proof slide). Free."""
     try:
         g = b.new_page(viewport={"width": 430, "height": 760}, device_scale_factor=2.2, is_mobile=True,
                        user_agent="Mozilla/5.0 (iPhone; CPU iPhone OS 18_0 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.0 Mobile/15E148 Safari/604.1")
-        g.goto(url, wait_until="domcontentloaded", timeout=45000); g.wait_for_timeout(3500)
-        hit = g.evaluate(RECEIPT_JS, target); g.wait_for_timeout(500)
+        g.goto(url, wait_until="domcontentloaded", timeout=45000); g.wait_for_timeout(3500); clear_page(g)
+        hit = g.evaluate(RECEIPT_JS, target); clear_page(g); g.wait_for_timeout(500)
         if hit: g.screenshot(path=str(out))
         g.close(); return (out if hit else None), (hit or {}).get("text")
     except Exception as e:
@@ -221,6 +279,7 @@ def proof(post, out, b):
     else:
         pic, cover = real_picture(url, out / (post["id"] + "-cover.jpg"))
     tried = [cover]
+    if not pic and not soc: pic, cover = page_top(b, url, out / f"{post['id']}-cover.jpg"); tried.append(cover)
     if not pic: pic, cover = kie_cover(ss[0], out / f"{post['id']}-cover.jpg"); tried.append(cover)
     if not pic: cover = "text (" + "; ".join(tried) + ")"
     rec, line = (None, None) if soc else receipt(b, url, " ".join(ss), out / f"{post['id']}-receipt.png")
@@ -247,8 +306,9 @@ def proof(post, out, b):
             slides.append((social_card({**r, "reply_to": soc.get("handle")}, 380, 42, False), "proof"))
     for x in ss[1:1 + max(0, 4 - len(slides))]:  # at most 5 slides: the scheduler's run budget fits a 5 slide carousel on all three platforms in one run
         slides.append((f"<div class='box' style='top:150px;bottom:190px'><h2 id='t' style='font-size:150px'>{accent(x)}</h2></div>", "point"))
-    top = (picture(720) + f"<div class='badge' style='top:630px'><img src='{av}'></div>") if pic else f"<div class='badge' style='top:380px'><img src='{av}'></div>"
-    y = 850 if pic else 640
+    # Ayo 2026-12-01: the follow slide repeated the cover screenshot; it carries only the photo, FOLLOW FOR MORE and the handle
+    top = f"<div class='badge' style='top:380px'><img src='{av}'></div>"
+    y = 640
     slides.append((top + f"<div style='position:absolute;left:0;right:0;top:{y}px;display:flex;flex-direction:column;align-items:center;gap:60px'>"
                    f"<h1 style='font-size:120px;text-align:center'>Follow for <em>more</em></h1><div class='pill'>@ayo_deshina</div></div>", "follow"))
     n, names, why = len(slides), [], []
