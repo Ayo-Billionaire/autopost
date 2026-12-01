@@ -1,18 +1,17 @@
 {
 "on": true,
 "pool": {
-"opinion": 33,
+"opinion": 35,
 "motivation": 29,
 "lesson": 30,
 "builder": 30,
 "buyers": 2
 },
-"pool_total": 124,
-"booked": 14,
-"next": "2026-12-01T19:00:00Z",
+"pool_total": 126,
+"booked": 13,
+"next": "2026-12-01T23:00:00Z",
 "missed": [],
 "problems": [
-"news slot 2026-11-30T15:00:00Z went out without news (it was opinion)",
 "news slot 2026-12-01T07:00:00Z went out without news (it was opinion)"
 ],
 "rejected": [
@@ -186,7 +185,9 @@
 "R25112506",
 "https://github.com/anthropics/claude-code/releases/tag/v2.1.333",
 "https://x.com/claudeai/status/2127510153205608636",
-"https://blog.google/products-and-platforms/products/search/search-services-history-controls/"
+"https://blog.google/products-and-platforms/products/search/search-services-history-controls/",
+"https://help.make.com/make-ai-credit-usage-and-models-update-on-dec-10",
+"https://blog.google/innovation-and-ai/technology/developers-tools/google-antigravity-varun-mohan/"
 ],
 "recent": [
 "Before you hire someone for a task, do it yourself for a wee",
@@ -276,6 +277,10 @@
 "Hand a new helper a whole job from start to finish, not just",
 "In 13 of 190 public reviews of automation builders, the buye",
 "Before you finish work today, write down the name of the fir",
+"Make.com will charge 10 credits for every search its AI Web ",
+"Google Antigravity, the Google app for coding with AI agents",
+"Hand a new helper a whole job from start to finish, not just",
+"Quote a fixed price for the job rather than an hourly rate, ",
 "Put your working hours in the first email you send any new c",
 "Choose one AI assistant for your whole business and learn it",
 "Spend time with owners whose businesses are a size bigger th",
@@ -401,5 +406,5 @@
 "When you tell AI helpers to save their results to a file, ch",
 "Only 4 of 190 public reviews of automation sellers said the "
 ],
-"at": "2026-12-01T16:24:03.255Z"
+"at": "2026-12-01T19:24:14.965Z"
 }
