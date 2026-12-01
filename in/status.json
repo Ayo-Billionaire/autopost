@@ -1,15 +1,15 @@
 {
 "on": true,
 "pool": {
-"motivation": 32,
-"lesson": 31,
+"motivation": 30,
+"lesson": 30,
 "builder": 30,
-"opinion": 32,
+"opinion": 31,
 "buyers": 3
 },
-"pool_total": 128,
+"pool_total": 124,
 "booked": 14,
-"next": "2026-12-01T03:00:00Z",
+"next": "2026-12-01T07:00:00Z",
 "missed": [],
 "problems": [],
 "rejected": [
@@ -260,13 +260,14 @@
 "Nobody has to give you permission to charge for the help peo",
 "Telling Claude Opus to avoid a generic look only swaps one d",
 "Quote a fixed price for the job rather than an hourly rate, ",
+"Do not pay for an automation of a job your team still does i",
 "Answer an angry customer with a phone call rather than a lon",
 "If a customer needs several meetings before they buy, turn u",
+"A blank box in an AI writing template does not stay blank, b",
 "Before you finish work today, write down the name of the fir",
 "Spend time with owners whose businesses are a size bigger th",
 "A lost quote tells you something, so ask the customer what m",
 "If you keep getting customers you do not enjoy working with,",
-"A blank box in an AI writing template does not stay blank, b",
 "Once someone corrects a generated document by hand, running ",
 "A shortened copy of a long note can hide the part that matte",
 "An expired GitHub token can be worse than no token, because ",
@@ -277,7 +278,6 @@
 "Learn enough about your own bookkeeping to read the numbers,",
 "When a job you handed over comes back wrong, read the instru",
 "Do not let people who have never sold anything tell you your",
-"Do not pay for an automation of a job your team still does i",
 "Pay a new helper for one small trial job before you offer th",
 "Every account your business runs on should be in your name, ",
 "Use AI to read your customer complaints and reviews before y",
@@ -389,5 +389,5 @@
 "When you tell AI helpers to save their results to a file, ch",
 "Only 4 of 190 public reviews of automation sellers said the "
 ],
-"at": "2026-12-01T01:24:07.973Z"
+"at": "2026-12-01T04:24:05.118Z"
 }
