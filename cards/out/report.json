@@ -872,5 +872,22 @@
   "reel_s": 7.0,
   "audio_id": "386452888870935",
   "song": "Jumbo - House Of The Samurai"
+ },
+ {
+  "id": "w261125c19",
+  "lane": "builder",
+  "ok": true,
+  "why": [],
+  "size": 80,
+  "font": true,
+  "photo": 432,
+  "margin": 131,
+  "text": "When an AI coding agent tells you its git mistake cannot be undone, check before you believe it.\n\nA commit put on the main branch by mistake was moved back with a soft git reset, and nothing was lost.",
+  "at": 1796244165,
+  "reel": "w261125c19-reel.mp4",
+  "reel_sheet": "w261125c19-reel-sheet.jpg",
+  "reel_s": 7.0,
+  "audio_id": "458415298169476",
+  "song": "House of Waters - Standing"
  }
 ]
