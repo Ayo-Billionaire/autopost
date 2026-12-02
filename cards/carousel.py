@@ -285,7 +285,12 @@ def proof(post, out, b):
     """Ayo 2026-11-29: posts with real material get a carousel with proof: cover with the source's own picture, the source page
     with the key line highlighted, the post's other sentences, Follow for more."""
     ss = sentences(post["text"]); url = post["url"]; soc = post.get("social")
-    if soc and soc.get("media"):  # the post's own picture (from X or the Instagram page) is the real picture
+    # Ayo 2026-12-02 ("generate carousels for news before posting"): a news carousel the look refused is redrawn as a SAFE
+    # carousel (text cover, the sentences, follow slide; no screenshots, so no page chrome can fail it), never the colour card
+    safe = bool(post.get("safe"))
+    if safe: soc = None
+    if safe: pic, cover = None, "safe redraw"
+    elif soc and soc.get("media"):  # the post's own picture (from X or the Instagram page) is the real picture
         try:
             f = out / (post["id"] + "-cover.jpg"); f.write_bytes(urllib.request.urlopen(urllib.request.Request(soc["media"], headers={"User-Agent": "Mozilla/5.0"}), timeout=60).read())
             pic, cover = (f, "real") if f.stat().st_size > 20000 else (None, "source picture too small")
@@ -293,13 +298,14 @@ def proof(post, out, b):
     else:
         pic, cover = real_picture(url, out / (post["id"] + "-cover.jpg"))
     tried = [cover]
-    if not pic and not soc: pic, cover = page_top(b, url, out / f"{post['id']}-cover.jpg"); tried.append(cover)
+    if safe: pass
+    elif not pic and not soc: pic, cover = page_top(b, url, out / f"{post['id']}-cover.jpg"); tried.append(cover)
     post_on_cover = False
     if not pic and soc and soc.get("text"):
         pic, cover = post_cover(b, soc, out / f"{post['id']}-cover.jpg"); tried.append(cover); post_on_cover = bool(pic)
-    if not pic: pic, cover = kie_cover(ss[0], out / f"{post['id']}-cover.jpg"); tried.append(cover)
+    if not pic and not safe: pic, cover = kie_cover(ss[0], out / f"{post['id']}-cover.jpg"); tried.append(cover)
     if not pic: cover = "text (" + "; ".join(tried) + ")"
-    rec, line = (None, None) if soc else receipt(b, url, " ".join(ss), out / f"{post['id']}-receipt.png")
+    rec, line = (None, None) if (soc or safe) else receipt(b, url, " ".join(ss), out / f"{post['id']}-receipt.png")
     av, site = (H / "avatar.png").as_uri(), urllib.parse.urlparse(url).netloc.replace("www.", "")
     real = cover == "real"
     def picture(h):

@@ -13,7 +13,7 @@ Otherwise write "bad: " and the reason in under 15 words. Never write ok for a p
 
 ## Carousels (rows with "images", Ayo 2026-11-29)
 A row whose "images" list has more than one file is a carousel. Open EVERY file in the list. Write "ok" only if all of these are true:
-1. Slide 1 (cover): the first sentence of the text as the headline, word for word, with a picture above it that belongs to the story (the source page's own picture or a photo) and Ayo's round photo on the seam. No stray text inside a generated photo.
+1. Slide 1 (cover): the first sentence of the text as the headline, word for word, with a picture above it that belongs to the story (the source page's own picture or a photo) and Ayo's round photo on the seam. No stray text inside a generated photo. When the row's "cover" starts with "text", a cover with NO picture (Ayo's round photo above a big headline) is correct and passes (Ayo 2026-11-29 cover order: source picture, else kie, else text cover). Never fail a news carousel only for having a text cover (2 Dec: that sent the 8am Claude news out with no carousel).
 2. The proof slide (if present): a real web page in a white card, with one highlighted line that says the same thing as the post, and the site name in small blue letters under it. Cut lines at the top and bottom fade out.
 3. Every next slide holds the next sentence of the text, word for word, with at most one peach highlight.
 4. The last slide says FOLLOW FOR MORE with @ayo_deshina in a coral pill. Nothing else.

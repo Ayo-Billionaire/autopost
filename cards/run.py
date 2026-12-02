@@ -9,9 +9,19 @@ load=lambda n,d:json.loads((O/n).read_text()) if (O/n).exists() else d
 plan=get("/meta/plan");rep=load("report.json",[]);seen=load("seen.json",{})
 # Ayo 2026-12-01: a carousel the second look called bad left the post with no picture, so it skipped Instagram, Facebook and LinkedIn.
 # Now a bad carousel is redrawn once as the plain colour card, the look checks it again, and the post still goes out everywhere.
+# Ayo 2026-12-02 (angry, the 8am Claude news went out as a colour card): NEWS and other proof posts are ALWAYS carousels.
+# A refused carousel is redrawn once as a SAFE carousel (text cover + sentences + follow, no screenshots). Only a refused
+# safe carousel falls back to the colour card, and the scheduler then flags it as a problem.
 for x in plan:
     r=next((r for r in rep if r["id"]==x["id"] and r.get("text")==x["text"]),None)
-    if r and len(r.get("images") or [])>1 and str(seen.get(x["id"],"")).startswith("bad") and not r.get("fallback"):
+    if not r: continue
+    bad=str(seen.get(x["id"],"")).startswith("bad")
+    if x.get("proof") and r.get("fallback") and not r.get("safe") and not r.get("images"):
+        # drawn as the colour card under the old 1 Dec rule: redraw it as a carousel now (a refusal then gives the safe one)
+        rep=[q for q in rep if q is not r]; seen.pop(x["id"],None)
+    elif len(r.get("images") or [])>1 and bad and not r.get("safe") and not r.get("fallback"):
+        rep=[q for q in rep if q is not r]; seen.pop(x["id"],None); x["safe"]=True
+    elif len(r.get("images") or [])>1 and bad and r.get("safe") and not r.get("fallback"):
         rep=[q for q in rep if q is not r]; seen.pop(x["id"],None); x["fallback"]=True; x.pop("proof",None)
 todo=[x for x in plan if not any(r["id"]==x["id"] and r.get("text")==x["text"] for r in rep)]
 if todo:
@@ -48,7 +58,7 @@ if todo:
         subprocess.run([sys.executable,str(H/"render.py"),str(H/"todo.json"),str(H/"new")],check=False)
         if (H/"new/report.json").exists(): reps+=json.loads((H/"new/report.json").read_text())
     for r in reps:
-        t=next(x for x in todo if x["id"]==r["id"]);r.update(text=t["text"],at=int(time.time()),**({"fallback":True} if t.get("fallback") else {}));rep=[x for x in rep if x["id"]!=r["id"]]+[r];seen.pop(r["id"],None)
+        t=next(x for x in todo if x["id"]==r["id"]);r.update(text=t["text"],at=int(time.time()),**({"fallback":True} if t.get("fallback") else {}),**({"safe":True} if t.get("safe") else {}));rep=[x for x in rep if x["id"]!=r["id"]]+[r];seen.pop(r["id"],None)
         if r["ok"]:
             for n in r.get("images") or [f"{r['id']}.jpg"]: (O/n).write_bytes((H/f"new/{n}").read_bytes())
 # Ayo 2026-12-01: Instagram gets every card and carousel as a Reel with an Instagram library song (cards: 0 views, Reels: some).
