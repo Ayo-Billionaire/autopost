@@ -1455,5 +1455,45 @@
   "text": "Google Antigravity, the Google app for coding with AI agents, now has new features called Orchestrator, /swarm and Remote Agents.\n\nThey let several Gemini 4 models share one long coding job, from planning to testing, in the desktop app, the command line and code editor add ons.",
   "means": "People who build software with AI can now hand a bigger piece of work to a team of Google models inside one app instead of guiding each step.",
   "at": "2026-12-01T16:42:20Z"
+ },
+ {
+  "id": "w261202a01",
+  "lane": "news",
+  "url": "https://github.com/openai/codex/releases/tag/rust-v0.173.0",
+  "text": "OpenAI's Codex 0.173.0 lets your own check stop a tool before it runs.\n\nA hook is a small script Codex runs before each tool, and if you set its onFailure to block, a failed PreToolUse check means the tool does not run at all.",
+  "means": "Builders using Codex can now make a failed safety script a hard stop, so a risky command never runs instead of just being flagged.",
+  "at": "2026-12-02T04:42:16Z"
+ },
+ {
+  "id": "w261202a02",
+  "lane": "news",
+  "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.334",
+  "text": "Claude Code 2.1.334 adds a search box to the /model menu once the list holds more than 25 models.\n\nIt matches both model names and model IDs, so you can type to find the model you want instead of scrolling.",
+  "means": "People with long model lists in Claude Code can pick the right one faster by typing part of its name after updating.",
+  "at": "2026-12-02T04:42:16Z"
+ },
+ {
+  "id": "w261202a03",
+  "lane": "news",
+  "url": "https://x.com/zapier/status/2127830721934889095",
+  "text": "Zapier posted on X that you can now describe the automation you want and an AI agent builds the Zap, which is Zapier's name for one automation.\n\nZapier says these Zaps fix themselves when they break and can mix AI steps with ordinary steps.",
+  "means": "Owners on Zapier can try asking for an automation in plain words instead of building it step by step, then check what the agent made.",
+  "at": "2026-12-02T04:42:16Z"
+ },
+ {
+  "id": "w261202a04",
+  "lane": "news",
+  "url": "https://x.com/NotionHQ/status/2127810930700386391",
+  "text": "Notion posted on X that Notion Notetaker is here, built into Notion, to capture the ideas, decisions and next steps from your team's meetings.\n\nNotion says the more you use it, the better its long term memory gets for you, your team and your AI agents.",
+  "means": "Teams already working in Notion can keep meeting notes and agreed actions in the same place without paying for a separate note taking app.",
+  "at": "2026-12-02T04:42:16Z"
+ },
+ {
+  "id": "w261202a05",
+  "lane": "news",
+  "url": "https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity/",
+  "text": "Google Antigravity, Google's AI workbench for scientists, has a new Dataset Curator in its Scientific Literature plugin.\n\nIt pulls measurements and written findings out of research PDFs, charts and supplementary spreadsheets and gathers them in one place.",
+  "means": "Researchers who gather numbers from many papers can let this Google feature do the collecting, then spend their time checking and using the results.",
+  "at": "2026-12-02T04:42:16Z"
  }
 ]
