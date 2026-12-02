@@ -34,19 +34,22 @@ def build(out, rid, slides):
     durs = [7.0] if n == 1 else [4.0] * (n - 1) + [2.5]
     cmd = ["ffmpeg", "-y", "-loglevel", "error"]
     for s, d in zip(slides, durs): cmd += ["-loop", "1", "-t", f"{d + (FADE if n > 1 else 0):.2f}", "-i", str(s)]
-    cmd += ["-f", "lavfi", "-t", f"{sum(durs) + 1:.2f}", "-i", "anullsrc=channel_layout=stereo:sample_rate=44100"]
+    cmd += ["-f", "lavfi", "-t", f"{sum(durs) + 1:.2f}", "-i", "anullsrc=channel_layout=stereo:sample_rate=48000"]
     f = []
     for i, sl in enumerate(slides):  # bands in the slide's own edge colours, the sharp slide in the middle, untouched
         top, bot = edge(sl, "top"), edge(sl, "bottom")
         y = (H - CH) // 2
-        f.append(f"[{i}:v]scale={CW}:{CH},setsar=1,pad={W}:{H}:0:{y}:color=0x{top},"
+        f.append(f"[{i}:v]scale={CW}:{CH}:flags=lanczos,setsar=1,pad={W}:{H}:0:{y}:color=0x{top},"
                  f"drawbox=x=0:y={y + CH}:w={W}:h={H - y - CH}:color=0x{bot}:t=fill,fps={FPS},format=yuv420p[v{i}]")
     last, t = "v0", durs[0]
     for i in range(1, n):  # fade from one slide to the next
         f.append(f"[{last}][v{i}]xfade=transition=fade:duration={FADE}:offset={t:.2f}[x{i}]"); last, t = f"x{i}", t + durs[i]
     cmd += ["-filter_complex", ";".join(f), "-map", f"[{last}]", "-map", f"{n}:a", "-t", f"{sum(durs):.2f}",
-            "-c:v", "libx264", "-preset", "medium", "-crf", "21", "-pix_fmt", "yuv420p", "-r", str(FPS),
-            "-c:a", "aac", "-b:a", "128k", "-shortest", "-movflags", "+faststart", str(reel)]
+            # Ayo 2026-12-02 "increase the picture quality": a 0.4 Mbps upload came back from Instagram as 720p at 0.2 Mbps.
+            # Now a fixed 6 Mbps upload (padded, still pictures compress to almost nothing), a keyframe every second, 48 kHz sound.
+            "-c:v", "libx264", "-preset", "slow", "-tune", "stillimage", "-profile:v", "high", "-b:v", "6M", "-minrate", "6M",
+            "-maxrate", "6M", "-bufsize", "12M", "-x264-params", "nal-hrd=cbr:force-cfr=1:keyint=30:min-keyint=30", "-pix_fmt", "yuv420p", "-r", str(FPS),
+            "-c:a", "aac", "-b:a", "128k", "-ar", "48000", "-shortest", "-movflags", "+faststart", str(reel)]
     run(cmd)
     # one frame a second, tiled, for the second look (Ayo's rule: look at the video, not only the stills)
     cols = 4; frames = int(sum(durs)); rows = (frames + cols - 1) // cols
@@ -57,7 +60,7 @@ def build(out, rid, slides):
     secs, size = float(p["format"]["duration"]), int(p["format"]["size"])
     why = [w for w, bad in [("not 1080x1920", (v["width"], v["height"]) != (W, H)), ("not h264", v["codec_name"] != "h264"),
                             ("no sound track", not a), ("shorter than 3 s", secs < 3), ("longer than 90 s", secs > 90),
-                            ("over 50 MB", size > 50e6)] if bad]
+                            ("over 50 MB", size > 50e6), ("under the 5 Mbps upload target", size * 8 / max(secs, 1) < 5e6)] if bad]
     return {"reel": reel.name, "sheet": sheet.name, "seconds": round(secs, 2), "bytes": size, "ok": not why, "why": why}
 
 

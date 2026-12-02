@@ -143,11 +143,11 @@ def foot(i, n, v):
 
 def shoot(b, out, name, doc, why, label):
     hf = out / (name + ".html"); hf.write_text(doc)
-    g = b.new_page(viewport={"width": 1080, "height": 1350}); g.goto(hf.as_uri()); g.evaluate("document.fonts.ready"); g.wait_for_timeout(200)
+    g = b.new_page(viewport={"width": 1080, "height": 1350}, device_scale_factor=2); g.goto(hf.as_uri()); g.evaluate("document.fonts.ready"); g.wait_for_timeout(200)
     if g.query_selector("h1,h2") and not g.evaluate("document.fonts.check('40px Anton')"): why.append(f"{label}: Anton font missing")
     if g.query_selector("#t") and not g.evaluate(FIT, "t")["fits"]: why.append(f"{label}: text does not fit")
     if g.query_selector("#t") and g.evaluate(ORPHAN): why.append(f"{label}: a word sits alone on the last line")
-    g.screenshot(path=str(out / (name + ".jpg")), type="jpeg", quality=92); g.close(); hf.unlink()
+    g.screenshot(path=str(out / (name + ".jpg")), type="jpeg", quality=95); g.close(); hf.unlink()
 
 
 def single(post, out, b):
@@ -273,7 +273,7 @@ def post_cover(b, soc, out):
     try:
         doc, _ = page(1, "<style>.card{box-shadow:none!important;border-radius:0!important}</style>" + social_card(soc, 40))  # no shadow, square corners: the frame is rounded already; both showed as a line under the cover
         hf = out.parent / (out.stem + "-post.html"); hf.write_text(doc)
-        g = b.new_page(viewport={"width": 1080, "height": 1350}, device_scale_factor=1.5); g.goto(hf.as_uri()); g.evaluate("document.fonts.ready"); g.wait_for_timeout(200)
+        g = b.new_page(viewport={"width": 1080, "height": 1350}, device_scale_factor=2.5); g.goto(hf.as_uri()); g.evaluate("document.fonts.ready"); g.wait_for_timeout(200)
         bb = g.query_selector(".card").bounding_box()  # 2 px inside every edge: the scaled edge rows showed the pale page as a line
         g.screenshot(path=str(out), type="jpeg", quality=92, clip={"x": bb["x"] + 2, "y": bb["y"] + 2, "width": bb["width"] - 4, "height": bb["height"] - 4}); g.close(); hf.unlink()
         return (out, "real") if out.exists() and out.stat().st_size > 20000 else (None, "post card too small")
@@ -377,12 +377,12 @@ def build(post, out, b):
     for i, (inner, is_cover) in enumerate(slides, 1):
         doc, v = page(i, inner + (foot(i, n, (i - 1) % 4) if is_cover is False else ""))
         hf = out / f"{post['id']}-{i}.html"; hf.write_text(doc)
-        g = b.new_page(viewport={"width": 1080, "height": 1350}); g.goto(hf.as_uri()); g.evaluate("document.fonts.ready"); g.wait_for_timeout(200)
+        g = b.new_page(viewport={"width": 1080, "height": 1350}, device_scale_factor=2); g.goto(hf.as_uri()); g.evaluate("document.fonts.ready"); g.wait_for_timeout(200)
         if not g.evaluate("document.fonts.check('40px Anton')"): why.append(f"slide {i}: Anton font missing")
         if g.query_selector("#t"):
             f = g.evaluate(FIT, "t")
             if not f["fits"]: why.append(f"slide {i}: text does not fit")
-        nm = f"{post['id']}-{i}.jpg"; g.screenshot(path=str(out / nm), type="jpeg", quality=92); g.close(); hf.unlink(); names.append(nm)
+        nm = f"{post['id']}-{i}.jpg"; g.screenshot(path=str(out / nm), type="jpeg", quality=95); g.close(); hf.unlink(); names.append(nm)
     return {"slides": len(names), "images": names, "cover": cover, "why": why}
 
 
