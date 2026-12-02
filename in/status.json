@@ -1,15 +1,16 @@
 {
 "on": true,
 "pool": {
-"opinion": 34,
+"opinion": 35,
 "motivation": 29,
 "lesson": 29,
 "builder": 29,
-"buyers": 2
+"buyers": 2,
+"news": 4
 },
-"pool_total": 123,
-"booked": 14,
-"next": "2026-12-02T07:00:00Z",
+"pool_total": 128,
+"booked": 13,
+"next": "2026-12-02T11:00:00Z",
 "missed": [],
 "problems": [
 "news slot 2026-12-01T07:00:00Z went out without news (it was opinion)"
@@ -187,7 +188,12 @@
 "https://x.com/claudeai/status/2127510153205608636",
 "https://blog.google/products-and-platforms/products/search/search-services-history-controls/",
 "https://help.make.com/make-ai-credit-usage-and-models-update-on-dec-10",
-"https://blog.google/innovation-and-ai/technology/developers-tools/google-antigravity-varun-mohan/"
+"https://blog.google/innovation-and-ai/technology/developers-tools/google-antigravity-varun-mohan/",
+"https://github.com/openai/codex/releases/tag/rust-v0.173.0",
+"https://github.com/anthropics/claude-code/releases/tag/v2.1.334",
+"https://x.com/zapier/status/2127830721934889095",
+"https://x.com/NotionHQ/status/2127810930700386391",
+"https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity/"
 ],
 "recent": [
 "Before you hire someone for a task, do it yourself for a wee",
@@ -282,6 +288,8 @@
 "An expired GitHub token can be worse than no token, because ",
 "Hand a new helper a whole job from start to finish, not just",
 "Once someone corrects a generated document by hand, running ",
+"OpenAI's Codex 0.173.0 lets your own check stop a tool befor",
+"Hand a new helper a whole job from start to finish, not just",
 "Quote a fixed price for the job rather than an hourly rate, ",
 "Put your working hours in the first email you send any new c",
 "Choose one AI assistant for your whole business and learn it",
@@ -404,7 +412,11 @@
 "A faster AI model for your voice agent can be worse at recov",
 "Split a long instruction file for your AI assistant into a s",
 "When you tell AI helpers to save their results to a file, ch",
-"Only 4 of 190 public reviews of automation sellers said the "
+"Only 4 of 190 public reviews of automation sellers said the ",
+"Claude Code 2.1.334 adds a search box to the /model menu onc",
+"Zapier posted on X that you can now describe the automation ",
+"Notion posted on X that Notion Notetaker is here, built into",
+"Google Antigravity, Google's AI workbench for scientists, ha"
 ],
-"at": "2026-12-02T04:24:07.338Z"
+"at": "2026-12-02T07:24:22.967Z"
 }
