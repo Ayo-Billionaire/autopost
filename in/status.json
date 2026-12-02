@@ -3,13 +3,13 @@
 "pool": {
 "opinion": 34,
 "motivation": 29,
-"lesson": 30,
+"lesson": 29,
 "builder": 29,
 "buyers": 2
 },
-"pool_total": 124,
+"pool_total": 123,
 "booked": 14,
-"next": "2026-12-02T03:00:00Z",
+"next": "2026-12-02T07:00:00Z",
 "missed": [],
 "problems": [
 "news slot 2026-12-01T07:00:00Z went out without news (it was opinion)"
@@ -281,13 +281,13 @@
 "Google Antigravity, the Google app for coding with AI agents",
 "An expired GitHub token can be worse than no token, because ",
 "Hand a new helper a whole job from start to finish, not just",
+"Once someone corrects a generated document by hand, running ",
 "Quote a fixed price for the job rather than an hourly rate, ",
 "Put your working hours in the first email you send any new c",
 "Choose one AI assistant for your whole business and learn it",
 "Spend time with owners whose businesses are a size bigger th",
 "A lost quote tells you something, so ask the customer what m",
 "If you keep getting customers you do not enjoy working with,",
-"Once someone corrects a generated document by hand, running ",
 "A shortened copy of a long note can hide the part that matte",
 "When an AI coding agent tells you its git mistake cannot be ",
 "Read the first quote you ever sent a customer, because it sh",
@@ -406,5 +406,5 @@
 "When you tell AI helpers to save their results to a file, ch",
 "Only 4 of 190 public reviews of automation sellers said the "
 ],
-"at": "2026-12-02T01:24:09.660Z"
+"at": "2026-12-02T04:24:07.338Z"
 }
