@@ -1,12 +1,5 @@
 [
  {
-  "id": "w261125a01",
-  "lane": "motivation",
-  "text": "A plain offer you send today will win more work than the perfect one still sitting in your drafts.\n\nSend it now and improve the wording when the next customer asks you a question.",
-  "means": "Stop polishing the offer and send it, because real questions from customers show you what to change better than more editing does.",
-  "at": "2026-11-25T14:16:20Z"
- },
- {
   "id": "w261125a02",
   "lane": "motivation",
   "text": "When a customer says no, they are saying no to this month, not to you for good.\n\nPut a date in your calendar to ask again, and bring something new when you do.",
@@ -1495,5 +1488,21 @@
   "text": "Google Antigravity, Google's AI workbench for scientists, has a new Dataset Curator in its Scientific Literature plugin.\n\nIt pulls measurements and written findings out of research PDFs, charts and supplementary spreadsheets and gathers them in one place.",
   "means": "Researchers who gather numbers from many papers can let this Google feature do the collecting, then spend their time checking and using the results.",
   "at": "2026-12-02T04:42:16Z"
+ },
+ {
+  "id": "w261202b01",
+  "lane": "news",
+  "url": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt",
+  "text": "ChatGPT Plus now includes dots worldwide, which are OpenAI's assistants that take on ongoing jobs for you.\n\nAt work, a dot can track what you promised each prospect, flag deals that go quiet and draft the follow ups for you.",
+  "means": "Owners already paying for ChatGPT Plus can hand a dot the job of watching their sales leads and reminding them who still needs a reply.",
+  "at": "2026-12-02T16:50:00Z"
+ },
+ {
+  "id": "w261202b02",
+  "lane": "news",
+  "url": "https://elevenlabs.io/docs/changelog/2026/12/1",
+  "text": "ElevenLabs has removed GPT Image 1.5 because OpenAI retired it, and saved flows that used it now run on GPT Image 2.5 Sunburst.\n\nSet quality and aspect ratio yourself, because the new model defaults to high and 16:9 instead of medium and 1:1.",
+  "means": "Anyone making pictures in ElevenLabs should check their flows today, or new images may come out wider and at a different quality setting than before.",
+  "at": "2026-12-02T16:50:00Z"
  }
 ]
