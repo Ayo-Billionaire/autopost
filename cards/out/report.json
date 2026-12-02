@@ -772,5 +772,71 @@
   "reel_s": 7.0,
   "audio_id": "158209132866603",
   "song": "Giulio Cercato - Are You Ready"
+ },
+ {
+  "id": "w261201a03",
+  "lane": "news",
+  "ok": true,
+  "slides": 4,
+  "images": [
+   "w261201a03-1.jpg",
+   "w261201a03-2.jpg",
+   "w261201a03-3.jpg",
+   "w261201a03-4.jpg"
+  ],
+  "cover": "real",
+  "proof_line": "With this update, you can keep your Search Services History on and opt out of having your future activity in Search services (including Google Search, Maps, and Shopping) used to train generative AI models.",
+  "why": [],
+  "text": "Google is adding a setting that keeps your future activity in Search, Maps and Shopping out of the training of its generative AI models.\n\nYou can leave your Search Services History switched on and still opt out, and the setting is rolling out worldwide over the coming months.",
+  "at": 1796198227,
+  "reel": "w261201a03-reel.mp4",
+  "reel_sheet": "w261201a03-reel-sheet.jpg",
+  "reel_s": 14.5,
+  "audio_id": "1347176186322399",
+  "song": "Tony Dark Eyes - Do Ma Thing"
+ },
+ {
+  "id": "w261201b01",
+  "lane": "news",
+  "ok": true,
+  "slides": 4,
+  "images": [
+   "w261201b01-1.jpg",
+   "w261201b01-2.jpg",
+   "w261201b01-3.jpg",
+   "w261201b01-4.jpg"
+  ],
+  "cover": "real",
+  "proof_line": " Runs that read little and answer in a line, such as looking up a single detail, cost up to 10 credits more, because the search charge makes up most of what they use.",
+  "why": [],
+  "text": "Make.com will charge 10 credits for every search its AI Web Search module runs, from the 10th of December.\n\nText gets cheaper at the same time, so long research runs cost less, but a quick lookup of one detail can cost up to 10 credits more.",
+  "at": 1796198227,
+  "reel": "w261201b01-reel.mp4",
+  "reel_sheet": "w261201b01-reel-sheet.jpg",
+  "reel_s": 14.5,
+  "audio_id": "607917953812167",
+  "song": "Dhruv Goel - The Simple Life"
+ },
+ {
+  "id": "w261202a02",
+  "lane": "news",
+  "ok": true,
+  "slides": 4,
+  "images": [
+   "w261202a02-1.jpg",
+   "w261202a02-2.jpg",
+   "w261202a02-3.jpg",
+   "w261202a02-4.jpg"
+  ],
+  "cover": "real",
+  "proof_line": " when the list has more than 25 models, matching names and model IDs; press ↓ for ",
+  "why": [],
+  "text": "Claude Code 2.1.334 adds a search box to the /model menu once the list holds more than 25 models.\n\nIt matches both model names and model IDs, so you can type to find the model you want instead of scrolling.",
+  "at": 1796198227,
+  "reel": "w261202a02-reel.mp4",
+  "reel_sheet": "w261202a02-reel-sheet.jpg",
+  "reel_s": 14.5,
+  "audio_id": "939717763698418",
+  "song": "Brinda - Ummeed"
  }
 ]
