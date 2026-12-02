@@ -2,15 +2,15 @@
 "on": true,
 "pool": {
 "opinion": 35,
-"motivation": 29,
+"motivation": 28,
 "lesson": 29,
 "builder": 29,
 "buyers": 1,
 "news": 3
 },
-"pool_total": 126,
+"pool_total": 125,
 "booked": 14,
-"next": "2026-12-02T15:00:00Z",
+"next": "2026-12-02T19:00:00Z",
 "missed": [],
 "problems": [],
 "rejected": [
@@ -289,11 +289,11 @@
 "OpenAI's Codex 0.173.0 lets your own check stop a tool befor",
 "Claude Code 2.1.334 adds a search box to the /model menu onc",
 "In 3 of 190 public reviews of automation sellers, the buyer ",
+"Spend time with owners whose businesses are a size bigger th",
 "Hand a new helper a whole job from start to finish, not just",
 "Quote a fixed price for the job rather than an hourly rate, ",
 "Put your working hours in the first email you send any new c",
 "Choose one AI assistant for your whole business and learn it",
-"Spend time with owners whose businesses are a size bigger th",
 "A lost quote tells you something, so ask the customer what m",
 "If you keep getting customers you do not enjoy working with,",
 "A shortened copy of a long note can hide the part that matte",
@@ -416,5 +416,5 @@
 "Notion posted on X that Notion Notetaker is here, built into",
 "Google Antigravity, Google's AI workbench for scientists, ha"
 ],
-"at": "2026-12-02T13:24:11.146Z"
+"at": "2026-12-02T16:24:12.270Z"
 }
