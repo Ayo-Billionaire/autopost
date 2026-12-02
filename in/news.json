@@ -1,5 +1,21 @@
 [
 {
+"url": "https://elevenlabs.io/docs/changelog/2026/12/2",
+"by": "ElevenLabs",
+"title": "December 2, 2026",
+"at": "2026-12-02T21:56Z",
+"kind": "news",
+"text": "December 2, 2026. Skip to navigation December 2, 2026 December 2, 2026 Workspaces Enterprise workspace usage endpoint : Added POST /v1/workspace/analytics/usage to return workspace usage spend and billed quantity over time in whole UTC day buckets ( interval_seconds as a multiple of 86400 ). The new endpoint is more accurate and contains more detailed data about cost breakdowns. Enterprise workspaces must use this endpoint. Workspaces moving to enterprise can switch to POST /v1/workspace/analytics/usage ahead of their transition. DesktopMenu) -->"
+},
+{
+"url": "https://openai.com/index/the-demand-for-frontier-intelligence",
+"by": "OpenAI",
+"title": "The demand for frontier intelligence",
+"at": "2026-12-02T20:07Z",
+"kind": "news",
+"text": "The demand for frontier intelligence. OpenAI December 2, 2026 Research The demand for frontier intelligence Business users now send three times as many requests to large reasoning models as they did seven months ago. By Elliott Mokski and Suproteem Sarkar Share Reasoning models, which are typically used to work on harder problems over longer time horizons, have been at the core of AI capability improvements for the last two years. A central question in the economics of model training is how people and organizations choose to use more capable models for their work. In a new report from OpenAI Economic Research, we analyze how businesses use OpenAI\u2019s frontier reasoning models. 1 By studying how people and organizations use frontier models, we can see both where demand for more capable AI is emerging and how that demand may change as capabilities improve. In our study, we looked at changes in business user 2 behavior around the release of three new AI model families this year: GPT\u20115.5 in April, GPT\u20115.6 in July, and GPT\u20116 in early September. The results of our study show that: Business users are making more requests to frontier models. Technical roles and departments use frontier models more often. Departments with larger gains in benchmark performance see faster growth in frontier-model usage. Business users are making more requests to frontier models The number of requests to large reasoning models has grown at a higher rate than the overall number of model requests in our sample. In the period between April 20 and November 22, pictured in the chart below, we found that weekly frontier-model requests per active business user increased 3.5x, while overall requests per active user increased 1.4x. Users in technical fields use frontier models more often Our study also analyz"
+},
+{
 "url": "https://www.anthropic.com/research/wellbeing-ai-use",
 "by": "Anthropic",
 "title": "How AI use relates to wellbeing among Claude users",
@@ -129,13 +145,13 @@
 "text": "Anthropic posted on X (42649 likes): Today, we released a set of theoretical papers on lattice cryptography\u2014a method of protecting data with extremely complex encryption, using math problems thought to be unsolvable even by quantum computers. This is part of our ongoing work on evaluating our models and on making cryptographic security harder to attack.\n\nThe results do not have practical, real-world consequences for today\u2019s security systems. The main result from one paper is an algorithm that, in theory, solves some of the math problems behind two \u201cpost-quantum\u201d standards (ML-KEM and ML-DSA) on quantum computers asymptotically faster than previously-known methods. But it does so only for very large key sizes (much larger than are used in reality; key size is the length of the data string used when protecting or verifying information).\n\nFor real-world key sizes, the method is still dramatically slower than the methods that already exist. We tested whether it could be extended to pose a practical threat to widely-deployed security schemes\u2014it could not. We still believe that ML-KEM and ML-DSA are two of the strongest public key algorithms available. These results do, however, lower our long-term confidence in structured lattices, on which both schemes rely; we see the results as a limited signal that weaknesses in structured lattices could be found in the future. Notably, though, the other three papers we\u2019re releasing today raise our overall confidence in unstructured lattices.\n\nWe shared these results, which were found using unreleased Claude models, in draft form with a group of outside cryptographers and the US government. The group\u2019s statement is available at the link below. We are now publishing the most impactful full papers and proofs so that others can test the wor"
 },
 {
-"url": "https://x.com/GoogleDeepMind/status/2127810443485851867",
-"by": "Google DeepMind",
-"title": "We\u2019re releasing CellGemma, a new open model that predicts how human cells react to medicines. \ud83e\uddec\n\nBuilt on Gemma 4, it helps scientists scree",
-"at": "Tue Dec 01 17:01:57 +0000 2026",
+"url": "https://x.com/claudeai/status/2127510153205608636",
+"by": "Claude",
+"title": "Projects are now in beta on Team and Enterprise plans.\n\nGive Claude a large job, like answering an RFP or a code migration, and it splits th",
+"at": "Mon Nov 30 21:08:42 +0000 2026",
 "kind": "news",
 "radar": true,
-"text": "Google DeepMind posted on X (17182 likes): We\u2019re releasing CellGemma, a new open model that predicts how human cells react to medicines. \ud83e\uddec\n\nBuilt on Gemma 4, it helps scientists screen thousands of treatments virtually before heading into the wet lab. "
+"text": "Claude posted on X (8770 likes): Projects are now in beta on Team and Enterprise plans.\n\nGive Claude a large job, like answering an RFP or a code migration, and it splits the work into threads and runs them in parallel. "
 },
 {
 "url": "https://www.instagram.com/p/DgZ_Hn8lKVj/",
@@ -144,16 +160,16 @@
 "at": "2026-12-01T12:31:52+0000",
 "kind": "news",
 "radar": true,
-"text": "evolving.ai carried by the Instagram page evolving.ai (7888 likes): Is it over for dedicated AI video and image generation models?\n\nWhat is claimed to be Anthropic\u2019s unreleased Claude Opus 5.6 created this 20-second Pixar-style animation in Blender from a single prompt.\n\nThe entire film was built through code, including the 3D models, textures, character movements, lighting and original soundtrack.\n\nUnlike conventional AI-generated videos, the result is a fully editable 3D project, giving creators control over every element of the film.\n\nThe creator has shared the project on GitHub, where you can explore the source code, the original prompt and how the animati "
+"text": "evolving.ai carried by the Instagram page evolving.ai (8001 likes): Is it over for dedicated AI video and image generation models?\n\nWhat is claimed to be Anthropic\u2019s unreleased Claude Opus 5.6 created this 20-second Pixar-style animation in Blender from a single prompt.\n\nThe entire film was built through code, including the 3D models, textures, character movements, lighting and original soundtrack.\n\nUnlike conventional AI-generated videos, the result is a fully editable 3D project, giving creators control over every element of the film.\n\nThe creator has shared the project on GitHub, where you can explore the source code, the original prompt and how the animati "
 },
 {
-"url": "https://www.instagram.com/p/Dgauy70gKay/",
-"by": "evolving.ai",
-"title": "Amazon just released its first major AI model in nearly 12 months. Meet Ergo, a frontier open-weight model with 1.1 trillion parameters, bui",
-"at": "2026-12-01T19:28:28+0000",
+"url": "https://x.com/GoogleDeepMind/status/2128176059686248660",
+"by": "Google DeepMind",
+"title": "We\u2019re releasing two new Gemini Audio models:\n\n\ud83d\udd35 Gemini 4 Live: Fast, natural voice conversations, plus optional thinking for complex tasks.\n",
+"at": "Wed Dec 02 17:14:46 +0000 2026",
 "kind": "news",
 "radar": true,
-"text": "evolving.ai carried by the Instagram page evolving.ai (5818 likes): Amazon just released its first major AI model in nearly 12 months. Meet Ergo, a frontier open-weight model with 1.1 trillion parameters, built for coding, AI agents and complex professional tasks.\n\nErgo ranks first or second among open-weight models across several benchmarks, even outperforming Claude Opus 5.5 and GPT-6 Astra on select coding and automation tests.\n\nPerhaps even more impressive is its speed. Running on Amazon's new Trainium3SR chip system, Ergo can generate up to 2,200 tokens per second.\n\nThe model costs $1 per million input tokens and $3 per million output tokens on Amazon Bed "
+"text": "Google DeepMind posted on X (2353 likes): We\u2019re releasing two new Gemini Audio models:\n\n\ud83d\udd35 Gemini 4 Live: Fast, natural voice conversations, plus optional thinking for complex tasks.\n\n\ud83d\udd35 Gemini 4 Live Translate: Quicker, more accurate spoken translation across 70+ languages. "
 },
 {
 "url": "https://x.com/OpenAI/status/2128136924430991456",

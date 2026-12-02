@@ -4,12 +4,12 @@
 "opinion": 35,
 "motivation": 28,
 "lesson": 29,
-"builder": 29,
+"builder": 28,
 "buyers": 1,
 "news": 5
 },
-"pool_total": 127,
-"booked": 13,
+"pool_total": 126,
+"booked": 14,
 "next": "2026-12-02T23:00:00Z",
 "missed": [],
 "problems": [],
@@ -292,6 +292,7 @@
 "Claude Code 2.1.334 adds a search box to the /model menu onc",
 "In 3 of 190 public reviews of automation sellers, the buyer ",
 "Spend time with owners whose businesses are a size bigger th",
+"When an AI coding agent tells you its git mistake cannot be ",
 "Hand a new helper a whole job from start to finish, not just",
 "Quote a fixed price for the job rather than an hourly rate, ",
 "Put your working hours in the first email you send any new c",
@@ -299,7 +300,6 @@
 "A lost quote tells you something, so ask the customer what m",
 "If you keep getting customers you do not enjoy working with,",
 "A shortened copy of a long note can hide the part that matte",
-"When an AI coding agent tells you its git mistake cannot be ",
 "Read the first quote you ever sent a customer, because it sh",
 "One big customer who pays most of your bills feels safe righ",
 "Nobody will tell people about your best work while you keep ",
@@ -420,5 +420,5 @@
 "ChatGPT Plus now includes dots worldwide, which are OpenAI's",
 "ElevenLabs has removed GPT Image 1.5 because OpenAI retired "
 ],
-"at": "2026-12-02T19:24:21.261Z"
+"at": "2026-12-02T22:24:08.103Z"
 }
