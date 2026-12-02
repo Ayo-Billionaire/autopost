@@ -6,15 +6,13 @@
 "lesson": 29,
 "builder": 29,
 "buyers": 2,
-"news": 4
+"news": 3
 },
-"pool_total": 128,
-"booked": 13,
+"pool_total": 127,
+"booked": 14,
 "next": "2026-12-02T11:00:00Z",
 "missed": [],
-"problems": [
-"news slot 2026-12-01T07:00:00Z went out without news (it was opinion)"
-],
+"problems": [],
 "rejected": [
 {
 "id": "planted-pol",
@@ -289,6 +287,7 @@
 "Hand a new helper a whole job from start to finish, not just",
 "Once someone corrects a generated document by hand, running ",
 "OpenAI's Codex 0.173.0 lets your own check stop a tool befor",
+"Claude Code 2.1.334 adds a search box to the /model menu onc",
 "Hand a new helper a whole job from start to finish, not just",
 "Quote a fixed price for the job rather than an hourly rate, ",
 "Put your working hours in the first email you send any new c",
@@ -413,10 +412,9 @@
 "Split a long instruction file for your AI assistant into a s",
 "When you tell AI helpers to save their results to a file, ch",
 "Only 4 of 190 public reviews of automation sellers said the ",
-"Claude Code 2.1.334 adds a search box to the /model menu onc",
 "Zapier posted on X that you can now describe the automation ",
 "Notion posted on X that Notion Notetaker is here, built into",
 "Google Antigravity, Google's AI workbench for scientists, ha"
 ],
-"at": "2026-12-02T07:24:22.967Z"
+"at": "2026-12-02T10:24:04.961Z"
 }
