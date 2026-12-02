@@ -769,5 +769,44 @@
   "reel_s": 7.0,
   "audio_id": "1638340322893480",
   "song": "Global Genius - Bizarre Circumstances"
+ },
+ {
+  "id": "w261202a01",
+  "lane": "news",
+  "ok": true,
+  "slides": 4,
+  "images": [
+   "w261202a01-1.jpg",
+   "w261202a01-2.jpg",
+   "w261202a01-3.jpg",
+   "w261202a01-4.jpg"
+  ],
+  "cover": "real",
+  "proof_line": " check then prevents the tool from running.",
+  "why": [],
+  "text": "OpenAI's Codex 0.173.0 lets your own check stop a tool before it runs.\n\nA hook is a small script Codex runs before each tool, and if you set its onFailure to block, a failed PreToolUse check means the tool does not run at all.",
+  "at": 1796191077,
+  "reel": "w261202a01-reel.mp4",
+  "reel_sheet": "w261202a01-reel-sheet.jpg",
+  "reel_s": 14.5,
+  "audio_id": "393903371411311",
+  "song": "Elad Marish - The Nerve"
+ },
+ {
+  "id": "w261125c14",
+  "lane": "lesson",
+  "ok": true,
+  "why": [],
+  "size": 72,
+  "font": true,
+  "photo": 432,
+  "margin": 176,
+  "text": "Once someone corrects a generated document by hand, running the tool that made it again will wipe every correction without any warning.\n\nKeep the hand edited copy as the master and compare each new version against it.",
+  "at": 1796191077,
+  "reel": "w261125c14-reel.mp4",
+  "reel_sheet": "w261125c14-reel-sheet.jpg",
+  "reel_s": 7.0,
+  "audio_id": "158209132866603",
+  "song": "Giulio Cercato - Are You Ready"
  }
 ]
