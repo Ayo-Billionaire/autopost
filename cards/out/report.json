@@ -774,28 +774,6 @@
   "song": "Giulio Cercato - Are You Ready"
  },
  {
-  "id": "w261202a02",
-  "lane": "news",
-  "ok": true,
-  "slides": 4,
-  "images": [
-   "w261202a02-1.jpg",
-   "w261202a02-2.jpg",
-   "w261202a02-3.jpg",
-   "w261202a02-4.jpg"
-  ],
-  "cover": "real",
-  "proof_line": " when the list has more than 25 models, matching names and model IDs; press ↓ for ",
-  "why": [],
-  "text": "Claude Code 2.1.334 adds a search box to the /model menu once the list holds more than 25 models.\n\nIt matches both model names and model IDs, so you can type to find the model you want instead of scrolling.",
-  "at": 1796198227,
-  "reel": "w261202a02-reel.mp4",
-  "reel_sheet": "w261202a02-reel-sheet.jpg",
-  "reel_s": 14.5,
-  "audio_id": "939717763698418",
-  "song": "Brinda - Ummeed"
- },
- {
   "id": "w261201a03",
   "lane": "news",
   "ok": true,
@@ -838,5 +816,27 @@
   "reel_s": 14.5,
   "audio_id": "429293805595060",
   "song": "Global Genius - Jazzy Poetry Slam"
+ },
+ {
+  "id": "w261202a02",
+  "lane": "news",
+  "ok": true,
+  "slides": 3,
+  "images": [
+   "w261202a02-1.jpg",
+   "w261202a02-2.jpg",
+   "w261202a02-3.jpg"
+  ],
+  "cover": "text (safe redraw)",
+  "proof_line": null,
+  "why": [],
+  "text": "Claude Code 2.1.334 adds a search box to the /model menu once the list holds more than 25 models.\n\nIt matches both model names and model IDs, so you can type to find the model you want instead of scrolling.",
+  "at": 1796212085,
+  "safe": true,
+  "reel": "w261202a02-reel.mp4",
+  "reel_sheet": "w261202a02-reel-sheet.jpg",
+  "reel_s": 10.5,
+  "audio_id": "888162299407391",
+  "song": "Chela Rivas - Winner"
  }
 ]
