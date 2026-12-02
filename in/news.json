@@ -1,5 +1,29 @@
 [
 {
+"url": "https://www.anthropic.com/research/wellbeing-ai-use",
+"by": "Anthropic",
+"title": "How AI use relates to wellbeing among Claude users",
+"at": "2026-12-02T18:05Z",
+"kind": "news",
+"text": "How AI use relates to wellbeing among Claude users. 01 How are Claude users doing? Is AI good for the people who use it? Similar questions have been asked of technologies like smartphones, video games, and social media\u2014often well after they were already widely integrated into everyday life. We have the opportunity to study AI\u2019s impacts sooner. This study is an early attempt at tackling this big and novel question. Research on earlier technologies provides one place to start. How and why people use a technology (for example, whether their use feels deliberate or compulsive , or whether they want to use it or feel pressured to) can be more closely tied to wellbeing than the amount of time they spend on it. The relationship between use and wellbeing can also vary by age , gender, and platform . To find out whether the same is true of AI, we ran a paid observational study of around 2,000 Claude users, examining how their wellbeing related to their AI use. This included a longitudinal follow-up with around 600 of them six months later. We asked participants about four wellbeing-related measures\u2014their general life satisfaction (a standard measure of wellbeing) and three psychological needs that can support wellbeing: Capabilities: How confident you are in your skills. Self-knowledge: How well you know your mind, ideas, and decision-making process. Relationships: How strong your connections with other people feel. These measures are loosely based on self-determination theory , a framework psychologists have used since the 1980s. It holds that wellbeing is underpinned by a small set of basic psychological needs across cultures , and it has been previously applied to technology use. We also chose these three metrics because we expect that these are areas where AI\u2019s impacts might"
+},
+{
+"url": "https://www.anthropic.com/research/finding-logic-bugs",
+"by": "Anthropic",
+"title": "Finding logic bugs without general-purpose bug oracles",
+"at": "2026-12-02T17:15Z",
+"kind": "news",
+"text": "Finding logic bugs without general-purpose bug oracles. 01 Introduction Marius Fleischer, Alex Matrosov, Nicholas Carlini, Milad Nasr Logic bugs occur when software behaves in conflict with the implicit rules that govern how it should work (i.e., its invariants). These bugs are harder than usual to discover because developers are limited in the tools they can use to find them. Most general-purpose detection tools rely on general-purpose \u201cbug oracles\u201d\u2014automated checks that recognize incorrect program behavior, like a program crashing or accessing memory incorrectly. Logic bugs, however, do not usually cause these kinds of failures, which means they require different methods. In this post, we describe and evaluate several ways of using LLMs to identify logic bugs. We developed a benchmark of 21 historical (i.e., since-patched) logic bugs that we collected from the change history of open-source codebases, and then tested out several new methods. Across our testing, simpler techniques\u2014such as using LLMs to perform agentic code reviews\u2014achieved the best results. Our results suggest that recent LLMs are capable of identifying logic bugs without human guidance or specialized tooling. Introduction The discovery of memory safety bugs relies heavily on robust bug oracles (e.g., sanitizers), combined with automated tools such as fuzzers or static analysis. But a lack of such tooling makes automated discovery for other bug classes, especially logic bugs, much more difficult\u2014or sometimes even impossible. Sanitizers can detect memory safety bugs without any understanding of program logic, since an invalid memory access is a bug in any program. Logic bugs, on the other hand, depend on program invariants and context. As these are program-specific and often implicit, predetermined heuri"
+},
+{
+"url": "https://deepmind.google/blog/introducing-gemini-4-live-and-gemini-4-live-translate/",
+"by": "Google DeepMind",
+"title": "Introducing Gemini 4 Live & Gemini 4 Live Translate",
+"at": "2026-12-02T17:08Z",
+"kind": "news",
+"text": "Introducing Gemini 4 Live & Gemini 4 Live Translate. Introducing Gemini 4 Live and Gemini 4 Live Translate Dec 02, 2026 | x.com Facebook LinkedIn Mail Copy link Gemini 4 Live and Gemini 4 Live Translate deliver faster, higher-quality, real-time audio experiences with proactive video and live translation across 70+ languages and over 2,000 expressive voices. Bo Li Principal Research Scientist Evan Crew Member of Technical Staff, On behalf of the Gemini Audio Team Share x.com Facebook LinkedIn Mail Copy link . Inlining them here makes them available in the DOM for the page. --> Your browser does not support the audio element. Listen to article [[duration]] minutes This content is generated by Google AI. Generative AI is experimental Voice Speed Voice Speed 0.75X 1X 1.5X 2X Read AI-generated summary We\u2019re introducing Gemini 4 Live and Gemini 4 Live Translate to provide faster, more natural real-time voice interactions and speech translation. These models reduce latency and improve reasoning, helping you communicate and complete tasks more effectively across languages and devices. You can try these updates today in the Gemini app, Google Translate, and Google AI Studio, or look for them in our upcoming intelligent eyewear launching on December 10. Summaries were generated by Google AI. Generative AI is experimental. We're introducing Gemini 4 Live and Gemini 4 Live Translate to provide faster, more natural voice interactions. Gemini 4 Live cuts audio latency by over 3x and offers adjustable thinking levels for complex tasks. Gemini 4 Live Translate reduces wait times for live speech translation across more than 70 languages. Developers can access over 2,000 preset voices, custom voice replication, and proactive video in Google AI Studio. These models are rolling out to the "
+},
+{
 "url": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt",
 "by": "OpenAI",
 "title": "Bringing dots to more people in ChatGPT",
@@ -105,15 +129,6 @@
 "text": "Anthropic posted on X (42649 likes): Today, we released a set of theoretical papers on lattice cryptography\u2014a method of protecting data with extremely complex encryption, using math problems thought to be unsolvable even by quantum computers. This is part of our ongoing work on evaluating our models and on making cryptographic security harder to attack.\n\nThe results do not have practical, real-world consequences for today\u2019s security systems. The main result from one paper is an algorithm that, in theory, solves some of the math problems behind two \u201cpost-quantum\u201d standards (ML-KEM and ML-DSA) on quantum computers asymptotically faster than previously-known methods. But it does so only for very large key sizes (much larger than are used in reality; key size is the length of the data string used when protecting or verifying information).\n\nFor real-world key sizes, the method is still dramatically slower than the methods that already exist. We tested whether it could be extended to pose a practical threat to widely-deployed security schemes\u2014it could not. We still believe that ML-KEM and ML-DSA are two of the strongest public key algorithms available. These results do, however, lower our long-term confidence in structured lattices, on which both schemes rely; we see the results as a limited signal that weaknesses in structured lattices could be found in the future. Notably, though, the other three papers we\u2019re releasing today raise our overall confidence in unstructured lattices.\n\nWe shared these results, which were found using unreleased Claude models, in draft form with a group of outside cryptographers and the US government. The group\u2019s statement is available at the link below. We are now publishing the most impactful full papers and proofs so that others can test the wor"
 },
 {
-"url": "https://x.com/claudeai/status/2127510153205608636",
-"by": "Claude",
-"title": "Projects are now in beta on Team and Enterprise plans.\n\nGive Claude a large job, like answering an RFP or a code migration, and it splits th",
-"at": "Mon Nov 30 21:08:42 +0000 2026",
-"kind": "news",
-"radar": true,
-"text": "Claude posted on X (8770 likes): Projects are now in beta on Team and Enterprise plans.\n\nGive Claude a large job, like answering an RFP or a code migration, and it splits the work into threads and runs them in parallel. "
-},
-{
 "url": "https://x.com/GoogleDeepMind/status/2127810443485851867",
 "by": "Google DeepMind",
 "title": "We\u2019re releasing CellGemma, a new open model that predicts how human cells react to medicines. \ud83e\uddec\n\nBuilt on Gemma 4, it helps scientists scree",
@@ -129,7 +144,7 @@
 "at": "2026-12-01T12:31:52+0000",
 "kind": "news",
 "radar": true,
-"text": "evolving.ai carried by the Instagram page evolving.ai (7768 likes): Is it over for dedicated AI video and image generation models?\n\nWhat is claimed to be Anthropic\u2019s unreleased Claude Opus 5.6 created this 20-second Pixar-style animation in Blender from a single prompt.\n\nThe entire film was built through code, including the 3D models, textures, character movements, lighting and original soundtrack.\n\nUnlike conventional AI-generated videos, the result is a fully editable 3D project, giving creators control over every element of the film.\n\nThe creator has shared the project on GitHub, where you can explore the source code, the original prompt and how the animati "
+"text": "evolving.ai carried by the Instagram page evolving.ai (7888 likes): Is it over for dedicated AI video and image generation models?\n\nWhat is claimed to be Anthropic\u2019s unreleased Claude Opus 5.6 created this 20-second Pixar-style animation in Blender from a single prompt.\n\nThe entire film was built through code, including the 3D models, textures, character movements, lighting and original soundtrack.\n\nUnlike conventional AI-generated videos, the result is a fully editable 3D project, giving creators control over every element of the film.\n\nThe creator has shared the project on GitHub, where you can explore the source code, the original prompt and how the animati "
 },
 {
 "url": "https://www.instagram.com/p/Dgauy70gKay/",
@@ -138,6 +153,15 @@
 "at": "2026-12-01T19:28:28+0000",
 "kind": "news",
 "radar": true,
-"text": "evolving.ai carried by the Instagram page evolving.ai (5730 likes): Amazon just released its first major AI model in nearly 12 months. Meet Ergo, a frontier open-weight model with 1.1 trillion parameters, built for coding, AI agents and complex professional tasks.\n\nErgo ranks first or second among open-weight models across several benchmarks, even outperforming Claude Opus 5.5 and GPT-6 Astra on select coding and automation tests.\n\nPerhaps even more impressive is its speed. Running on Amazon's new Trainium3SR chip system, Ergo can generate up to 2,200 tokens per second.\n\nThe model costs $1 per million input tokens and $3 per million output tokens on Amazon Bed "
+"text": "evolving.ai carried by the Instagram page evolving.ai (5818 likes): Amazon just released its first major AI model in nearly 12 months. Meet Ergo, a frontier open-weight model with 1.1 trillion parameters, built for coding, AI agents and complex professional tasks.\n\nErgo ranks first or second among open-weight models across several benchmarks, even outperforming Claude Opus 5.5 and GPT-6 Astra on select coding and automation tests.\n\nPerhaps even more impressive is its speed. Running on Amazon's new Trainium3SR chip system, Ergo can generate up to 2,200 tokens per second.\n\nThe model costs $1 per million input tokens and $3 per million output tokens on Amazon Bed "
+},
+{
+"url": "https://x.com/OpenAI/status/2128136924430991456",
+"by": "OpenAI",
+"title": "Dots are now included in Plus, Pro, Business, and Enterprise plans worldwide.\n\nYes, even for the EU, the UK, Iceland, Norway, Switzerland, a",
+"at": "Wed Dec 02 14:39:16 +0000 2026",
+"kind": "news",
+"radar": true,
+"text": "OpenAI posted on X (11559 likes): Dots are now included in Plus, Pro, Business, and Enterprise plans worldwide.\n\nYes, even for the EU, the UK, Iceland, Norway, Switzerland, and Liechtenstein.\n\nRolling out now in ChatGPT.\n\nhttps://t.co/us2OBydGs3 "
 }
 ]

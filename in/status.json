@@ -6,11 +6,11 @@
 "lesson": 29,
 "builder": 29,
 "buyers": 1,
-"news": 3
+"news": 5
 },
-"pool_total": 125,
-"booked": 14,
-"next": "2026-12-02T19:00:00Z",
+"pool_total": 127,
+"booked": 13,
+"next": "2026-12-02T23:00:00Z",
 "missed": [],
 "problems": [],
 "rejected": [
@@ -191,7 +191,9 @@
 "https://github.com/anthropics/claude-code/releases/tag/v2.1.334",
 "https://x.com/zapier/status/2127830721934889095",
 "https://x.com/NotionHQ/status/2127810930700386391",
-"https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity/"
+"https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity/",
+"https://openai.com/index/bringing-dots-to-more-people-in-chatgpt",
+"https://elevenlabs.io/docs/changelog/2026/12/1"
 ],
 "recent": [
 "Before you hire someone for a task, do it yourself for a wee",
@@ -414,7 +416,9 @@
 "Only 4 of 190 public reviews of automation sellers said the ",
 "Zapier posted on X that you can now describe the automation ",
 "Notion posted on X that Notion Notetaker is here, built into",
-"Google Antigravity, Google's AI workbench for scientists, ha"
+"Google Antigravity, Google's AI workbench for scientists, ha",
+"ChatGPT Plus now includes dots worldwide, which are OpenAI's",
+"ElevenLabs has removed GPT Image 1.5 because OpenAI retired "
 ],
-"at": "2026-12-02T16:24:12.270Z"
+"at": "2026-12-02T19:24:21.261Z"
 }
