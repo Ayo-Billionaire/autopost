@@ -1,15 +1,15 @@
 {
 "on": true,
 "pool": {
-"opinion": 35,
+"opinion": 34,
 "motivation": 29,
 "lesson": 30,
 "builder": 29,
 "buyers": 2
 },
-"pool_total": 125,
+"pool_total": 124,
 "booked": 14,
-"next": "2026-12-01T23:00:00Z",
+"next": "2026-12-02T03:00:00Z",
 "missed": [],
 "problems": [
 "news slot 2026-12-01T07:00:00Z went out without news (it was opinion)"
@@ -406,5 +406,5 @@
 "When you tell AI helpers to save their results to a file, ch",
 "Only 4 of 190 public reviews of automation sellers said the "
 ],
-"at": "2026-12-01T22:24:06.353Z"
+"at": "2026-12-02T01:24:09.660Z"
 }
