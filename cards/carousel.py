@@ -213,6 +213,14 @@ CHROME_JS = """() => {
    const t = (el.innerText || '').trim();
    if (t && t.length < 40 && el.offsetWidth < 520 && /^(rate our|copy|share|feedback|was this|print|edit)/i.test(t)) el.style.setProperty('visibility','hidden','important');
  }
+ // Ayo 2026-12-02: the Make Help Center cover showed its menu / search / open-in-new buttons; drop the site header and nav bars
+ for (const el of document.querySelectorAll('header,nav,[role=banner],[role=navigation]')) if (el.offsetHeight < 200) el.style.setProperty('display','none','important');
+ // Ayo 2026-12-02: Google's blog copy-link icon (an icon with no text) sat on the proof slide; hide icon-only links and share/copy controls
+ for (const el of document.querySelectorAll('a,[aria-label],[data-tooltip],[title],uni-copy-link,share-button,copy-link')) {
+   const lab = ((el.getAttribute('aria-label') || '') + ' ' + (el.getAttribute('title') || '') + ' ' + (el.getAttribute('data-tooltip') || '') + ' ' + el.tagName).toLowerCase();
+   const iconOnly = !(el.innerText || '').trim() && el.querySelector('svg,img,i') && el.offsetWidth < 120 && el.offsetHeight < 120;
+   if (iconOnly || /share|copy|link to|copy-link|copy link/.test(lab)) el.style.setProperty('visibility','hidden','important');
+ }
 }"""
 # the y of the last whole text line above a frame height, so no line is cut in half by the card edge
 CUT_JS = """(h) => {
@@ -243,7 +251,8 @@ def receipt(b, url, target, out):
         g = b.new_page(viewport={"width": 430, "height": 760}, device_scale_factor=2.2, is_mobile=True,
                        user_agent="Mozilla/5.0 (iPhone; CPU iPhone OS 18_0 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.0 Mobile/15E148 Safari/604.1")
         g.goto(url, wait_until="domcontentloaded", timeout=45000); g.wait_for_timeout(3500); clear_page(g)
-        hit = g.evaluate(RECEIPT_JS, target); clear_page(g); g.wait_for_timeout(500)
+        g.evaluate(CHROME_JS)  # Ayo 2026-12-02: proof slides showed page buttons (Google's copy-link icon); hide them before the highlight
+        hit = g.evaluate(RECEIPT_JS, target); clear_page(g); g.evaluate(CHROME_JS); g.wait_for_timeout(500)
         if hit: g.screenshot(path=str(out))
         g.close(); return (out if hit else None), (hit or {}).get("text")
     except Exception as e:
