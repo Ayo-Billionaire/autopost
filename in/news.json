@@ -144,14 +144,6 @@
 "text": "n8n stable published 2026-12-03. ## [3.4.3](https://github.com/n8n-io/n8n/compare/n8n@3.4.2...n8n@3.4.3) (2026-12-03) ### Bug Fixes * **core:** Validate the resolved request target before dispatch ([#46079](https://github.com/n8n-io/n8n/issues/46079)) ([fe33a1f](https://github.com/n8n-io/n8n/commit/fe33a1f6d41c1ac701ccf05fb2557d21c8327852)) <!-- This is an auto-generated description by cubic. --> <a href=\"https://cubic.dev/pr/n8n-io/n8n/pull/46165?utm_source=github\" target=\"_blank\" rel=\"noopener noreferrer\" data-no-image-dialog=\"true\"><picture><source media=\"(prefers-color-scheme: dark)\" srcset=\"https://www.cubic.dev/buttons/review-in-cubic-dark.svg\"><source media=\"(prefers-color-scheme: light)\" srcset=\"https://www.cubic.dev/buttons/review-in-cubic-light.svg\"><img alt=\"View guided diff\" src=\"https://www.cubic.dev/buttons/review-in-cubic-light.svg\"></picture></a> <a href=\"https://www.cubic.dev/action/auto-fix/pr/n8n-io/n8n/46165?returnTo=https%3A%2F%2Fgithub.com%2Fn8n-io%2Fn8n%2Fpull%2F46165&source=description\" target=\"_blank\" rel=\"noopener noreferrer\" data-no-image-dialog=\"true\"><picture><source media=\"(prefers-color-scheme: dark)\" srcset=\"https://www.cubic.dev/buttons/turn-on-auto-fix-dark.svg\"><source media=\"(prefers-color-scheme: light)\" srcset=\"https://www.cubic.dev/buttons/turn-on-auto-fix-light.svg\"><img alt=\"Turn on auto-fix\" src=\"https://www.cubic.dev/buttons/turn-on-auto-fix-light.svg\"></picture></a> <!-- End of auto-generated description by cubic. --> "
 },
 {
-"url": "https://github.com/openai/codex/releases/tag/rust-v0.173.0",
-"by": "OpenAI's Codex",
-"title": "0.173.0",
-"at": "2026-12-02T02:16:28Z",
-"kind": "builder",
-"text": "OpenAI's Codex rust-v0.173.0 published 2026-12-02. ## New Features - Custom status lines can align items left, center, or right, or spread them across the terminal width. (#62569, #62637) - Terminal Markdown now renders multiline labels on Mermaid flowchart arrows, labeled underbraces in display equations, and `\\widetilde` over a single character. (#62550, #62554, #62577) - Codex shares MCP connections by default and supports older local servers that require `initialize` as their first request. (#62552) - Supported synchronous command and MCP tool hooks can set `onFailure` to `block`. A failed `PreToolUse` check then prevents the tool from running. (#62831) - Administrators can block both scheduled and manual daemon updates by setting `features.daemon_updates = false` in managed `requirements.toml` or local MDM policy. (#62690) - Codex automatically discovers OAuth endpoints published by a config server when `config_server.oauth` is omitted. (#62824) ## Bug Fixes - Open sidebar previews refresh when files change on disk, even when an editor replaces the file on save. (#62583) - Pasting an image path creates a private copy, so the attachment survives moving or deleting the original before sending. (#62687) - The Agents overview refreshes Cloud thread names, status, and unread indicators when another client makes changes. (#62858) - The task mention picker now fuzzy-matches the titles you see and keeps recent threads in the results. (#62691) - Running threads pick up updated approval requirements and Guardian policies when you reload configuration, sign in, or sign out. (#62585, #62614) - Codex can report why the server rejected a WebSocket request, including when it was too large, even if the upload stalls or fails. (#6274"
-},
-{
 "url": "https://x.com/AnthropicAI/status/2127538548119339339",
 "by": "Anthropic",
 "title": "Today, we released a set of theoretical papers on lattice cryptography\u2014a method of protecting data with extremely complex encryption, using ",
@@ -170,13 +162,22 @@
 "text": "Claude posted on X (8770 likes): Projects are now in beta on Team and Enterprise plans.\n\nGive Claude a large job, like answering an RFP or a code migration, and it splits the work into threads and runs them in parallel. "
 },
 {
-"url": "https://www.instagram.com/p/DgZ_Hn8lKVj/",
-"by": "evolving.ai",
-"title": "Is it over for dedicated AI video and image generation models?\n\nWhat is claimed to be Anthropic\u2019s unreleased Claude Opus 5.6 created this 20",
-"at": "2026-12-01T12:31:52+0000",
+"url": "https://x.com/GoogleDeepMind/status/2127810443485851867",
+"by": "Google DeepMind",
+"title": "We\u2019re releasing CellGemma, a new open model that predicts how human cells react to medicines. \ud83e\uddec\n\nBuilt on Gemma 4, it helps scientists scree",
+"at": "Tue Dec 01 17:01:57 +0000 2026",
 "kind": "news",
 "radar": true,
-"text": "evolving.ai carried by the Instagram page evolving.ai (8526 likes): Is it over for dedicated AI video and image generation models?\n\nWhat is claimed to be Anthropic\u2019s unreleased Claude Opus 5.6 created this 20-second Pixar-style animation in Blender from a single prompt.\n\nThe entire film was built through code, including the 3D models, textures, character movements, lighting and original soundtrack.\n\nUnlike conventional AI-generated videos, the result is a fully editable 3D project, giving creators control over every element of the film.\n\nThe creator has shared the project on GitHub, where you can explore the source code, the original prompt and how the animati "
+"text": "Google DeepMind posted on X (17182 likes): We\u2019re releasing CellGemma, a new open model that predicts how human cells react to medicines. \ud83e\uddec\n\nBuilt on Gemma 4, it helps scientists screen thousands of treatments virtually before heading into the wet lab. "
+},
+{
+"url": "https://x.com/zapier/status/2127830721934889095",
+"by": "Zapier",
+"title": "A new way to Zap is here \u26a1\ufe0f\n\nDescribe what you want. Your agent builds it. Zapier runs it forever.\n\n\u2022 Zaps fix themselves if they break\n\u2022 Th",
+"at": "Tue Dec 01 18:22:31 +0000 2026",
+"kind": "news",
+"radar": true,
+"text": "Zapier posted on X (179 likes): A new way to Zap is here \u26a1\ufe0f\n\nDescribe what you want. Your agent builds it. Zapier runs it forever.\n\n\u2022 Zaps fix themselves if they break\n\u2022 They get smarter and cheaper over time\n\u2022 Mix AI and automation in one Zap\n\nAdd Zapier to your AI tool and never build the old way again @nicole_replogle replied: \"Legitimately game-changing\" @brobby1010 replied: \"Its truly awesome how easy it is to make an automation with the new NGZ\""
 },
 {
 "url": "https://x.com/OpenAI/status/2128136924430991456",
@@ -185,15 +186,6 @@
 "at": "Wed Dec 02 14:39:16 +0000 2026",
 "kind": "news",
 "radar": true,
-"text": "OpenAI posted on X (14790 likes): Dots are now included in Plus, Pro, Business, and Enterprise plans worldwide.\n\nYes, even for the EU, the UK, Iceland, Norway, Switzerland, and Liechtenstein.\n\nRolling out now in ChatGPT.\n\nhttps://t.co/us2OBydGs3 "
-},
-{
-"url": "https://x.com/OpenAI/status/2128235894683648028",
-"by": "OpenAI",
-"title": "We\u2019re expanding our partnership with @Salesforce. \n\nThe enhanced Salesforce plugin brings sales, marketing and revenue operations workflows ",
-"at": "Wed Dec 02 21:12:32 +0000 2026",
-"kind": "news",
-"radar": true,
-"text": "OpenAI posted on X (1718 likes): We\u2019re expanding our partnership with @Salesforce. \n\nThe enhanced Salesforce plugin brings sales, marketing and revenue operations workflows to ChatGPT and dots, our proactive agents. \n\nTeams can delegate work to ChatGPT and dots, respond to customers faster and move deals forward\u2014all within existing Salesforce permissions and approval processes.\n\nSalesforce will also make ChatGPT Enterprise and Codex available to all its developers and knowledge workers. Our GPT-Live models will power Slack Voice, and Salesforce will join our Daybreak program as a partner and customer to strengthen the security of its products. "
+"text": "OpenAI posted on X (15340 likes): Dots are now included in Plus, Pro, Business, and Enterprise plans worldwide.\n\nYes, even for the EU, the UK, Iceland, Norway, Switzerland, and Liechtenstein.\n\nRolling out now in ChatGPT.\n\nhttps://t.co/us2OBydGs3 "
 }
 ]
