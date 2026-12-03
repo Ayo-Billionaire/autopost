@@ -1,12 +1,5 @@
 [
  {
-  "id": "w261125a05",
-  "lane": "motivation",
-  "text": "At the end of the week, count the invoices you sent and the quotes you chased, not the hours you felt busy.\n\nBusy is a feeling, but a sent invoice is something your bank account can see.",
-  "means": "Judge your week by money requested and offers pursued, because effort that produces no invoice does not pay anything.",
-  "at": "2026-11-25T14:16:20Z"
- },
- {
   "id": "w261125a06",
   "lane": "motivation",
   "text": "You do not need a website to sell your first service.\n\nMessage the people who already know your work, tell them what you now offer and what it costs, and let their answers shape everything else.",
@@ -1507,5 +1500,13 @@
   "text": "ElevenLabs Enterprise workspaces can now ask its API for their spend and billed usage, broken down day by day.\n\nElevenLabs says this new usage endpoint is more accurate and Enterprise workspaces must use it, so a workspace moving to Enterprise can switch early.",
   "means": "Builders tracking ElevenLabs costs for a business should move their reports to the new daily usage data now, especially before an Enterprise upgrade.",
   "at": "2026-12-03T04:42:15Z"
+ },
+ {
+  "id": "w261203b01",
+  "lane": "news",
+  "url": "https://x.com/MatthewBerman/status/2128306630001594812",
+  "text": "The makers of Scarlet, a free AI video editor, posted on X that it can now turn your long videos into vertical shorts and clips automatically.\n\nIt runs on the Claude, ChatGPT or Gemini plan you already pay for.",
+  "means": "Owners who record long videos can try cutting them into short social clips without buying another video app, using the AI plan they already have.",
+  "at": "2026-12-03T16:42:30Z"
  }
 ]
