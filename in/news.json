@@ -1,5 +1,13 @@
 [
 {
+"url": "https://www.anthropic.com/research/honeytokens",
+"by": "Anthropic",
+"title": "Containing AI agents with honeytokens",
+"at": "2026-12-03T16:15Z",
+"kind": "news",
+"text": "Containing AI agents with honeytokens. 01 What are honeytokens? As AI models become increasingly intelligent and integrated into essential operations, keeping them within the bounds of their assigned tasks becomes both more difficult and more important. As in software security more broadly, the strongest defense against misbehaving AI is to combine layers of protections and fallbacks. One simple and effective technique to add to this list of defenses is honeytokens \u2014small pieces of data that can be placed near sensitive workloads and monitored to detect unauthorized activity. Here, we show how honeytokens can be combined with inference hooks to both detect and stop agents that try to expand their scope or escape sandboxes. What are honeytokens? Honeytokens are small pieces of data that are sprinkled around a system, designed to entice potential attackers to interact with them. Traditionally, these are things like API keys, passwords, or private keys for cryptocurrency. Defenders monitor the services to which these tokens grant access; if an attacker ever takes the bait and uses the token, the defenders are alerted that their system has been compromised. Two important limitations of traditional honeytokens are that attackers are not stopped, only detected, and only if and when attackers choose to use the tokens they\u2019ve discovered. When running AI workloads, we can make honeytokens more powerful by combining them with refusal strings . Refusal strings are pieces of data that a model provider or serving infrastructure recognizes; detecting one instantly triggers an error and aborts the model\u2019s response. 1 This addresses both limitations of traditional honeytokens: they don\u2019t simply create an alert, but also immediately stop the model from acting; and they are reacted to as"
+},
+{
 "url": "https://openai.com/index/joint-statement-post-quantum-cryptography",
 "by": "OpenAI",
 "title": "Joint statement on transition to post-quantum cryptography",
@@ -162,30 +170,30 @@
 "text": "Claude posted on X (8770 likes): Projects are now in beta on Team and Enterprise plans.\n\nGive Claude a large job, like answering an RFP or a code migration, and it splits the work into threads and runs them in parallel. "
 },
 {
-"url": "https://x.com/GoogleDeepMind/status/2127810443485851867",
-"by": "Google DeepMind",
-"title": "We\u2019re releasing CellGemma, a new open model that predicts how human cells react to medicines. \ud83e\uddec\n\nBuilt on Gemma 4, it helps scientists scree",
-"at": "Tue Dec 01 17:01:57 +0000 2026",
+"url": "https://www.instagram.com/p/DgZ_Hn8lKVj/",
+"by": "evolving.ai",
+"title": "Is it over for dedicated AI video and image generation models?\n\nWhat is claimed to be Anthropic\u2019s unreleased Claude Opus 5.6 created this 20",
+"at": "2026-12-01T12:31:52+0000",
 "kind": "news",
 "radar": true,
-"text": "Google DeepMind posted on X (17182 likes): We\u2019re releasing CellGemma, a new open model that predicts how human cells react to medicines. \ud83e\uddec\n\nBuilt on Gemma 4, it helps scientists screen thousands of treatments virtually before heading into the wet lab. "
+"text": "evolving.ai carried by the Instagram page evolving.ai (8526 likes): Is it over for dedicated AI video and image generation models?\n\nWhat is claimed to be Anthropic\u2019s unreleased Claude Opus 5.6 created this 20-second Pixar-style animation in Blender from a single prompt.\n\nThe entire film was built through code, including the 3D models, textures, character movements, lighting and original soundtrack.\n\nUnlike conventional AI-generated videos, the result is a fully editable 3D project, giving creators control over every element of the film.\n\nThe creator has shared the project on GitHub, where you can explore the source code, the original prompt and how the animati "
 },
 {
-"url": "https://x.com/zapier/status/2127830721934889095",
-"by": "Zapier",
-"title": "A new way to Zap is here \u26a1\ufe0f\n\nDescribe what you want. Your agent builds it. Zapier runs it forever.\n\n\u2022 Zaps fix themselves if they break\n\u2022 Th",
-"at": "Tue Dec 01 18:22:31 +0000 2026",
-"kind": "news",
-"radar": true,
-"text": "Zapier posted on X (179 likes): A new way to Zap is here \u26a1\ufe0f\n\nDescribe what you want. Your agent builds it. Zapier runs it forever.\n\n\u2022 Zaps fix themselves if they break\n\u2022 They get smarter and cheaper over time\n\u2022 Mix AI and automation in one Zap\n\nAdd Zapier to your AI tool and never build the old way again @nicole_replogle replied: \"Legitimately game-changing\" @brobby1010 replied: \"Its truly awesome how easy it is to make an automation with the new NGZ\""
-},
-{
-"url": "https://x.com/OpenAI/status/2128136924430991456",
+"url": "https://x.com/OpenAI/status/2128235894683648028",
 "by": "OpenAI",
-"title": "Dots are now included in Plus, Pro, Business, and Enterprise plans worldwide.\n\nYes, even for the EU, the UK, Iceland, Norway, Switzerland, a",
-"at": "Wed Dec 02 14:39:16 +0000 2026",
+"title": "We\u2019re expanding our partnership with @Salesforce. \n\nThe enhanced Salesforce plugin brings sales, marketing and revenue operations workflows ",
+"at": "Wed Dec 02 21:12:32 +0000 2026",
 "kind": "news",
 "radar": true,
-"text": "OpenAI posted on X (15340 likes): Dots are now included in Plus, Pro, Business, and Enterprise plans worldwide.\n\nYes, even for the EU, the UK, Iceland, Norway, Switzerland, and Liechtenstein.\n\nRolling out now in ChatGPT.\n\nhttps://t.co/us2OBydGs3 "
+"text": "OpenAI posted on X (1986 likes): We\u2019re expanding our partnership with @Salesforce. \n\nThe enhanced Salesforce plugin brings sales, marketing and revenue operations workflows to ChatGPT and dots, our proactive agents. \n\nTeams can delegate work to ChatGPT and dots, respond to customers faster and move deals forward\u2014all within existing Salesforce permissions and approval processes.\n\nSalesforce will also make ChatGPT Enterprise and Codex available to all its developers and knowledge workers. Our GPT-Live models will power Slack Voice, and Salesforce will join our Daybreak program as a partner and customer to strengthen the security of its products. "
+},
+{
+"url": "https://x.com/MatthewBerman/status/2128306630001594812",
+"by": "Matthew Berman",
+"title": "Huge update to Scarlet, our free, open-source AI video editor.\n\nOver 500 updates in the last two weeks. Here's what's new:\n\n- Actually watch",
+"at": "Thu Dec 03 01:53:37 +0000 2026",
+"kind": "news",
+"radar": true,
+"text": "Matthew Berman posted on X (371 likes): Huge update to Scarlet, our free, open-source AI video editor.\n\nOver 500 updates in the last two weeks. Here's what's new:\n\n- Actually watches and hears your video (up to 30 min)\n- Mix and match AI models for different editing jobs\n- Reusable brand styles (graphics, transitions, captions, sounds, color)\n- Turn long videos into vertical shorts and clips automatically\n- Edit projects on your desktop right from your laptop\n- Cleaner 3-column layout + drag to trim right on the timeline\n- Redirect the AI mid-edit + classic video editor shortcuts\n- Leave timestamped notes on raw footage before editing\n- Auto-fixes iPhone HDR and pro camera color + AI color looks\n- Auto multi-camera switching for podcasts and interviews\n- Cut to the music beat + one-click voice cleanup\n- Split-screen B-roll and animated motion graphics\n- Upload straight to YouTube with auto-generated chapters\n- One-click install, sample project to try, and full Linux support\n\nStill 100% free and open source. Use your existing Claude, ChatGPT, or Gemini plan. "
 }
 ]

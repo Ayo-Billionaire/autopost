@@ -2,14 +2,14 @@
 "on": true,
 "pool": {
 "opinion": 35,
-"motivation": 28,
+"motivation": 27,
 "lesson": 28,
 "builder": 28,
 "news": 5
 },
-"pool_total": 124,
+"pool_total": 123,
 "booked": 14,
-"next": "2026-12-03T15:00:00Z",
+"next": "2026-12-03T19:00:00Z",
 "missed": [],
 "problems": [],
 "rejected": [
@@ -300,11 +300,11 @@
 "Notion posted on X that Notion Notetaker is here, built into",
 "Google Antigravity, Google's AI workbench for scientists, ha",
 "Only 4 of 190 public reviews of automation sellers said the ",
+"A lost quote tells you something, so ask the customer what m",
 "Hand a new helper a whole job from start to finish, not just",
 "Quote a fixed price for the job rather than an hourly rate, ",
 "Put your working hours in the first email you send any new c",
 "Choose one AI assistant for your whole business and learn it",
-"A lost quote tells you something, so ask the customer what m",
 "If you keep getting customers you do not enjoy working with,",
 "Read the first quote you ever sent a customer, because it sh",
 "One big customer who pays most of your bills feels safe righ",
@@ -425,5 +425,5 @@
 "Claude Code 2.1.335 lets you click a file path in a reply an",
 "ElevenLabs Enterprise workspaces can now ask its API for the"
 ],
-"at": "2026-12-03T13:24:09.259Z"
+"at": "2026-12-03T16:24:13.165Z"
 }
