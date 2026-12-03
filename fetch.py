@@ -7,7 +7,7 @@ def text(h):
     h = re.sub(r"(?is)<(script|style|nav|header|footer|svg|noscript|form)[^>]*>.*?</\1>", " ", h)
     m = re.search(r"(?is)<(article|main)[^>]*>(.*?)</\1>", h); h = m.group(2) if m else h
     return re.sub(r"\s+", " ", html.unescape(re.sub(r"(?s)<[^>]+>", " ", h))).strip()
-SKIP = re.compile(r"customer-stor|/business/|/learn/|/careers|policy|safety|election|government|defen[cs]e|military|election|nonprofit|partner|raises|funding|hires|appoint|sports?|golden-state", re.I)
+SKIP = re.compile(r"customer-stor|/business/|/learn/|/careers|policy|safety|election|government|defen[cs]e|military|election|nonprofit|partner|raises|funding|hires|appoint|sports?|golden-state|make\.com|\bMake\b", re.I)  # Ayo 2026-12-03: "leave make.com news out of every news"
 now = datetime.datetime.now(datetime.timezone.utc); out = []
 old = {}
 try: old = {x["url"]: x for x in json.load(open("in/news.json"))}
@@ -35,6 +35,7 @@ try:
     rd = json.load(open("in/radar.json")); have = {x["url"] for x in out}
     for s in [s for s in rd["stories"] if s["id"] in rd["top"]]:
         if s["url"] in have: continue
+        if re.search(r"make\.com|\bMake\b(?:\s+(?:scenario|Grid|AI|Academy|Help))", s["text"] + " " + s["url"] + " " + s["by"], re.I): continue  # Ayo 2026-12-03: no Make.com news
         reacts = " ".join(f'@{r["user"]} replied: "{r["text"]}"' for r in s.get("top_replies", [])[:2])
         src = "posted on X" if s.get("source") != "instagram" else f"carried by the Instagram page {s['by']}"
         out.append({"url": s["url"], "by": s["by"], "title": s["text"][:140], "at": s["at"], "kind": "news", "radar": True,

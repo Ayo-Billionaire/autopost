@@ -39,6 +39,8 @@ export function check(p, { history = [], seedText = null, batch = [], priv = [] 
   if (t !== t.trim() || /\n{3,}|[^\n]\n[^\n]|[ \t]{2,}/.test(t)) bad.push("layout: one blank line between paragraphs");
   if (xlen(t) > 280) bad.push(`too long for X: ${xlen(t)}`);
   if (t.length < 60) bad.push("too short to say anything");
+  // Ayo 2026-12-03 ("leave make.com news out of every news. make.com is now becoming an outdated tool"): no news post about Make.com
+  if (p.lane === "news" && /\bmake\.com\b|\bMake(?:'s)?\s+(?:scenario|Grid|AI Agents|AI Web Search|Academy|Help Center|plugin)/i.test(t)) bad.push("Make.com news: Ayo said leave Make.com out of every news");
   for (const [rx, why] of RULES) { const m = t.match(rx); if (m) bad.push(`${why}: ${m[0].trim()}`); }
   for (const w of BANNED) if (new RegExp(`\\b${w}\\w*`, "i").test(t)) bad.push(`AI word: ${w}`);
   if (FILLER.test(t)) bad.push(`filler: ${t.match(FILLER)[0]}`);
