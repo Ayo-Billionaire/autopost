@@ -6,11 +6,11 @@
 "lesson": 28,
 "builder": 28,
 "buyers": 1,
-"news": 4
+"news": 6
 },
-"pool_total": 124,
-"booked": 14,
-"next": "2026-12-03T07:00:00Z",
+"pool_total": 126,
+"booked": 13,
+"next": "2026-12-03T11:00:00Z",
 "missed": [],
 "problems": [],
 "rejected": [
@@ -193,7 +193,10 @@
 "https://x.com/NotionHQ/status/2127810930700386391",
 "https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity/",
 "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt",
-"https://elevenlabs.io/docs/changelog/2026/12/1"
+"https://elevenlabs.io/docs/changelog/2026/12/1",
+"https://deepmind.google/blog/introducing-gemini-4-live-and-gemini-4-live-translate/",
+"https://github.com/anthropics/claude-code/releases/tag/v2.1.335",
+"https://elevenlabs.io/docs/changelog/2026/12/2"
 ],
 "recent": [
 "Before you hire someone for a task, do it yourself for a wee",
@@ -295,6 +298,7 @@
 "When an AI coding agent tells you its git mistake cannot be ",
 "Zapier posted on X that you can now describe the automation ",
 "A shortened copy of a long note can hide the part that matte",
+"Notion posted on X that Notion Notetaker is here, built into",
 "Hand a new helper a whole job from start to finish, not just",
 "Quote a fixed price for the job rather than an hourly rate, ",
 "Put your working hours in the first email you send any new c",
@@ -415,10 +419,12 @@
 "Split a long instruction file for your AI assistant into a s",
 "When you tell AI helpers to save their results to a file, ch",
 "Only 4 of 190 public reviews of automation sellers said the ",
-"Notion posted on X that Notion Notetaker is here, built into",
 "Google Antigravity, Google's AI workbench for scientists, ha",
 "ChatGPT Plus now includes dots worldwide, which are OpenAI's",
-"ElevenLabs has removed GPT Image 1.5 because OpenAI retired "
+"ElevenLabs has removed GPT Image 1.5 because OpenAI retired ",
+"Google has released Gemini 4 Live for fast spoken conversati",
+"Claude Code 2.1.335 lets you click a file path in a reply an",
+"ElevenLabs Enterprise workspaces can now ask its API for the"
 ],
-"at": "2026-12-03T04:24:03.562Z"
+"at": "2026-12-03T07:24:15.431Z"
 }

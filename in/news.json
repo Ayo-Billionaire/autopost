@@ -1,9 +1,17 @@
 [
 {
+"url": "https://openai.com/index/joint-statement-post-quantum-cryptography",
+"by": "OpenAI",
+"title": "Joint statement on transition to post-quantum cryptography",
+"at": "2026-12-03T04:32Z",
+"kind": "news",
+"text": "Joint statement on transition to post-quantum cryptography. OpenAI December 2, 2026 Security Joint statement on transition to post-quantum cryptography A joint statement from Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI, and Oracle. Share We strongly support the guidance issued \u2060 (opens in a new window) by the U.S. government urging organizations to move to the algorithms in the National Institute of Standards and Technology (NIST) Post-Quantum Cryptography (PQC) standards and to accelerate the migration as soon as possible. We are working to support organizations and governments in implementing this change across the internet. Cybersecurity 2026 Author OpenAI Keep reading View all Democratic governance of frontier AI, part II: Empowering cyber defenders Global Affairs Oct 21, 2026 Expanding AI access across every level of US government Global Affairs Sep 10, 2026 Strengthening NATO and allied cyber defenses with AI Global Affairs Nov 17, 2026"
+},
+{
 "url": "https://www.anthropic.com/news/joint-statement-post-quantum-cryptography",
 "by": "Anthropic",
 "title": "Joint statement on transition to post-quantum cryptography",
-"at": "2026-12-03T03:25Z",
+"at": "2026-12-03T03:21Z",
 "kind": "news",
 "text": "Joint statement on transition to post-quantum cryptography. Related articles Expanding our partnership with GSA to bring Claude to all levels of government View more A joint statement from Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI, and Oracle : We strongly support the guidance issued by the U.S. government urging organizations to move to the algorithms in the National Institute of Standards and Technology (NIST) Post-Quantum Cryptography (PQC) standards and to accelerate the migration as soon as possible. We are working to support organizations and governments in implementing this change across the internet."
 },
@@ -120,14 +128,6 @@
 "text": "We're rolling out a new model training control for Search Services History.. We're rolling out a new model training control for Search Services History. Nov 30, 2026 We\u2019re introducing a new setting that gives you more granular control over your data. With this update, you can keep your Search Services History on and opt out of having your future activity in Search services (including Google Search, Maps, and Shopping) used to train generative AI models. This new setting will be rolling out globally over the coming months. To review and manage your settings, visit your Search Services History page . Posted in: Related stories Gemini How Gemini is changing the game for Golden State's organization and fans. Search A more tailored Google Search that\u2019s uniquely yours By Robby Stein Search Get your year-end tasks done with new Connected Apps. Developer tools Introducing Tool Retrieval in the Gemini API By Lucia Loher & Nora Kassner"
 },
 {
-"url": "https://help.make.com/make-ai-credit-usage-and-models-update-on-dec-10",
-"by": "Make.com",
-"title": "Make AI credit usage and models update on Dec 10",
-"at": "2026-11-30T13:04Z",
-"kind": "news",
-"text": "Make AI credit usage and models update on Dec 10. Release notes 2026 Make AI credit usage and models update on Dec 10 3 min Copy OpenAI is retiring the models behind Make AI Web Search and the recommended Small, Medium, and Large models in Make's AI Provider, so both move to newer models on Dec 10, 2026. Credit usage changes for each, and this note covers what's new and how it applies to your runs. Customers who choose another model or bring their own are not affected by the model change. What's new Make AI Web Search Separate charges: Input tokens, output tokens, and searches are now charged separately. Before, input and output tokens shared one rate, and there was no search charge. Giving the search its own charge lets us lower the cost per token. Search charge: Each time the Make AI Web Search module runs, 10 credits are charged for the search. Bigger runs cost less: When a run reads a lot and answers at length, the lower cost per token more than covers the search charge. A run with 14,000 input and 750 output tokens goes from about 16 credits to about 12. Research, competitive monitoring, and fact-checking runs benefit most. Shorter runs cost more: Runs that read little and answer in a line, such as looking up a single detail, cost up to 10 credits more, because the search charge makes up most of what they use. A run with about 4,600 input and 240 output tokens goes from about 5 credits to about 11. What you need to do: There is no action to take. Be mindful of the change when you plan your credit usage. Context length Before After Requests up to 272,000 input tokens 900 tokens per credit Input: 9,040 tokens per credit. Output: 1,808 tokens per credit Requests over 272,000 input tokens 900 tokens per credit Input: 4,520 tokens per credit. Output: 1,205 tokens per cr"
-},
-{
 "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.335",
 "by": "Claude Code",
 "title": "v2.1.335",
@@ -176,16 +176,7 @@
 "at": "2026-12-01T12:31:52+0000",
 "kind": "news",
 "radar": true,
-"text": "evolving.ai carried by the Instagram page evolving.ai (8192 likes): Is it over for dedicated AI video and image generation models?\n\nWhat is claimed to be Anthropic\u2019s unreleased Claude Opus 5.6 created this 20-second Pixar-style animation in Blender from a single prompt.\n\nThe entire film was built through code, including the 3D models, textures, character movements, lighting and original soundtrack.\n\nUnlike conventional AI-generated videos, the result is a fully editable 3D project, giving creators control over every element of the film.\n\nThe creator has shared the project on GitHub, where you can explore the source code, the original prompt and how the animati "
-},
-{
-"url": "https://x.com/GoogleDeepMind/status/2128176059686248660",
-"by": "Google DeepMind",
-"title": "We\u2019re releasing two new Gemini Audio models:\n\n\ud83d\udd35 Gemini 4 Live: Fast, natural voice conversations, plus optional thinking for complex tasks.\n",
-"at": "Wed Dec 02 17:14:46 +0000 2026",
-"kind": "news",
-"radar": true,
-"text": "Google DeepMind posted on X (3539 likes): We\u2019re releasing two new Gemini Audio models:\n\n\ud83d\udd35 Gemini 4 Live: Fast, natural voice conversations, plus optional thinking for complex tasks.\n\n\ud83d\udd35 Gemini 4 Live Translate: Quicker, more accurate spoken translation across 70+ languages. @truthinthemid replied: \"You should make it clearer in the Gemini app which live model is being used. There is no way knowing which live model it is using, and people will mistakenly assume live 4 is dumb when they are still using live 3.5.\""
+"text": "evolving.ai carried by the Instagram page evolving.ai (8356 likes): Is it over for dedicated AI video and image generation models?\n\nWhat is claimed to be Anthropic\u2019s unreleased Claude Opus 5.6 created this 20-second Pixar-style animation in Blender from a single prompt.\n\nThe entire film was built through code, including the 3D models, textures, character movements, lighting and original soundtrack.\n\nUnlike conventional AI-generated videos, the result is a fully editable 3D project, giving creators control over every element of the film.\n\nThe creator has shared the project on GitHub, where you can explore the source code, the original prompt and how the animati "
 },
 {
 "url": "https://x.com/OpenAI/status/2128136924430991456",
@@ -194,6 +185,15 @@
 "at": "Wed Dec 02 14:39:16 +0000 2026",
 "kind": "news",
 "radar": true,
-"text": "OpenAI posted on X (13941 likes): Dots are now included in Plus, Pro, Business, and Enterprise plans worldwide.\n\nYes, even for the EU, the UK, Iceland, Norway, Switzerland, and Liechtenstein.\n\nRolling out now in ChatGPT.\n\nhttps://t.co/us2OBydGs3 "
+"text": "OpenAI posted on X (14790 likes): Dots are now included in Plus, Pro, Business, and Enterprise plans worldwide.\n\nYes, even for the EU, the UK, Iceland, Norway, Switzerland, and Liechtenstein.\n\nRolling out now in ChatGPT.\n\nhttps://t.co/us2OBydGs3 "
+},
+{
+"url": "https://x.com/OpenAI/status/2128235894683648028",
+"by": "OpenAI",
+"title": "We\u2019re expanding our partnership with @Salesforce. \n\nThe enhanced Salesforce plugin brings sales, marketing and revenue operations workflows ",
+"at": "Wed Dec 02 21:12:32 +0000 2026",
+"kind": "news",
+"radar": true,
+"text": "OpenAI posted on X (1718 likes): We\u2019re expanding our partnership with @Salesforce. \n\nThe enhanced Salesforce plugin brings sales, marketing and revenue operations workflows to ChatGPT and dots, our proactive agents. \n\nTeams can delegate work to ChatGPT and dots, respond to customers faster and move deals forward\u2014all within existing Salesforce permissions and approval processes.\n\nSalesforce will also make ChatGPT Enterprise and Codex available to all its developers and knowledge workers. Our GPT-Live models will power Slack Voice, and Salesforce will join our Daybreak program as a partner and customer to strengthen the security of its products. "
 }
 ]
