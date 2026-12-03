@@ -889,5 +889,28 @@
   "reel_s": 7.0,
   "audio_id": "458415298169476",
   "song": "House of Waters - Standing"
+ },
+ {
+  "id": "w261202a03",
+  "lane": "news",
+  "ok": true,
+  "slides": 5,
+  "images": [
+   "w261202a03-1.jpg",
+   "w261202a03-2.jpg",
+   "w261202a03-3.jpg",
+   "w261202a03-4.jpg",
+   "w261202a03-5.jpg"
+  ],
+  "cover": "real",
+  "proof_line": null,
+  "why": [],
+  "text": "Zapier posted on X that you can now describe the automation you want and an AI agent builds the Zap, which is Zapier's name for one automation.\n\nZapier says these Zaps fix themselves when they break and can mix AI steps with ordinary steps.",
+  "at": 1796265748,
+  "reel": "w261202a03-reel.mp4",
+  "reel_sheet": "w261202a03-reel-sheet.jpg",
+  "reel_s": 18.5,
+  "audio_id": "510484690923516",
+  "song": "Global Genius - Roll The Dice"
  }
 ]
