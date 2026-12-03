@@ -928,5 +928,47 @@
   "reel_s": 7.0,
   "audio_id": "452395607140512",
   "song": "Sugartapes - Romantic"
+ },
+ {
+  "id": "w261202a04",
+  "lane": "news",
+  "ok": true,
+  "slides": 5,
+  "images": [
+   "w261202a04-1.jpg",
+   "w261202a04-2.jpg",
+   "w261202a04-3.jpg",
+   "w261202a04-4.jpg",
+   "w261202a04-5.jpg"
+  ],
+  "cover": "real",
+  "proof_line": null,
+  "why": [],
+  "text": "Notion posted on X that Notion Notetaker is here, built into Notion, to capture the ideas, decisions and next steps from your team's meetings.\n\nNotion says the more you use it, the better its long term memory gets for you, your team and your AI agents.",
+  "at": 1796287411,
+  "reel": "w261202a04-reel.mp4",
+  "reel_sheet": "w261202a04-reel-sheet.jpg",
+  "reel_s": 18.5,
+  "audio_id": "488642193485027",
+  "song": "Gia Sky - Travel Anywhere"
+ },
+ {
+  "id": "w261202a05",
+  "lane": "news",
+  "ok": false,
+  "slides": 4,
+  "images": [
+   "w261202a05-1.jpg",
+   "w261202a05-2.jpg",
+   "w261202a05-3.jpg",
+   "w261202a05-4.jpg"
+  ],
+  "cover": "real",
+  "proof_line": "The Dataset Curator, Citation Checker, and Paper Finder skills are available on Google Antigravity today.",
+  "why": [
+   "slide 3: a word sits alone on the last line"
+  ],
+  "text": "Google Antigravity, Google's AI workbench for scientists, has a new Dataset Curator in its Scientific Literature plugin.\n\nIt pulls measurements and written findings out of research PDFs, charts and supplementary spreadsheets and gathers them in one place.",
+  "at": 1796287411
  }
 ]
