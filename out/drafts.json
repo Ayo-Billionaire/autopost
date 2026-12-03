@@ -1,26 +1,5 @@
 [
  {
-  "id": "w261125a02",
-  "lane": "motivation",
-  "text": "When a customer says no, they are saying no to this month, not to you for good.\n\nPut a date in your calendar to ask again, and bring something new when you do.",
-  "means": "A refusal is about timing, so plan a later approach with a fresh reason rather than writing that customer off.",
-  "at": "2026-11-25T14:16:20Z"
- },
- {
-  "id": "w261125a03",
-  "lane": "motivation",
-  "text": "Before you take on a new kind of work, decide which old job you will stop doing, because your week will not stretch to fit both.\n\nWrite the stopped job down so you do not slide back into it.",
-  "means": "Adding work means dropping something, so choose what goes and record it to keep yourself honest about your time.",
-  "at": "2026-11-25T14:16:20Z"
- },
- {
-  "id": "w261125a04",
-  "lane": "motivation",
-  "text": "Saying your price out loud feels heavy only until you hear the answer.\n\nSay the number, stop talking and let the customer reply, because filling the silence is how discounts begin.",
-  "means": "Name your fee and wait quietly, since nervous talking after the number usually ends with you lowering it yourself.",
-  "at": "2026-11-25T14:16:20Z"
- },
- {
   "id": "w261125a05",
   "lane": "motivation",
   "text": "At the end of the week, count the invoices you sent and the quotes you chased, not the hours you felt busy.\n\nBusy is a feeling, but a sent invoice is something your bank account can see.",
@@ -1504,5 +1483,29 @@
   "text": "ElevenLabs has removed GPT Image 1.5 because OpenAI retired it, and saved flows that used it now run on GPT Image 2.5 Sunburst.\n\nSet quality and aspect ratio yourself, because the new model defaults to high and 16:9 instead of medium and 1:1.",
   "means": "Anyone making pictures in ElevenLabs should check their flows today, or new images may come out wider and at a different quality setting than before.",
   "at": "2026-12-02T16:50:00Z"
+ },
+ {
+  "id": "w261203a01",
+  "lane": "news",
+  "url": "https://deepmind.google/blog/introducing-gemini-4-live-and-gemini-4-live-translate/",
+  "text": "Google has released Gemini 4 Live for fast spoken conversations and Gemini 4 Live Translate for live speech translation across more than 70 languages.\n\nYou can try both today in the Gemini app, Google Translate and Google AI Studio.",
+  "means": "Owners who serve customers in other languages can test live spoken translation now in apps they already have, before paying for an interpreter or a separate service.",
+  "at": "2026-12-03T04:42:15Z"
+ },
+ {
+  "id": "w261203a02",
+  "lane": "news",
+  "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.335",
+  "text": "Claude Code 2.1.335 lets you click a file path in a reply and see that file open beside the chat, at the line it names.\n\nIt works in fullscreen outside VS Code, inside a git repository, when your window is at least 110 columns wide.",
+  "means": "People building with Claude Code can check the exact code it talks about without leaving the conversation, once they update and widen the window.",
+  "at": "2026-12-03T04:42:15Z"
+ },
+ {
+  "id": "w261203a03",
+  "lane": "news",
+  "url": "https://elevenlabs.io/docs/changelog/2026/12/2",
+  "text": "ElevenLabs Enterprise workspaces can now ask its API for their spend and billed usage, broken down day by day.\n\nElevenLabs says this new usage endpoint is more accurate and Enterprise workspaces must use it, so a workspace moving to Enterprise can switch early.",
+  "means": "Builders tracking ElevenLabs costs for a business should move their reports to the new daily usage data now, especially before an Enterprise upgrade.",
+  "at": "2026-12-03T04:42:15Z"
  }
 ]
