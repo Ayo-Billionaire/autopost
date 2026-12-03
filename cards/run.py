@@ -88,6 +88,8 @@ rep=[x for x in rep if time.time()-x["at"]<=21*86400]
 s=get("/meta/status");bad=[r["id"] for r in rep if r["ok"] and r["id"] not in seen and time.time()-r["at"]>30*3600]
 START=1795824000 # 28 Nov 2026 00:00 UTC: until then few bookings are normal, the lane is new
 # Ayo 2026-11-29: a picture shortage is a warning (LinkedIn and Facebook still post the text), not a failed job; real problems still fail it
-warn=[p for p in s["problems"] if "picture ready" in p]
+# Ayo 2026-12-03: a slot that already went out wrong is emailed once by the scheduler's slot read-back (slotAudit). Re-failing
+# this job on it every 3 hours for 26 hours hid real drawing failures behind the same red mark, so it is a warning here.
+warn=[p for p in s["problems"] if "picture ready" in p or " missed " in p]
 prob=[p for p in s["problems"] if not (p.startswith("only") and time.time()<START) and p not in warn]+([f"{len(bad)} card(s) drawn over 30 hours ago and nobody looked: {bad[:3]}"] if bad and s["on"] else [])
 (O/"alert.json").write_text(json.dumps(prob));print("plan",len(plan),"drawn",len(todo),"problems",prob,"warnings",warn)
