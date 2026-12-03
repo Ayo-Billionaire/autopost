@@ -4,11 +4,11 @@
 "opinion": 35,
 "motivation": 27,
 "lesson": 28,
-"builder": 28,
+"builder": 27,
 "news": 6
 },
-"pool_total": 124,
-"booked": 13,
+"pool_total": 123,
+"booked": 14,
 "next": "2026-12-03T23:00:00Z",
 "missed": [],
 "problems": [],
@@ -302,6 +302,7 @@
 "Google Antigravity, Google's AI workbench for scientists, ha",
 "Only 4 of 190 public reviews of automation sellers said the ",
 "A lost quote tells you something, so ask the customer what m",
+"When someone asks your app for a record that belongs to anot",
 "Hand a new helper a whole job from start to finish, not just",
 "Quote a fixed price for the job rather than an hourly rate, ",
 "Put your working hours in the first email you send any new c",
@@ -322,7 +323,6 @@
 "Before you pay a company you found through review sites, ope",
 "In your customer records, never let one blank box mean both ",
 "Say the full date back whenever a customer books for next We",
-"When someone asks your app for a record that belongs to anot",
 "An automation that answers a cancellation by creating or can",
 "A scheduled job that downloads the same tool fresh on every ",
 "When you summarise an AI agent's log by keeping only its tex",
@@ -427,5 +427,5 @@
 "ElevenLabs Enterprise workspaces can now ask its API for the",
 "The makers of Scarlet, a free AI video editor, posted on X t"
 ],
-"at": "2026-12-03T19:24:13.683Z"
+"at": "2026-12-03T22:24:06.831Z"
 }
