@@ -1003,5 +1003,22 @@
   "reel_s": 7.0,
   "audio_id": "1344711927805748",
   "song": "anonymous audio - La Da Dee Da"
+ },
+ {
+  "id": "w261126a18",
+  "lane": "builder",
+  "ok": true,
+  "why": [],
+  "size": 76,
+  "font": true,
+  "photo": 432,
+  "margin": 154,
+  "text": "When someone asks your app for a record that belongs to another user, answer 404 not found rather than 403 forbidden.\n\nA 403 tells them the record exists, and that alone is information they should not have.",
+  "at": 1796330549,
+  "reel": "w261126a18-reel.mp4",
+  "reel_sheet": "w261126a18-reel-sheet.jpg",
+  "reel_s": 7.0,
+  "audio_id": "1031203210559520",
+  "song": "Secret Agent 23 Skidoo - Universal Joint"
  }
 ]
