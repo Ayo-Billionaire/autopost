@@ -1058,5 +1058,27 @@
   "reel_s": 7.0,
   "audio_id": "1388161098514399",
   "song": "Giulio Cercato - Happy Days"
+ },
+ {
+  "id": "w261202b02",
+  "lane": "news",
+  "ok": true,
+  "slides": 4,
+  "images": [
+   "w261202b02-1.jpg",
+   "w261202b02-2.jpg",
+   "w261202b02-3.jpg",
+   "w261202b02-4.jpg"
+  ],
+  "cover": "real",
+  "proof_line": ": Saved flows that used GPT Image 1.5 now use GPT Image 2.5 Sunburst.",
+  "why": [],
+  "text": "ElevenLabs has removed GPT Image 1.5 because OpenAI retired it, and saved flows that used it now run on GPT Image 2.5 Sunburst.\n\nSet quality and aspect ratio yourself, because the new model defaults to high and 16:9 instead of medium and 1:1.",
+  "at": 1796373749,
+  "reel": "w261202b02-reel.mp4",
+  "reel_sheet": "w261202b02-reel-sheet.jpg",
+  "reel_s": 14.5,
+  "audio_id": "823145229909724",
+  "song": "Neha Karode - Maya Maya (Instrumental)"
  }
 ]
