@@ -5,11 +5,11 @@
 "motivation": 27,
 "lesson": 27,
 "builder": 27,
-"news": 5
+"news": 8
 },
-"pool_total": 121,
-"booked": 14,
-"next": "2026-12-04T07:00:00Z",
+"pool_total": 124,
+"booked": 13,
+"next": "2026-12-04T11:00:00Z",
 "missed": [],
 "problems": [],
 "rejected": [
@@ -196,7 +196,10 @@
 "https://deepmind.google/blog/introducing-gemini-4-live-and-gemini-4-live-translate/",
 "https://github.com/anthropics/claude-code/releases/tag/v2.1.335",
 "https://elevenlabs.io/docs/changelog/2026/12/2",
-"https://x.com/MatthewBerman/status/2128306630001594812"
+"https://x.com/MatthewBerman/status/2128306630001594812",
+"https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/",
+"https://github.com/anthropics/claude-code/releases/tag/v2.1.336",
+"https://github.com/openai/codex/releases/tag/rust-v0.174.0"
 ],
 "recent": [
 "Before you hire someone for a task, do it yourself for a wee",
@@ -425,7 +428,10 @@
 "Google has released Gemini 4 Live for fast spoken conversati",
 "Claude Code 2.1.335 lets you click a file path in a reply an",
 "ElevenLabs Enterprise workspaces can now ask its API for the",
-"The makers of Scarlet, a free AI video editor, posted on X t"
+"The makers of Scarlet, a free AI video editor, posted on X t",
+"Google's Gemini API now lets an AI agent take new rules or n",
+"Claude Code 2.1.336 lets you answer an agent teammate's requ",
+"OpenAI's Codex 0.174.0 turns its /status command into a tabb"
 ],
-"at": "2026-12-04T04:24:06.636Z"
+"at": "2026-12-04T07:24:10.670Z"
 }
