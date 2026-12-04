@@ -4,11 +4,11 @@
 "opinion": 35,
 "motivation": 26,
 "lesson": 26,
-"builder": 27,
+"builder": 26,
 "news": 8
 },
-"pool_total": 122,
-"booked": 13,
+"pool_total": 121,
+"booked": 14,
 "next": "2026-12-04T23:00:00Z",
 "missed": [],
 "problems": [],
@@ -312,6 +312,7 @@
 "ElevenLabs has removed GPT Image 1.5 because OpenAI retired ",
 "Before you pay a company you found through review sites, ope",
 "If you keep getting customers you do not enjoy working with,",
+"An automation that answers a cancellation by creating or can",
 "Hand a new helper a whole job from start to finish, not just",
 "Quote a fixed price for the job rather than an hourly rate, ",
 "Put your working hours in the first email you send any new c",
@@ -329,7 +330,6 @@
 "Give a customer two prices to choose from, not a long menu o",
 "In your customer records, never let one blank box mean both ",
 "Say the full date back whenever a customer books for next We",
-"An automation that answers a cancellation by creating or can",
 "A scheduled job that downloads the same tool fresh on every ",
 "When you summarise an AI agent's log by keeping only its tex",
 "Send your offer to the customer you think is too big for you",
@@ -435,5 +435,5 @@
 "OpenAI's Codex 0.174.0 turns its /status command into a tabb",
 "ElevenLabs Studio can now design a voice from a written desc"
 ],
-"at": "2026-12-04T19:24:10.251Z"
+"at": "2026-12-04T22:24:16.913Z"
 }
