@@ -5,11 +5,11 @@
 "motivation": 26,
 "lesson": 26,
 "builder": 27,
-"news": 7
+"news": 8
 },
-"pool_total": 121,
-"booked": 14,
-"next": "2026-12-04T19:00:00Z",
+"pool_total": 122,
+"booked": 13,
+"next": "2026-12-04T23:00:00Z",
 "missed": [],
 "problems": [],
 "rejected": [
@@ -199,7 +199,8 @@
 "https://x.com/MatthewBerman/status/2128306630001594812",
 "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/",
 "https://github.com/anthropics/claude-code/releases/tag/v2.1.336",
-"https://github.com/openai/codex/releases/tag/rust-v0.174.0"
+"https://github.com/openai/codex/releases/tag/rust-v0.174.0",
+"https://elevenlabs.io/docs/changelog/2026/11/30"
 ],
 "recent": [
 "Before you hire someone for a task, do it yourself for a wee",
@@ -431,7 +432,8 @@
 "The makers of Scarlet, a free AI video editor, posted on X t",
 "Google's Gemini API now lets an AI agent take new rules or n",
 "Claude Code 2.1.336 lets you answer an agent teammate's requ",
-"OpenAI's Codex 0.174.0 turns its /status command into a tabb"
+"OpenAI's Codex 0.174.0 turns its /status command into a tabb",
+"ElevenLabs Studio can now design a voice from a written desc"
 ],
-"at": "2026-12-04T16:24:09.734Z"
+"at": "2026-12-04T19:24:10.251Z"
 }
