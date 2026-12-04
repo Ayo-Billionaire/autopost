@@ -3,13 +3,13 @@
 "pool": {
 "opinion": 35,
 "motivation": 27,
-"lesson": 28,
+"lesson": 27,
 "builder": 27,
 "news": 5
 },
-"pool_total": 122,
+"pool_total": 121,
 "booked": 14,
-"next": "2026-12-04T03:00:00Z",
+"next": "2026-12-04T07:00:00Z",
 "missed": [],
 "problems": [],
 "rejected": [
@@ -304,6 +304,7 @@
 "A lost quote tells you something, so ask the customer what m",
 "When someone asks your app for a record that belongs to anot",
 "ChatGPT Plus now includes dots worldwide, which are OpenAI's",
+"Testing an AI assistant once tells you very little, because ",
 "Hand a new helper a whole job from start to finish, not just",
 "Quote a fixed price for the job rather than an hourly rate, ",
 "Put your working hours in the first email you send any new c",
@@ -320,7 +321,6 @@
 "Use AI to read your customer complaints and reviews before y",
 "Send a short written summary after every call with a custome",
 "Give a customer two prices to choose from, not a long menu o",
-"Testing an AI assistant once tells you very little, because ",
 "Before you pay a company you found through review sites, ope",
 "In your customer records, never let one blank box mean both ",
 "Say the full date back whenever a customer books for next We",
@@ -427,5 +427,5 @@
 "ElevenLabs Enterprise workspaces can now ask its API for the",
 "The makers of Scarlet, a free AI video editor, posted on X t"
 ],
-"at": "2026-12-04T01:24:15.914Z"
+"at": "2026-12-04T04:24:06.636Z"
 }
