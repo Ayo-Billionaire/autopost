@@ -1,26 +1,5 @@
 [
  {
-  "id": "w261125a06",
-  "lane": "motivation",
-  "text": "You do not need a website to sell your first service.\n\nMessage the people who already know your work, tell them what you now offer and what it costs, and let their answers shape everything else.",
-  "means": "Start selling to people who trust you already, then build pages and branding around what they actually respond to.",
-  "at": "2026-11-25T14:16:20Z"
- },
- {
-  "id": "w261125a07",
-  "lane": "opinion",
-  "text": "Put your price on your website, because the customers who leave when they see it were never going to pay it after a long call either.",
-  "means": "Showing the price saves both sides wasted calls and brings you enquiries from people who can already afford you.",
-  "at": "2026-11-25T14:16:20Z"
- },
- {
-  "id": "w261125a08",
-  "lane": "opinion",
-  "text": "Give a new hire the finished example first and the written instructions second.\n\nPeople copy what they can see far better than they follow what they are told.",
-  "means": "When passing on a task, show a completed version before explaining steps, because a model answer teaches faster than a document.",
-  "at": "2026-11-25T14:16:20Z"
- },
- {
   "id": "w261125a09",
   "lane": "opinion",
   "text": "Let AI write the first draft of your customer emails, but never let it send one.\n\nThe draft saves you time, and the minute you spend reading it is what keeps your name safe.",
@@ -1508,5 +1487,29 @@
   "text": "The makers of Scarlet, a free AI video editor, posted on X that it can now turn your long videos into vertical shorts and clips automatically.\n\nIt runs on the Claude, ChatGPT or Gemini plan you already pay for.",
   "means": "Owners who record long videos can try cutting them into short social clips without buying another video app, using the AI plan they already have.",
   "at": "2026-12-03T16:42:30Z"
+ },
+ {
+  "id": "w261204a01",
+  "lane": "news",
+  "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/",
+  "text": "Google's Gemini API now lets an AI agent take new rules or new tools in the middle of a conversation, in preview through its Interactions API.\n\nBefore, changing them made the model read the whole chat again, which added cost and delay.",
+  "means": "Builders running long Gemini agents can change instructions partway through a job without paying for the model to reread everything said so far.",
+  "at": "2026-12-04T04:42:35Z"
+ },
+ {
+  "id": "w261204a02",
+  "lane": "news",
+  "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.336",
+  "text": "Claude Code 2.1.336 lets you answer an agent teammate's request for permission through Remote Control, so you are not tied to your keyboard while it waits.",
+  "means": "People who leave Claude Code working with helper agents can approve or refuse their requests from Remote Control after updating, so jobs stall less.",
+  "at": "2026-12-04T04:42:35Z"
+ },
+ {
+  "id": "w261204a03",
+  "lane": "news",
+  "url": "https://github.com/openai/codex/releases/tag/rust-v0.174.0",
+  "text": "OpenAI's Codex 0.174.0 turns its /status command into a tabbed report of your live usage and rate limits, which are the caps on how much you can use it.\n\nIt also shows the permissions the current chat has, and you can copy one field or the whole report.",
+  "means": "Codex users can check in one place how close they are to being cut off and what the chat may touch, before starting a big job.",
+  "at": "2026-12-04T04:42:35Z"
  }
 ]
