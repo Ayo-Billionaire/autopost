@@ -1110,5 +1110,22 @@
   "reel_s": 7.0,
   "audio_id": "974432747187721",
   "song": "Giulio Cercato - Road Warriors"
+ },
+ {
+  "id": "w261126a19",
+  "lane": "builder",
+  "ok": true,
+  "why": [],
+  "size": 66,
+  "font": true,
+  "photo": 432,
+  "margin": 170,
+  "text": "An automation that answers a cancellation by creating or cancelling another appointment can set itself off again and loop forever.\n\nCancelling the record fires the cancellation webhook once more, so add a guard that skips appointments with dates already in the past.",
+  "at": 1796416941,
+  "reel": "w261126a19-reel.mp4",
+  "reel_sheet": "w261126a19-reel-sheet.jpg",
+  "reel_s": 7.0,
+  "audio_id": "2118719125216762",
+  "song": "bbox - Get Up Funk"
  }
 ]
