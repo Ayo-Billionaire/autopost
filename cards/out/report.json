@@ -1063,22 +1063,35 @@
   "id": "w261202b02",
   "lane": "news",
   "ok": true,
-  "slides": 3,
-  "images": [
-   "w261202b02-1.jpg",
-   "w261202b02-2.jpg",
-   "w261202b02-3.jpg"
-  ],
-  "cover": "text (safe redraw)",
-  "proof_line": null,
   "why": [],
+  "size": 72,
+  "font": true,
+  "photo": 432,
+  "margin": 134,
   "text": "ElevenLabs has removed GPT Image 1.5 because OpenAI retired it, and saved flows that used it now run on GPT Image 2.5 Sunburst.\n\nSet quality and aspect ratio yourself, because the new model defaults to high and 16:9 instead of medium and 1:1.",
-  "at": 1796384570,
-  "safe": true,
+  "at": 1796395358,
+  "fallback": true,
   "reel": "w261202b02-reel.mp4",
   "reel_sheet": "w261202b02-reel-sheet.jpg",
-  "reel_s": 10.5,
-  "audio_id": "468660805067969",
-  "song": "Paula van Hissenhoven - Calma"
+  "reel_s": 7.0,
+  "audio_id": "1089503399371323",
+  "song": "Beni Haze - Lifetime"
+ },
+ {
+  "id": "w261126a15",
+  "lane": "lesson",
+  "ok": true,
+  "why": [],
+  "size": 76,
+  "font": true,
+  "photo": 432,
+  "margin": 154,
+  "text": "Before you pay a company you found through review sites, open its own website yourself.\n\nReview pages can keep describing a business as open and active long after its website has become an empty placeholder page.",
+  "at": 1796395358,
+  "reel": "w261126a15-reel.mp4",
+  "reel_sheet": "w261126a15-reel-sheet.jpg",
+  "reel_s": 7.0,
+  "audio_id": "1018160750329642",
+  "song": "Last Jerónimo - Fresh Dance Club (Instrumental)"
  }
 ]
