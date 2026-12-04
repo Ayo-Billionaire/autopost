@@ -3,13 +3,13 @@
 "pool": {
 "opinion": 35,
 "motivation": 27,
-"lesson": 27,
+"lesson": 26,
 "builder": 27,
 "news": 7
 },
-"pool_total": 123,
+"pool_total": 122,
 "booked": 14,
-"next": "2026-12-04T11:00:00Z",
+"next": "2026-12-04T15:00:00Z",
 "missed": [],
 "problems": [],
 "rejected": [
@@ -309,6 +309,7 @@
 "ChatGPT Plus now includes dots worldwide, which are OpenAI's",
 "Testing an AI assistant once tells you very little, because ",
 "ElevenLabs has removed GPT Image 1.5 because OpenAI retired ",
+"Before you pay a company you found through review sites, ope",
 "Hand a new helper a whole job from start to finish, not just",
 "Quote a fixed price for the job rather than an hourly rate, ",
 "Put your working hours in the first email you send any new c",
@@ -325,7 +326,6 @@
 "Use AI to read your customer complaints and reviews before y",
 "Send a short written summary after every call with a custome",
 "Give a customer two prices to choose from, not a long menu o",
-"Before you pay a company you found through review sites, ope",
 "In your customer records, never let one blank box mean both ",
 "Say the full date back whenever a customer books for next We",
 "An automation that answers a cancellation by creating or can",
@@ -433,5 +433,5 @@
 "Claude Code 2.1.336 lets you answer an agent teammate's requ",
 "OpenAI's Codex 0.174.0 turns its /status command into a tabb"
 ],
-"at": "2026-12-04T10:24:07.049Z"
+"at": "2026-12-04T13:24:10.651Z"
 }
