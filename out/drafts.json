@@ -1,12 +1,5 @@
 [
  {
-  "id": "w261125a09",
-  "lane": "opinion",
-  "text": "Let AI write the first draft of your customer emails, but never let it send one.\n\nThe draft saves you time, and the minute you spend reading it is what keeps your name safe.",
-  "means": "Use AI to save writing time, yet keep a human read before anything reaches a customer so mistakes never carry your name.",
-  "at": "2026-11-25T14:16:20Z"
- },
- {
   "id": "w261125a10",
   "lane": "opinion",
   "text": "Charge a deposit before you start any job, even for customers you like.\n\nA deposit shows you who is serious, and it means a cancelled job still covers the time you held for it.",
@@ -1511,5 +1504,13 @@
   "text": "OpenAI's Codex 0.174.0 turns its /status command into a tabbed report of your live usage and rate limits, which are the caps on how much you can use it.\n\nIt also shows the permissions the current chat has, and you can copy one field or the whole report.",
   "means": "Codex users can check in one place how close they are to being cut off and what the chat may touch, before starting a big job.",
   "at": "2026-12-04T04:42:35Z"
+ },
+ {
+  "id": "w261204b01",
+  "lane": "news",
+  "url": "https://elevenlabs.io/docs/changelog/2026/11/30",
+  "text": "ElevenLabs Studio can now design a voice from a written description, so you say what the voice should sound like and Studio makes it.\n\nThe new voice is saved to My Voices and can be picked for any speech in your project.",
+  "means": "People making audio in ElevenLabs no longer need to hunt through a voice library, they can describe the speaker they picture and use it straight away.",
+  "at": "2026-12-04T16:42:40Z"
  }
 ]
