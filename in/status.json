@@ -5,10 +5,10 @@
 "motivation": 27,
 "lesson": 27,
 "builder": 27,
-"news": 8
+"news": 7
 },
-"pool_total": 124,
-"booked": 13,
+"pool_total": 123,
+"booked": 14,
 "next": "2026-12-04T11:00:00Z",
 "missed": [],
 "problems": [],
@@ -308,6 +308,7 @@
 "When someone asks your app for a record that belongs to anot",
 "ChatGPT Plus now includes dots worldwide, which are OpenAI's",
 "Testing an AI assistant once tells you very little, because ",
+"ElevenLabs has removed GPT Image 1.5 because OpenAI retired ",
 "Hand a new helper a whole job from start to finish, not just",
 "Quote a fixed price for the job rather than an hourly rate, ",
 "Put your working hours in the first email you send any new c",
@@ -424,7 +425,6 @@
 "A faster AI model for your voice agent can be worse at recov",
 "Split a long instruction file for your AI assistant into a s",
 "When you tell AI helpers to save their results to a file, ch",
-"ElevenLabs has removed GPT Image 1.5 because OpenAI retired ",
 "Google has released Gemini 4 Live for fast spoken conversati",
 "Claude Code 2.1.335 lets you click a file path in a reply an",
 "ElevenLabs Enterprise workspaces can now ask its API for the",
@@ -433,5 +433,5 @@
 "Claude Code 2.1.336 lets you answer an agent teammate's requ",
 "OpenAI's Codex 0.174.0 turns its /status command into a tabb"
 ],
-"at": "2026-12-04T07:24:10.670Z"
+"at": "2026-12-04T10:24:07.049Z"
 }
