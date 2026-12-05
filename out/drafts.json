@@ -1,134 +1,5 @@
 [
  {
-  "id": "w261125a10",
-  "lane": "opinion",
-  "text": "Charge a deposit before you start any job, even for customers you like.\n\nA deposit shows you who is serious, and it means a cancelled job still covers the time you held for it.",
-  "means": "Take money upfront on every job so cancellations do not cost you, whatever your relationship with the person booking.",
-  "at": "2026-11-25T14:16:20Z"
- },
- {
-  "id": "w261125a11",
-  "lane": "opinion",
-  "text": "Before you pay for an automation, ask the builder what happens on the day it fails and who gets told.\n\nA builder who only talks about the day it works has not planned for the day it does not.",
-  "means": "Judge an automation seller by their failure plan, because anything will break eventually and someone must hear about it fast.",
-  "at": "2026-11-25T14:16:20Z"
- },
- {
-  "id": "w261125a12",
-  "lane": "lesson",
-  "seed": "L0462",
-  "text": "Your email software shows you the message you submitted, not the one your customer received.\n\nSend the real email to a spare inbox of your own and read it there before you trust what customers are seeing.",
-  "means": "The sending screen can differ from the delivered result, so check a real copy arriving in an inbox you control.",
-  "at": "2026-11-25T14:16:20Z"
- },
- {
-  "id": "w261125a13",
-  "lane": "lesson",
-  "seed": "L1872",
-  "text": "A run of twenty follow ups does little if eleven of them only say \"just bumping this\".\n\nGive every follow up its own reason, such as a new detail or a date that matters to the customer.",
-  "means": "Chasing works when each message brings something fresh, so plan a distinct purpose for every reminder instead of repeating a nudge.",
-  "at": "2026-11-25T14:16:20Z"
- },
- {
-  "id": "w261125a14",
-  "lane": "lesson",
-  "seed": "L0136",
-  "text": "An automatic send that dies half way and returns nothing should never just be pressed again.\n\nCheck whether the message already went out, because a blind retry can send your customer the same message twice.",
-  "means": "After a failed automated send, confirm what actually happened before retrying so customers are not hit with duplicates.",
-  "at": "2026-11-25T14:16:20Z"
- },
- {
-  "id": "w261125a15",
-  "lane": "lesson",
-  "seed": "L1178",
-  "text": "AI can read your supplier invoices easily, but matching each one to the right job is the hard part.\n\nSupplier invoices rarely name the job, so match on the purchase order number first and the delivery address second.",
-  "means": "The danger with invoice automation is misfiling costs, so link bills to jobs by order number, falling back on the delivery address.",
-  "at": "2026-11-25T14:16:20Z"
- },
- {
-  "id": "w261125a16",
-  "lane": "builder",
-  "seed": "L1828",
-  "text": "Make.com runs your schedules in your organisation's time zone, not in your own.\n\nA scenario set for 08:00 on a New York account fired at 1pm in Lagos, so check which time zone the organisation uses before you trust a schedule.",
-  "means": "Scheduled runs follow the account's zone setting, so confirm it matches the clock you mean or messages land hours late.",
-  "at": "2026-11-25T14:16:20Z"
- },
- {
-  "id": "w261125a17",
-  "lane": "builder",
-  "seed": "L0916",
-  "text": "In n8n, a node you switch off for a safe test still shows as run, and it passes its input straight on to the next node.\n\nLook at what the next node received before you decide the test was safe.",
-  "means": "A disabled step in n8n can look executed while forwarding data, so inspect the following step's input after testing.",
-  "at": "2026-11-25T14:16:20Z"
- },
- {
-  "id": "w261125a18",
-  "lane": "builder",
-  "seed": "L0188",
-  "text": "AppSheet bots only fire on changes made through AppSheet itself.\n\nWhen someone edits the Sheet behind your app directly, the bot never runs, so make every change through the app or the automation will miss it.",
-  "means": "Edits made straight in the spreadsheet bypass AppSheet automations, so route all updates through the app to keep bots firing.",
-  "at": "2026-11-25T14:16:20Z"
- },
- {
-  "id": "w261125a19",
-  "lane": "builder",
-  "url": "https://github.com/openai/codex/releases/tag/rust-v0.172.0",
-  "text": "OpenAI's Codex 0.172.0 now says which API spend limit you reached, and it reports provider errors as soon as they arrive.\n\nSo when a run stops, you can see straight away whether you hit a spending cap or the provider failed, instead of guessing.",
-  "means": "Codex users now learn the reason a job halted immediately, telling budget limits apart from outages and fixing the right thing.",
-  "at": "2026-11-25T14:16:20Z"
- },
- {
-  "id": "w261125a20",
-  "lane": "news",
-  "url": "https://elevenlabs.io/docs/changelog/2026/11/23",
-  "text": "ElevenLabs voice agents can now be defined in code with the Agent builder in the Python and JavaScript SDKs, from version 2.80.0.\n\nOne push creates or updates the agent and every webhook and tool it uses, so the agent can live in your project files.",
-  "means": "Builders using ElevenLabs can keep agent settings and tools in code, updating everything with a single command instead of clicking through screens.",
-  "at": "2026-11-25T14:16:20Z"
- },
- {
-  "id": "w261125a21",
-  "lane": "buyers",
-  "seed": "B04",
-  "text": "Out of 35 reviews left by people who bought an automation, 4 praised being walked through it or having their questions answered.\n\nSo book the walkthrough call before you send the final invoice, because buyers remember it.",
-  "means": "Some buyers value an explanation enough to mention it in reviews, so builders should plan a guided handover for every delivery.",
-  "at": "2026-11-25T14:16:20Z"
- },
- {
-  "id": "w261125b01",
-  "lane": "motivation",
-  "text": "The sales call you keep moving to tomorrow is usually the one that would bring in money this week.\n\nPick up the phone before you open your inbox, because your inbox will fill the whole morning if you let it.",
-  "means": "Put the money call ahead of email, since messages expand to take the time you meant for selling.",
-  "at": "2026-11-25T14:57:41Z"
- },
- {
-  "id": "w261125b02",
-  "lane": "motivation",
-  "text": "Doing a job the wrong way every week does not make you better at it, it only makes the mistake harder to break.\n\nWhen customers keep asking the same question after your quote, change the quote today instead of explaining it again.",
-  "means": "Repeated questions point to a flaw in your process, so fix the document once rather than patching it by hand forever.",
-  "at": "2026-11-25T14:57:41Z"
- },
- {
-  "id": "w261125b03",
-  "lane": "motivation",
-  "text": "Getting ready to launch can quietly become the whole job.\n\nPick a day this week when the first customer can pay you, and let everything still unfinished wait until after that.",
-  "means": "Preparation can replace selling without you noticing, so set a near date for taking payment and finish the rest later.",
-  "at": "2026-11-25T14:57:41Z"
- },
- {
-  "id": "w261125b04",
-  "lane": "motivation",
-  "text": "You will not win an argument with a customer about a bill, even when you are right.\n\nAgree on what happens next, whether that is a fix or a refund, and keep the customer instead of the point.",
-  "means": "Billing disputes are lost even when won, so move straight to a remedy and protect the relationship over your pride.",
-  "at": "2026-11-25T14:57:41Z"
- },
- {
-  "id": "w261125b05",
-  "lane": "motivation",
-  "text": "Chase an old quote every morning before you do anything else, because a quote nobody chases is a no you have accepted for the customer.",
-  "means": "Unanswered quotes are not refusals yet, so make following them up a daily habit rather than deciding for the buyer.",
-  "at": "2026-11-25T14:57:41Z"
- },
- {
   "id": "w261125b06",
   "lane": "motivation",
   "text": "There will never be a quiet month to raise your prices.\n\nTell your customers the new price now and give them a date when it starts, so the change feels planned rather than sudden.",
@@ -1512,5 +1383,135 @@
   "text": "ElevenLabs Studio can now design a voice from a written description, so you say what the voice should sound like and Studio makes it.\n\nThe new voice is saved to My Voices and can be picked for any speech in your project.",
   "means": "People making audio in ElevenLabs no longer need to hunt through a voice library, they can describe the speaker they picture and use it straight away.",
   "at": "2026-12-04T16:42:40Z"
+ },
+ {
+  "id": "w261205a01",
+  "lane": "news",
+  "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.337",
+  "text": "Claude Code 2.1.337 lets you install a plugin, an add on for Claude Code, by pasting its git address after the /plugin install command in the terminal.\n\nThe plugin is ready to use straight away, and a GitHub owner and repository name also works as the address.",
+  "means": "Builders no longer need extra steps to add a plugin from a repository, so they can paste the address and start using it in the same session.",
+  "at": "2026-12-05T04:44:30Z"
+ },
+ {
+  "id": "w261205a02",
+  "lane": "news",
+  "url": "https://x.com/claudeai/status/2128507514912407674",
+  "text": "Claude posted on X that Claude is now on Apple Watch, so you can start a voice conversation from your wrist or carry on a recent one.\n\nIt is available on all plans once you update the Claude app on your iPhone.",
+  "means": "Owners who wear an Apple Watch can talk to Claude while away from their desk after updating the iPhone app, whatever plan they pay for.",
+  "at": "2026-12-05T04:44:30Z"
+ },
+ {
+  "id": "w261205a03",
+  "lane": "motivation",
+  "text": "Decide what you will say when a customer calls your price too high, before anyone says it.\n\nWhen you decide in the moment, you usually give away a discount you never planned.",
+  "means": "Prepare your answer to price pushback ahead of time, so you hold your rate calmly instead of cutting it under pressure.",
+  "at": "2026-12-05T04:44:30Z"
+ },
+ {
+  "id": "w261205a04",
+  "lane": "motivation",
+  "text": "Stop checking what your competitors post and spend that time replying to your own customers.\n\nYour customers never see how closely you watch the competition, but they notice every slow reply.",
+  "means": "Time spent studying rivals does nothing for buyers, so move it into faster answers for the people already contacting you.",
+  "at": "2026-12-05T04:44:30Z"
+ },
+ {
+  "id": "w261205a05",
+  "lane": "motivation",
+  "text": "Raising your price will cost you some of the customers you have now, so accept that before you send the new prices.\n\nThe hours those customers took can then go to the ones who pay properly.",
+  "means": "Losing a few buyers is part of charging more, and making peace with it first stops you backing down when someone leaves.",
+  "at": "2026-12-05T04:44:30Z"
+ },
+ {
+  "id": "w261205a06",
+  "lane": "motivation",
+  "text": "No customer owes you a reply, so make each follow up shorter and easier to answer than the one before.\n\nA short message with one clear next step is much easier to say yes to than a long one.",
+  "means": "Silence is normal, so keep chasing with lighter messages that ask for one simple action rather than repeating your whole pitch.",
+  "at": "2026-12-05T04:44:30Z"
+ },
+ {
+  "id": "w261205a07",
+  "lane": "motivation",
+  "text": "Before you launch a new service, plan what you would do if more customers said yes than you could handle.\n\nOwners often prepare only for silence, so a rush of orders turns into late jobs and broken promises.",
+  "means": "Think through capacity before launching, so early demand becomes happy buyers and not missed deadlines that damage your name.",
+  "at": "2026-12-05T04:44:30Z"
+ },
+ {
+  "id": "w261205a08",
+  "lane": "motivation",
+  "text": "Reply to a harsh review once, briefly and politely, and then put your energy into the next customer.\n\nPeople reading reviews judge you by that calm reply far more than by the complaint itself.",
+  "means": "Answer criticism in public with one short courteous note, then move on, since future buyers watch how you respond more than what was said.",
+  "at": "2026-12-05T04:44:30Z"
+ },
+ {
+  "id": "w261205a09",
+  "lane": "lesson",
+  "seed": "L1309",
+  "text": "A big lead database can be mostly one country, so ask how many contacts fit your own market before you pay for it.\n\nOne held 19,928 valid contacts, but 14,855 were in the US and only 203 fit a European target customer.",
+  "means": "Bought contact lists may hardly cover your region, so request a count for your area before spending money on one.",
+  "at": "2026-12-05T04:44:30Z"
+ },
+ {
+  "id": "w261205a10",
+  "lane": "lesson",
+  "seed": "N26120302",
+  "text": "A low stock alert that counts items you cannot sell will stay quiet until nothing is left.\n\nCount only stock that can still go out, because one alert included items that had already failed review and only fired once the queue was truly empty.",
+  "means": "Make sure warnings about running low ignore unusable items, otherwise you hear about shortages only when it is already too late.",
+  "at": "2026-12-05T04:44:30Z"
+ },
+ {
+  "id": "w261205a11",
+  "lane": "lesson",
+  "seed": "N26113017",
+  "text": "A setup screen may ask you to log in to your whole domain account just to prove you own your website address.\n\nAdding the one verification record by hand does the same job, and that company never gets access to the rest of your domain settings.",
+  "means": "Prove domain ownership yourself with a single record instead of handing a service your full login and every setting behind it.",
+  "at": "2026-12-05T04:44:30Z"
+ },
+ {
+  "id": "w261205a12",
+  "lane": "lesson",
+  "seed": "L0960",
+  "text": "Before you pick a colour for your brand, look at the colours your competitors already use.\n\nOf 14 CRM tools, which are software for keeping customer records, 10 used blue, while none of 26 products used teal as its main colour.",
+  "means": "Checking what rivals look like shows which colours are crowded and which are free, so your brand can be told apart at a glance.",
+  "at": "2026-12-05T04:44:30Z"
+ },
+ {
+  "id": "w261205a13",
+  "lane": "builder",
+  "seed": "N26113013",
+  "text": "Test a web scraper from the place it will really run, because a site can block cloud servers that your laptop gets past.\n\nOne free scraper worked 4 times out of 4 from a laptop and 0 times out of 8 from cloud servers.",
+  "means": "A scraper that works at home may fail once hosted, since sites refuse data centre traffic, so trial it on the real server first.",
+  "at": "2026-12-05T04:44:30Z"
+ },
+ {
+  "id": "w261205a14",
+  "lane": "builder",
+  "seed": "N26113020",
+  "text": "When you write the prompt for an AI agent that runs on a schedule, list the tools it must never use.\n\nIn one test, an agent left to run alone sent a phone notification all by itself.",
+  "means": "Unattended agents will use any tool available, so spell out the forbidden ones in their instructions before letting them run.",
+  "at": "2026-12-05T04:44:30Z"
+ },
+ {
+  "id": "w261205a15",
+  "lane": "builder",
+  "seed": "N26113011",
+  "text": "Create every new scheduled AI job switched off.\n\nRun it once by hand, read its log and what it produced, and only then turn on the schedule.",
+  "means": "Prove a new automated job works with one supervised run before letting it fire on its own timetable.",
+  "at": "2026-12-05T04:44:30Z"
+ },
+ {
+  "id": "w261205a16",
+  "lane": "builder",
+  "seed": "N26113006",
+  "text": "Before you run a deploy script, which pushes your changes live, read everything else that script changes.\n\nOne run meant to change an alarm limit also reset the schedule, and a monitoring job quietly dropped from twice an hour to once a day.",
+  "means": "Scripts often touch more than the setting you care about, so check all their effects before running them to avoid silent damage.",
+  "at": "2026-12-05T04:44:30Z"
+ },
+ {
+  "id": "w261205a17",
+  "lane": "buyers",
+  "seed": "R26113001",
+  "text": "Out of 243 public reviews of automation sellers, 6 scored 3 or lower out of 5, and 3 of those 6 said the work took far longer than expected.\n\nOne buyer waited 3 months for a job meant to take one, so agree a delivery date in writing before you pay.",
+  "means": "Delays drive many unhappy reviews, so get a firm written deadline from any automation seller before money changes hands.",
+  "at": "2026-12-05T04:44:30Z"
  }
 ]
