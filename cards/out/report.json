@@ -1166,5 +1166,24 @@
   "reel_s": 7.0,
   "audio_id": "1719530634773795",
   "song": "Scott Dugdale - Disco Nights"
+ },
+ {
+  "id": "w261203a02",
+  "lane": "news",
+  "ok": false,
+  "slides": 4,
+  "images": [
+   "w261203a02-1.jpg",
+   "w261203a02-2.jpg",
+   "w261203a02-3.jpg",
+   "w261203a02-4.jpg"
+  ],
+  "cover": "real",
+  "proof_line": "Added click to view: in fullscreen outside VS Code, in a git repository and a window 110 columns or wider, click a file path in a reply or tool row to see the file beside the chat, at the line named",
+  "why": [
+   "slide 3: a word sits alone on the last line"
+  ],
+  "text": "Claude Code 2.1.335 lets you click a file path in a reply and see that file open beside the chat, at the line it names.\n\nIt works in fullscreen outside VS Code, inside a git repository, when your window is at least 110 columns wide.",
+  "at": 1796460157
  }
 ]
