@@ -2,14 +2,14 @@
 "on": true,
 "pool": {
 "opinion": 35,
-"motivation": 32,
+"motivation": 31,
 "lesson": 29,
 "builder": 30,
 "news": 8
 },
-"pool_total": 134,
+"pool_total": 133,
 "booked": 14,
-"next": "2026-12-05T15:00:00Z",
+"next": "2026-12-05T19:00:00Z",
 "missed": [],
 "problems": [],
 "rejected": [
@@ -328,11 +328,11 @@
 "In your customer records, never let one blank box mean both ",
 "Claude Code 2.1.335 lets you click a file path in a reply an",
 "Out of 243 public reviews of automation sellers, 6 scored 3 ",
+"Read the first quote you ever sent a customer, because it sh",
 "Hand a new helper a whole job from start to finish, not just",
 "Quote a fixed price for the job rather than an hourly rate, ",
 "Put your working hours in the first email you send any new c",
 "Choose one AI assistant for your whole business and learn it",
-"Read the first quote you ever sent a customer, because it sh",
 "One big customer who pays most of your bills feels safe righ",
 "Nobody will tell people about your best work while you keep ",
 "Learn enough about your own bookkeeping to read the numbers,",
@@ -463,5 +463,5 @@
 "Create every new scheduled AI job switched off.\n\nRun it once",
 "Before you run a deploy script, which pushes your changes li"
 ],
-"at": "2026-12-05T13:24:08.692Z"
+"at": "2026-12-05T16:24:10.549Z"
 }
