@@ -4,11 +4,12 @@
 "opinion": 35,
 "motivation": 32,
 "lesson": 29,
-"builder": 26,
-"news": 9
+"builder": 30,
+"news": 8,
+"buyers": 1
 },
-"pool_total": 131,
-"booked": 13,
+"pool_total": 135,
+"booked": 14,
 "next": "2026-12-05T11:00:00Z",
 "missed": [],
 "problems": [],
@@ -206,7 +207,12 @@
 "L1309",
 "N26120302",
 "N26113017",
-"L0960"
+"L0960",
+"N26113013",
+"N26113020",
+"N26113011",
+"N26113006",
+"R26113001"
 ],
 "recent": [
 "Before you hire someone for a task, do it yourself for a wee",
@@ -321,6 +327,7 @@
 "An automation that answers a cancellation by creating or can",
 "Google has released Gemini 4 Live for fast spoken conversati",
 "In your customer records, never let one blank box mean both ",
+"Claude Code 2.1.335 lets you click a file path in a reply an",
 "Hand a new helper a whole job from start to finish, not just",
 "Quote a fixed price for the job rather than an hourly rate, ",
 "Put your working hours in the first email you send any new c",
@@ -433,7 +440,6 @@
 "A faster AI model for your voice agent can be worse at recov",
 "Split a long instruction file for your AI assistant into a s",
 "When you tell AI helpers to save their results to a file, ch",
-"Claude Code 2.1.335 lets you click a file path in a reply an",
 "ElevenLabs Enterprise workspaces can now ask its API for the",
 "The makers of Scarlet, a free AI video editor, posted on X t",
 "Google's Gemini API now lets an AI agent take new rules or n",
@@ -451,7 +457,12 @@
 "A big lead database can be mostly one country, so ask how ma",
 "A low stock alert that counts items you cannot sell will sta",
 "A setup screen may ask you to log in to your whole domain ac",
-"Before you pick a colour for your brand, look at the colours"
+"Before you pick a colour for your brand, look at the colours",
+"Test a web scraper from the place it will really run, becaus",
+"When you write the prompt for an AI agent that runs on a sch",
+"Create every new scheduled AI job switched off.\n\nRun it once",
+"Before you run a deploy script, which pushes your changes li",
+"Out of 243 public reviews of automation sellers, 6 scored 3 "
 ],
-"at": "2026-12-05T07:24:13.455Z"
+"at": "2026-12-05T10:24:07.675Z"
 }
