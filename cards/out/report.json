@@ -1132,22 +1132,39 @@
   "id": "w261203a01",
   "lane": "news",
   "ok": true,
-  "slides": 4,
+  "slides": 3,
   "images": [
    "w261203a01-1.jpg",
    "w261203a01-2.jpg",
-   "w261203a01-3.jpg",
-   "w261203a01-4.jpg"
+   "w261203a01-3.jpg"
   ],
-  "cover": "real",
-  "proof_line": "Gemini 4 Live Translate reduces wait times for live speech translation across more than 70 languages.",
+  "cover": "text (safe redraw)",
+  "proof_line": null,
   "why": [],
   "text": "Google has released Gemini 4 Live for fast spoken conversations and Gemini 4 Live Translate for live speech translation across more than 70 languages.\n\nYou can try both today in the Gemini app, Google Translate and Google AI Studio.",
-  "at": 1796438563,
+  "at": 1796449352,
+  "safe": true,
   "reel": "w261203a01-reel.mp4",
   "reel_sheet": "w261203a01-reel-sheet.jpg",
-  "reel_s": 14.5,
-  "audio_id": "1577747737223798",
-  "song": "LAVLO - On It"
+  "reel_s": 10.5,
+  "audio_id": "665857722143060",
+  "song": "Giulio Cercato - Play To Win"
+ },
+ {
+  "id": "w261126a16",
+  "lane": "lesson",
+  "ok": true,
+  "why": [],
+  "size": 80,
+  "font": true,
+  "photo": 432,
+  "margin": 131,
+  "text": "In your customer records, never let one blank box mean both that nobody asked and that the answer was no.\n\nAdd a separate choice for not checked yet, so whoever reads it later knows whether to ask.",
+  "at": 1796449352,
+  "reel": "w261126a16-reel.mp4",
+  "reel_sheet": "w261126a16-reel-sheet.jpg",
+  "reel_s": 7.0,
+  "audio_id": "1719530634773795",
+  "song": "Scott Dugdale - Disco Nights"
  }
 ]
