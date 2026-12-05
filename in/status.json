@@ -2,14 +2,14 @@
 "on": true,
 "pool": {
 "opinion": 35,
-"motivation": 26,
-"lesson": 25,
+"motivation": 32,
+"lesson": 29,
 "builder": 26,
-"news": 7
+"news": 9
 },
-"pool_total": 119,
-"booked": 14,
-"next": "2026-12-05T07:00:00Z",
+"pool_total": 131,
+"booked": 13,
+"next": "2026-12-05T11:00:00Z",
 "missed": [],
 "problems": [],
 "rejected": [
@@ -200,7 +200,13 @@
 "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/",
 "https://github.com/anthropics/claude-code/releases/tag/v2.1.336",
 "https://github.com/openai/codex/releases/tag/rust-v0.174.0",
-"https://elevenlabs.io/docs/changelog/2026/11/30"
+"https://elevenlabs.io/docs/changelog/2026/11/30",
+"https://github.com/anthropics/claude-code/releases/tag/v2.1.337",
+"https://x.com/claudeai/status/2128507514912407674",
+"L1309",
+"N26120302",
+"N26113017",
+"L0960"
 ],
 "recent": [
 "Before you hire someone for a task, do it yourself for a wee",
@@ -433,7 +439,19 @@
 "Google's Gemini API now lets an AI agent take new rules or n",
 "Claude Code 2.1.336 lets you answer an agent teammate's requ",
 "OpenAI's Codex 0.174.0 turns its /status command into a tabb",
-"ElevenLabs Studio can now design a voice from a written desc"
+"ElevenLabs Studio can now design a voice from a written desc",
+"Claude Code 2.1.337 lets you install a plugin, an add on for",
+"Claude posted on X that Claude is now on Apple Watch, so you",
+"Decide what you will say when a customer calls your price to",
+"Stop checking what your competitors post and spend that time",
+"Raising your price will cost you some of the customers you h",
+"No customer owes you a reply, so make each follow up shorter",
+"Before you launch a new service, plan what you would do if m",
+"Reply to a harsh review once, briefly and politely, and then",
+"A big lead database can be mostly one country, so ask how ma",
+"A low stock alert that counts items you cannot sell will sta",
+"A setup screen may ask you to log in to your whole domain ac",
+"Before you pick a colour for your brand, look at the colours"
 ],
-"at": "2026-12-05T04:24:11.055Z"
+"at": "2026-12-05T07:24:13.455Z"
 }
