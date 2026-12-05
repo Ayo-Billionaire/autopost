@@ -3,13 +3,13 @@
 "pool": {
 "opinion": 35,
 "motivation": 26,
-"lesson": 26,
+"lesson": 25,
 "builder": 26,
 "news": 7
 },
-"pool_total": 120,
+"pool_total": 119,
 "booked": 14,
-"next": "2026-12-05T03:00:00Z",
+"next": "2026-12-05T07:00:00Z",
 "missed": [],
 "problems": [],
 "rejected": [
@@ -314,6 +314,7 @@
 "If you keep getting customers you do not enjoy working with,",
 "An automation that answers a cancellation by creating or can",
 "Google has released Gemini 4 Live for fast spoken conversati",
+"In your customer records, never let one blank box mean both ",
 "Hand a new helper a whole job from start to finish, not just",
 "Quote a fixed price for the job rather than an hourly rate, ",
 "Put your working hours in the first email you send any new c",
@@ -329,7 +330,6 @@
 "Use AI to read your customer complaints and reviews before y",
 "Send a short written summary after every call with a custome",
 "Give a customer two prices to choose from, not a long menu o",
-"In your customer records, never let one blank box mean both ",
 "Say the full date back whenever a customer books for next We",
 "A scheduled job that downloads the same tool fresh on every ",
 "When you summarise an AI agent's log by keeping only its tex",
@@ -435,5 +435,5 @@
 "OpenAI's Codex 0.174.0 turns its /status command into a tabb",
 "ElevenLabs Studio can now design a voice from a written desc"
 ],
-"at": "2026-12-05T01:24:24.657Z"
+"at": "2026-12-05T04:24:11.055Z"
 }
