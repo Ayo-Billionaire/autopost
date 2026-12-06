@@ -1277,23 +1277,22 @@
   "id": "w261203b01",
   "lane": "news",
   "ok": true,
-  "slides": 5,
+  "slides": 3,
   "images": [
    "w261203b01-1.jpg",
    "w261203b01-2.jpg",
-   "w261203b01-3.jpg",
-   "w261203b01-4.jpg",
-   "w261203b01-5.jpg"
+   "w261203b01-3.jpg"
   ],
-  "cover": "real",
+  "cover": "text (safe redraw)",
   "proof_line": null,
   "why": [],
   "text": "The makers of Scarlet, a free AI video editor, posted on X that it can now turn your long videos into vertical shorts and clips automatically.\n\nIt runs on the Claude, ChatGPT or Gemini plan you already pay for.",
-  "at": 1796546585,
+  "at": 1796557339,
+  "safe": true,
   "reel": "w261203b01-reel.mp4",
   "reel_sheet": "w261203b01-reel-sheet.jpg",
-  "reel_s": 18.5,
-  "audio_id": "1057409882044849",
-  "song": "Corduroy Egg - Happy Go Lucky"
+  "reel_s": 10.5,
+  "audio_id": "1852688158814799",
+  "song": "Company Money - Hypnotized (Instrumental)"
  }
 ]
