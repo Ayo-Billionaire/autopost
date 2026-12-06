@@ -120,62 +120,6 @@
 "text": "Joint statement on transition to post-quantum cryptography. Related articles Expanding our partnership with GSA to bring Claude to all levels of government View more A joint statement from Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI, and Oracle : We strongly support the guidance issued by the U.S. government urging organizations to move to the algorithms in the National Institute of Standards and Technology (NIST) Post-Quantum Cryptography (PQC) standards and to accelerate the migration as soon as possible. We are working to support organizations and governments in implementing this change across the internet."
 },
 {
-"url": "https://elevenlabs.io/docs/changelog/2026/12/2",
-"by": "ElevenLabs",
-"title": "December 2, 2026",
-"at": "2026-12-02T21:56Z",
-"kind": "news",
-"text": "December 2, 2026. Skip to navigation December 2, 2026 December 2, 2026 Workspaces Enterprise workspace usage endpoint : Added POST /v1/workspace/analytics/usage to return workspace usage spend and billed quantity over time in whole UTC day buckets ( interval_seconds as a multiple of 86400 ). The new endpoint is more accurate and contains more detailed data about cost breakdowns. Enterprise workspaces must use this endpoint. Workspaces moving to enterprise can switch to POST /v1/workspace/analytics/usage ahead of their transition. DesktopMenu) -->"
-},
-{
-"url": "https://openai.com/index/the-demand-for-frontier-intelligence",
-"by": "OpenAI",
-"title": "The demand for frontier intelligence",
-"at": "2026-12-02T20:07Z",
-"kind": "news",
-"text": "The demand for frontier intelligence. OpenAI December 2, 2026 Research The demand for frontier intelligence Business users now send three times as many requests to large reasoning models as they did seven months ago. By Elliott Mokski and Suproteem Sarkar Share Reasoning models, which are typically used to work on harder problems over longer time horizons, have been at the core of AI capability improvements for the last two years. A central question in the economics of model training is how people and organizations choose to use more capable models for their work. In a new report from OpenAI Economic Research, we analyze how businesses use OpenAI\u2019s frontier reasoning models. 1 By studying how people and organizations use frontier models, we can see both where demand for more capable AI is emerging and how that demand may change as capabilities improve. In our study, we looked at changes in business user 2 behavior around the release of three new AI model families this year: GPT\u20115.5 in April, GPT\u20115.6 in July, and GPT\u20116 in early September. The results of our study show that: Business users are making more requests to frontier models. Technical roles and departments use frontier models more often. Departments with larger gains in benchmark performance see faster growth in frontier-model usage. Business users are making more requests to frontier models The number of requests to large reasoning models has grown at a higher rate than the overall number of model requests in our sample. In the period between April 20 and November 22, pictured in the chart below, we found that weekly frontier-model requests per active business user increased 3.5x, while overall requests per active user increased 1.4x. Users in technical fields use frontier models more often Our study also analyz"
-},
-{
-"url": "https://www.anthropic.com/research/wellbeing-ai-use",
-"by": "Anthropic",
-"title": "How AI use relates to wellbeing among Claude users",
-"at": "2026-12-02T18:05Z",
-"kind": "news",
-"text": "How AI use relates to wellbeing among Claude users. 01 How are Claude users doing? Is AI good for the people who use it? Similar questions have been asked of technologies like smartphones, video games, and social media\u2014often well after they were already widely integrated into everyday life. We have the opportunity to study AI\u2019s impacts sooner. This study is an early attempt at tackling this big and novel question. Research on earlier technologies provides one place to start. How and why people use a technology (for example, whether their use feels deliberate or compulsive , or whether they want to use it or feel pressured to) can be more closely tied to wellbeing than the amount of time they spend on it. The relationship between use and wellbeing can also vary by age , gender, and platform . To find out whether the same is true of AI, we ran a paid observational study of around 2,000 Claude users, examining how their wellbeing related to their AI use. This included a longitudinal follow-up with around 600 of them six months later. We asked participants about four wellbeing-related measures\u2014their general life satisfaction (a standard measure of wellbeing) and three psychological needs that can support wellbeing: Capabilities: How confident you are in your skills. Self-knowledge: How well you know your mind, ideas, and decision-making process. Relationships: How strong your connections with other people feel. These measures are loosely based on self-determination theory , a framework psychologists have used since the 1980s. It holds that wellbeing is underpinned by a small set of basic psychological needs across cultures , and it has been previously applied to technology use. We also chose these three metrics because we expect that these are areas where AI\u2019s impacts might"
-},
-{
-"url": "https://www.anthropic.com/research/finding-logic-bugs",
-"by": "Anthropic",
-"title": "Finding logic bugs without general-purpose bug oracles",
-"at": "2026-12-02T17:15Z",
-"kind": "news",
-"text": "Finding logic bugs without general-purpose bug oracles. 01 Introduction Marius Fleischer, Alex Matrosov, Nicholas Carlini, Milad Nasr Logic bugs occur when software behaves in conflict with the implicit rules that govern how it should work (i.e., its invariants). These bugs are harder than usual to discover because developers are limited in the tools they can use to find them. Most general-purpose detection tools rely on general-purpose \u201cbug oracles\u201d\u2014automated checks that recognize incorrect program behavior, like a program crashing or accessing memory incorrectly. Logic bugs, however, do not usually cause these kinds of failures, which means they require different methods. In this post, we describe and evaluate several ways of using LLMs to identify logic bugs. We developed a benchmark of 21 historical (i.e., since-patched) logic bugs that we collected from the change history of open-source codebases, and then tested out several new methods. Across our testing, simpler techniques\u2014such as using LLMs to perform agentic code reviews\u2014achieved the best results. Our results suggest that recent LLMs are capable of identifying logic bugs without human guidance or specialized tooling. Introduction The discovery of memory safety bugs relies heavily on robust bug oracles (e.g., sanitizers), combined with automated tools such as fuzzers or static analysis. But a lack of such tooling makes automated discovery for other bug classes, especially logic bugs, much more difficult\u2014or sometimes even impossible. Sanitizers can detect memory safety bugs without any understanding of program logic, since an invalid memory access is a bug in any program. Logic bugs, on the other hand, depend on program invariants and context. As these are program-specific and often implicit, predetermined heuri"
-},
-{
-"url": "https://deepmind.google/blog/introducing-gemini-4-live-and-gemini-4-live-translate/",
-"by": "Google DeepMind",
-"title": "Introducing Gemini 4 Live & Gemini 4 Live Translate",
-"at": "2026-12-02T17:08Z",
-"kind": "news",
-"text": "Introducing Gemini 4 Live & Gemini 4 Live Translate. Introducing Gemini 4 Live and Gemini 4 Live Translate Dec 02, 2026 | x.com Facebook LinkedIn Mail Copy link Gemini 4 Live and Gemini 4 Live Translate deliver faster, higher-quality, real-time audio experiences with proactive video and live translation across 70+ languages and over 2,000 expressive voices. Bo Li Principal Research Scientist Evan Crew Member of Technical Staff, On behalf of the Gemini Audio Team Share x.com Facebook LinkedIn Mail Copy link . Inlining them here makes them available in the DOM for the page. --> Your browser does not support the audio element. Listen to article [[duration]] minutes This content is generated by Google AI. Generative AI is experimental Voice Speed Voice Speed 0.75X 1X 1.5X 2X Read AI-generated summary We\u2019re introducing Gemini 4 Live and Gemini 4 Live Translate to provide faster, more natural real-time voice interactions and speech translation. These models reduce latency and improve reasoning, helping you communicate and complete tasks more effectively across languages and devices. You can try these updates today in the Gemini app, Google Translate, and Google AI Studio, or look for them in our upcoming intelligent eyewear launching on December 10. Summaries were generated by Google AI. Generative AI is experimental. We're introducing Gemini 4 Live and Gemini 4 Live Translate to provide faster, more natural voice interactions. Gemini 4 Live cuts audio latency by over 3x and offers adjustable thinking levels for complex tasks. Gemini 4 Live Translate reduces wait times for live speech translation across more than 70 languages. Developers can access over 2,000 preset voices, custom voice replication, and proactive video in Google AI Studio. These models are rolling out to the "
-},
-{
-"url": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt",
-"by": "OpenAI",
-"title": "Bringing dots to more people in ChatGPT",
-"at": "2026-12-02T15:02Z",
-"kind": "news",
-"text": "Bringing dots to more people in ChatGPT. OpenAI December 2, 2026 Product Bringing dots to more people in ChatGPT Now with ChatGPT Plus, you get a remarkably capable, proactive assistant. Share We\u2019re bringing dots to ChatGPT Plus worldwide and expanding availability across plans to the European Economic Area (EEA), the UK, and Switzerland. Dots are now available globally on Plus, Pro, Business Standard, and Business Premium plans and are enabled by default on ChatGPT Enterprise. Dots are remarkably capable, proactive personal assistants that can take on ongoing responsibilities. They learn what matters to you, get things done your way, and find ways to help before you ask. In everyday life, your dot will: Save you money by catching an unexpected increase in your internet bill and look for a better deal. Notice that a TV you bought a few weeks ago is on sale for $300 cheaper, check the store\u2019s price-match policy, and start a refund request once you approve. Keep an eye out for apartments across websites that match your budget and preferences. Spot a scheduling conflict at the volunteer event you\u2019re organizing and help rearrange shifts. Help you build a website and create a launch video to get your side hustle off the ground, then keep looking for leads as your business grows. At work, that same proactive help means your dot can: Find a promising lead overnight and help you tailor your pitch, update your deck, edit a short demo, and identify a partner who could help you win the deal. Flag a bug that could disrupt your launch and help fix it before your announcement goes out. Keep your sales pipeline moving by tracking what you\u2019ve promised each prospect, flagging deals that go quiet, and drafting follow-ups that pick up where you left off. Your dot spots what needs to be do"
-},
-{
-"url": "https://elevenlabs.io/docs/changelog/2026/12/1",
-"by": "ElevenLabs",
-"title": "December 1, 2026",
-"at": "2026-12-02T11:16Z",
-"kind": "news",
-"text": "December 1, 2026. Skip to navigation December 1, 2026 December 1, 2026 Image & Video GPT Image 1.5 retired : OpenAI discontinued GPT Image 1.5 on December 1, 2026. The model has been removed from the Image & Video model picker and no longer generates. Existing generations remain available in your history. API requests with model_id set to gpt-image-1.5 fail with a 410 model_retired error. Change model_id to gpt-image-2.5-sunburst to use GPT Image 2.5 Sunburst instead. The values you send today are all valid on GPT Image 2.5 Sunburst, but quality now defaults to high (was medium ) and aspect_ratio to 16:9 (was 1:1 ). Set both explicitly to keep your current output. See the image models table for the parameters it accepts. Transparent backgrounds : GPT Image 2.5 Sunburst and GPT Image 2.5 Flare accept a background setting of transparent , opaque , or auto in the app, in Flows, and on the API . If you used transparent backgrounds on GPT Image 1.5, send background: \"transparent\" to keep them. Flows moved to GPT Image 2.5 Sunburst : Saved flows that used GPT Image 1.5 now use GPT Image 2.5 Sunburst. Each node that was moved shows a banner. GPT Image 1 retired : GPT Image 1 ( gpt-image-1 ) was retired on October 23, 2026, when OpenAI discontinued it. API requests that name it are refused. Use gpt-image-2.5-sunburst instead. DesktopMenu) -->"
-},
-{
 "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.337",
 "by": "Claude Code",
 "title": "v2.1.337",
@@ -192,6 +136,15 @@
 "text": "n8n v2 published 2026-12-04. ## [2.50.7](https://github.com/n8n-io/n8n/compare/n8n@2.50.6...n8n@2.50.7) (2026-12-04) ### Bug Fixes * **core:** Catch throwing non-enumerable cause getters in Error transfer ([#46218](https://github.com/n8n-io/n8n/issues/46218)) ([3ea614a](https://github.com/n8n-io/n8n/commit/3ea614a970ed5549d1fc956bf6e6c0d1ddda822e)) * **core:** Only clear leader key on shutdown if this instance still holds it ([#46044](https://github.com/n8n-io/n8n/issues/46044)) ([e5cf8a1](https://github.com/n8n-io/n8n/commit/e5cf8a1153e346cc62926b65cc481767e1cf98af)) * **core:** Validate the resolved request target before dispatch ([#46080](https://github.com/n8n-io/n8n/issues/46080)) ([ffb5d30](https://github.com/n8n-io/n8n/commit/ffb5d30141858459e6aa2d96068efb3004dacdd6)) ### Features * **core:** Expose the agent service accounts flag to the editor ([#46263](https://github.com/n8n-io/n8n/issues/46263)) ([7ad8662](https://github.com/n8n-io/n8n/commit/7ad8662ed351126edb490369984ab77e2f4293bb)) * **core:** Manage the data redaction enforcement scope with an environment variable ([#46064](https://github.com/n8n-io/n8n/issues/46064)) ([ea1d9ca](https://github.com/n8n-io/n8n/commit/ea1d9ca651f78143be26a69e63e9a88de5d02c55)) * **core:** Pass a host context from an agent run to its tool handlers ([#46264](https://github.com/n8n-io/n8n/issues/46264)) ([7407545](https://github.com/n8n-io/n8n/commit/74075458c8b50ac6f67cb1307ced85187ace74b7)) * **editor:** Make QuickJS the default expression engine of the editor ([#46344](https://github.com/n8n-io/n8n/issues/46344)) ([304ce84](https://github.com/n8n-io/n8n/commit/304ce84ecb6ebc46d30896ab304eb43e8341c243))"
 },
 {
+"url": "https://www.instagram.com/p/DgaeHULgBpB/",
+"by": "evolving.ai",
+"title": "\ud83d\udea8\ud83d\udd10 Anthropic says an unreleased Claude model has discovered a theoretical way to attack the mathematics behind encryption designed to withst",
+"at": "2026-12-01T17:02:42+0000",
+"kind": "news",
+"radar": true,
+"text": "evolving.ai carried by the Instagram page evolving.ai (5885 likes): \ud83d\udea8\ud83d\udd10 Anthropic says an unreleased Claude model has discovered a theoretical way to attack the mathematics behind encryption designed to withstand future quantum computers.\n\nThe company published four research papers on November 30, after sharing its findings with independent cryptographers and the US government.\n\nThe key findings:\n\n\u2022 Claude discovered the results, with AI models producing 132 machine-verifiable mathematical proofs of main theorems.\n\u2022 The research targets the math behind two major US post-quantum security standards.\n\u2022 The attack remains impractical against encryption used today.\n "
+},
+{
 "url": "https://x.com/OpenAI/status/2128136924430991456",
 "by": "OpenAI",
 "title": "Dots are now included in Plus, Pro, Business, and Enterprise plans worldwide.\n\nYes, even for the EU, the UK, Iceland, Norway, Switzerland, a",
@@ -199,15 +152,6 @@
 "kind": "news",
 "radar": true,
 "text": "OpenAI posted on X (15340 likes): Dots are now included in Plus, Pro, Business, and Enterprise plans worldwide.\n\nYes, even for the EU, the UK, Iceland, Norway, Switzerland, and Liechtenstein.\n\nRolling out now in ChatGPT.\n\nhttps://t.co/us2OBydGs3 "
-},
-{
-"url": "https://www.youtube.com/watch?v=p-44TsNnK6A",
-"by": "OpenAI",
-"title": "Dots are now available to Plus users worldwide.. Dots are now available to all Plus, Pro, Business, and Enterprise users worldwide. \n\nYes, e",
-"at": "2026-12-02T14:54:43+00:00",
-"kind": "news",
-"radar": true,
-"text": "OpenAI posted on X (3193 likes): Dots are now available to Plus users worldwide.. Dots are now available to all Plus, Pro, Business, and Enterprise users worldwide. \n\nYes, even in the EU, the UK, Iceland, Norway, Switzerland, and Liechtenstein.\n\nWe\u2019re also rolling out an update to the ChatGPT mobile app for all Plus and Pro users. It gives you faster access to your dot and the features you use most.\n\nPin your go-to features to the tab bar or tap the new More tab to find your ne "
 },
 {
 "url": "https://x.com/OpenAI/status/2128235894683648028",

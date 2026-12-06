@@ -5,11 +5,11 @@
 "motivation": 31,
 "lesson": 29,
 "builder": 29,
-"news": 8
+"news": 7
 },
-"pool_total": 132,
+"pool_total": 131,
 "booked": 14,
-"next": "2026-12-05T23:00:00Z",
+"next": "2026-12-06T03:00:00Z",
 "missed": [],
 "problems": [],
 "rejected": [
@@ -330,6 +330,7 @@
 "Out of 243 public reviews of automation sellers, 6 scored 3 ",
 "Read the first quote you ever sent a customer, because it sh",
 "A scheduled job that downloads the same tool fresh on every ",
+"ElevenLabs Enterprise workspaces can now ask its API for the",
 "Hand a new helper a whole job from start to finish, not just",
 "Quote a fixed price for the job rather than an hourly rate, ",
 "Put your working hours in the first email you send any new c",
@@ -440,7 +441,6 @@
 "A faster AI model for your voice agent can be worse at recov",
 "Split a long instruction file for your AI assistant into a s",
 "When you tell AI helpers to save their results to a file, ch",
-"ElevenLabs Enterprise workspaces can now ask its API for the",
 "The makers of Scarlet, a free AI video editor, posted on X t",
 "Google's Gemini API now lets an AI agent take new rules or n",
 "Claude Code 2.1.336 lets you answer an agent teammate's requ",
@@ -463,5 +463,5 @@
 "Create every new scheduled AI job switched off.\n\nRun it once",
 "Before you run a deploy script, which pushes your changes li"
 ],
-"at": "2026-12-05T22:24:10.441Z"
+"at": "2026-12-06T01:24:11.746Z"
 }
