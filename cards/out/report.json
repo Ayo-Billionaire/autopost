@@ -1272,5 +1272,28 @@
   "reel_s": 7.0,
   "audio_id": "268459045824051",
   "song": "Sleeping Lion - Pachelbel Canon In D Remix (Mike Block)"
+ },
+ {
+  "id": "w261203b01",
+  "lane": "news",
+  "ok": true,
+  "slides": 5,
+  "images": [
+   "w261203b01-1.jpg",
+   "w261203b01-2.jpg",
+   "w261203b01-3.jpg",
+   "w261203b01-4.jpg",
+   "w261203b01-5.jpg"
+  ],
+  "cover": "real",
+  "proof_line": null,
+  "why": [],
+  "text": "The makers of Scarlet, a free AI video editor, posted on X that it can now turn your long videos into vertical shorts and clips automatically.\n\nIt runs on the Claude, ChatGPT or Gemini plan you already pay for.",
+  "at": 1796546585,
+  "reel": "w261203b01-reel.mp4",
+  "reel_sheet": "w261203b01-reel-sheet.jpg",
+  "reel_s": 18.5,
+  "audio_id": "1057409882044849",
+  "song": "Corduroy Egg - Happy Go Lucky"
  }
 ]
