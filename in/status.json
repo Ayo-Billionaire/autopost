@@ -8,8 +8,8 @@
 "news": 7
 },
 "pool_total": 130,
-"booked": 14,
-"next": "2026-12-06T07:00:00Z",
+"booked": 13,
+"next": "2026-12-06T11:00:00Z",
 "missed": [],
 "problems": [],
 "rejected": [
@@ -463,5 +463,5 @@
 "Create every new scheduled AI job switched off.\n\nRun it once",
 "Before you run a deploy script, which pushes your changes li"
 ],
-"at": "2026-12-06T04:24:09.344Z"
+"at": "2026-12-06T07:24:07.293Z"
 }
