@@ -3,13 +3,13 @@
 "pool": {
 "opinion": 35,
 "motivation": 31,
-"lesson": 29,
 "builder": 29,
+"lesson": 28,
 "news": 7
 },
-"pool_total": 131,
+"pool_total": 130,
 "booked": 14,
-"next": "2026-12-06T03:00:00Z",
+"next": "2026-12-06T07:00:00Z",
 "missed": [],
 "problems": [],
 "rejected": [
@@ -331,6 +331,7 @@
 "Read the first quote you ever sent a customer, because it sh",
 "A scheduled job that downloads the same tool fresh on every ",
 "ElevenLabs Enterprise workspaces can now ask its API for the",
+"Say the full date back whenever a customer books for next We",
 "Hand a new helper a whole job from start to finish, not just",
 "Quote a fixed price for the job rather than an hourly rate, ",
 "Put your working hours in the first email you send any new c",
@@ -345,7 +346,6 @@
 "Use AI to read your customer complaints and reviews before y",
 "Send a short written summary after every call with a custome",
 "Give a customer two prices to choose from, not a long menu o",
-"Say the full date back whenever a customer books for next We",
 "When you summarise an AI agent's log by keeping only its tex",
 "Send your offer to the customer you think is too big for you",
 "Being nervous before a sales call does not mean you are bad ",
@@ -463,5 +463,5 @@
 "Create every new scheduled AI job switched off.\n\nRun it once",
 "Before you run a deploy script, which pushes your changes li"
 ],
-"at": "2026-12-06T01:24:11.746Z"
+"at": "2026-12-06T04:24:09.344Z"
 }
