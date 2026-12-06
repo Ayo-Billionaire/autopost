@@ -136,15 +136,6 @@
 "text": "n8n v2 published 2026-12-04. ## [2.50.7](https://github.com/n8n-io/n8n/compare/n8n@2.50.6...n8n@2.50.7) (2026-12-04) ### Bug Fixes * **core:** Catch throwing non-enumerable cause getters in Error transfer ([#46218](https://github.com/n8n-io/n8n/issues/46218)) ([3ea614a](https://github.com/n8n-io/n8n/commit/3ea614a970ed5549d1fc956bf6e6c0d1ddda822e)) * **core:** Only clear leader key on shutdown if this instance still holds it ([#46044](https://github.com/n8n-io/n8n/issues/46044)) ([e5cf8a1](https://github.com/n8n-io/n8n/commit/e5cf8a1153e346cc62926b65cc481767e1cf98af)) * **core:** Validate the resolved request target before dispatch ([#46080](https://github.com/n8n-io/n8n/issues/46080)) ([ffb5d30](https://github.com/n8n-io/n8n/commit/ffb5d30141858459e6aa2d96068efb3004dacdd6)) ### Features * **core:** Expose the agent service accounts flag to the editor ([#46263](https://github.com/n8n-io/n8n/issues/46263)) ([7ad8662](https://github.com/n8n-io/n8n/commit/7ad8662ed351126edb490369984ab77e2f4293bb)) * **core:** Manage the data redaction enforcement scope with an environment variable ([#46064](https://github.com/n8n-io/n8n/issues/46064)) ([ea1d9ca](https://github.com/n8n-io/n8n/commit/ea1d9ca651f78143be26a69e63e9a88de5d02c55)) * **core:** Pass a host context from an agent run to its tool handlers ([#46264](https://github.com/n8n-io/n8n/issues/46264)) ([7407545](https://github.com/n8n-io/n8n/commit/74075458c8b50ac6f67cb1307ced85187ace74b7)) * **editor:** Make QuickJS the default expression engine of the editor ([#46344](https://github.com/n8n-io/n8n/issues/46344)) ([304ce84](https://github.com/n8n-io/n8n/commit/304ce84ecb6ebc46d30896ab304eb43e8341c243))"
 },
 {
-"url": "https://www.youtube.com/watch?v=JlOGuapN_5k",
-"by": "OpenAI",
-"title": "Cooking with Codex: Ep. 2. In this episode of Cooking with Codex, Astra helps build a grilled cheese simulator that lets you stretch the mel",
-"at": "2026-12-01T19:24:18+00:00",
-"kind": "news",
-"radar": true,
-"text": "OpenAI posted on X (2023 likes): Cooking with Codex: Ep. 2. In this episode of Cooking with Codex, Astra helps build a grilled cheese simulator that lets you stretch the melted cheese, while the real sandwich cooks on the stove.\n\nAlso covered: creating GIFs with ChatGPT Images 2.6, classifying text and images with the Decisions API, and what\u2019s new in GPT-6.2 Astra and Sol.\n\nThijs Simonian joins to show how he uses Astra and a few cameras to guide a robot a "
-},
-{
 "url": "https://x.com/OpenAI/status/2128136924430991456",
 "by": "OpenAI",
 "title": "Dots are now included in Plus, Pro, Business, and Enterprise plans worldwide.\n\nYes, even for the EU, the UK, Iceland, Norway, Switzerland, a",
@@ -179,5 +170,14 @@
 "kind": "news",
 "radar": true,
 "text": "Claude posted on X (20761 likes): Claude is now on Apple Watch. Start a voice conversation from your wrist, or continue a recent one.\n\nAvailable on all plans. Update the Claude app on your iPhone to get started. "
+},
+{
+"url": "https://x.com/OfficialLoganK/status/2128985771411673205",
+"by": "Logan Kilpatrick",
+"title": "We just rolled out instant quota tier upgrades in the Gemini API so you can keep scaling up Neon usage with zero friction.\n\nWe also made som",
+"at": "Fri Dec 04 22:52:17 +0000 2026",
+"kind": "news",
+"radar": true,
+"text": "Logan Kilpatrick posted on X (7189 likes): We just rolled out instant quota tier upgrades in the Gemini API so you can keep scaling up Neon usage with zero friction.\n\nWe also made some caching improvements which is driving cache hit rates in many cases to be &gt;10% higher! @OfficialLoganK replied: \"We just rolled out instant quota tier upgrades in the Gemini API so you can keep scaling up Neon usage with zero friction.\n\nWe also made some caching improvements which is driving cache hit rates in many cases to be &gt;10% higher!\""
 }
 ]

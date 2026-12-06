@@ -4,12 +4,12 @@
 "opinion": 35,
 "motivation": 31,
 "builder": 29,
-"lesson": 28,
+"lesson": 27,
 "news": 6
 },
-"pool_total": 129,
+"pool_total": 128,
 "booked": 14,
-"next": "2026-12-06T11:00:00Z",
+"next": "2026-12-06T15:00:00Z",
 "missed": [],
 "problems": [],
 "rejected": [
@@ -333,6 +333,7 @@
 "ElevenLabs Enterprise workspaces can now ask its API for the",
 "Say the full date back whenever a customer books for next We",
 "The makers of Scarlet, a free AI video editor, posted on X t",
+"When you want an AI to write more simply, give it a hard lim",
 "Hand a new helper a whole job from start to finish, not just",
 "Quote a fixed price for the job rather than an hourly rate, ",
 "Put your working hours in the first email you send any new c",
@@ -362,7 +363,6 @@
 "Pause new work for any customer whose last invoice is overdu",
 "Tell customers when an AI wrote the reply they are reading.\n",
 "Say no to a job you cannot finish on time, even when you nee",
-"When you want an AI to write more simply, give it a hard lim",
 "Ignore the score out of 10 that an AI gives your writing.\n\nT",
 "Never tell an AI to check a website when it cannot open webs",
 "Before you build a spreadsheet of leads for new software, op",
@@ -463,5 +463,5 @@
 "Create every new scheduled AI job switched off.\n\nRun it once",
 "Before you run a deploy script, which pushes your changes li"
 ],
-"at": "2026-12-06T10:24:06.999Z"
+"at": "2026-12-06T13:24:15.525Z"
 }
