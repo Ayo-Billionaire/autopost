@@ -3,12 +3,12 @@
 "pool": {
 "opinion": 35,
 "motivation": 30,
-"builder": 29,
 "lesson": 27,
+"builder": 28,
 "news": 6
 },
-"pool_total": 127,
-"booked": 13,
+"pool_total": 126,
+"booked": 14,
 "next": "2026-12-06T23:00:00Z",
 "missed": [],
 "problems": [],
@@ -335,6 +335,7 @@
 "The makers of Scarlet, a free AI video editor, posted on X t",
 "When you want an AI to write more simply, give it a hard lim",
 "One big customer who pays most of your bills feels safe righ",
+"When you summarise an AI agent's log by keeping only its tex",
 "Hand a new helper a whole job from start to finish, not just",
 "Quote a fixed price for the job rather than an hourly rate, ",
 "Put your working hours in the first email you send any new c",
@@ -348,7 +349,6 @@
 "Use AI to read your customer complaints and reviews before y",
 "Send a short written summary after every call with a custome",
 "Give a customer two prices to choose from, not a long menu o",
-"When you summarise an AI agent's log by keeping only its tex",
 "Send your offer to the customer you think is too big for you",
 "Being nervous before a sales call does not mean you are bad ",
 "When you break a promise to a customer, make the next promis",
@@ -463,5 +463,5 @@
 "Create every new scheduled AI job switched off.\n\nRun it once",
 "Before you run a deploy script, which pushes your changes li"
 ],
-"at": "2026-12-06T19:24:13.429Z"
+"at": "2026-12-06T22:24:13.931Z"
 }

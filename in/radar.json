@@ -1,426 +1,7 @@
 {
-"at": "2026-12-06T19:23:57.129475+00:00",
+"at": "2026-12-06T22:24:02.567591+00:00",
 "x_at": "2026-12-06T19:23:57.129475+00:00",
 "stories": [
-{
-"seen": "2026-12-02T19:23:58.787944+00:00",
-"id": "2128191064435802542",
-"url": "https://x.com/AnthropicAI/status/2128191064435802542",
-"by": "Anthropic",
-"handle": "AnthropicAI",
-"avatar": "https://pbs.twimg.com/profile_images/1798110641414443008/XP8gyBaY_400x400.jpg",
-"verified": true,
-"text": "How is AI use connected to people\u2019s wellbeing?\n\nWe ran a paid observational study that surveyed ~2,000 Claude users about their life satisfaction, capabilities, relationships, and self-knowledge. Then we followed up with ~600 of them six months later and compared their answers with data on their AI use.\n\nWe found that how much people used AI didn\u2019t say much about their wellbeing. What mattered more was how they used AI\u2014in particular, people who used AI more intentionally tended to also have higher wellbeing. There was also a small dip in how capable people felt over the six months, which was steepest among 18- to 24-year-olds, the group that used AI the least intentionally.\n\nThis is early research. The links we found were modest, and because our study was observational, we can\u2019t say what causes what. But it\u2019s a start to understanding how AI use may affect people\u2019s wellbeing, while the technology is still relatively new.\n\nRead more:",
-"at": "Wed Dec 02 18:14:24 +0000 2026",
-"likes": 1895,
-"replies_n": 417,
-"views": 303419,
-"media": [],
-"pages": [
-"Jack Roberts",
-"airesearches",
-"evolving.ai",
-"godofprompt",
-"nick_saraev",
-"therundownai"
-],
-"score": 38.34,
-"launch": false
-},
-{
-"seen": "2026-12-02T19:23:58.787944+00:00",
-"id": "2128146567425331643",
-"url": "https://x.com/gdb/status/2128146567425331643",
-"by": "Greg Brockman",
-"handle": "gdb",
-"avatar": "https://pbs.twimg.com/profile_images/1347621377503711233/bHg3ipfD_400x400.jpg",
-"verified": true,
-"text": "dots are a product that combines delight and utility, excited that so many more people can now have a dot helping them",
-"at": "Wed Dec 02 15:17:35 +0000 2026",
-"likes": 1026,
-"replies_n": 124,
-"views": 63368,
-"media": [],
-"pages": [],
-"score": 0.93,
-"launch": false
-},
-{
-"seen": "2026-12-02T19:23:58.787944+00:00",
-"id": "2128148538475552819",
-"url": "https://x.com/OpenAIDevs/status/2128148538475552819",
-"by": "OpenAI Developers",
-"handle": "OpenAIDevs",
-"avatar": "https://pbs.twimg.com/profile_images/2022002720971096064/l3Kyt4qt_400x400.jpg",
-"verified": true,
-"text": "to everyone who +1\u2019d \u201cwhen EU?\u201d\n\nwe\u2019ll close this issue. your dot can pick up the next one.\n\nset yours up in ChatGPT to triage bug reports, write and test fixes, and open PRs for review.",
-"at": "Wed Dec 02 15:25:25 +0000 2026",
-"likes": 910,
-"replies_n": 104,
-"views": 61846,
-"media": [
-"https://pbs.twimg.com/media/HYipmHoawAAqYaN.jpg"
-],
-"pages": [],
-"score": 18.8,
-"launch": false
-},
-{
-"seen": "2026-12-02T19:23:58.787944+00:00",
-"id": "2128176059686248660",
-"url": "https://x.com/GoogleDeepMind/status/2128176059686248660",
-"by": "Google DeepMind",
-"handle": "GoogleDeepMind",
-"avatar": "https://pbs.twimg.com/profile_images/1695024885070737408/-M-HSH5P_400x400.jpg",
-"verified": false,
-"text": "We\u2019re releasing two new Gemini Audio models:\n\n\ud83d\udd35 Gemini 4 Live: Fast, natural voice conversations, plus optional thinking for complex tasks.\n\n\ud83d\udd35 Gemini 4 Live Translate: Quicker, more accurate spoken translation across 70+ languages.",
-"at": "Wed Dec 02 17:14:46 +0000 2026",
-"likes": 4040,
-"replies_n": 251,
-"views": 189345,
-"media": [
-"https://pbs.twimg.com/media/HYjKM8EXIAAD36p.jpg"
-],
-"pages": [
-"Matt Wolfe"
-],
-"score": 38.86,
-"launch": true,
-"top_replies": [
-{
-"user": "truthinthemid",
-"name": "Truth in the Mid",
-"avatar": "https://pbs.twimg.com/profile_images/2100260402659471362/k_CBSeBw_400x400.jpg",
-"verified": true,
-"text": "You should make it clearer in the Gemini app which live model is being used. There is no way knowing which live model it is using, and people will mistakenly assume live 4 is dumb when they are still using live 3.5.",
-"likes": 3,
-"at": "Wed Dec 02 22:45:07 +0000 2026"
-}
-]
-},
-{
-"seen": "2026-12-02T19:23:58.787944+00:00",
-"id": "2116190648378544472",
-"url": "https://x.com/AlphaSignalAI/status/2116190648378544472",
-"by": "AlphaSignal",
-"handle": "AlphaSignalAI",
-"avatar": "https://pbs.twimg.com/profile_images/2075723299808858112/brKd14tg_400x400.jpg",
-"verified": true,
-"text": "AlphaSignal scans arXiv, HuggingFace, GitHub, and X every day and surfaces the top 1% of AI developments that actually matter to engineers. \n\nOne daily briefing that filters 500+ sources down to the models, papers, and repos worth knowing about.",
-"at": "Fri Oct 30 15:29:02 +0000 2026",
-"likes": 1040,
-"replies_n": 34,
-"views": 4590699,
-"media": [],
-"pages": [
-"evolving.ai"
-],
-"score": 3.63,
-"launch": false
-},
-{
-"seen": "2026-12-02T19:23:58.787944+00:00",
-"id": "2128136924430991456",
-"url": "https://x.com/OpenAI/status/2128136924430991456",
-"by": "OpenAI",
-"handle": "OpenAI",
-"avatar": "https://pbs.twimg.com/profile_images/1885410181409820672/ztsaR0JW_400x400.jpg",
-"verified": true,
-"text": "Dots are now included in Plus, Pro, Business, and Enterprise plans worldwide.\n\nYes, even for the EU, the UK, Iceland, Norway, Switzerland, and Liechtenstein.\n\nRolling out now in ChatGPT.\n\nhttps://t.co/us2OBydGs3",
-"at": "Wed Dec 02 14:39:16 +0000 2026",
-"likes": 15340,
-"replies_n": 1200,
-"views": 3265227,
-"media": [
-"https://pbs.twimg.com/media/HYipmHoawAAqYaN.jpg"
-],
-"pages": [],
-"score": 44.67,
-"launch": true,
-"top_replies": []
-},
-{
-"seen": "2026-12-02T19:23:58.787944+00:00",
-"id": "2128170496172900581",
-"url": "https://x.com/OpenAIDevs/status/2128170496172900581",
-"by": "OpenAI Developers",
-"handle": "OpenAIDevs",
-"avatar": "https://pbs.twimg.com/profile_images/2022002720971096064/l3Kyt4qt_400x400.jpg",
-"verified": true,
-"text": "",
-"at": "Wed Dec 02 16:52:40 +0000 2026",
-"likes": 436,
-"replies_n": 30,
-"views": 61140,
-"media": [],
-"pages": [],
-"score": 10.32,
-"launch": false
-},
-{
-"seen": "2026-12-02T19:23:58.787944+00:00",
-"id": "2128203645791641664",
-"url": "https://x.com/OpenAIDevs/status/2128203645791641664",
-"by": "OpenAI Developers",
-"handle": "OpenAIDevs",
-"avatar": "https://pbs.twimg.com/profile_images/2022002720971096064/l3Kyt4qt_400x400.jpg",
-"verified": true,
-"text": "The easiest way to build with OpenAI APIs is now also the easiest way to migrate to them.\n\nThe OpenAI Developers plugin for ChatGPT and Codex now has a new skill built in to migrate existing LLM apps to the OpenAI Responses API.",
-"at": "Wed Dec 02 19:04:23 +0000 2026",
-"likes": 907,
-"replies_n": 94,
-"views": 101805,
-"media": [],
-"pages": [],
-"score": 18.77,
-"launch": false
-},
-{
-"seen": "2026-12-02T19:23:58.787944+00:00",
-"id": "2128148913991397700",
-"url": "https://x.com/claudeai/status/2128148913991397700",
-"by": "Claude",
-"handle": "claudeai",
-"avatar": "https://pbs.twimg.com/profile_images/1950950107937185792/QOfEjFoJ_400x400.jpg",
-"verified": true,
-"text": "A look inside Sydney\u2019s @garvaninstitute, where scientists are working with Claude to understand what causes disease and develop new medicines.",
-"at": "Wed Dec 02 15:26:54 +0000 2026",
-"likes": 4385,
-"replies_n": 228,
-"views": 291891,
-"media": [
-"https://pbs.twimg.com/media/HYi06E2XsAASNXy.jpg"
-],
-"pages": [],
-"score": 20.95,
-"launch": false
-},
-{
-"seen": "2026-12-02T19:23:58.787944+00:00",
-"id": "2128193948124619259",
-"url": "https://x.com/OpenAI/status/2128193948124619259",
-"by": "OpenAI",
-"handle": "OpenAI",
-"avatar": "https://pbs.twimg.com/profile_images/1885410181409820672/ztsaR0JW_400x400.jpg",
-"verified": true,
-"text": "Customers can now run our models inside their own data centers with AWS AI Factories through Amazon Bedrock.\n\n@AWScloud builds and operates the dedicated infrastructure. Inference stays within the customer's security perimeter, and teams can use the same Amazon Bedrock APIs they use in AWS Regions.",
-"at": "Wed Dec 02 18:25:51 +0000 2026",
-"likes": 3782,
-"replies_n": 264,
-"views": 692737,
-"media": [],
-"pages": [],
-"score": 20.77,
-"launch": false
-},
-{
-"seen": "2026-12-02T19:23:58.787944+00:00",
-"id": "2128176360392663172",
-"url": "https://x.com/GoogleAI/status/2128176360392663172",
-"by": "Google AI",
-"handle": "GoogleAI",
-"avatar": "https://pbs.twimg.com/profile_images/2057682346074058752/zTpu89C1_400x400.jpg",
-"verified": true,
-"text": "Introducing Gemini 4 Live and Gemini 4 Live Translate, our new native audio models that bring faster speeds, higher quality, more natural multilingual conversations, and live audiovisual experiences that see your world and respond \u2b07\ufe0f\ud83e\uddf5",
-"at": "Wed Dec 02 17:15:58 +0000 2026",
-"likes": 4365,
-"replies_n": 94,
-"views": 380146,
-"media": [],
-"pages": [],
-"score": 35.5,
-"launch": true
-},
-{
-"seen": "2026-12-02T19:23:58.787944+00:00",
-"id": "2128177250336166383",
-"url": "https://x.com/OfficialLoganK/status/2128177250336166383",
-"by": "Logan Kilpatrick",
-"handle": "OfficialLoganK",
-"avatar": "https://pbs.twimg.com/profile_images/1943787288955084800/QOl7OJMc_400x400.jpg",
-"verified": true,
-"text": "Gemini 4 Live and Gemini 4 Live Translate are here!! A huge step towards real-time conversational AI, with 2,000 preset voices, 3x faster time to first audio, custom voice replication, proactive video, faster translation, and more!  Available in the Gemini API right now.",
-"at": "Wed Dec 02 17:19:30 +0000 2026",
-"likes": 4029,
-"replies_n": 295,
-"views": 211240,
-"media": [
-"https://pbs.twimg.com/media/HYjN66UacAADTp8.jpg",
-"https://pbs.twimg.com/media/HYjN66UbwAAWxQ9.jpg",
-"https://pbs.twimg.com/media/HYjN66TaAAALiCv.jpg"
-],
-"pages": [],
-"score": 21.0,
-"launch": false
-},
-{
-"seen": "2026-12-02T19:23:58.787944+00:00",
-"id": "2119191093262635335",
-"url": "https://x.com/Unalignedapp/status/2119191093262635335",
-"by": "Unaligned",
-"handle": "Unalignedapp",
-"avatar": "https://pbs.twimg.com/profile_images/2119133259464331264/fxxpe-bO_400x400.jpg",
-"verified": true,
-"text": "Tired of AI that says \u201cI can\u2019t help with that\u201d? \n\nUnaligned GLM-5.3 gives straight answers.",
-"at": "Sat Nov 07 22:11:43 +0000 2026",
-"likes": 563,
-"replies_n": 0,
-"views": 4362169,
-"media": [],
-"pages": [],
-"score": 0.28,
-"launch": false
-},
-{
-"seen": "2026-12-02T19:23:58.787944+00:00",
-"id": "2128172448981885077",
-"url": "https://x.com/MistralAI/status/2128172448981885077",
-"by": "Mistral",
-"handle": "MistralAI",
-"avatar": "https://pbs.twimg.com/profile_images/1996905418065375232/mzwynOLB_400x400.jpg",
-"verified": true,
-"text": "GLM-5.4 is available on Mistral Cloud. Day 0.\nCongrats to the team at https://t.co/DzXDHE1YcP on the launch!\n\nThis is the first model built on https://t.co/DzXDHE1YcP's Loop Transformer architecture, which adds reasoning depth without adding parameters. GLM-5.4 also takes images, so your agents can work from UI screenshots and architecture diagrams.\n\nHead over to https://t.co/7KkaApPhF6 to try it out.",
-"at": "Wed Dec 02 17:00:26 +0000 2026",
-"likes": 1311,
-"replies_n": 89,
-"views": 90600,
-"media": [
-"https://pbs.twimg.com/media/HYiAZeJWUAAFoS7.jpg"
-],
-"pages": [
-"nick_saraev"
-],
-"score": 21.95,
-"launch": false
-},
-{
-"seen": "2026-12-02T19:23:58.787944+00:00",
-"id": "2128176058906399018",
-"url": "https://x.com/sundarpichai/status/2128176058906399018",
-"by": "Sundar Pichai",
-"handle": "sundarpichai",
-"avatar": "https://pbs.twimg.com/profile_images/2051799620062429184/AL8CoAUG_400x400.jpg",
-"verified": true,
-"text": "Today we\u2019re launching Gemini 4 Live + Gemini 4 Live Translate.\n\nGemini 4 Live is over 3x faster (0.39s TTFA) compared to Gemini 3.8 Live and reaches 79.6% on Tau Voice v2 with high thinking for multi-step tasks.\n\nGemini 4 Live Translate supports 70+ languages and nearly halves initial wait times, handling complex pairs like English-to-Hindi with natural, everyday phrasing.",
-"at": "Wed Dec 02 17:14:46 +0000 2026",
-"likes": 10821,
-"replies_n": 539,
-"views": 630742,
-"media": [
-"https://pbs.twimg.com/media/HYjGHDGbAAAjuEs.jpg",
-"https://pbs.twimg.com/media/HYjGKhEaIAEOvk4.jpg"
-],
-"pages": [],
-"score": 15.21,
-"launch": false
-},
-{
-"seen": "2026-12-02T19:23:58.787944+00:00",
-"id": "2128185898470908147",
-"url": "https://x.com/AravSrinivas/status/2128185898470908147",
-"by": "Aravind Srinivas",
-"handle": "AravSrinivas",
-"avatar": "https://pbs.twimg.com/profile_images/2099903483457703936/U-W6QQk__400x400.jpg",
-"verified": true,
-"text": "In late October and early November, an attacker ran an autonomous AI agent against Perplexity for two weeks trying to steal Amazon Bedrock credentials for frontier model access. At its peak, it sent roughly 48,000 requests in 13 minutes. 1/n",
-"at": "Wed Dec 02 17:53:52 +0000 2026",
-"likes": 11031,
-"replies_n": 319,
-"views": 1430961,
-"media": [],
-"pages": [
-"Matthew Berman"
-],
-"score": 17.58,
-"launch": false
-},
-{
-"seen": "2026-12-02T19:23:58.787944+00:00",
-"id": "ig:https://www.instagram.com/p/DgawMUYEwAs/",
-"url": "https://www.instagram.com/p/DgawMUYEwAs/",
-"by": "googlegemini",
-"page": "googlegemini",
-"text": "That\u2019s a wrap on November. Swipe through for a recap on all the latest Gemini Drops \ud83d\udc49\n\nGemini 4 Neon combines frontier reasoning with speed to power everything from creative ideas to complex analysis and research.\n\nSwitch from Chat to Task in Gemini to hand off everyday to-dos like booking appointments and organizing your schedule.\n\nAvailability and features vary. Limits apply. Supervise closely, interrupt when needed. 18+.\n\nLet Gemini handle repetitive tasks on your Mac in a separate window while you stay focused and approve every action.\n\nComputer use in the Gemini app for Mac is available i",
-"at": "2026-12-01T19:40:40+0000",
-"likes": 5665,
-"views": null,
-"replies_n": 120,
-"source": "instagram",
-"media": [
-"https://scontent-iad3-1.cdninstagram.com/v/t51.82787-15/939098913_17962106244315621_3312191872759857279_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=110&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_eui2=AeFlXPU4CoImNvz5cPXnieuLGo1ernhUM30ajV6ueFQzfWsGKPwffcCfO2d6k0cCser_1flWr4YEdjh66jW4dm7D&_nc_ohc=wOlfhss_d-UQ7kNvwHvacup&_nc_oc=AdoEPeySrikC5mjUhqhN_Mn4G1y0KZT7b2M86pbkFZFlgiGNorgLpzwYA1r636MZ6ig&_nc_zt=23&_nc_ht=scontent-iad3-1.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=dDzuNyViC2BPdw2b6eaAtg&_nc_ct=RQosPBUKFQ4AAAA&oh=00_AQUYMeJUzpEDEaqDkhUbhTTA0R883NY-mFluIvDcvLmVEA&oe=6B17A639"
-],
-"pages": [
-"evolving.ai"
-],
-"score": 24.23,
-"launch": false
-},
-{
-"seen": "2026-12-02T19:23:58.787944+00:00",
-"id": "yt:https://www.youtube.com/watch?v=p-44TsNnK6A",
-"url": "https://www.youtube.com/watch?v=p-44TsNnK6A",
-"by": "OpenAI",
-"page": "OpenAI",
-"text": "Dots are now available to Plus users worldwide.. Dots are now available to all Plus, Pro, Business, and Enterprise users worldwide. \n\nYes, even in the EU, the UK, Iceland, Norway, Switzerland, and Liechtenstein.\n\nWe\u2019re also rolling out an update to the ChatGPT mobile app for all Plus and Pro users. It gives you faster access to your dot and the features you use most.\n\nPin your go-to features to the tab bar or tap the new More tab to find your ne",
-"at": "2026-12-02T14:54:43+00:00",
-"likes": 3193,
-"views": 31933,
-"replies_n": 0,
-"source": "youtube",
-"media": [
-"https://i1.ytimg.com/vi/p-44TsNnK6A/hqdefault.jpg"
-],
-"pages": [],
-"score": 34.6,
-"launch": true
-},
-{
-"seen": "2026-12-02T22:23:52.681402+00:00",
-"id": "ig:https://www.instagram.com/p/DgcZdVYgMtC/",
-"url": "https://www.instagram.com/p/DgcZdVYgMtC/",
-"by": "evolving.ai",
-"page": "evolving.ai",
-"text": "Google DeepMind just released CellGemma, a free, open AI model that predicts how human cells respond to drugs before researchers test them in a lab.\n\nThe model has already helped scientists at the University of Pennsylvania identify drugs that make previously resistant thyroid cancer cells vulnerable to immunotherapy. \n\nResearchers confirmed the findings in laboratory experiments, successfully eliminating cancer cells that had previously survived the treatment.\n\nSome details about CellGemma:\n\n\u2192 Trained on over 564 million cell states\n\u2192 Ran over one million virtual simulations involving 15,000 ",
-"at": "2026-12-02T11:00:01+0000",
-"likes": 7949,
-"views": null,
-"replies_n": 100,
-"source": "instagram",
-"media": [
-"https://scontent-iad3-1.cdninstagram.com/v/t51.82787-15/940454110_18025145426959228_8226555280856232353_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=104&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMiJ9&_nc_eui2=AeFT7oJYifrE7dxNfFAlNgNY8_wGi5LGF5Dz_AaLksYXkAkD7rNQlTS5RlF_zJBYZMcFE-LojOastsClUjrJ9mC0&_nc_ohc=j4rZXOAAhZgQ7kNvwFj2klk&_nc_oc=AdotRWfVQM8aNjnCu98AICv4kfRnzsg3iGdK6rvz2j5Ib5oAfXDIjONpDRdPL-Qa57Q&_nc_zt=23&_nc_ht=scontent-iad3-1.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=NN1dSyOZ7YBtkva-b95ulQ&_nc_ct=FQQ1CCw8FQoVAgAAAA&oh=00_AQUcQmW9YQrLBVtz1_88UaMNH18BFp1dtbUTb1z0agGd5A&oe=6B1870AB"
-],
-"pages": [
-"nick_saraev"
-],
-"score": 22.31,
-"launch": true
-},
-{
-"seen": "2026-12-02T22:23:52.681402+00:00",
-"id": "ig:https://www.instagram.com/p/Dgatx4AHDP7/",
-"url": "https://www.instagram.com/p/Dgatx4AHDP7/",
-"by": "godofprompt",
-"page": "godofprompt",
-"text": "Comment \u00abSTARTER\u00bb and I\u2019ll DM you the AI Starter Pack \ud83c\udfac\n\nA faceless history page is getting millions of views with short cartoons like this one. No camera, no voice actor, no animator. One Claude skill does the script, the characters, the shots and the video.\n\nThis post gives you that skill in 7 parts. Paste them into Claude as one message, or save them as a skill so it works every time. Part 7 finds brands that pay $500 for one video and writes the pitch for you.\n\nWant more skills like this, ready to use? The AI Starter Pack has the Claude Skills course, a pack of ready skills and 11 guides f",
-"at": "2026-12-01T19:19:35+0000",
-"likes": 5767,
-"views": null,
-"replies_n": 4806,
-"source": "instagram",
-"media": [
-"https://scontent-sea5-2.cdninstagram.com/v/t51.82787-15/939630222_18027127283956776_2456807646210035595_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=111&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_eui2=AeFH68XPFRHTMqEyjxq9LuemA65i_jQryeEDrmL-NCvJ4TGS3ZthN9qouB2VepVGZB2LUYhZi6ccs0_gSHpuz477&_nc_ohc=ONcKRW1uvPoQ7kNvwHn62HA&_nc_oc=AdqSBOHuK-tn2LExuv0geT0eAk85zeSJmizyDXC3AVx5gj2it1CvFo-UbpS1Pz4DV2M&_nc_zt=23&_nc_ht=scontent-sea5-2.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=yJSFMpXHCYcTLMEUZjNBLA&_nc_ct=RQosPBUKFQoAAAA&oh=00_AQWJJnShgTczM-r3vjgEqfVZzPQCmAcBJ2kl0dHXXVh8GQ&oe=6B177A6E"
-],
-"pages": [
-"Jack Roberts",
-"Nick Saraev",
-"Zapier",
-"evolving.ai",
-"nick_saraev",
-"theaipage"
-],
-"score": 38.88,
-"launch": false
-},
 {
 "seen": "2026-12-03T01:23:51.973747+00:00",
 "id": "2128275305320399293",
@@ -474,10 +55,9 @@
 "https://pbs.twimg.com/amplify_video_thumb/2128235859032043520/img/vaBORdCHcsyY9-i8.jpg"
 ],
 "pages": [
-"Matt Wolfe",
 "Nick Saraev"
 ],
-"score": 40.81,
+"score": 37.81,
 "launch": true,
 "top_replies": []
 },
@@ -662,10 +242,9 @@
 "views": 43651987,
 "media": [],
 "pages": [
-"evolving.ai",
 "theaiautomationsociety"
 ],
-"score": 51.0,
+"score": 48.0,
 "launch": false
 },
 {
@@ -701,10 +280,9 @@
 "views": 4591352,
 "media": [],
 "pages": [
-"evolving.ai",
 "theaiautomationsociety"
 ],
-"score": 26.55,
+"score": 23.55,
 "launch": false
 },
 {
@@ -947,13 +525,12 @@
 "media": [],
 "pages": [
 "Jono Catliff",
-"Zapier",
 "evolving.ai",
 "godofprompt",
 "nick_saraev",
 "theaipage"
 ],
-"score": 41.5,
+"score": 38.5,
 "launch": true,
 "top_replies": [
 {
@@ -1068,10 +645,9 @@
 "pages": [
 "airesearches",
 "rowancheung",
-"theaiautomationsociety",
 "theaipage"
 ],
-"score": 28.8,
+"score": 25.8,
 "launch": false
 },
 {
@@ -1090,10 +666,9 @@
 "https://scontent-sjc3-1.cdninstagram.com/v/t51.82787-15/940860910_18025276820959228_3540835896521329975_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=109&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_eui2=AeEszYCqzoeu5Fn40dHi8DHOIGzF7d48kzEgbMXt3jyTMTXVAumML-WzwZBR2l6ue9quqhsWnnFjbnkCvJdoPwZB&_nc_ohc=pYx1hfmzDbUQ7kNvwFyqprl&_nc_oc=AdriBNoPfDYEiNbidpuWJD3hynyXX5X8A6isxzjEuEZ33uemqTtfMvGfTlj5e-0YzT0&_nc_zt=23&_nc_ht=scontent-sjc3-1.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=G2yOMFtvBwSk-KdS8Jggjw&_nc_ct=FQQ1Ciw8FQoVAgAAAA&oh=00_AQWF3jDbmLzLYspNfWdqOI8Eb8OhCahBSMLvB6F_e5p2Zg&oe=6B19766C"
 ],
 "pages": [
-"Matt Wolfe",
 "theaiautomationsociety"
 ],
-"score": 18.56,
+"score": 15.56,
 "launch": false
 },
 {
@@ -1150,10 +725,8 @@
 "replies_n": 428,
 "views": 331005,
 "media": [],
-"pages": [
-"Matt Wolfe"
-],
-"score": 15.58,
+"pages": [],
+"score": 12.58,
 "launch": false
 },
 {
@@ -1312,12 +885,11 @@
 "https://scontent-iad3-2.cdninstagram.com/v/t51.82787-15/943146711_18025343801959228_2430910804431691527_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=105&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_eui2=AeFuttjaix0zQQdpNDRNtkAFMhAyevwVwPwyEDJ6_BXA_KPIfQPK27d8FNp_5olAn356f422nidjHfmUI6uir_am&_nc_ohc=KWDeKcj4rSsQ7kNvwHEA910&_nc_oc=AdqIqA1RuFCnlxAhhVFA8IELb8F8uOdfhOLQacJwqqqymVvLnOxtacJvhtZyTmxs6jU&_nc_zt=23&_nc_ht=scontent-iad3-2.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=Cw-N3-6Hz-JwBH0iN9vpIw&_nc_ct=FQQ1Ciw8FQoVCgAAAA&oh=00_AQUFBh0MrZhPsC-l-8R5KVorkSED6J_fu809GU93eWnDsA&oe=6B1A4D60"
 ],
 "pages": [
-"Matt Wolfe",
 "airesearches",
 "theaiautomationsociety",
 "theaipage"
 ],
-"score": 23.63,
+"score": 20.63,
 "launch": false
 },
 {
@@ -1489,10 +1061,9 @@
 "https://scontent-iad6-1.cdninstagram.com/o1/v/t2/f2/m86/AQPhAcqSXb6pX8KoUpi6F4S50fHVnGBbgMxvP7JTx0qc5nrtwpgP4KNL0yJIBiND43Nc22UI_FO-tA-v40S2VgNfr21MRTsKjTiG8XU.mp4?_nc_cat=101&_nc_sid=5e9851&_nc_ht=scontent-iad6-1.cdninstagram.com&_nc_ohc=IGLaQZYaCpYQ7kNvwGGCDq6&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uQ0xJUFMuQzMuNzIwLmRhc2hfYmFzZWxpbmVfMV92MSIsInhwdl9hc3NldF9pZCI6Mjg5NjAxMDY1NTM2NTk4NDUsImFzc2V0X2FnZV9kYXlzIjoxLCJ2aV91c2VjYXNlX2lkIjoxMDA5OSwiZHVyYXRpb25fcyI6NzQsInVybGdlbl9zb3VyY2UiOiJ3d3cifQ%3D%3D&ccb=17-1&vs=90adfaaadbfd38fb&_nc_vs=HBksFQIYUmlnX3hwdl9yZWVsc19wZXJtYW5lbnRfc3JfcHJvZC83QTk0Njg1QzZCMkI0MDg3ODg3OUVCQjRCMzFCODYzRl92aWRlb19kYXNoaW5pdC5tcDQVAALIARIAFQIYUWlnX3hwdl9wbGFjZW1lbnRfcGVybWFuZW50X3YyLzVBRjdEMDY1MjA3OTRBODNCNUExNDJDNTdGMTJCQ0YxX2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACaKx878h8TxZhUCKAJDMywXQFKEOVgQYk4YEmRhc2hfYmFzZWxpbmVfMV92MREAdf4HZeadAQA&_nc_gid=6_Hdq4n1J0auqBggjvMeGA&edm=AJ-jyNUEAAAA&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_eui2=AeG1aFjskUqWPm-e4S_FrfPQYLHdYaVZDtpgsd1hpVkO2m2aaVAnPc_Jk53uXsfz8q1Pzd3yS2vPF_PyMft9LMne&_nc_enc=U0hrXQv08_3nJYe48po7MNgZdEt5ugDGLlJrnreCVsBknbz5pXmU9rVo7XGSGAeXf9_LrVUInBRrSMmfRN9z9tWf3ZZTApd7PWnaV373YFgE_yaNYhpyUxc3Tj7oHC5_YCKC&oh=00_AQXsRFz7Z_WsGYW8E3GRWk5Ug27Zfs801nDACL06CzSJ1g&oe=6B15E9CE"
 ],
 "pages": [
-"Matt Wolfe",
 "airesearches"
 ],
-"score": 9.78,
+"score": 6.78,
 "launch": false
 },
 {
@@ -1604,8 +1175,8 @@
 "https://i2.ytimg.com/vi/yetJtXkN96M/hqdefault.jpg"
 ],
 "pages": [
-"Nate Herk",
-"Zapier"
+"Jack Roberts",
+"Nate Herk"
 ],
 "score": 14.06,
 "launch": false
@@ -1736,9 +1307,10 @@
 "https://scontent-iad3-1.cdninstagram.com/v/t51.82787-15/919829914_17985287859125096_5707043110877030661_n.heic?stp=dst-jpg_e35_tt6&_nc_cat=101&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_eui2=AeE4DE3VMOX504wC_wSEQ5lBNm-Ts5Yv4rY2b5Ozli_itrASOfU8kLf1MBxm1LTNWa5GRQcpm1qD5Adfpzy4X0Gn&_nc_ohc=C_Er-kEOcsoQ7kNvwF3b2UC&_nc_oc=Adqz1sJzKhq9DqiRan9f6TT9A6ZAHt_0LGZuNL11heABwv0MRSnwW-0hN0zJD06Grzs&_nc_zt=23&_nc_ht=scontent-iad3-1.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=sNWHrOC28TG97GVZGu6SfA&_nc_ct=FQQ1Ciw8FQoVAgAAAA&oh=00_AQX8LOnlCbQOCtkzJx3P5mBWRdsIwQgHwxiYpDJFE7o2lw&oe=6B19B0E7"
 ],
 "pages": [
+"Jack Roberts",
 "theaipage"
 ],
-"score": 14.61,
+"score": 17.61,
 "launch": false
 },
 {
@@ -1818,10 +1390,8 @@
 "replies_n": 64,
 "views": 68534,
 "media": [],
-"pages": [
-"Matt Wolfe"
-],
-"score": 36.46,
+"pages": [],
+"score": 33.46,
 "launch": true
 },
 {
@@ -2134,21 +1704,18 @@
 "pages": [
 "Jack Roberts",
 "Jono Catliff",
-"Matt Wolfe",
 "Matthew Berman",
 "Nate Herk",
 "Nick Saraev",
-"Zapier",
 "airesearches",
 "duncanrogoff",
 "evolving.ai",
 "godofprompt",
 "nick_saraev",
 "theaiautomationsociety",
-"theaipage",
-"therundownai"
+"theaipage"
 ],
-"score": 53.41,
+"score": 44.41,
 "launch": false
 },
 {
@@ -2166,10 +1733,8 @@
 "media": [
 "https://scontent-sea5-2.cdninstagram.com/v/t51.82787-15/942596734_18025449827959228_3618656333092906780_n.heic?stp=dst-jpg_e35_tt6&_nc_cat=102&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_eui2=AeFFSZO-DPbh_1cJTcq4CCBxwE9e5rliyOnAT17muWLI6fNUKzo8B6yvoqRq2HAM2TyylCpOZHioxsLfOFM2wNyg&_nc_ohc=aCzU5DIASBYQ7kNvwH5brDo&_nc_oc=AdoKQrTqfLC98FI07QbWV89moSgBw7xpmi-zVviBxiEyYQWUnJXJDxqOFaMSdf8FLpQ&_nc_zt=23&_nc_ht=scontent-sea5-2.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=7lcfMOM_lmDlRSikYWtYog&_nc_ct=FQQ1Ciw8FQoVAgAAAA&oh=00_AQWX_CrgIJwUwno3_hzVKtshYIIqPARnb1WdKfVxC0ocXg&oe=6B1B7164"
 ],
-"pages": [
-"Matt Wolfe"
-],
-"score": 6.85,
+"pages": [],
+"score": 3.85,
 "launch": false
 },
 {
@@ -2262,18 +1827,18 @@
 "page": "evolving.ai",
 "text": "I cannot wait to see what AI video looks like in 2027 and 2028.\n\nJust 3.6 years ago, generating a few seconds of coherent video was a major technical challenge. Today, anyone can create cinematic scenes with lifelike characters, convincing camera movements, detailed environments and synchronized sound from a simple text prompt.\n\nAnd we\u2019re still in the early years of this technology.\n\n\ud83c\udfa5: MinChoi on X",
 "at": "2026-12-05T11:57:17+0000",
-"likes": 22194,
+"likes": 22641,
 "views": null,
-"replies_n": 478,
+"replies_n": 485,
 "source": "instagram",
 "media": [
-"https://scontent-sea5-1.cdninstagram.com/o1/v/t2/f2/m86/AQOIOa8Zn0l-hNpkYkQY6fwIp06YcOBeJcE6LLsL1z-99AtXfADboRknWD0BOdtLZje952LQPssNhMqpJmC8-YaLZ5jeGyDqeqaV3cM.mp4?_nc_cat=107&_nc_sid=5e9851&_nc_ht=scontent-sea5-1.cdninstagram.com&_nc_ohc=OmRMrHZYLUYQ7kNvwHukG0u&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uQ0xJUFMuQzMuNzIwLmRhc2hfYmFzZWxpbmVfMV92MSIsInhwdl9hc3NldF9pZCI6MTY2NTUyNTA5ODY1MjkxNywiYXNzZXRfYWdlX2RheXMiOjEsInZpX3VzZWNhc2VfaWQiOjEwMDk5LCJkdXJhdGlvbl9zIjozMywidXJsZ2VuX3NvdXJjZSI6Ind3dyJ9&ccb=17-1&vs=6bb1415067314b10&_nc_vs=HBksFQIYUmlnX3hwdl9yZWVsc19wZXJtYW5lbnRfc3JfcHJvZC8xQjM1QzM0NjY5Mzg0OTY4QjNFNDIwMDAwMUQ5QkVFQ192aWRlb19kYXNoaW5pdC5tcDQVAALIARIAFQIYUWlnX3hwdl9wbGFjZW1lbnRfcGVybWFuZW50X3YyLzE5NTM2MjNBQjZDNTQ4QUE4NUJFNkYyNDFCQTREOTEyX2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACbqk_X9qLL1BRUCKAJDMywXQEDZmZmZmZoYEmRhc2hfYmFzZWxpbmVfMV92MREAdf4HZeadAQA&_nc_gid=7lcfMOM_lmDlRSikYWtYog&edm=AJ-jyNUEAAAA&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_eui2=AeGVWo3STvVl7LF2PwpXDIJWqTcuyMUriuypNy7IxSuK7B6U1RLqFr6SJjhXWCI8tzC1Vr93mWs9xR0Nvr0nGMHt&_nc_enc=U6Th127tniyuX0bDi6EaOCDS1ne1EPLDYJ7C88nCMo9iyiuS5Ji_DHkMws1dJGFhAFvIkFwKTj0dfwDvBECyewd2ey84jI5auXFtKM1TICng9mf9Dbj-bjUh97jCbQ-wewvl&oh=00_AQWBxoYYwzpdnHP8MV1ApOvaS0tRfQFwrrcTagQxDhhULw&oe=6B17A7F0"
+"https://scontent-sea5-1.cdninstagram.com/o1/v/t2/f2/m86/AQOIOa8Zn0l-hNpkYkQY6fwIp06YcOBeJcE6LLsL1z-99AtXfADboRknWD0BOdtLZje952LQPssNhMqpJmC8-YaLZ5jeGyDqeqaV3cM.mp4?_nc_cat=107&_nc_sid=5e9851&_nc_ht=scontent-sea5-1.cdninstagram.com&_nc_ohc=OmRMrHZYLUYQ7kNvwEFlx7y&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uQ0xJUFMuQzMuNzIwLmRhc2hfYmFzZWxpbmVfMV92MSIsInhwdl9hc3NldF9pZCI6MTY2NTUyNTA5ODY1MjkxNywiYXNzZXRfYWdlX2RheXMiOjEsInZpX3VzZWNhc2VfaWQiOjEwMDk5LCJkdXJhdGlvbl9zIjozMywidXJsZ2VuX3NvdXJjZSI6Ind3dyJ9&ccb=17-1&vs=6bb1415067314b10&_nc_vs=HBksFQIYUmlnX3hwdl9yZWVsc19wZXJtYW5lbnRfc3JfcHJvZC8xQjM1QzM0NjY5Mzg0OTY4QjNFNDIwMDAwMUQ5QkVFQ192aWRlb19kYXNoaW5pdC5tcDQVAALIARIAFQIYUWlnX3hwdl9wbGFjZW1lbnRfcGVybWFuZW50X3YyLzE5NTM2MjNBQjZDNTQ4QUE4NUJFNkYyNDFCQTREOTEyX2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACbqk_X9qLL1BRUCKAJDMywXQEDZmZmZmZoYEmRhc2hfYmFzZWxpbmVfMV92MREAdf4HZeadAQA&_nc_gid=ZObWC9SvCR2Dl8WJQxGscQ&edm=AJ-jyNUEAAAA&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_eui2=AeGVWo3STvVl7LF2PwpXDIJWqTcuyMUriuypNy7IxSuK7B6U1RLqFr6SJjhXWCI8tzC1Vr93mWs9xR0Nvr0nGMHt&_nc_enc=U6OUhPXNvU83kPLo4IzXkImJZH8igc-2gQrptA9Jw_4BM4AjzBH4JZIe6iJR3oeqKU0uY9VJOH0D2LH-fVCbqsUvhSH_7Rz67rrZ_untMsooYYVfbXBOtr3eJ7wbLbu_p3xP&oh=00_AQWFUiGzzSciAV7FN2yzpB2fvpfSoZ6Y_VVwnys_Ki-jig&oe=6B17A7F0"
 ],
 "pages": [
 "airesearches",
 "godofprompt"
 ],
-"score": 18.69,
+"score": 18.94,
 "launch": false
 },
 {
@@ -2284,20 +1849,19 @@
 "page": "evolving.ai",
 "text": "Jensen Huang may have sat alone at the Senate witness table, but seated directly behind him was a legal dream team of four former federal prosecutors and a specialist in congressional investigations.\n\nAmong them were former senior officials from the SEC and the U.S. Department of Justice, with decades of experience handling some of America\u2019s biggest corporate legal cases.\n\nThe Nvidia CEO came prepared.",
 "at": "2026-12-05T10:42:54+0000",
-"likes": 17767,
+"likes": 17923,
 "views": null,
-"replies_n": 447,
+"replies_n": 450,
 "source": "instagram",
 "media": [
-"https://scontent-sea5-1.cdninstagram.com/v/t51.82787-15/943117169_18025505435959228_10805142764691318_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=110&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_eui2=AeHs5uBc0dsJUZZrpxIfBU4bT5vAxmLlYtpPm8DGYuVi2m8lYWzjECHGNkRY0RBjh2_lgKxco8KhrxCqK6sdz65H&_nc_ohc=HC1zS1mceDEQ7kNvwH4rGkW&_nc_oc=AdpbA7fFRDXxdrORWzIrnMr4uzCaL3dK88ciSsS8-QBufKlgqMxyniQNL8iG14reOfU&_nc_zt=23&_nc_ht=scontent-sea5-1.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=7lcfMOM_lmDlRSikYWtYog&_nc_ct=FQQ1Ciw8FQoVAgAAAA&oh=00_AQXW2scnWR-Po1AC9zkOfB9zGWtd0dFy5TFNK3e-0E9bGQ&oe=6B1B9151"
+"https://scontent-sea5-1.cdninstagram.com/v/t51.82787-15/943117169_18025505435959228_10805142764691318_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=110&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_eui2=AeHs5uBc0dsJUZZrpxIfBU4bT5vAxmLlYtpPm8DGYuVi2m8lYWzjECHGNkRY0RBjh2_lgKxco8KhrxCqK6sdz65H&_nc_ohc=HC1zS1mceDEQ7kNvwE0JWTD&_nc_oc=AdqB03FeQMfXul_kB_-BCocZaJT3YJUMzQ1FdU4-swi7oMPHEYTZL71iO-EsoSGjfVI&_nc_zt=23&_nc_ht=scontent-sea5-1.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=ZObWC9SvCR2Dl8WJQxGscQ&_nc_ct=FQQ1Ciw8FQoVAgAAAA&oh=00_AQXoLyx32J_mvrRANulsTTBhYMwocst_rzgVUZW5NDtu4A&oe=6B1BC991"
 ],
 "pages": [
-"Matt Wolfe",
 "airesearches",
 "theaiautomationsociety",
 "theaipage"
 ],
-"score": 22.37,
+"score": 19.46,
 "launch": false
 },
 {
@@ -2308,17 +1872,17 @@
 "page": "evolving.ai",
 "text": "Japanese artist Sogen Handa has used AI to generate 600 million fake personal records in an attempt to undermine the black market for stolen data.\n\nHe deliberately built a website with weak security, encouraging hackers to break in and steal what appears to be a massive database of personal information, including names, addresses, dates of birth and bank account details.\n\nThe idea is to flood criminal marketplaces with fake identities, making it increasingly difficult for buyers to distinguish genuine stolen information from AI-generated data.\n\nHanda also plans to visualize attempted cyberatta",
 "at": "2026-12-05T13:15:28+0000",
-"likes": 12844,
+"likes": 13078,
 "views": null,
-"replies_n": 174,
+"replies_n": 176,
 "source": "instagram",
 "media": [
-"https://scontent-sea5-1.cdninstagram.com/v/t51.82787-15/943175165_18025518395959228_5318544732478992236_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=101&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_eui2=AeHBU0RZT3EFELG1OeuYWzj1kzDfRCyFHGqTMN9ELIUcaiGg2mIYeE3faEpNevD0EalcI4WAzLVSfEn6vKkIhEU7&_nc_ohc=jeCY6I4bSU4Q7kNvwH4tBHc&_nc_oc=AdoLom1XP7_prAqUMEMaLnEmaJok_c8ub4BdMU9LSuT4F-ij8Sm1ZfASO_DLFrudnWo&_nc_zt=23&_nc_ht=scontent-sea5-1.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=7lcfMOM_lmDlRSikYWtYog&_nc_ct=FQQ1Ciw8FQoVAgAAAA&oh=00_AQUPdeyh6JJYxAt-MzjYOAJthMZyAKjPNCQi3DQAV0Ar9g&oe=6B1B8A9F"
+"https://scontent-sea5-1.cdninstagram.com/v/t51.82787-15/943175165_18025518395959228_5318544732478992236_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=101&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_eui2=AeHBU0RZT3EFELG1OeuYWzj1kzDfRCyFHGqTMN9ELIUcaiGg2mIYeE3faEpNevD0EalcI4WAzLVSfEn6vKkIhEU7&_nc_ohc=jeCY6I4bSU4Q7kNvwGqdXG3&_nc_oc=Ado_Rx5UikjLJF384L-ayuVHs4PDlMQOvmluG3WUgkt-8j82z3ZzcPrOM-trP1VL5pc&_nc_zt=23&_nc_ht=scontent-sea5-1.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=ZObWC9SvCR2Dl8WJQxGscQ&_nc_ct=FQQ1Ciw8FQoVAgAAAA&oh=00_AQUEOppknsn99d3dTroG51FfS8Tw7OrhuLY8d03cl7kp8A&oe=6B1BC2DF"
 ],
 "pages": [
 "airesearches"
 ],
-"score": 10.0,
+"score": 10.13,
 "launch": false
 },
 {
@@ -2425,19 +1989,19 @@
 "page": "evolving.ai",
 "text": "This is what a $515,000 NVIDIA DGX B200 sounds like when it boots up.\n\nInside this single AI supercomputer are 8 Blackwell GPUs, with an enormous cooling system to keep them running.\n\nSome numbers to put this machine into perspective:\n\n\u2192 1.44 TB of GPU memory\n\u2192 64 TB/s of memory bandwidth\n\u2192 14.3 kW maximum power draw\n\u2192 10,400 kWh of electricity per month if running at full power 24/7\n\nThat's roughly the same monthly electricity consumption as 11 average American households combined.\n\nNow imagine an entire data center filled with these machines.\n\n\ud83c\udfa5: pgrundmann-bht on YouTube",
 "at": "2026-12-05T12:24:07+0000",
-"likes": 10369,
+"likes": 10574,
 "views": null,
-"replies_n": 435,
+"replies_n": 450,
 "source": "instagram",
 "media": [
-"https://scontent-sea5-1.cdninstagram.com/v/t51.82787-15/944161879_18025513208959228_5955693849935884617_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=107&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_eui2=AeFWyIhSLsxVn76lqRvDoL6CxDaDB4D1UNjENoMHgPVQ2D71ARsLThHJOoR0qZWegIPk5eTiQCtOunMnhu5rdJNT&_nc_ohc=1eyLDlGhnV4Q7kNvwGXWmNz&_nc_oc=AdqRc3uAshGP0u0ai1zzoSbPC_WGgF02Svj4bqS73r3us-joZss8Ev8xAeUAYGwK4-k&_nc_zt=23&_nc_ht=scontent-sea5-1.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=7lcfMOM_lmDlRSikYWtYog&_nc_ct=FQQ1Ciw8FQoVBAAAAA&oh=00_AQXGGFBI8FLGg5BLD2Z_KfD6xRR9uWd1bUXdrnDeMpQq9Q&oe=6B1B88CC"
+"https://scontent-sea5-1.cdninstagram.com/v/t51.82787-15/944161879_18025513208959228_5955693849935884617_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=107&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_eui2=AeFWyIhSLsxVn76lqRvDoL6CxDaDB4D1UNjENoMHgPVQ2D71ARsLThHJOoR0qZWegIPk5eTiQCtOunMnhu5rdJNT&_nc_ohc=1eyLDlGhnV4Q7kNvwHYAQFT&_nc_oc=AdopZphcZy4FspufPlSOj71HThZf-vW56RjIj6C2Q62ne3P57y7LCiYYSKRhIrHoUIE&_nc_zt=23&_nc_ht=scontent-sea5-1.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=ZObWC9SvCR2Dl8WJQxGscQ&_nc_ct=FQQ1Ciw8FQoVBAAAAA&oh=00_AQVHlVfYm-cWQYtclaKKIgxP1kN-TV2_jk0Tl1U6OuGvEA&oe=6B1BC10C"
 ],
 "pages": [
 "airesearches",
 "godofprompt",
 "nick_saraev"
 ],
-"score": 15.63,
+"score": 15.79,
 "launch": false
 },
 {
@@ -2448,17 +2012,18 @@
 "page": "Matthew Berman",
 "text": "AI News: One of the Wildest Weeks of the Year. Get 1,000 free credits at https://firecrawl.dev/forward-future\nFirecrawl Alexandria gives your AI agent access to current web data. Code FORWARDFUTURE is applied automatically when you sign up through the link.\n\n0:00 This week in AI\n0:19 Qwen4-35B-A3B on a local computer\n2:42 Amazon Ergo: a trillion-parameter open model\n5:26 MiniMax M4: benchmarks and pricing\n7:27 MiniMax demos: the Enigma film an",
 "at": "2026-12-05T18:34:43+00:00",
-"likes": 9300,
-"views": 93006,
+"likes": 9732,
+"views": 97324,
 "replies_n": 0,
 "source": "youtube",
 "media": [
 "https://i3.ytimg.com/vi/nWHyXioJVzQ/hqdefault.jpg"
 ],
 "pages": [
-"nick_saraev"
+"nick_saraev",
+"theaiautomationsociety"
 ],
-"score": 15.65,
+"score": 18.87,
 "launch": false
 },
 {
@@ -2541,17 +2106,17 @@
 "page": "claudeai",
 "text": "People have been using Claude Fable 5.2 to dig into whatever they\u2019re curious about. Here are seven of those projects, including a history of the letter A and a look at what happens when a plane breaks the sound barrier.",
 "at": "2026-12-05T14:00:02+0000",
-"likes": 6005,
+"likes": 6114,
 "views": null,
-"replies_n": 139,
+"replies_n": 147,
 "source": "instagram",
 "media": [
-"https://scontent-sea5-1.cdninstagram.com/v/t51.82787-15/942860752_18032102894917032_8679754696800422269_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=107&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_eui2=AeGKSTdV7gKgyR2GexH8iMVrgLnvEgqJxpCAue8SConGkHuwMPQft_eUbhBcpHykn793UbDpzoa3N6cw88qHMRXO&_nc_ohc=_YYkVEP-xqYQ7kNvwEKe0Wp&_nc_oc=AdqcUgkqXiBr5JsO46qUJlMeD7nq-xzGl1aOm_2VQwkhBzuOP4nZ9ZCXTWckM9KQo6U&_nc_zt=23&_nc_ht=scontent-sea5-1.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=asruLE5FBoczDKcGoosrHA&_nc_ct=FQQ1Ciw8FQoVCgAAAA&oh=00_AQXyfhFwL1uj5tTAAlVxK8xI8UgKTBE9bjqBgQGefVvX6Q&oe=6B1B9825"
+"https://scontent-sea5-1.cdninstagram.com/v/t51.82787-15/942860752_18032102894917032_8679754696800422269_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=107&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_eui2=AeGKSTdV7gKgyR2GexH8iMVrgLnvEgqJxpCAue8SConGkHuwMPQft_eUbhBcpHykn793UbDpzoa3N6cw88qHMRXO&_nc_ohc=_YYkVEP-xqYQ7kNvwE8pf6r&_nc_oc=AdpZhP2R6sYnXXlVVypqXhG4-QRQCinLutom9G5wGydO5j40DkOhhT_StJiGnC_QBRg&_nc_zt=23&_nc_ht=scontent-sea5-1.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=ZhGP6RTaY1XJL1wnwouCAg&_nc_ct=FQQ1Ciw8FQoVCgAAAA&oh=00_AQVanEkxaiL6vRmUqJk4j8gOzs1nl0IC6Ulcfy0tFxiODQ&oe=6B1B9825"
 ],
 "pages": [
 "theaipage"
 ],
-"score": 24.47,
+"score": 24.55,
 "launch": false
 },
 {
@@ -2661,20 +2226,19 @@
 "page": "airesearches",
 "text": "Everyone wants to be at the top. Few can handle the pressure that comes with it.\n\nJust days after returning as Nvidia CEO, Jensen Huang found himself surrounded by cameras on Capitol Hill as he faced intense questioning from US senators.\n\nDuring the Senate Banking Committee hearing on AI chip export restrictions, Huang acknowledged that Nvidia chips were being smuggled into China, pointing to the complexities of the global supply chain.\n\nLawmakers also pressed him over his affair with a former Megaspeed executive. Huang expressed regret over his actions and pledged to become a better CEO.\n\nMed",
 "at": "2026-12-05T09:14:24+0000",
-"likes": 6359,
+"likes": 6497,
 "views": null,
-"replies_n": 48,
+"replies_n": 50,
 "source": "instagram",
 "media": [
-"https://scontent-sea5-2.cdninstagram.com/v/t51.82787-15/945370616_17985512988125096_6665435145576955033_n.heic?stp=dst-jpg_e35_tt6&_nc_cat=109&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_eui2=AeFCEv3xpU3MUamj7jIpdi8xl2OhfuqLNnyXY6F-6os2fLqV_4sWyKPzliosYa0NVbak0bASSeqT76s-bEKB7e8U&_nc_ohc=_hZUMWdDcv8Q7kNvwHYIi92&_nc_oc=AdokZsm8UVsoQne-khts6jyIuqrnW0jzsRmM98Lp9hnbXGvHSWcGfs9-zKWPWzoOcxc&_nc_zt=23&_nc_ht=scontent-sea5-2.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=6TRkyIaNvMsY0qZ9rsYOLQ&_nc_ct=FQQ1Ciw8FQoVAgAAAA&oh=00_AQVGq4mHo3hMSf6mXnknWNcvYNiTaovYcz7V14eRdFAg-A&oe=6B1B7084"
+"https://scontent-sea5-2.cdninstagram.com/v/t51.82787-15/945370616_17985512988125096_6665435145576955033_n.heic?stp=dst-jpg_e35_tt6&_nc_cat=109&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_eui2=AeFCEv3xpU3MUamj7jIpdi8xl2OhfuqLNnyXY6F-6os2fLqV_4sWyKPzliosYa0NVbak0bASSeqT76s-bEKB7e8U&_nc_ohc=_hZUMWdDcv8Q7kNvwH_fsQ1&_nc_oc=AdpYTK8SIA4JYBhlHFI8THgLw3-D6rOWhtHeGNImAGFj9dqRbU4pkht1pLFe4nVZAZk&_nc_zt=23&_nc_ht=scontent-sea5-2.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=GgdGXwceb8bTBbZZjtN37w&_nc_ct=FQQ1Ciw8FQoVAgAAAA&oh=00_AQUjStttT4viAyLgvs6UPMOwGqBSxkj7OIFZGTKpkPmKtw&oe=6B1BA8C4"
 ],
 "pages": [
-"Matt Wolfe",
 "evolving.ai",
 "theaiautomationsociety",
 "theaipage"
 ],
-"score": 15.34,
+"score": 12.42,
 "launch": false
 },
 {
@@ -2685,8 +2249,8 @@
 "page": "TheAIGRID",
 "text": "OpenAI And Anthropic Just Sounded The Alarm. \ud83c\udf10Subscribe To My Newsletter - https://aigrid.beehiiv.com/subscribe\n\ud83c\udfa7 Listen on Spotify: https://open.spotify.com/show/7sNVLXctaG5endgCi9LiQ5\n\ud83c\udf93 Learn AI With Me For Free - https://www.skool.com/the-aigrid-community-1726\nGet your Free AGI Preparedness Guide - https://theaigrid.kit.com/agi\n\n\ud83d\udc24 Follow Me on Twitter https://twitter.com/TheAiGrid\n\nOpenAI and Anthropic just told the US government that the",
 "at": "2026-12-06T05:30:03+00:00",
-"likes": 6414,
-"views": 64142,
+"likes": 7046,
+"views": 70460,
 "replies_n": 0,
 "source": "youtube",
 "media": [
@@ -2695,7 +2259,7 @@
 "pages": [
 "Matthew Berman"
 ],
-"score": 6.21,
+"score": 6.52,
 "launch": false
 },
 {
@@ -2859,32 +2423,56 @@
 "page": "evolving.ai",
 "text": "\ud83e\udd16\ud83d\udcbb Google\u2019s Gemini 4 Neon is taking the internet by storm, with many developers now claiming it has dethroned Claude Opus 5.5 as the world\u2019s best AI coding model.\n\nFrom playable 3D games and realistic physics simulations to complex animations and interactive websites, people are showing just how much Neon can build from a single prompt.\n\nDevelopers are particularly impressed by its creativity, visual output, reasoning and ability to catch bugs in code written by Claude. Some are already switching to Neon as their primary coding model.\n\nGoogle also overtook Anthropic in daily spending on OpenRo",
 "at": "2026-12-06T11:26:57+0000",
-"likes": 5265,
+"likes": 5753,
 "views": null,
-"replies_n": 35,
+"replies_n": 42,
 "source": "instagram",
 "media": [
-"https://scontent-sea5-2.cdninstagram.com/v/t51.82787-15/943146225_18025619438959228_5810682327766280795_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=100&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_eui2=AeEK0URRV608fZ-8So2RfOPcuE_EBUmg_O64T8QFSaD87uPEdXq-yXglmKaen25YOkN8mR7snrnLRCrOFwXlabJE&_nc_ohc=p_rnnDZE3GEQ7kNvwFD7fNu&_nc_oc=Adq-Q3DiC8Q_5-3V7A2rIXOnsqauZi017LioxEnkrmKLpHr3WBlUbXWN3tLcixEe56o&_nc_zt=23&_nc_ht=scontent-sea5-2.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=7lcfMOM_lmDlRSikYWtYog&_nc_ct=FQQ1Ciw8FQoVAgAAAA&oh=00_AQVOeNSxAbQFayv3SGRMAowpeB2GMajjkj1nA6zpbRueyQ&oe=6B1B7157"
+"https://scontent-sea5-2.cdninstagram.com/v/t51.82787-15/943146225_18025619438959228_5810682327766280795_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=100&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_eui2=AeEK0URRV608fZ-8So2RfOPcuE_EBUmg_O64T8QFSaD87uPEdXq-yXglmKaen25YOkN8mR7snrnLRCrOFwXlabJE&_nc_ohc=p_rnnDZE3GEQ7kNvwEtyKCP&_nc_oc=Adp9RyE7KVGpe15aOXSg8w_PnZNEzKrD_OWT9nE4GBnWYkA6bWxGiZR9q7Q3DLEn5Ns&_nc_zt=23&_nc_ht=scontent-sea5-2.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=ZObWC9SvCR2Dl8WJQxGscQ&_nc_ct=FQQ1Ciw8FQoVAgAAAA&oh=00_AQXTZpYynKKNjjiSK9B21eqSEpgsGn_Zs1vKUaqDwgTz1A&oe=6B1BA997"
 ],
 "pages": [
+"Duncan Rogoff",
 "nick_saraev",
 "theaipage"
 ],
-"score": 16.75,
+"score": 20.02,
+"launch": false
+},
+{
+"seen": "2026-12-06T22:24:02.567591+00:00",
+"id": "ig:https://www.instagram.com/p/DgnA2tYAC4h/",
+"url": "https://www.instagram.com/p/DgnA2tYAC4h/",
+"by": "evolving.ai",
+"page": "evolving.ai",
+"text": "\ud83d\udea8 A mysterious new AI video model called Black Falcon has appeared out of nowhere and is already beating Seedance 2.5 in blind comparisons.\n\nThe model reportedly generates up to 45 seconds of cinematic footage from a single prompt, complete with multiple camera angles, synchronized audio and remarkably realistic visual effects.\n\nSome of the clips circulating online look like scenes from Hollywood productions.\n\nPerhaps the most interesting part is that nobody has officially revealed who is behind the model. There is speculation that it could be Alibaba\u2019s unreleased Wan 4.0, but this remains unc",
+"at": "2026-12-06T13:57:09+0000",
+"likes": 5662,
+"views": null,
+"replies_n": 203,
+"source": "instagram",
+"media": [
+"https://scontent-sea5-1.cdninstagram.com/v/t51.82787-15/943329660_18025640120959228_3594380682238312853_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=1&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_eui2=AeH31bYAA9QWiEqrQ3c3Vh_BrXfKwqL9fKytd8rCov18rMaP5guGO6vufAklf-a3mxQTlXRE4pdyttsNhmdFf5tt&_nc_ohc=7yraF_EWmSMQ7kNvwENrDBA&_nc_oc=Adq8RyODDZho4uHfNtr5eIhDf2ooqN2ZW1rb2Sv8jOyzaQn0LsytevM_WOquJsaKpVU&_nc_zt=23&_nc_ht=scontent-sea5-1.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=ZObWC9SvCR2Dl8WJQxGscQ&_nc_ct=FQQ1Ciw8FQoVCgAAAA&oh=00_AQW5N_WHkfb9FqNHRSbYdqpsmC0ysGEszmlbZERsCgOj3A&oe=6B1BB04F"
+],
+"pages": [
+"airesearches",
+"godofprompt",
+"nick_saraev"
+],
+"score": 27.51,
 "launch": false
 }
 ],
 "top": [
 "2128507514912407674",
-"2128136924430991456",
-"2128306630001594812",
 "2128985771411673205",
+"2128554320027066723",
+"2128306630001594812",
 "2128235894683648028"
 ],
 "ig": [
 {
 "page": "Nate Herk",
-"likes": 230410,
+"likes": 258501,
 "url": "https://www.youtube.com/watch?v=M7DZS0WnrGA",
 "caption": "SpaceX Engineer Explains: The New Rules of Building With AI. FREE AI OS Template: https://app.aiautomationsociety.ai/optin/ai-os/?utm_source=youtube&utm_medium=organic&utm_content=ai-verification-rules&sl=yt_ai-verification-rules\nHow I built an AI agency from 0 to over $1 million per year: https://www.skool.com/ai-automation-society-plus/about?el=ai-verification-rules&hcategory=youtube-videos&utm_campaign=plus-group\nMy FREE resources: https://www.skool.com/",
 "at": "2026-12-05T14:10:40+00:00",
@@ -2892,17 +2480,8 @@
 "youtube": true
 },
 {
-"page": "Matt Wolfe",
-"likes": 167196,
-"url": "https://www.youtube.com/watch?v=vWbrjkqwXkQ",
-"caption": "AI News: Did AI Just Break The Entire Internet?. Learn more about @OpenAI GPT-Live 1.1 here: https://developers.openai.com/api/docs/models/gpt-live-1.1\n\nDid AI just put internet security at risk? The NSA issues an urgent encryption warning, Bitcoin plunges, and major tech companies rush to respond. Plus, Jensen Huang returns as NVIDIA CEO and faces a Senate hearing, I test Google's new Gemini 4 Live voice model, and try out Google's Pillowfort A",
-"at": "2026-12-04T20:20:12+00:00",
-"media": "https://i3.ytimg.com/vi/vWbrjkqwXkQ/hqdefault.jpg",
-"youtube": true
-},
-{
 "page": "Matthew Berman",
-"likes": 93006,
+"likes": 97324,
 "url": "https://www.youtube.com/watch?v=nWHyXioJVzQ",
 "caption": "AI News: One of the Wildest Weeks of the Year. Get 1,000 free credits at https://firecrawl.dev/forward-future\nFirecrawl Alexandria gives your AI agent access to current web data. Code FORWARDFUTURE is applied automatically when you sign up through the link.\n\n0:00 This week in AI\n0:19 Qwen4-35B-A3B on a local computer\n2:42 Amazon Ergo: a trillion-parameter open model\n5:26 MiniMax M4: benchmarks and pricing\n7:27 MiniMax demos: the Enigma film an",
 "at": "2026-12-05T18:34:43+00:00",
@@ -2911,7 +2490,7 @@
 },
 {
 "page": "Nick Saraev",
-"likes": 76841,
+"likes": 82895,
 "url": "https://www.youtube.com/watch?v=5C_l4yBFeq8",
 "caption": "AI Video Editing 1 Hour Course (+ how to make money with it). \ud83d\udd25 Join Maker School & get customer #1 guaranteed: https://go.nicksaraev.com/ai-video-editing\n\ud83d\udc8e Get all course resources 100% free: https://go.nicksaraev.com/ai-video-editing-maker-zero\n\u27a1\ufe0f If this is your first video: I'm Nick Saraev. I run LeftClick, an AI growth agency. We've done work for large brands you're likely familiar with, like Mr. Beast, Anthropic, OpenAI, and a few others.\n\nIn plain Eng",
 "at": "2026-12-05T15:12:40+00:00",
@@ -2920,7 +2499,7 @@
 },
 {
 "page": "TheAIGRID",
-"likes": 64142,
+"likes": 70460,
 "url": "https://www.youtube.com/watch?v=p1ED9ZSeQ1k",
 "caption": "OpenAI And Anthropic Just Sounded The Alarm. \ud83c\udf10Subscribe To My Newsletter - https://aigrid.beehiiv.com/subscribe\n\ud83c\udfa7 Listen on Spotify: https://open.spotify.com/show/7sNVLXctaG5endgCi9LiQ5\n\ud83c\udf93 Learn AI With Me For Free - https://www.skool.com/the-aigrid-community-1726\nGet your Free AGI Preparedness Guide - https://theaigrid.kit.com/agi\n\n\ud83d\udc24 Follow Me on Twitter https://twitter.com/TheAiGrid\n\nOpenAI and Anthropic just told the US government that the",
 "at": "2026-12-06T05:30:03+00:00",
@@ -2929,34 +2508,34 @@
 },
 {
 "page": "evolving.ai",
-"likes": 22194,
-"comments": 478,
+"likes": 22641,
+"comments": 485,
 "url": "https://www.instagram.com/reel/DgkOQAVijhp/",
 "caption": "I cannot wait to see what AI video looks like in 2027 and 2028.\n\nJust 3.6 years ago, generating a few seconds of coherent video was a major technical challenge. Today, anyone can create cinematic scenes with lifelike characters, convincing camera movements, detailed environments and synchronized sound from a simple text prompt.\n\nAnd we\u2019re still in the early years of this technology.\n\n\ud83c\udfa5: MinChoi on X",
 "at": "2026-12-05T11:57:17+0000",
-"media": "https://scontent-sea5-1.cdninstagram.com/o1/v/t2/f2/m86/AQOIOa8Zn0l-hNpkYkQY6fwIp06YcOBeJcE6LLsL1z-99AtXfADboRknWD0BOdtLZje952LQPssNhMqpJmC8-YaLZ5jeGyDqeqaV3cM.mp4?_nc_cat=107&_nc_sid=5e9851&_nc_ht=scontent-sea5-1.cdninstagram.com&_nc_ohc=OmRMrHZYLUYQ7kNvwHukG0u&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uQ0xJUFMuQzMuNzIwLmRhc2hfYmFzZWxpbmVfMV92MSIsInhwdl9hc3NldF9pZCI6MTY2NTUyNTA5ODY1MjkxNywiYXNzZXRfYWdlX2RheXMiOjEsInZpX3VzZWNhc2VfaWQiOjEwMDk5LCJkdXJhdGlvbl9zIjozMywidXJsZ2VuX3NvdXJjZSI6Ind3dyJ9&ccb=17-1&vs=6bb1415067314b10&_nc_vs=HBksFQIYUmlnX3hwdl9yZWVsc19wZXJtYW5lbnRfc3JfcHJvZC8xQjM1QzM0NjY5Mzg0OTY4QjNFNDIwMDAwMUQ5QkVFQ192aWRlb19kYXNoaW5pdC5tcDQVAALIARIAFQIYUWlnX3hwdl9wbGFjZW1lbnRfcGVybWFuZW50X3YyLzE5NTM2MjNBQjZDNTQ4QUE4NUJFNkYyNDFCQTREOTEyX2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACbqk_X9qLL1BRUCKAJDMywXQEDZmZmZmZoYEmRhc2hfYmFzZWxpbmVfMV92MREAdf4HZeadAQA&_nc_gid=7lcfMOM_lmDlRSikYWtYog&edm=AJ-jyNUEAAAA&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_eui2=AeGVWo3STvVl7LF2PwpXDIJWqTcuyMUriuypNy7IxSuK7B6U1RLqFr6SJjhXWCI8tzC1Vr93mWs9xR0Nvr0nGMHt&_nc_enc=U6Th127tniyuX0bDi6EaOCDS1ne1EPLDYJ7C88nCMo9iyiuS5Ji_DHkMws1dJGFhAFvIkFwKTj0dfwDvBECyewd2ey84jI5auXFtKM1TICng9mf9Dbj-bjUh97jCbQ-wewvl&oh=00_AQWBxoYYwzpdnHP8MV1ApOvaS0tRfQFwrrcTagQxDhhULw&oe=6B17A7F0"
+"media": "https://scontent-sea5-1.cdninstagram.com/o1/v/t2/f2/m86/AQOIOa8Zn0l-hNpkYkQY6fwIp06YcOBeJcE6LLsL1z-99AtXfADboRknWD0BOdtLZje952LQPssNhMqpJmC8-YaLZ5jeGyDqeqaV3cM.mp4?_nc_cat=107&_nc_sid=5e9851&_nc_ht=scontent-sea5-1.cdninstagram.com&_nc_ohc=OmRMrHZYLUYQ7kNvwEFlx7y&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uQ0xJUFMuQzMuNzIwLmRhc2hfYmFzZWxpbmVfMV92MSIsInhwdl9hc3NldF9pZCI6MTY2NTUyNTA5ODY1MjkxNywiYXNzZXRfYWdlX2RheXMiOjEsInZpX3VzZWNhc2VfaWQiOjEwMDk5LCJkdXJhdGlvbl9zIjozMywidXJsZ2VuX3NvdXJjZSI6Ind3dyJ9&ccb=17-1&vs=6bb1415067314b10&_nc_vs=HBksFQIYUmlnX3hwdl9yZWVsc19wZXJtYW5lbnRfc3JfcHJvZC8xQjM1QzM0NjY5Mzg0OTY4QjNFNDIwMDAwMUQ5QkVFQ192aWRlb19kYXNoaW5pdC5tcDQVAALIARIAFQIYUWlnX3hwdl9wbGFjZW1lbnRfcGVybWFuZW50X3YyLzE5NTM2MjNBQjZDNTQ4QUE4NUJFNkYyNDFCQTREOTEyX2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACbqk_X9qLL1BRUCKAJDMywXQEDZmZmZmZoYEmRhc2hfYmFzZWxpbmVfMV92MREAdf4HZeadAQA&_nc_gid=ZObWC9SvCR2Dl8WJQxGscQ&edm=AJ-jyNUEAAAA&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_eui2=AeGVWo3STvVl7LF2PwpXDIJWqTcuyMUriuypNy7IxSuK7B6U1RLqFr6SJjhXWCI8tzC1Vr93mWs9xR0Nvr0nGMHt&_nc_enc=U6OUhPXNvU83kPLo4IzXkImJZH8igc-2gQrptA9Jw_4BM4AjzBH4JZIe6iJR3oeqKU0uY9VJOH0D2LH-fVCbqsUvhSH_7Rz67rrZ_untMsooYYVfbXBOtr3eJ7wbLbu_p3xP&oh=00_AQWFUiGzzSciAV7FN2yzpB2fvpfSoZ6Y_VVwnys_Ki-jig&oe=6B17A7F0"
 },
 {
 "page": "evolving.ai",
-"likes": 17767,
-"comments": 447,
+"likes": 17923,
+"comments": 450,
 "url": "https://www.instagram.com/p/DgkF1FggHSN/",
 "caption": "Jensen Huang may have sat alone at the Senate witness table, but seated directly behind him was a legal dream team of four former federal prosecutors and a specialist in congressional investigations.\n\nAmong them were former senior officials from the SEC and the U.S. Department of Justice, with decades of experience handling some of America\u2019s biggest corporate legal cases.\n\nThe Nvidia CEO came prepared.",
 "at": "2026-12-05T10:42:54+0000",
-"media": "https://scontent-sea5-1.cdninstagram.com/v/t51.82787-15/943117169_18025505435959228_10805142764691318_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=110&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_eui2=AeHs5uBc0dsJUZZrpxIfBU4bT5vAxmLlYtpPm8DGYuVi2m8lYWzjECHGNkRY0RBjh2_lgKxco8KhrxCqK6sdz65H&_nc_ohc=HC1zS1mceDEQ7kNvwH4rGkW&_nc_oc=AdpbA7fFRDXxdrORWzIrnMr4uzCaL3dK88ciSsS8-QBufKlgqMxyniQNL8iG14reOfU&_nc_zt=23&_nc_ht=scontent-sea5-1.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=7lcfMOM_lmDlRSikYWtYog&_nc_ct=FQQ1Ciw8FQoVAgAAAA&oh=00_AQXW2scnWR-Po1AC9zkOfB9zGWtd0dFy5TFNK3e-0E9bGQ&oe=6B1B9151"
+"media": "https://scontent-sea5-1.cdninstagram.com/v/t51.82787-15/943117169_18025505435959228_10805142764691318_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=110&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_eui2=AeHs5uBc0dsJUZZrpxIfBU4bT5vAxmLlYtpPm8DGYuVi2m8lYWzjECHGNkRY0RBjh2_lgKxco8KhrxCqK6sdz65H&_nc_ohc=HC1zS1mceDEQ7kNvwE0JWTD&_nc_oc=AdqB03FeQMfXul_kB_-BCocZaJT3YJUMzQ1FdU4-swi7oMPHEYTZL71iO-EsoSGjfVI&_nc_zt=23&_nc_ht=scontent-sea5-1.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=ZObWC9SvCR2Dl8WJQxGscQ&_nc_ct=FQQ1Ciw8FQoVAgAAAA&oh=00_AQXoLyx32J_mvrRANulsTTBhYMwocst_rzgVUZW5NDtu4A&oe=6B1BC991"
 },
 {
 "page": "evolving.ai",
-"likes": 12844,
-"comments": 174,
+"likes": 13078,
+"comments": 176,
 "url": "https://www.instagram.com/p/DgkXSeIgLln/",
 "caption": "Japanese artist Sogen Handa has used AI to generate 600 million fake personal records in an attempt to undermine the black market for stolen data.\n\nHe deliberately built a website with weak security, encouraging hackers to break in and steal what appears to be a massive database of personal information, including names, addresses, dates of birth and bank account details.\n\nThe idea is to flood criminal marketplaces with fake identities, making it increasingly difficult for buyers to distinguish genuine stolen information from AI-generated data.\n\nHanda also plans to visualize attempted cyberatta",
 "at": "2026-12-05T13:15:28+0000",
-"media": "https://scontent-sea5-1.cdninstagram.com/v/t51.82787-15/943175165_18025518395959228_5318544732478992236_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=101&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_eui2=AeHBU0RZT3EFELG1OeuYWzj1kzDfRCyFHGqTMN9ELIUcaiGg2mIYeE3faEpNevD0EalcI4WAzLVSfEn6vKkIhEU7&_nc_ohc=jeCY6I4bSU4Q7kNvwH4tBHc&_nc_oc=AdoLom1XP7_prAqUMEMaLnEmaJok_c8ub4BdMU9LSuT4F-ij8Sm1ZfASO_DLFrudnWo&_nc_zt=23&_nc_ht=scontent-sea5-1.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=7lcfMOM_lmDlRSikYWtYog&_nc_ct=FQQ1Ciw8FQoVAgAAAA&oh=00_AQUPdeyh6JJYxAt-MzjYOAJthMZyAKjPNCQi3DQAV0Ar9g&oe=6B1B8A9F"
+"media": "https://scontent-sea5-1.cdninstagram.com/v/t51.82787-15/943175165_18025518395959228_5318544732478992236_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=101&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_eui2=AeHBU0RZT3EFELG1OeuYWzj1kzDfRCyFHGqTMN9ELIUcaiGg2mIYeE3faEpNevD0EalcI4WAzLVSfEn6vKkIhEU7&_nc_ohc=jeCY6I4bSU4Q7kNvwGqdXG3&_nc_oc=Ado_Rx5UikjLJF384L-ayuVHs4PDlMQOvmluG3WUgkt-8j82z3ZzcPrOM-trP1VL5pc&_nc_zt=23&_nc_ht=scontent-sea5-1.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=ZObWC9SvCR2Dl8WJQxGscQ&_nc_ct=FQQ1Ciw8FQoVAgAAAA&oh=00_AQUEOppknsn99d3dTroG51FfS8Tw7OrhuLY8d03cl7kp8A&oe=6B1BC2DF"
 },
 {
 "page": "Matt Wolfe",
-"likes": 11096,
+"likes": 11759,
 "url": "https://www.youtube.com/shorts/MnpZBhxzFss",
 "caption": "Did AI Just Break EVERYTHING??. Sharing the latest news and advancements in AI\n\nDiscover More:\n\ud83d\udee0\ufe0f Explore AI Tools & News: https://futuretools.io/\n\ud83d\udcf0 Weekly Newsletter: https://futuretools.io/newsletter\n\nSocials:\n\u274c Twiter/X: https://x.com/mreflow\n\ud83d\uddbc\ufe0f Instagram: https://instagram.com/mr.eflow\n\ud83e\uddf5 Threads: https://www.threads.net/@mr.eflow\n\ud83d\udfe6 LinkedIn: https://www.linkedin.com/in/matt-wolfe-30841712/\n\ud83d\udc4d Facebook: https://www.facebook.co",
 "at": "2026-12-05T14:15:12+00:00",
@@ -2965,70 +2544,61 @@
 },
 {
 "page": "evolving.ai",
-"likes": 10369,
-"comments": 435,
+"likes": 10574,
+"comments": 450,
 "url": "https://www.instagram.com/p/DgkRaVpgC1G/",
 "caption": "This is what a $515,000 NVIDIA DGX B200 sounds like when it boots up.\n\nInside this single AI supercomputer are 8 Blackwell GPUs, with an enormous cooling system to keep them running.\n\nSome numbers to put this machine into perspective:\n\n\u2192 1.44 TB of GPU memory\n\u2192 64 TB/s of memory bandwidth\n\u2192 14.3 kW maximum power draw\n\u2192 10,400 kWh of electricity per month if running at full power 24/7\n\nThat's roughly the same monthly electricity consumption as 11 average American households combined.\n\nNow imagine an entire data center filled with these machines.\n\n\ud83c\udfa5: pgrundmann-bht on YouTube",
 "at": "2026-12-05T12:24:07+0000",
-"media": "https://scontent-sea5-1.cdninstagram.com/v/t51.82787-15/944161879_18025513208959228_5955693849935884617_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=107&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_eui2=AeFWyIhSLsxVn76lqRvDoL6CxDaDB4D1UNjENoMHgPVQ2D71ARsLThHJOoR0qZWegIPk5eTiQCtOunMnhu5rdJNT&_nc_ohc=1eyLDlGhnV4Q7kNvwGXWmNz&_nc_oc=AdqRc3uAshGP0u0ai1zzoSbPC_WGgF02Svj4bqS73r3us-joZss8Ev8xAeUAYGwK4-k&_nc_zt=23&_nc_ht=scontent-sea5-1.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=7lcfMOM_lmDlRSikYWtYog&_nc_ct=FQQ1Ciw8FQoVBAAAAA&oh=00_AQXGGFBI8FLGg5BLD2Z_KfD6xRR9uWd1bUXdrnDeMpQq9Q&oe=6B1B88CC"
+"media": "https://scontent-sea5-1.cdninstagram.com/v/t51.82787-15/944161879_18025513208959228_5955693849935884617_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=107&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_eui2=AeFWyIhSLsxVn76lqRvDoL6CxDaDB4D1UNjENoMHgPVQ2D71ARsLThHJOoR0qZWegIPk5eTiQCtOunMnhu5rdJNT&_nc_ohc=1eyLDlGhnV4Q7kNvwHYAQFT&_nc_oc=AdopZphcZy4FspufPlSOj71HThZf-vW56RjIj6C2Q62ne3P57y7LCiYYSKRhIrHoUIE&_nc_zt=23&_nc_ht=scontent-sea5-1.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=ZObWC9SvCR2Dl8WJQxGscQ&_nc_ct=FQQ1Ciw8FQoVBAAAAA&oh=00_AQVHlVfYm-cWQYtclaKKIgxP1kN-TV2_jk0Tl1U6OuGvEA&oe=6B1BC10C"
 },
 {
 "page": "airesearches",
-"likes": 6359,
-"comments": 48,
+"likes": 6497,
+"comments": 50,
 "url": "https://www.instagram.com/p/Dgj7sa9uUny/",
 "caption": "Everyone wants to be at the top. Few can handle the pressure that comes with it.\n\nJust days after returning as Nvidia CEO, Jensen Huang found himself surrounded by cameras on Capitol Hill as he faced intense questioning from US senators.\n\nDuring the Senate Banking Committee hearing on AI chip export restrictions, Huang acknowledged that Nvidia chips were being smuggled into China, pointing to the complexities of the global supply chain.\n\nLawmakers also pressed him over his affair with a former Megaspeed executive. Huang expressed regret over his actions and pledged to become a better CEO.\n\nMed",
 "at": "2026-12-05T09:14:24+0000",
-"media": "https://scontent-sea5-2.cdninstagram.com/v/t51.82787-15/945370616_17985512988125096_6665435145576955033_n.heic?stp=dst-jpg_e35_tt6&_nc_cat=109&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_eui2=AeFCEv3xpU3MUamj7jIpdi8xl2OhfuqLNnyXY6F-6os2fLqV_4sWyKPzliosYa0NVbak0bASSeqT76s-bEKB7e8U&_nc_ohc=_hZUMWdDcv8Q7kNvwHYIi92&_nc_oc=AdokZsm8UVsoQne-khts6jyIuqrnW0jzsRmM98Lp9hnbXGvHSWcGfs9-zKWPWzoOcxc&_nc_zt=23&_nc_ht=scontent-sea5-2.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=6TRkyIaNvMsY0qZ9rsYOLQ&_nc_ct=FQQ1Ciw8FQoVAgAAAA&oh=00_AQVGq4mHo3hMSf6mXnknWNcvYNiTaovYcz7V14eRdFAg-A&oe=6B1B7084"
+"media": "https://scontent-sea5-2.cdninstagram.com/v/t51.82787-15/945370616_17985512988125096_6665435145576955033_n.heic?stp=dst-jpg_e35_tt6&_nc_cat=109&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_eui2=AeFCEv3xpU3MUamj7jIpdi8xl2OhfuqLNnyXY6F-6os2fLqV_4sWyKPzliosYa0NVbak0bASSeqT76s-bEKB7e8U&_nc_ohc=_hZUMWdDcv8Q7kNvwH_fsQ1&_nc_oc=AdpYTK8SIA4JYBhlHFI8THgLw3-D6rOWhtHeGNImAGFj9dqRbU4pkht1pLFe4nVZAZk&_nc_zt=23&_nc_ht=scontent-sea5-2.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=GgdGXwceb8bTBbZZjtN37w&_nc_ct=FQQ1Ciw8FQoVAgAAAA&oh=00_AQUjStttT4viAyLgvs6UPMOwGqBSxkj7OIFZGTKpkPmKtw&oe=6B1BA8C4"
 },
 {
 "page": "claudeai",
-"likes": 6005,
-"comments": 139,
+"likes": 6114,
+"comments": 147,
 "url": "https://www.instagram.com/p/DgkceFOoIMu/",
 "caption": "People have been using Claude Fable 5.2 to dig into whatever they\u2019re curious about. Here are seven of those projects, including a history of the letter A and a look at what happens when a plane breaks the sound barrier.",
 "at": "2026-12-05T14:00:02+0000",
-"media": "https://scontent-sea5-1.cdninstagram.com/v/t51.82787-15/942860752_18032102894917032_8679754696800422269_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=107&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_eui2=AeGKSTdV7gKgyR2GexH8iMVrgLnvEgqJxpCAue8SConGkHuwMPQft_eUbhBcpHykn793UbDpzoa3N6cw88qHMRXO&_nc_ohc=_YYkVEP-xqYQ7kNvwEKe0Wp&_nc_oc=AdqcUgkqXiBr5JsO46qUJlMeD7nq-xzGl1aOm_2VQwkhBzuOP4nZ9ZCXTWckM9KQo6U&_nc_zt=23&_nc_ht=scontent-sea5-1.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=asruLE5FBoczDKcGoosrHA&_nc_ct=FQQ1Ciw8FQoVCgAAAA&oh=00_AQXyfhFwL1uj5tTAAlVxK8xI8UgKTBE9bjqBgQGefVvX6Q&oe=6B1B9825"
+"media": "https://scontent-sea5-1.cdninstagram.com/v/t51.82787-15/942860752_18032102894917032_8679754696800422269_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=107&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_eui2=AeGKSTdV7gKgyR2GexH8iMVrgLnvEgqJxpCAue8SConGkHuwMPQft_eUbhBcpHykn793UbDpzoa3N6cw88qHMRXO&_nc_ohc=_YYkVEP-xqYQ7kNvwE8pf6r&_nc_oc=AdpZhP2R6sYnXXlVVypqXhG4-QRQCinLutom9G5wGydO5j40DkOhhT_StJiGnC_QBRg&_nc_zt=23&_nc_ht=scontent-sea5-1.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=ZhGP6RTaY1XJL1wnwouCAg&_nc_ct=FQQ1Ciw8FQoVCgAAAA&oh=00_AQVanEkxaiL6vRmUqJk4j8gOzs1nl0IC6Ulcfy0tFxiODQ&oe=6B1B9825"
 },
 {
 "page": "evolving.ai",
-"likes": 5962,
-"comments": 260,
-"url": "https://www.instagram.com/p/DgigDD7gJNV/",
-"caption": "\ud83d\udea8\ud83d\udcc9 Bitcoin fell below $50,000 for the first time since August 2024, as investors reacted to fears that AI advances could weaken the encryption that secures it.\n\nThe drop came this Friday, December 4, two days after the NSA told operators of U.S. national security systems to speed up their move to post-quantum cryptography.\n\nThe numbers so far:\n\n-Bitcoin hit a low near $48,900\n-It is down about 17% this week\n-It has lost more than 60% since its October 2025 record\n-Spot Bitcoin ETFs lost $715.6 million on Thursday\n\nU.S. agencies said AI companies disclosed discoveries that affect some encryptio",
-"at": "2026-12-04T19:53:31+0000",
-"media": "https://scontent-sea5-2.cdninstagram.com/v/t51.82787-15/942596734_18025449827959228_3618656333092906780_n.heic?stp=dst-jpg_e35_tt6&_nc_cat=102&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_eui2=AeFFSZO-DPbh_1cJTcq4CCBxwE9e5rliyOnAT17muWLI6fNUKzo8B6yvoqRq2HAM2TyylCpOZHioxsLfOFM2wNyg&_nc_ohc=aCzU5DIASBYQ7kNvwH5brDo&_nc_oc=AdoKQrTqfLC98FI07QbWV89moSgBw7xpmi-zVviBxiEyYQWUnJXJDxqOFaMSdf8FLpQ&_nc_zt=23&_nc_ht=scontent-sea5-2.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=7lcfMOM_lmDlRSikYWtYog&_nc_ct=FQQ1Ciw8FQoVAgAAAA&oh=00_AQWX_CrgIJwUwno3_hzVKtshYIIqPARnb1WdKfVxC0ocXg&oe=6B1B7164"
-},
-{
-"page": "evolving.ai",
-"likes": 5265,
-"comments": 35,
+"likes": 5753,
+"comments": 42,
 "url": "https://www.instagram.com/p/DgmvqgRgHWm/",
 "caption": "\ud83e\udd16\ud83d\udcbb Google\u2019s Gemini 4 Neon is taking the internet by storm, with many developers now claiming it has dethroned Claude Opus 5.5 as the world\u2019s best AI coding model.\n\nFrom playable 3D games and realistic physics simulations to complex animations and interactive websites, people are showing just how much Neon can build from a single prompt.\n\nDevelopers are particularly impressed by its creativity, visual output, reasoning and ability to catch bugs in code written by Claude. Some are already switching to Neon as their primary coding model.\n\nGoogle also overtook Anthropic in daily spending on OpenRo",
 "at": "2026-12-06T11:26:57+0000",
-"media": "https://scontent-sea5-2.cdninstagram.com/v/t51.82787-15/943146225_18025619438959228_5810682327766280795_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=100&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_eui2=AeEK0URRV608fZ-8So2RfOPcuE_EBUmg_O64T8QFSaD87uPEdXq-yXglmKaen25YOkN8mR7snrnLRCrOFwXlabJE&_nc_ohc=p_rnnDZE3GEQ7kNvwFD7fNu&_nc_oc=Adq-Q3DiC8Q_5-3V7A2rIXOnsqauZi017LioxEnkrmKLpHr3WBlUbXWN3tLcixEe56o&_nc_zt=23&_nc_ht=scontent-sea5-2.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=7lcfMOM_lmDlRSikYWtYog&_nc_ct=FQQ1Ciw8FQoVAgAAAA&oh=00_AQVOeNSxAbQFayv3SGRMAowpeB2GMajjkj1nA6zpbRueyQ&oe=6B1B7157"
+"media": "https://scontent-sea5-2.cdninstagram.com/v/t51.82787-15/943146225_18025619438959228_5810682327766280795_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=100&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_eui2=AeEK0URRV608fZ-8So2RfOPcuE_EBUmg_O64T8QFSaD87uPEdXq-yXglmKaen25YOkN8mR7snrnLRCrOFwXlabJE&_nc_ohc=p_rnnDZE3GEQ7kNvwEtyKCP&_nc_oc=Adp9RyE7KVGpe15aOXSg8w_PnZNEzKrD_OWT9nE4GBnWYkA6bWxGiZR9q7Q3DLEn5Ns&_nc_zt=23&_nc_ht=scontent-sea5-2.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=ZObWC9SvCR2Dl8WJQxGscQ&_nc_ct=FQQ1Ciw8FQoVAgAAAA&oh=00_AQXTZpYynKKNjjiSK9B21eqSEpgsGn_Zs1vKUaqDwgTz1A&oe=6B1BA997"
 },
 {
 "page": "evolving.ai",
-"likes": 4959,
-"comments": 178,
+"likes": 5662,
+"comments": 203,
 "url": "https://www.instagram.com/p/DgnA2tYAC4h/",
 "caption": "\ud83d\udea8 A mysterious new AI video model called Black Falcon has appeared out of nowhere and is already beating Seedance 2.5 in blind comparisons.\n\nThe model reportedly generates up to 45 seconds of cinematic footage from a single prompt, complete with multiple camera angles, synchronized audio and remarkably realistic visual effects.\n\nSome of the clips circulating online look like scenes from Hollywood productions.\n\nPerhaps the most interesting part is that nobody has officially revealed who is behind the model. There is speculation that it could be Alibaba\u2019s unreleased Wan 4.0, but this remains unc",
 "at": "2026-12-06T13:57:09+0000",
-"media": "https://scontent-sea5-2.cdninstagram.com/v/t51.82787-15/943329660_18025640120959228_3594380682238312853_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=1&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_eui2=AeH31bYAA9QWiEqrQ3c3Vh_BrXfKwqL9fKytd8rCov18rMaP5guGO6vufAklf-a3mxQTlXRE4pdyttsNhmdFf5tt&_nc_ohc=7yraF_EWmSMQ7kNvwFfPtP4&_nc_oc=AdoOUMHN5pPjmMAYPTRzJcRlSa5A-A1OgLl8TnA8atZMpQ8v4u3j2jaDqfKjQRNh25g&_nc_zt=23&_nc_ht=scontent-sea5-2.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=7lcfMOM_lmDlRSikYWtYog&_nc_ct=FQQ1Ciw8FQoVCgAAAA&oh=00_AQU1CCX-RU3xFFr7zsvhutKlqUK2jBawXgXLQ73822g-Fw&oe=6B1B780F"
+"media": "https://scontent-sea5-1.cdninstagram.com/v/t51.82787-15/943329660_18025640120959228_3594380682238312853_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=1&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_eui2=AeH31bYAA9QWiEqrQ3c3Vh_BrXfKwqL9fKytd8rCov18rMaP5guGO6vufAklf-a3mxQTlXRE4pdyttsNhmdFf5tt&_nc_ohc=7yraF_EWmSMQ7kNvwENrDBA&_nc_oc=Adq8RyODDZho4uHfNtr5eIhDf2ooqN2ZW1rb2Sv8jOyzaQn0LsytevM_WOquJsaKpVU&_nc_zt=23&_nc_ht=scontent-sea5-1.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=ZObWC9SvCR2Dl8WJQxGscQ&_nc_ct=FQQ1Ciw8FQoVCgAAAA&oh=00_AQW5N_WHkfb9FqNHRSbYdqpsmC0ysGEszmlbZERsCgOj3A&oe=6B1BB04F"
 },
 {
 "page": "chatgpt",
-"likes": 4636,
-"comments": 96,
+"likes": 4742,
+"comments": 98,
 "url": "https://www.instagram.com/p/DgkdqjsGpHc/",
 "caption": "dot a lot to do?",
 "at": "2026-12-05T14:11:11+0000",
-"media": "https://scontent-sea5-1.cdninstagram.com/v/t51.82787-15/946011577_18016925199019288_4256657578505920869_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=110&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_eui2=AeHXWIN0QeM5E1AJu95dTSVRhPn8F1oaUo-E-fwXWhpSj3a9sBS4s_hRAA1Duty7M11aug_CNEgEpiMM9bEvxIm_&_nc_ohc=JJlht222a18Q7kNvwG13KuK&_nc_oc=AdrL72tfJSHeCsRK0EgxFKfPfyBEORowwtJQNlcODKYukpJBmLvxQg-a06BaXPc5qkk&_nc_zt=23&_nc_ht=scontent-sea5-1.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=Ip75c1qmeTKZfHDXt_7Ktg&_nc_ct=FQQ1Ciw8FQoVAgAAAA&oh=00_AQWoyzgIK2Wf5Lt9N8Ffjwko5dx5wQzjKVFjMh2I4BWQfg&oe=6B1BA152"
+"media": "https://scontent-sea5-1.cdninstagram.com/v/t51.82787-15/946011577_18016925199019288_4256657578505920869_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=110&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_eui2=AeHXWIN0QeM5E1AJu95dTSVRhPn8F1oaUo-E-fwXWhpSj3a9sBS4s_hRAA1Duty7M11aug_CNEgEpiMM9bEvxIm_&_nc_ohc=JJlht222a18Q7kNvwGNrH99&_nc_oc=AdqK_ydnQMyJNqh-0jrcNVXCP5PqG1g0RKkOGaVTLSwjY-eQnC2_t4c8RDG8caXS7xI&_nc_zt=23&_nc_ht=scontent-sea5-1.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=2qi4gd2GXC0a1-NAG1Gyxw&_nc_ct=FQQ1Ciw8FQoVAgAAAA&oh=00_AQXKvz7GrsGBR7TAz28UiyGs9zZXEPHrbDIZW4sKLg1ADQ&oe=6B1BA152"
 },
 {
 "page": "Jack Roberts",
-"likes": 4092,
+"likes": 4678,
 "url": "https://www.youtube.com/shorts/cwUZ5OxP_lY",
 "caption": "How to Use Claude AI in 8 Hours (One Project Guide). Claude 8-hour project plan: https://pub-98cdc3f3259145f3a928787218d55f6b.r2.dev/guides/learn-claude-eight-hours.html\n\nEight hours disappear quickly in tutorials.\n\nGive those hours a finish line.\n\nPick something you actually need.\n\nA page people can use.\n\nA task that saves you time.\n\nThen define what done means.\n\nLike learning to cook one meal.\n\nYou learn by making it.\n\nGive Claude your context.\n\nC",
 "at": "2026-12-05T20:50:30+00:00",
@@ -3037,26 +2607,35 @@
 },
 {
 "page": "evolving.ai",
-"likes": 3778,
-"comments": 27,
-"url": "https://www.instagram.com/p/DgkNCgmgBKV/",
-"caption": "\ud83d\udd13\ud83d\udcb8 10 GitHub repos so good they make paid software hard to justify.\n\nA lot of the tools people pay for every month already have strong free alternatives sitting on GitHub, most of them fully open source.\n\nFrom local AI models and transcription to analytics, automation, docs, design, scheduling, and password management, these repos can replace software that companies charge real money for.\n\nSome run locally. Some are self-hosted. Some have paid cloud options too. But the core idea is the same: you get more control, more privacy, and often no monthly bill.\n\nEach slide includes the exact GitHub l",
-"at": "2026-12-05T11:45:54+0000",
-"media": "https://scontent-sea5-1.cdninstagram.com/v/t51.82787-15/941060613_18025509572959228_6731238224204393363_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=110&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_eui2=AeEfG183ifx4GDzkxZAYol_p2s1D8o7Y29bazUPyjtjb1qyJDYIwW2QlL3bOydcuPk7aDxxS45uje9nwGMisGbb8&_nc_ohc=kl0xZUrrraQQ7kNvwEvJqo-&_nc_oc=AdpEAPYEbcRhco-iJbB44z5oM-Qx6wPkEpZx9O56Y9JvuL3p1SVybI31cK5FJZWSJgs&_nc_zt=23&_nc_ht=scontent-sea5-1.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=7lcfMOM_lmDlRSikYWtYog&_nc_ct=FQQ1Ciw8FQoVAgAAAA&oh=00_AQWTEIRy6TeHccfqPajQjnn7KL8YGzF7RzXqmcrY4toA3A&oe=6B1BA266"
-},
-{
-"page": "evolving.ai",
-"likes": 3754,
-"comments": 122,
+"likes": 4468,
+"comments": 139,
 "url": "https://www.instagram.com/p/DgnEPqCgNCH/",
 "caption": "OpenAI CFO Sarah Friar is facing criticism after revealing that the company\u2019s annualized advertising revenue figure was calculated by multiplying a single day of ad sales by 365.\n\nThat works out to roughly $8.2 million in daily ad revenue, assuming OpenAI can maintain that same level of sales every day for an entire year.\n\nThe calculation has sparked a debate over how AI companies present their financial growth, with many online mocking the methodology by applying it to their own everyday earnings.\n\nWhat are your thoughts on this? \ud83e\udd14\ud83d\udcac",
 "at": "2026-12-06T14:26:47+0000",
-"media": "https://scontent-sea5-2.cdninstagram.com/v/t51.82787-15/942452352_18025647281959228_3120102948387359723_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=1&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_eui2=AeHeobWlCuvCSx5Gir_0l1DZ_0My_Ov3dBL_QzL86_d0EpF2FhP1wI35SjwG-thPALHU_gqjwCMOM7wXPuD-LtAw&_nc_ohc=gzvJg1rZpN0Q7kNvwHk_SxI&_nc_oc=AdpAvWJtypvAbIE3F-cevdQ0PfSH3LHdnAcgfcEwM3k7Q0twTmLmWTXMuSeIM_Vw9tM&_nc_zt=23&_nc_ht=scontent-sea5-2.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=7lcfMOM_lmDlRSikYWtYog&_nc_ct=FQQ1Ciw8FQoVAgAAAA&oh=00_AQXV5G3tONYdMribjchRhg9bZyxKHi7ZJ4BKSphNSjPGSQ&oe=6B1BA0D7"
+"media": "https://scontent-sea5-1.cdninstagram.com/v/t51.82787-15/942452352_18025647281959228_3120102948387359723_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=1&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_eui2=AeHeobWlCuvCSx5Gir_0l1DZ_0My_Ov3dBL_QzL86_d0EpF2FhP1wI35SjwG-thPALHU_gqjwCMOM7wXPuD-LtAw&_nc_ohc=Vpw5H13ySpMQ7kNvwF969F-&_nc_oc=AdpBULVQP6-CcqtHhKCUsCvrDs1UyRGezNNRu2CF9GCt9yunVGyQ7ZQbpkrnJ6IWcwE&_nc_zt=23&_nc_ht=scontent-sea5-1.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=ZObWC9SvCR2Dl8WJQxGscQ&_nc_ct=FQQ1Ciw8FQoVAgAAAA&oh=00_AQXajnenrOTUBZpMMcZgAIS5wH4aJHxMbvEoauJ1m6nGag&oe=6B1BA0D7"
+},
+{
+"page": "Matthew Berman",
+"likes": 3888,
+"url": "https://www.youtube.com/shorts/9HhUKEDurlc",
+"caption": "Groktimus Tried to Buy a $90 Expansion While Playing Diablo. Join My Newsletter for Regular AI Updates \ud83d\udc47\ud83c\udffc\nhttps://forwardfuture.com\n\nMy Links \ud83d\udd17\n\ud83d\udc49\ud83c\udffb X: https://x.com/matthewberman\n\ud83d\udc49\ud83c\udffb Forward Future X: https://x.com/forwardfuture\n\ud83d\udc49\ud83c\udffb Instagram: https://www.instagram.com/matthewberman_ai\n\ud83d\udc49\ud83c\udffb Discord: https://discord.gg/u7wTTGWhuJ\n\ud83d\udc49\ud83c\udffb Spotify: https://open.spotify.com/show/6dBxDwxtHl1hpqHhfoXmy8\n\nMedia/Sponsorship Inquiries \u2705 \nhttps://bit.ly/44TC45V",
+"at": "2026-12-06T17:44:08+00:00",
+"media": "https://i2.ytimg.com/vi/9HhUKEDurlc/hqdefault.jpg",
+"youtube": true
+},
+{
+"page": "evolving.ai",
+"likes": 3842,
+"comments": 28,
+"url": "https://www.instagram.com/p/DgkNCgmgBKV/",
+"caption": "\ud83d\udd13\ud83d\udcb8 10 GitHub repos so good they make paid software hard to justify.\n\nA lot of the tools people pay for every month already have strong free alternatives sitting on GitHub, most of them fully open source.\n\nFrom local AI models and transcription to analytics, automation, docs, design, scheduling, and password management, these repos can replace software that companies charge real money for.\n\nSome run locally. Some are self-hosted. Some have paid cloud options too. But the core idea is the same: you get more control, more privacy, and often no monthly bill.\n\nEach slide includes the exact GitHub l",
+"at": "2026-12-05T11:45:54+0000",
+"media": "https://scontent-sea5-1.cdninstagram.com/v/t51.82787-15/941060613_18025509572959228_6731238224204393363_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=110&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_eui2=AeEfG183ifx4GDzkxZAYol_p2s1D8o7Y29bazUPyjtjb1qyJDYIwW2QlL3bOydcuPk7aDxxS45uje9nwGMisGbb8&_nc_ohc=kl0xZUrrraQQ7kNvwGCOus6&_nc_oc=Ado0lhw7cLwDklEmGPfFzzl2GzAxN2vRKjVnvubuUruLfP8wHsQ9POovi6seXi0EtSc&_nc_zt=23&_nc_ht=scontent-sea5-1.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=ZObWC9SvCR2Dl8WJQxGscQ&_nc_ct=FQQ1Ciw8FQoVAgAAAA&oh=00_AQU89AE_5F5JrRAYpntWjFSRsXV3npJ6LIWZC1YtSpKiug&oe=6B1BA266"
 },
 {
 "page": "airesearches",
-"likes": 3540,
-"comments": 133,
+"likes": 3713,
+"comments": 141,
 "url": "https://www.instagram.com/reel/DgmExayoO6A/",
 "caption": "The most used AI model from 2022 to 2026",
 "at": "2026-12-06T05:12:55+0000",
@@ -3064,7 +2643,7 @@
 },
 {
 "page": "Jack Roberts",
-"likes": 3234,
+"likes": 3434,
 "url": "https://www.youtube.com/shorts/8EKnp02E-LU",
 "caption": "3 Claude Skills Nobody Uses. Last 30 Days: https://github.com/mvanhorn/last30days-skill\nMarketing Psychology: https://github.com/coreyhaines31/marketingskills/tree/main/skills/marketing-psychology\nTeach: https://github.com/mustafa-hidiroglu/claude-teacher-skill\nAll three setup notes: https://pub-98cdc3f3259145f3a928787218d55f6b.r2.dev/guides/three-claude-skills.html\n\nA bigger skill folder won't fix your work.\n\nThe useful skil",
 "at": "2026-12-05T16:20:16+00:00",
@@ -3073,7 +2652,7 @@
 },
 {
 "page": "googlegemini",
-"likes": 3204,
+"likes": 3230,
 "comments": 37,
 "url": "https://www.instagram.com/reel/Dgkj7rGOzDM/",
 "caption": "Three empty cups, three red balls, one very impressed teammate \ud83c\udfa9 McLarenf1 oscarpiastri landonorris",
@@ -3081,26 +2660,8 @@
 "media": null
 },
 {
-"page": "Nate Herk",
-"likes": 3192,
-"url": "https://www.youtube.com/shorts/IexHFMKgfKE",
-"caption": "Scared to Let AI Make Decisions? Watch This.. Scared to let AI make decisions? 'Progressive Trust' is the answer.\n\nTools like Fusion Claw from @Oracle have it built-in with 3 modes:\n\nAI Assist, where you're in full control.\n\nDeep Research, where the AI does more while you guide it.\n\nFull Auto, where the AI runs on its own.\n\nYou pick the mode and go Full Auto only for processes where the AI has earned the trust.\n\nThe whole point is the right m",
-"at": "2026-12-04T20:26:15+00:00",
-"media": "https://i2.ytimg.com/vi/IexHFMKgfKE/hqdefault.jpg",
-"youtube": true
-},
-{
-"page": "googlegemini",
-"likes": 2859,
-"comments": 28,
-"url": "https://www.instagram.com/reel/DgipulYh1c1/",
-"caption": "Next stop \u2026 Vegas residency?\u00a0 McLarenf1 drivers lando and oscarpiastri use Tasks in Gemini to find magic kits\ud83e\ude84",
-"at": "2026-12-04T21:18:58+0000",
-"media": "https://scontent-sea5-2.cdninstagram.com/o1/v/t2/f2/m86/AQOvNBFFf37iGzSX9HFYxSphr--yX2L4v9jUS0llWWxnzzKOCqC_Aqk3KDLrKQn-P7R1hTWc3tTewajF2lf065SjR-DKraBvZsb3P0I.mp4?_nc_cat=111&_nc_sid=5e9851&_nc_ht=scontent-sea5-2.cdninstagram.com&_nc_ohc=D5YHcI5CQ8wQ7kNvwGPyA9K&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uQ0xJUFMuQzMuNzIwLmRhc2hfYmFzZWxpbmVfMV92MSIsInhwdl9hc3NldF9pZCI6MzA0OTUwNTQzMjA1Mzk0MywiYXNzZXRfYWdlX2RheXMiOjEsInZpX3VzZWNhc2VfaWQiOjEwMDk5LCJkdXJhdGlvbl9zIjozMCwidXJsZ2VuX3NvdXJjZSI6Ind3dyJ9&ccb=17-1&vs=a469228c5eec1ebb&_nc_vs=HBksFQIYUmlnX3hwdl9yZWVsc19wZXJtYW5lbnRfc3JfcHJvZC9GMjc4NTE3OUNGMUY0RTg5ODZEQ0Y1Njk4MzA3NzA0Q192aWRlb19kYXNoaW5pdC5tcDQVAALIARIAFQIYUWlnX3hwdl9wbGFjZW1lbnRfcGVybWFuZW50X3YyL0VFOUI0MUE2QTNBQTQ1RUU5RDk5NTdGQ0FDOTExODAwX2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACbuoqWAyuDqChUCKAJDMywXQD7MzMzMzM0YEmRhc2hfYmFzZWxpbmVfMV92MREAdf4HZeadAQA&_nc_gid=qgT9uXbStQ7ocemDFzKC6g&edm=AJ-jyNUEAAAA&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_eui2=AeH-CyO246AnWESjEaAXPHjbMlRkoev9QQcyVGSh6_1BB6N9BbOPuOavDueUqvIk3hc4L2F5HYl5HoopI5asOvO8&_nc_enc=UyEzWhklx0Sn5qnvpNIIBPTaK1VQzj2fKNgQWOHYURHn1IMNmXU8oq3S8_30VTA3pPmSBOc7nWeiEuFzWL_MZmOusDYM4E6hpQhyHSUFr9o7yl2oDZrZLKAgCCS1vlHSyKiH&oh=00_AQXe8pEywBrzBhMbvW7sR0K80re_BXAu5zvs-5zO-jSOzg&oe=6B17ADF0"
-},
-{
 "page": "OpenAI",
-"likes": 2853,
+"likes": 2957,
 "url": "https://www.youtube.com/shorts/v_8JKG3rwQc",
 "caption": "How GoDaddy scales security with OpenAI Daybreak. \u201cIt\u2019s not humanly possible to scale security at the pace at which we are moving.\u201d\n\nGoDaddy CISO Sarath Geethakumar shares how his team is using AI to help security keep pace with product development, from product design and threat modeling to code review and automated penetration testing.\n\nWith OpenAI Daybreak, GoDaddy is bringing AI into everyday security work to help protect the millions of entr",
 "at": "2026-12-04T22:31:42+00:00",
@@ -3108,17 +2669,8 @@
 "youtube": true
 },
 {
-"page": "googlegemini",
-"likes": 2027,
-"comments": 18,
-"url": "https://www.instagram.com/reel/Dglbbw8Tjzu/",
-"caption": "The confidence at the end \ud83d\ude02\u201dIs this your card? I know it\u2019s your card.\u201d McLarenf1\u2018s landonorris and oscarpiastri got a little magic lesson from Gemini.",
-"at": "2026-12-05T23:11:46+0000",
-"media": "https://scontent-sea5-2.cdninstagram.com/o1/v/t2/f2/m86/AQNpcPXerlTXMGm8gyjFojBuA_USsa3cEvWf3PxzRdGnrDzo5bBqrU8xAl0gYYH6TEqllrHsIhm4od0h-AkOMsFWcvQiTUzVc2pubIE.mp4?_nc_cat=106&_nc_sid=5e9851&_nc_ht=scontent-sea5-2.cdninstagram.com&_nc_ohc=h_5u8uomOB0Q7kNvwHlK4MV&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uQ0xJUFMuQzMuNzIwLmRhc2hfYmFzZWxpbmVfMV92MSIsInhwdl9hc3NldF9pZCI6MTkxODA1OTQzMjg4NjE0MSwiYXNzZXRfYWdlX2RheXMiOjAsInZpX3VzZWNhc2VfaWQiOjEwMDk5LCJkdXJhdGlvbl9zIjoyOSwidXJsZ2VuX3NvdXJjZSI6Ind3dyJ9&ccb=17-1&vs=16fc87669a1d6ed&_nc_vs=HBksFQIYUmlnX3hwdl9yZWVsc19wZXJtYW5lbnRfc3JfcHJvZC9ENkE1NTQ0MUEwM0U0NDg2OTQ4RUIyOTVEMDFFNTNCQV92aWRlb19kYXNoaW5pdC5tcDQVAALIARIAFQIYUWlnX3hwdl9wbGFjZW1lbnRfcGVybWFuZW50X3YyLzJBMkY2QUU3NUE4NjQ2NEQ4MTNBRkRCRkFGNzVFQjBBX2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACb6_b2y4J3oBhUCKAJDMywXQD0UeuFHrhQYEmRhc2hfYmFzZWxpbmVfMV92MREAdf4HZeadAQA&_nc_gid=qgT9uXbStQ7ocemDFzKC6g&edm=AJ-jyNUEAAAA&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_eui2=AeFKR87WP_ENovMiLjniyuVGc67Kll5yQzpzrsqWXnJDOsRNlQjsA0fa0iUN8fFpu-rQdV4liqdV34Ty2z_SdbNE&_nc_enc=UyCXOFyNLszKv-3Zz-rNNy6oTh9q05nOm0J_CiUfkonFbjtuhDaZdKmZm4S6IbdAw6Zy2ZCVeUtKKqgymZluobgqhQsyx3rGRSxLjPc8wJ9HOZC5brgUDTWa5K0FYexJB29R&oh=00_AQUxaUKhzD7BAbVY-9ZfBoMVLuVAkhB8S1jU3N-iJzPJDg&oe=6B179823"
-},
-{
 "page": "Jono Catliff",
-"likes": 1968,
+"likes": 2112,
 "url": "https://www.youtube.com/watch?v=puItPghfkuQ",
 "caption": "Claude Code Video Editing: Automate Everything (100% Free). \ud83c\udf0d COMMUNITY: https://jonocatliff.com/skool/youtube/puItPghfkuQ\n\ud83d\udcdd FREE BLUEPRINT (every prompt + the dashboard template): https://jonocatliff.com/blueprint/youtube/puItPghfkuQ/make-free-video-using-hyperframes\n\n\ud83d\udcda SUMMARY\nThis whole video was edited by AI. In it, I show you how to edit your own short-form videos with Claude Code and HyperFrames, the free open-source tool that turns web design into m",
 "at": "2026-12-05T16:53:17+00:00",
@@ -3126,31 +2678,67 @@
 "youtube": true
 },
 {
+"page": "googlegemini",
+"likes": 2070,
+"comments": 18,
+"url": "https://www.instagram.com/reel/Dglbbw8Tjzu/",
+"caption": "The confidence at the end \ud83d\ude02\u201dIs this your card? I know it\u2019s your card.\u201d McLarenf1\u2018s landonorris and oscarpiastri got a little magic lesson from Gemini.",
+"at": "2026-12-05T23:11:46+0000",
+"media": "https://scontent-sea5-2.cdninstagram.com/o1/v/t2/f2/m86/AQNpcPXerlTXMGm8gyjFojBuA_USsa3cEvWf3PxzRdGnrDzo5bBqrU8xAl0gYYH6TEqllrHsIhm4od0h-AkOMsFWcvQiTUzVc2pubIE.mp4?_nc_cat=106&_nc_sid=5e9851&_nc_ht=scontent-sea5-2.cdninstagram.com&_nc_ohc=h_5u8uomOB0Q7kNvwFIe-K9&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uQ0xJUFMuQzMuNzIwLmRhc2hfYmFzZWxpbmVfMV92MSIsInhwdl9hc3NldF9pZCI6MTkxODA1OTQzMjg4NjE0MSwiYXNzZXRfYWdlX2RheXMiOjAsInZpX3VzZWNhc2VfaWQiOjEwMDk5LCJkdXJhdGlvbl9zIjoyOSwidXJsZ2VuX3NvdXJjZSI6Ind3dyJ9&ccb=17-1&vs=16fc87669a1d6ed&_nc_vs=HBksFQIYUmlnX3hwdl9yZWVsc19wZXJtYW5lbnRfc3JfcHJvZC9ENkE1NTQ0MUEwM0U0NDg2OTQ4RUIyOTVEMDFFNTNCQV92aWRlb19kYXNoaW5pdC5tcDQVAALIARIAFQIYUWlnX3hwdl9wbGFjZW1lbnRfcGVybWFuZW50X3YyLzJBMkY2QUU3NUE4NjQ2NEQ4MTNBRkRCRkFGNzVFQjBBX2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACb6_b2y4J3oBhUCKAJDMywXQD0UeuFHrhQYEmRhc2hfYmFzZWxpbmVfMV92MREAdf4HZeadAQA&_nc_gid=74awNFd7SSHq8TdrwEiXCw&edm=AJ-jyNUEAAAA&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_eui2=AeFKR87WP_ENovMiLjniyuVGc67Kll5yQzpzrsqWXnJDOsRNlQjsA0fa0iUN8fFpu-rQdV4liqdV34Ty2z_SdbNE&_nc_enc=U4rjUIrbwF65eyX2-zPtw83eqBZbwTYMwz7ecRK5CG5jcXUp5eZxNHykUGm8qzfSH1x2H6Hlj-Hp6E-ZXj19IgFMj4BpD9hOFgRCnC3koZ4hjUGvmc5HsB8YpCQxMYlUAPxY&oh=00_AQX3clkSaFpJ-glvFo1zx7Np5iQ1BPoV33usKXvc17XmIw&oe=6B17D063"
+},
+{
 "page": "airesearches",
-"likes": 1838,
-"comments": 37,
+"likes": 2000,
+"comments": 40,
 "url": "https://www.instagram.com/p/DgmUudWCC0X/",
 "caption": "Japanese artist Sogen Handa is using AI to fight data theft in an unconventional way. His project places 600 million AI-generated fake personal records on a deliberately vulnerable website, inviting hackers to steal worthless information.\n\nThe idea is to flood the black market with fabricated data, making it increasingly difficult for cybercriminals to distinguish real personal information from fake identities.\n\nThe project also visualizes hacking attempts from around the world in real time. While its effectiveness remains unproven, Handa hopes to undermine the financial incentives behind data",
 "at": "2026-12-06T07:31:33+0000",
-"media": "https://scontent-sea5-1.cdninstagram.com/v/t51.82787-15/945221459_17985618330125096_7150315032668386852_n.heic?stp=dst-jpg_e35_tt6&_nc_cat=100&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_eui2=AeHyWtIHdRxYhw6p5mhWritMu3EgcDbpyzm7cSBwNunLOZP87EKc6FsxAm5rMS9eONAfvljlEx5q-2l-C-ysvSh7&_nc_ohc=HVYj7ckI7YwQ7kNvwHNisTc&_nc_oc=Adoyz6fVs2NRSjPg-0H5vq3zCHRitRcW-z82Q8Q25VBP1ujxX2AY96Z78_iPQ8i0DHc&_nc_zt=23&_nc_ht=scontent-sea5-1.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=6TRkyIaNvMsY0qZ9rsYOLQ&_nc_ct=FQQ1Ciw8FQoVAgAAAA&oh=00_AQWW66aUugJZlKquA6Yb8uWcLkiiigeR-CpnvVLmpcHL-Q&oe=6B1B8182"
+"media": "https://scontent-sea5-1.cdninstagram.com/v/t51.82787-15/945221459_17985618330125096_7150315032668386852_n.heic?stp=dst-jpg_e35_tt6&_nc_cat=100&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_eui2=AeHyWtIHdRxYhw6p5mhWritMu3EgcDbpyzm7cSBwNunLOZP87EKc6FsxAm5rMS9eONAfvljlEx5q-2l-C-ysvSh7&_nc_ohc=HVYj7ckI7YwQ7kNvwHhP2-Q&_nc_oc=Adpg8A5yLg5GwGtb88LSAPZEXLP3oKXHzyzQB6qDetP_Lilb47nJC8E9XmlovlNGOgY&_nc_zt=23&_nc_ht=scontent-sea5-1.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=GgdGXwceb8bTBbZZjtN37w&_nc_ct=FQQ1Ciw8FQoVAgAAAA&oh=00_AQUfAYs7GAFn_HLjzyNqNqz4si96-unkAkWFEX24xga9uA&oe=6B1BB9C2"
 },
 {
 "page": "openai",
-"likes": 1806,
-"comments": 70,
+"likes": 1859,
+"comments": 75,
 "url": "https://www.instagram.com/p/DgkdlDAmPuZ/",
 "caption": "What can ChatGPT make possible on an ordinary day?",
 "at": "2026-12-05T14:10:26+0000",
-"media": "https://scontent-sea5-2.cdninstagram.com/v/t51.82787-15/946619011_18128291819517701_5230894428807814306_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=101&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_eui2=AeFP4xxRWbn2-_d1UOOYbwmke5TtBe3bRBt7lO0F7dtEG3qREt4oPXdyfGsJfIP7VS49pp4zIUyGyyT1JbxB10NX&_nc_ohc=6zG7kf7VcuQQ7kNvwG4ni3K&_nc_oc=Ado5hCun9wT9Sc4URU6Vtx2Z4N4QAsh-Qv6dxELz1IeLtfzJyU7MEjN4iMqlOxmHxz8&_nc_zt=23&_nc_ht=scontent-sea5-2.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=pGaLVRBjWMuqQrciSKaFxA&_nc_ct=FQQ1Ciw8FQoVCgAAAA&oh=00_AQWM3_5DQRsJucD5kOBTL646dOxAXBctyy3lZ-0quTEBCg&oe=6B1BA259"
+"media": "https://scontent-sea5-2.cdninstagram.com/v/t51.82787-15/946619011_18128291819517701_5230894428807814306_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=101&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_eui2=AeFP4xxRWbn2-_d1UOOYbwmke5TtBe3bRBt7lO0F7dtEG3qREt4oPXdyfGsJfIP7VS49pp4zIUyGyyT1JbxB10NX&_nc_ohc=6zG7kf7VcuQQ7kNvwFN1-5x&_nc_oc=Ado3US2JVX_5PJri1s31VEtIDu2kxTP8c7NBMUKBxtwrtEDjSS5BFdP81ncGbJVYwmo&_nc_zt=23&_nc_ht=scontent-sea5-2.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=ZB_HIX-j9jWXvACA41hRgA&_nc_ct=FQQ1Ciw8FQoVCgAAAA&oh=00_AQXK-2JbcNdrjS9BvdLF0GqVN1oliIat5eBdd8ETltdm9Q&oe=6B1BA259"
 },
 {
 "page": "airesearches",
-"likes": 1554,
-"comments": 43,
+"likes": 1848,
+"comments": 50,
 "url": "https://www.instagram.com/p/Dgm6rDfCN4Y/",
 "caption": "Jensen Huang showed up to a U.S. Senate hearing on December 3 accompanied by eight advisers, reportedly including an impressive lineup of lawyers from Paul Weiss, one of America\u2019s major law firms.\n\nHis legal team includes former federal prosecutors, a former senior SEC enforcement official and experts in congressional investigations. Two of his lawyers, Melinda Haag and Walter Brown, previously represented Uber co-founder Travis Kalanick.\n\nThe hearing comes amid growing scrutiny of NVIDIA\u2019s chip exports and concerns over advanced AI chips being smuggled into China. Huang clearly wasn't taking ",
 "at": "2026-12-06T13:03:08+0000",
-"media": "https://scontent-sea5-2.cdninstagram.com/v/t51.82787-15/946721553_17985649077125096_6788138283050985706_n.heic?stp=dst-jpg_e35_tt6&_nc_cat=111&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_eui2=AeFwtZ0s5f-rvwcVqk8EIt5tZ3Qp4UJzOpdndCnhQnM6lwAJybRP6qbn5dnNqxXaUjdIRjjvNFC6uqueNRshEeIc&_nc_ohc=PpmVdH1_QHwQ7kNvwGfnCad&_nc_oc=AdrCiCla92w0lTgnLwT5U3jFk1MxsYwEkCfpMjlHlFbFovtBgSeSAVGiLUl3HLwH9Ps&_nc_zt=23&_nc_ht=scontent-sea5-2.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=6TRkyIaNvMsY0qZ9rsYOLQ&_nc_ct=FQQ1Ciw8FQoVAgAAAA&oh=00_AQX4Z7XCBv_56mBKg9M1eF2v2iu7dK59rFvHNW21yE8X3Q&oe=6B1B996B"
+"media": "https://scontent-sea5-2.cdninstagram.com/v/t51.82787-15/946721553_17985649077125096_6788138283050985706_n.heic?stp=dst-jpg_e35_tt6&_nc_cat=111&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_eui2=AeFwtZ0s5f-rvwcVqk8EIt5tZ3Qp4UJzOpdndCnhQnM6lwAJybRP6qbn5dnNqxXaUjdIRjjvNFC6uqueNRshEeIc&_nc_ohc=PpmVdH1_QHwQ7kNvwHueC0d&_nc_oc=Adp0dT6Tc1Br16i6nzJwaGaQ_TunfzJ5_sd94SBunOIvqxSI9xQDhYFXlVP7vH777Gs&_nc_zt=23&_nc_ht=scontent-sea5-2.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=GgdGXwceb8bTBbZZjtN37w&_nc_ct=FQQ1Ciw8FQoVAgAAAA&oh=00_AQUfR3MnnBsK2D5kXPR8zVRUTAa40f_57Gp0Ol4oDJOfBg&oe=6B1B996B"
+},
+{
+"page": "nick_saraev",
+"likes": 1721,
+"comments": 592,
+"url": "https://www.instagram.com/reel/DgmgLi8hCw-/",
+"caption": "Comment \"OPEN\" to get this Free AI tool to remove censorship from your AI models. \n\nSomeone just open sourced a free AI tool.\n\nIt can jailbreak any AI model.\n\nAnd remove every bit of censorship from it permanently.\n\nNormally, AI models refuse a lot of what you ask.\n\nThis tool changes that at the source.\n\nIt is called Heretic.\n\nIt is free and open source.\n\nAnd it has already crossed 40K stars on GitHub.\n\nNow, jailbreak prompts can only trick a model for one chat.\n\nBut Heretic goes inside the model.\n\nIt finds the exact part that makes it refuse.\n\nAnd deletes it permanently.\n\nAll while keeping th",
+"at": "2026-12-06T09:12:54+0000",
+"media": null
+},
+{
+"page": "Nate Herk",
+"likes": 1580,
+"url": "https://www.youtube.com/shorts/-JvzhXYqjaY",
+"caption": "GPUs Were Made for Video Games. Why Does AI Need Them?. ",
+"at": "2026-12-06T17:47:21+00:00",
+"media": "https://i2.ytimg.com/vi/-JvzhXYqjaY/hqdefault.jpg",
+"youtube": true
+},
+{
+"page": "Jono Catliff",
+"likes": 1285,
+"url": "https://www.youtube.com/shorts/hzFl69zxF4I",
+"caption": "Claude Code Runs My Google Ads ($160K Into $730K). Claude Code Google Ads: I turned 160 grand in Google Ads into $730,000, and now Claude runs the whole thing.\n\nWriting 200 ads used to take me a day or two.\n\nNow it builds the campaigns, ad groups, ads and even landing pages.\n\nA live dashboard tells you what to pause and what to scale, so you stop wasting money.",
+"at": "2026-12-05T00:02:11+00:00",
+"media": "https://i1.ytimg.com/vi/hzFl69zxF4I/hqdefault.jpg",
+"youtube": true
 }
 ]
 }
