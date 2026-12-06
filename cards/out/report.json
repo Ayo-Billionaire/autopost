@@ -1328,5 +1328,22 @@
   "reel_s": 7.0,
   "audio_id": "1154971944635968",
   "song": "Marshall Rogalski - Make My Day"
+ },
+ {
+  "id": "w261126a21",
+  "lane": "builder",
+  "ok": true,
+  "why": [],
+  "size": 72,
+  "font": true,
+  "photo": 432,
+  "margin": 176,
+  "text": "When you summarise an AI agent's log by keeping only its text, you can lose every error it hit.\n\nTool output, errors included, is stored in separate result messages, so check where errors live before you write the summary.",
+  "at": 1796589735,
+  "reel": "w261126a21-reel.mp4",
+  "reel_sheet": "w261126a21-reel-sheet.jpg",
+  "reel_s": 7.0,
+  "audio_id": "1718120844886611",
+  "song": "Scott Dugdale - Bass Attack"
  }
 ]
