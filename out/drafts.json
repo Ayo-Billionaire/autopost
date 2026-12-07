@@ -1,26 +1,5 @@
 [
  {
-  "id": "w261125b06",
-  "lane": "motivation",
-  "text": "There will never be a quiet month to raise your prices.\n\nTell your customers the new price now and give them a date when it starts, so the change feels planned rather than sudden.",
-  "means": "Waiting for the right moment to charge more keeps you underpaid, so announce the increase with notice and stick to it.",
-  "at": "2026-11-25T14:57:41Z"
- },
- {
-  "id": "w261125b07",
-  "lane": "motivation",
-  "text": "Nobody has to give you permission to charge for the help people already keep asking you for.\n\nName a price the next time someone asks, and let their answer tell you what it is worth.",
-  "means": "Frequent requests for free help show demand, so quote a fee next time and learn from how people respond.",
-  "at": "2026-11-25T14:57:41Z"
- },
- {
-  "id": "w261125b08",
-  "lane": "opinion",
-  "text": "Judge an automation quote by how much work it takes off your week, not by how many steps or apps the builder lists.\n\nA long list of steps shows the builder's effort, but only the time you get back is worth paying for.",
-  "means": "When buying automation, measure value by hours saved for you, and ignore impressive sounding technical detail in the proposal.",
-  "at": "2026-11-25T14:57:41Z"
- },
- {
   "id": "w261125b09",
   "lane": "opinion",
   "text": "Hire your first helper for the job you do worst, not the job you hate most.\n\nThe job you hate still gets done in the end, but the job you do badly is quietly costing you customers.",
@@ -1513,5 +1492,29 @@
   "text": "Out of 243 public reviews of automation sellers, 6 scored 3 or lower out of 5, and 3 of those 6 said the work took far longer than expected.\n\nOne buyer waited 3 months for a job meant to take one, so agree a delivery date in writing before you pay.",
   "means": "Delays drive many unhappy reviews, so get a firm written deadline from any automation seller before money changes hands.",
   "at": "2026-12-05T04:44:30Z"
+ },
+ {
+  "id": "w261207a01",
+  "lane": "news",
+  "url": "https://x.com/claudeai/status/2128554320027066723",
+  "text": "Personal Finance in Claude, still an early beta version, has now reached every user on the Pro, Max and Ultra paid plans in the US, Claude posted on X.\n\nSo if you pay for Claude in the US, you can try it today without waiting for a gradual release.",
+  "means": "American subscribers on the three paid Claude plans all have access to the money feature now and can open it whenever they like.",
+  "at": "2026-12-07T04:42:24Z"
+ },
+ {
+  "id": "w261207a02",
+  "lane": "news",
+  "url": "https://x.com/GoogleAI/status/2128874428620505359",
+  "text": "Google AI posted on X that Gemini 4 Neon is now rolling out in Google Search worldwide for people who pay for Google AI Pro or Ultra.\n\nIt is arriving gradually, so if you pay for either plan, keep checking Search until it reaches your account.",
+  "means": "Paying Google AI subscribers in any country will soon find the newer Gemini model inside Search, though some will get it later than others.",
+  "at": "2026-12-07T04:42:24Z"
+ },
+ {
+  "id": "w261207a03",
+  "lane": "news",
+  "url": "https://x.com/OfficialLoganK/status/2128985771411673205",
+  "text": "Google's Gemini API team posted on X that you can now move up a quota tier instantly, which is the level that sets how much you may use the API.\n\nSo a business building on Gemini Neon can raise its usage at once instead of waiting.",
+  "means": "Developers who hit their Gemini allowance can step up to a bigger limit straight away and keep their product running without delay.",
+  "at": "2026-12-07T04:42:24Z"
  }
 ]
