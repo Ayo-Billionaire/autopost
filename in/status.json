@@ -2,14 +2,14 @@
 "on": true,
 "pool": {
 "opinion": 35,
-"motivation": 30,
+"motivation": 29,
 "lesson": 25,
 "builder": 28,
 "news": 7
 },
-"pool_total": 125,
+"pool_total": 124,
 "booked": 14,
-"next": "2026-12-07T15:00:00Z",
+"next": "2026-12-07T19:00:00Z",
 "missed": [],
 "problems": [],
 "rejected": [
@@ -343,11 +343,11 @@
 "Ignore the score out of 10 that an AI gives your writing.\n\nT",
 "Claude Code 2.1.336 lets you answer an agent teammate's requ",
 "Never tell an AI to check a website when it cannot open webs",
+"Nobody will tell people about your best work while you keep ",
 "Hand a new helper a whole job from start to finish, not just",
 "Quote a fixed price for the job rather than an hourly rate, ",
 "Put your working hours in the first email you send any new c",
 "Choose one AI assistant for your whole business and learn it",
-"Nobody will tell people about your best work while you keep ",
 "Learn enough about your own bookkeeping to read the numbers,",
 "When a job you handed over comes back wrong, read the instru",
 "Do not let people who have never sold anything tell you your",
@@ -469,5 +469,5 @@
 "Google AI posted on X that Gemini 4 Neon is now rolling out ",
 "Google's Gemini API team posted on X that you can now move u"
 ],
-"at": "2026-12-07T13:24:20.114Z"
+"at": "2026-12-07T16:24:10.422Z"
 }
