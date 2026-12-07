@@ -1345,5 +1345,27 @@
   "reel_s": 7.0,
   "audio_id": "1718120844886611",
   "song": "Scott Dugdale - Bass Attack"
+ },
+ {
+  "id": "w261204a01",
+  "lane": "news",
+  "ok": true,
+  "slides": 4,
+  "images": [
+   "w261204a01-1.jpg",
+   "w261204a01-2.jpg",
+   "w261204a01-3.jpg",
+   "w261204a01-4.jpg"
+  ],
+  "cover": "real",
+  "proof_line": "This lets agents adapt to new rules and tools mid-session without re-reading the entire conversation or driving up costs.",
+  "why": [],
+  "text": "Google's Gemini API now lets an AI agent take new rules or new tools in the middle of a conversation, in preview through its Interactions API.\n\nBefore, changing them made the model read the whole chat again, which added cost and delay.",
+  "at": 1796611400,
+  "reel": "w261204a01-reel.mp4",
+  "reel_sheet": "w261204a01-reel-sheet.jpg",
+  "reel_s": 14.5,
+  "audio_id": "1146019905501527",
+  "song": "Mike Block (Producer) - Dif"
  }
 ]
