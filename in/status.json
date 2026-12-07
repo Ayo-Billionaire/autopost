@@ -5,10 +5,10 @@
 "motivation": 30,
 "lesson": 26,
 "builder": 28,
-"news": 8
+"news": 7
 },
-"pool_total": 127,
-"booked": 13,
+"pool_total": 126,
+"booked": 14,
 "next": "2026-12-07T11:00:00Z",
 "missed": [],
 "problems": [],
@@ -341,6 +341,7 @@
 "When you summarise an AI agent's log by keeping only its tex",
 "Google's Gemini API now lets an AI agent take new rules or n",
 "Ignore the score out of 10 that an AI gives your writing.\n\nT",
+"Claude Code 2.1.336 lets you answer an agent teammate's requ",
 "Hand a new helper a whole job from start to finish, not just",
 "Quote a fixed price for the job rather than an hourly rate, ",
 "Put your working hours in the first email you send any new c",
@@ -446,7 +447,6 @@
 "A faster AI model for your voice agent can be worse at recov",
 "Split a long instruction file for your AI assistant into a s",
 "When you tell AI helpers to save their results to a file, ch",
-"Claude Code 2.1.336 lets you answer an agent teammate's requ",
 "OpenAI's Codex 0.174.0 turns its /status command into a tabb",
 "ElevenLabs Studio can now design a voice from a written desc",
 "Claude Code 2.1.337 lets you install a plugin, an add on for",
@@ -469,5 +469,5 @@
 "Google AI posted on X that Gemini 4 Neon is now rolling out ",
 "Google's Gemini API team posted on X that you can now move u"
 ],
-"at": "2026-12-07T07:24:20.144Z"
+"at": "2026-12-07T10:24:15.304Z"
 }
