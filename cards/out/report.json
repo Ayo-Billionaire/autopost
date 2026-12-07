@@ -1402,5 +1402,22 @@
   "reel_s": 7.0,
   "audio_id": "458742983134920",
   "song": "Chela Rivas - Up"
+ },
+ {
+  "id": "w261126b17",
+  "lane": "lesson",
+  "ok": true,
+  "why": [],
+  "size": 80,
+  "font": true,
+  "photo": 432,
+  "margin": 224,
+  "text": "Never tell an AI to check a website when it cannot open websites.\n\nIt will still report a check, because the instruction leaves it nothing to do except invent the result.",
+  "at": 1796654577,
+  "reel": "w261126b17-reel.mp4",
+  "reel_sheet": "w261126b17-reel-sheet.jpg",
+  "reel_s": 7.0,
+  "audio_id": "961648705172613",
+  "song": "Giulio Cercato - Go Round"
  }
 ]
