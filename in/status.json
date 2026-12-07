@@ -3,13 +3,13 @@
 "pool": {
 "opinion": 35,
 "motivation": 30,
-"lesson": 27,
+"lesson": 26,
 "builder": 28,
 "news": 5
 },
-"pool_total": 125,
+"pool_total": 124,
 "booked": 14,
-"next": "2026-12-07T03:00:00Z",
+"next": "2026-12-07T07:00:00Z",
 "missed": [],
 "problems": [],
 "rejected": [
@@ -337,6 +337,7 @@
 "One big customer who pays most of your bills feels safe righ",
 "When you summarise an AI agent's log by keeping only its tex",
 "Google's Gemini API now lets an AI agent take new rules or n",
+"Ignore the score out of 10 that an AI gives your writing.\n\nT",
 "Hand a new helper a whole job from start to finish, not just",
 "Quote a fixed price for the job rather than an hourly rate, ",
 "Put your working hours in the first email you send any new c",
@@ -364,7 +365,6 @@
 "Pause new work for any customer whose last invoice is overdu",
 "Tell customers when an AI wrote the reply they are reading.\n",
 "Say no to a job you cannot finish on time, even when you nee",
-"Ignore the score out of 10 that an AI gives your writing.\n\nT",
 "Never tell an AI to check a website when it cannot open webs",
 "Before you build a spreadsheet of leads for new software, op",
 "A test script that writes to your database should create its",
@@ -463,5 +463,5 @@
 "Create every new scheduled AI job switched off.\n\nRun it once",
 "Before you run a deploy script, which pushes your changes li"
 ],
-"at": "2026-12-07T01:24:21.989Z"
+"at": "2026-12-07T04:24:09.577Z"
 }
