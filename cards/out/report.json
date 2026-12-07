@@ -1347,28 +1347,6 @@
   "song": "Scott Dugdale - Bass Attack"
  },
  {
-  "id": "w261204a01",
-  "lane": "news",
-  "ok": true,
-  "slides": 3,
-  "images": [
-   "w261204a01-1.jpg",
-   "w261204a01-2.jpg",
-   "w261204a01-3.jpg"
-  ],
-  "cover": "text (safe redraw)",
-  "proof_line": null,
-  "why": [],
-  "text": "Google's Gemini API now lets an AI agent take new rules or new tools in the middle of a conversation, in preview through its Interactions API.\n\nBefore, changing them made the model read the whole chat again, which added cost and delay.",
-  "at": 1796622177,
-  "safe": true,
-  "reel": "w261204a01-reel.mp4",
-  "reel_sheet": "w261204a01-reel-sheet.jpg",
-  "reel_s": 10.5,
-  "audio_id": "384522768709202",
-  "song": "Halston Dare - Alone"
- },
- {
   "id": "w261126b16",
   "lane": "lesson",
   "ok": true,
@@ -1384,5 +1362,45 @@
   "reel_s": 7.0,
   "audio_id": "1326560949104401",
   "song": "Giulio Cercato - Check This Out"
+ },
+ {
+  "id": "w261204a02",
+  "lane": "news",
+  "ok": true,
+  "slides": 4,
+  "images": [
+   "w261204a02-1.jpg",
+   "w261204a02-2.jpg",
+   "w261204a02-3.jpg",
+   "w261204a02-4.jpg"
+  ],
+  "cover": "real",
+  "proof_line": "Added answering an in-process agent teammate's permission prompt from Remote Control",
+  "why": [],
+  "text": "Claude Code 2.1.336 lets you answer an agent teammate's request for permission through Remote Control, so you are not tied to your keyboard while it waits.",
+  "at": 1796632992,
+  "reel": "w261204a02-reel.mp4",
+  "reel_sheet": "w261204a02-reel-sheet.jpg",
+  "reel_s": 14.5,
+  "audio_id": "1007985500675299",
+  "song": "Flow Loris - Mira"
+ },
+ {
+  "id": "w261204a01",
+  "lane": "news",
+  "ok": true,
+  "why": [],
+  "size": 72,
+  "font": true,
+  "photo": 432,
+  "margin": 134,
+  "text": "Google's Gemini API now lets an AI agent take new rules or new tools in the middle of a conversation, in preview through its Interactions API.\n\nBefore, changing them made the model read the whole chat again, which added cost and delay.",
+  "at": 1796632992,
+  "fallback": true,
+  "reel": "w261204a01-reel.mp4",
+  "reel_sheet": "w261204a01-reel-sheet.jpg",
+  "reel_s": 7.0,
+  "audio_id": "458742983134920",
+  "song": "Chela Rivas - Up"
  }
 ]
