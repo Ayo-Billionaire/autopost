@@ -1350,22 +1350,39 @@
   "id": "w261204a01",
   "lane": "news",
   "ok": true,
-  "slides": 4,
+  "slides": 3,
   "images": [
    "w261204a01-1.jpg",
    "w261204a01-2.jpg",
-   "w261204a01-3.jpg",
-   "w261204a01-4.jpg"
+   "w261204a01-3.jpg"
   ],
-  "cover": "real",
-  "proof_line": "This lets agents adapt to new rules and tools mid-session without re-reading the entire conversation or driving up costs.",
+  "cover": "text (safe redraw)",
+  "proof_line": null,
   "why": [],
   "text": "Google's Gemini API now lets an AI agent take new rules or new tools in the middle of a conversation, in preview through its Interactions API.\n\nBefore, changing them made the model read the whole chat again, which added cost and delay.",
-  "at": 1796611400,
+  "at": 1796622177,
+  "safe": true,
   "reel": "w261204a01-reel.mp4",
   "reel_sheet": "w261204a01-reel-sheet.jpg",
-  "reel_s": 14.5,
-  "audio_id": "1146019905501527",
-  "song": "Mike Block (Producer) - Dif"
+  "reel_s": 10.5,
+  "audio_id": "384522768709202",
+  "song": "Halston Dare - Alone"
+ },
+ {
+  "id": "w261126b16",
+  "lane": "lesson",
+  "ok": true,
+  "why": [],
+  "size": 80,
+  "font": true,
+  "photo": 432,
+  "margin": 178,
+  "text": "Ignore the score out of 10 that an AI gives your writing.\n\nThe same letter got 8 from one AI judge and 6 from another, so ask it to list false claims and broken rules instead.",
+  "at": 1796622177,
+  "reel": "w261126b16-reel.mp4",
+  "reel_sheet": "w261126b16-reel-sheet.jpg",
+  "reel_s": 7.0,
+  "audio_id": "1326560949104401",
+  "song": "Giulio Cercato - Check This Out"
  }
 ]
