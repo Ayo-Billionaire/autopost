@@ -5,11 +5,11 @@
 "motivation": 30,
 "lesson": 27,
 "builder": 28,
-"news": 6
+"news": 5
 },
-"pool_total": 126,
+"pool_total": 125,
 "booked": 14,
-"next": "2026-12-06T23:00:00Z",
+"next": "2026-12-07T03:00:00Z",
 "missed": [],
 "problems": [],
 "rejected": [
@@ -336,6 +336,7 @@
 "When you want an AI to write more simply, give it a hard lim",
 "One big customer who pays most of your bills feels safe righ",
 "When you summarise an AI agent's log by keeping only its tex",
+"Google's Gemini API now lets an AI agent take new rules or n",
 "Hand a new helper a whole job from start to finish, not just",
 "Quote a fixed price for the job rather than an hourly rate, ",
 "Put your working hours in the first email you send any new c",
@@ -442,7 +443,6 @@
 "A faster AI model for your voice agent can be worse at recov",
 "Split a long instruction file for your AI assistant into a s",
 "When you tell AI helpers to save their results to a file, ch",
-"Google's Gemini API now lets an AI agent take new rules or n",
 "Claude Code 2.1.336 lets you answer an agent teammate's requ",
 "OpenAI's Codex 0.174.0 turns its /status command into a tabb",
 "ElevenLabs Studio can now design a voice from a written desc",
@@ -463,5 +463,5 @@
 "Create every new scheduled AI job switched off.\n\nRun it once",
 "Before you run a deploy script, which pushes your changes li"
 ],
-"at": "2026-12-06T22:24:13.931Z"
+"at": "2026-12-07T01:24:21.989Z"
 }
