@@ -3,13 +3,13 @@
 "pool": {
 "opinion": 35,
 "motivation": 30,
-"lesson": 26,
+"lesson": 25,
 "builder": 28,
 "news": 7
 },
-"pool_total": 126,
+"pool_total": 125,
 "booked": 14,
-"next": "2026-12-07T11:00:00Z",
+"next": "2026-12-07T15:00:00Z",
 "missed": [],
 "problems": [],
 "rejected": [
@@ -342,6 +342,7 @@
 "Google's Gemini API now lets an AI agent take new rules or n",
 "Ignore the score out of 10 that an AI gives your writing.\n\nT",
 "Claude Code 2.1.336 lets you answer an agent teammate's requ",
+"Never tell an AI to check a website when it cannot open webs",
 "Hand a new helper a whole job from start to finish, not just",
 "Quote a fixed price for the job rather than an hourly rate, ",
 "Put your working hours in the first email you send any new c",
@@ -369,7 +370,6 @@
 "Pause new work for any customer whose last invoice is overdu",
 "Tell customers when an AI wrote the reply they are reading.\n",
 "Say no to a job you cannot finish on time, even when you nee",
-"Never tell an AI to check a website when it cannot open webs",
 "Before you build a spreadsheet of leads for new software, op",
 "A test script that writes to your database should create its",
 "A new automated test that passes the first time you run it h",
@@ -469,5 +469,5 @@
 "Google AI posted on X that Gemini 4 Neon is now rolling out ",
 "Google's Gemini API team posted on X that you can now move u"
 ],
-"at": "2026-12-07T10:24:15.304Z"
+"at": "2026-12-07T13:24:20.114Z"
 }

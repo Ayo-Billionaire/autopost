@@ -56,15 +56,6 @@
 "text": "n8n v2 published 2026-12-07. ## [2.50.8](https://github.com/n8n-io/n8n/compare/n8n@2.50.7...n8n@2.50.8) (2026-12-07) ### Bug Fixes * **core:** Check move permissions when a project is deleted with a transfer target ([#46364](https://github.com/n8n-io/n8n/issues/46364)) ([0f655e8](https://github.com/n8n-io/n8n/commit/0f655e88630cd28df2164256279350cb2cea4373)) * **core:** Point the Docker deployment notices to the one-line Docker install ([#46476](https://github.com/n8n-io/n8n/issues/46476)) ([e406fd1](https://github.com/n8n-io/n8n/commit/e406fd1498e2c6e28c0622424152e91b0ddfa7a6)) ### Features * **core:** Export a migration rule's affected workflows and owners as CSV ([#46442](https://github.com/n8n-io/n8n/issues/46442)) ([80ec4a8](https://github.com/n8n-io/n8n/commit/80ec4a883126a27c9cf874cb788c2898364e21f7)) * **core:** Turn on lazy isolate acquisition, native expression evaluation, and the compile cache by default ([#46485](https://github.com/n8n-io/n8n/issues/46485)) ([e614477](https://github.com/n8n-io/n8n/commit/e614477f796f8afbdc1d279eede554bdf11b474d)) <!-- This is an auto-generated description by cubic. --> <a href=\"https://cubic.dev/pr/n8n-io/n8n/pull/46550?utm_source=github\" target=\"_blank\" rel=\"noopener noreferrer\" data-no-image-dialog=\"true\"><picture><source media=\"(prefers-color-scheme: dark)\" srcset=\"https://www.cubic.dev/buttons/review-in-cubic-dark.svg\"><source media=\"(prefers-color-scheme: light)\" srcset=\"https://www.cubic.dev/buttons/review-in-cubic-light.svg\"><img alt=\"View guided diff\" src=\"https://www.cubic.dev/buttons/review-in-cubic-light.svg\"></picture></a> <a href=\"https://www.cubic.dev/action/auto-fix/pr/n8n-io/n8n/46550?returnTo=https%3A%2F%2Fgithub.com%2Fn8n-io%2Fn8n%2Fpull"
 },
 {
-"url": "https://x.com/MatthewBerman/status/2128306630001594812",
-"by": "Matthew Berman",
-"title": "Huge update to Scarlet, our free, open-source AI video editor.\n\nOver 500 updates in the last two weeks. Here's what's new:\n\n- Actually watch",
-"at": "Thu Dec 03 01:53:37 +0000 2026",
-"kind": "news",
-"radar": true,
-"text": "Matthew Berman posted on X (652 likes): Huge update to Scarlet, our free, open-source AI video editor.\n\nOver 500 updates in the last two weeks. Here's what's new:\n\n- Actually watches and hears your video (up to 30 min)\n- Mix and match AI models for different editing jobs\n- Reusable brand styles (graphics, transitions, captions, sounds, color)\n- Turn long videos into vertical shorts and clips automatically\n- Edit projects on your desktop right from your laptop\n- Cleaner 3-column layout + drag to trim right on the timeline\n- Redirect the AI mid-edit + classic video editor shortcuts\n- Leave timestamped notes on raw footage before editing\n- Auto-fixes iPhone HDR and pro camera color + AI color looks\n- Auto multi-camera switching for podcasts and interviews\n- Cut to the music beat + one-click voice cleanup\n- Split-screen B-roll and animated motion graphics\n- Upload straight to YouTube with auto-generated chapters\n- One-click install, sample project to try, and full Linux support\n\nStill 100% free and open source. Use your existing Claude, ChatGPT, or Gemini plan. @MatthewBerman replied: \"what do you mean? \n\nscarlet picks a model per type of type, example:\n\ncutting dialogue -&gt; sol\nmographs -&gt; fable\nlistening -&gt; neon\n\nbut always good to watch the video through to double check the work. that's what scarlet is best for - reviewing quickly.\""
-},
-{
 "url": "https://x.com/claudeai/status/2128507514912407674",
 "by": "Claude",
 "title": "Claude is now on Apple Watch. Start a voice conversation from your wrist, or continue a recent one.\n\nAvailable on all plans. Update the Clau",
@@ -81,6 +72,15 @@
 "kind": "news",
 "radar": true,
 "text": "Claude posted on X (9077 likes): Personal Finance in Claude has now rolled out in beta to 100% of Pro, Max, and Ultra users in the US. "
+},
+{
+"url": "https://x.com/MistralAI/status/2128490064321679480",
+"by": "Mistral",
+"title": "Introducing Mistral Crash Dynamics, aka Crashtral: our first physics foundation model that predicts a vehicle\u2019s full crash trajectory in jus",
+"at": "Thu Dec 03 14:02:31 +0000 2026",
+"kind": "news",
+"radar": true,
+"text": "Mistral posted on X (3248 likes): Introducing Mistral Crash Dynamics, aka Crashtral: our first physics foundation model that predicts a vehicle\u2019s full crash trajectory in just seconds.\n\nIt\u2019s the next model in our Forged family, joining Timestral and Clipstral in tackling hard, real-world engineering challenges in deeply technical domains.\n\nCrashtral predicts a full-vehicle impact in seconds instead of up to 24 hours, including how the structure moves, deforms and carries stress in a frontal impact.\n\n1.5B parameters, pre-trained on 40K+ simulations across 8 vehicle designs: the largest crash foundation model published to date. Millimeter-scale accuracy on crashes it never saw in training.\n\nOur research also brings scaling laws to crash simulation, a sign that the approach behind LLMs can work for physics too. \nIt works alongside simulation and physical testing, not instead of them.\n\nEarly preview and paper on @arxiv today, open weights on @huggingface in January. "
 },
 {
 "url": "https://x.com/GoogleAI/status/2128874428620505359",
