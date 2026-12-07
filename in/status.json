@@ -5,11 +5,11 @@
 "motivation": 30,
 "lesson": 26,
 "builder": 28,
-"news": 5
+"news": 8
 },
-"pool_total": 124,
-"booked": 14,
-"next": "2026-12-07T07:00:00Z",
+"pool_total": 127,
+"booked": 13,
+"next": "2026-12-07T11:00:00Z",
 "missed": [],
 "problems": [],
 "rejected": [
@@ -211,7 +211,10 @@
 "N26113020",
 "N26113011",
 "N26113006",
-"R26113001"
+"R26113001",
+"https://x.com/claudeai/status/2128554320027066723",
+"https://x.com/GoogleAI/status/2128874428620505359",
+"https://x.com/OfficialLoganK/status/2128985771411673205"
 ],
 "recent": [
 "Before you hire someone for a task, do it yourself for a wee",
@@ -461,7 +464,10 @@
 "Test a web scraper from the place it will really run, becaus",
 "When you write the prompt for an AI agent that runs on a sch",
 "Create every new scheduled AI job switched off.\n\nRun it once",
-"Before you run a deploy script, which pushes your changes li"
+"Before you run a deploy script, which pushes your changes li",
+"Personal Finance in Claude, still an early beta version, has",
+"Google AI posted on X that Gemini 4 Neon is now rolling out ",
+"Google's Gemini API team posted on X that you can now move u"
 ],
-"at": "2026-12-07T04:24:09.577Z"
+"at": "2026-12-07T07:24:20.144Z"
 }
