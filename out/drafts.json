@@ -1,33 +1,5 @@
 [
  {
-  "id": "w261125b11",
-  "lane": "opinion",
-  "text": "Stop giving discounts to win a first job.\n\nThe customer who came for the low price expects it on the next job too, and raising it then feels like a broken promise.",
-  "means": "Opening with a cut rate sets the price you will be stuck with, so quote your real fee from the start.",
-  "at": "2026-11-25T14:57:41Z"
- },
- {
-  "id": "w261125b12",
-  "lane": "opinion",
-  "text": "Write down how a task is done only after someone else has done it while you watched.\n\nThey will trip over the steps you forgot you take, and those are the steps your written guide would have missed.",
-  "means": "Watching a helper attempt the work reveals hidden steps, so draft the instructions after that trial rather than before it.",
-  "at": "2026-11-25T14:57:41Z"
- },
- {
-  "id": "w261125b13",
-  "lane": "opinion",
-  "text": "Start with a boring automation, like sending the invoice the moment a job is marked done, before you pay for an AI chatbot on your website.\n\nThe invoice brings in money every week, while the chatbot mostly answers questions you could have put on a page.",
-  "means": "Spend first on automating tasks tied directly to getting paid, and leave flashy customer chat tools until later.",
-  "at": "2026-11-25T14:57:41Z"
- },
- {
-  "id": "w261125b14",
-  "lane": "opinion",
-  "text": "Give customers one way to reach you and answer it well, rather than every app you only check when you remember.",
-  "means": "Fewer contact channels handled reliably beat many neglected ones, so pick the one you will actually watch and promote only that.",
-  "at": "2026-11-25T14:57:41Z"
- },
- {
   "id": "w261125b15",
   "lane": "lesson",
   "seed": "N25112501",
@@ -1518,5 +1490,29 @@
   "text": "Google and Kaggle have opened sign ups for a free five day course on testing AI agents, running from the 25th to the 29th of January 2027.\n\nIt teaches developers to build repeatable tests that show whether their agents work, whatever model they are built on.",
   "means": "Anyone building AI agents can register now at no cost and spend a week in January learning how to check that their agents actually work.",
   "at": "2026-12-08T04:42:12Z"
+ },
+ {
+  "id": "w261208b01",
+  "lane": "news",
+  "url": "https://x.com/claudeai/status/2130290328305565878",
+  "text": "You can now sort your business's transactions, reconcile your accounts and manage your bills in QuickBooks from inside Claude, Claude posted on X.\n\nYou review and approve every change before it is saved, and it comes with every Claude plan in the US.",
+  "means": "US owners who keep their books in QuickBooks can ask Claude to tidy categories, match accounts and handle bills, while still signing off each edit themselves.",
+  "at": "2026-12-08T16:42:32Z"
+ },
+ {
+  "id": "w261208b02",
+  "lane": "news",
+  "url": "https://x.com/zapier/status/2130045060779540897",
+  "text": "Zapier's new AutomationBench 1.5, a test of which AI models finish real work with nobody watching, only counts a task if a model gets it right all 5 times.\n\nOn 100 real workflows, Gemini 4 Neon scored 71% and every other model scored below 50%, Zapier posted on X.",
+  "means": "Anyone choosing a model to run unattended jobs now has a stricter ranking that rewards doing the task correctly every time, and Google's model currently leads it.",
+  "at": "2026-12-08T16:42:32Z"
+ },
+ {
+  "id": "w261208b03",
+  "lane": "news",
+  "url": "https://elevenlabs.io/docs/changelog/2026/12/7",
+  "text": "ElevenLabs now offers official SDKs, ready made code for connecting an app to it, in six more languages, including Go, Java, Ruby and Rust.\n\nThey are available to everyone, so more developers can add ElevenLabs voices and voice agents without writing that code by hand.",
+  "means": "Teams whose apps are not built in Python or JavaScript can now plug in ElevenLabs speech and agents using supported packages instead of building the link themselves.",
+  "at": "2026-12-08T16:42:32Z"
  }
 ]
