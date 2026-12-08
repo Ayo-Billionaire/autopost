@@ -1,0 +1,52 @@
+{
+ "key": "e9f4f48e59",
+ "url": "https://github.com/n8n-io/n8n/releases/tag/v2",
+ "by": "n8n",
+ "title": "v2",
+ "kind": "builder",
+ "viral": false,
+ "at": "2026-12-08T07:31:41.088399+00:00",
+ "source": {
+  "type": "page",
+  "url": "https://github.com/n8n-io/n8n/releases/tag/v2",
+  "title": "Release v2 · n8n-io/n8n · GitHub",
+  "text": "v2 Compare Choose a tag to compare Sorry, something went wrong. Filter Loading Sorry, something went wrong. Uh oh! There was an error while loading. Please reload this page . No results found View all tags n8n-assistant released this 07 Dec 08:20 v2 856b7c6 This commit was created on GitHub.com and signed with GitHub’s verified signature . GPG key ID: B5690EEEBB952194 Verified Learn about vigilant mode . 2.50.8 (2026-12-07) Bug Fixes core: Check move permissions when a project is deleted with a transfer target ( #46364 ) ( 0f655e8 ) core: Point the Docker deployment notices to the one-line Docker install ( #46476 ) ( e406fd1 ) Features core: Export a migration rule's affected workflows and owners as CSV ( #46442 ) ( 80ec4a8 ) core: Turn on lazy isolate acquisition, native expression evaluation, and the compile cache by default ( #46485 ) ( e614477 ) Assets 2 Loading Uh oh! There was an error while loading. Please reload this page . --> 1 person reacted",
+  "og_image": "page-og.png"
+ },
+ "reactions": [
+  {
+   "id": "2129805650616369240",
+   "url": "https://x.com/james_bonds0/status/2129805650616369240",
+   "name": "James Bond",
+   "handle": "james_bonds0",
+   "verified": true,
+   "followers": 17002,
+   "text": "99% of the AI agent tutorials on YouTube are garbage.\n\nI’ve built 47 agents with n8n and Claude.\n\nHere are the 3 prompts that actually work (and make agent-building simple).\n\nBookmark this post 🔖\n\nBonus: comment \"Agent: and I’ll DM you AI agent system prompt + full guide ↓",
+   "date": "Mon Dec 07 05:10:11 +0000 2026",
+   "likes": 179,
+   "views": 11077,
+   "replies": 128,
+   "has_video": false,
+   "avatar": "r0-avatar.jpg",
+   "image": "r0-img.jpg"
+  },
+  {
+   "id": "2129988902903488540",
+   "url": "https://x.com/thejayden/status/2129988902903488540",
+   "name": "Jayden ⛩️",
+   "handle": "thejayden",
+   "verified": true,
+   "followers": 12956,
+   "text": "I'M BEGGING YOU, BRO:\n\n- Learn AI automations\n- Pick one industry with real pain\n- Build 3 workflows that save hours every week\n- Land your first paying client\n- Turn it into monthly retainers\n- Find a good partner\n- Buy your first property\n- Work from wherever you want\n\nHere's EXACTLY how to hit the first five:\n\n1. LEARN THE STACK (2 WEEKS)\n\nDon't take 10 courses. Learn one builder and one model.\n\nn8n or Make for the workflows. Claude or ChatGPT for the brain.\n\nLearn 4 things and nothing else:\n- Triggers (new email, new form, new lead)\n- APIs and webhooks\n- Passing data between steps\n- Calling an AI model inside a workflow\n\nBuild something for yourself every day. Auto-sort your inbox. Summarize your meetings. Turn voice notes into tasks. You learn by shipping, not watching.\n\n2. PICK THE NICHE (1 WEEKEND)\n\nRun it through these filters:\n\n- Businesses that drown in repetitive admin: agencies, real estate, clinics, e-commerce, recruiting, law firms\n- Owners who already pay people to do boring work\n- Revenue high enough that saving 10 hours a week is worth real money\n- You can reach them (LinkedIn, X, cold email, local network)\n\n\"I build AI automations\" sells nothing.\n\"I cut response time for real estate agents from 4 hours to 2 minutes\" sells itself.\n\n3. BUILD YOUR 3 FLAGSHIP WORKFLOWS\n\nEvery business needs these:\n\n- Lead capture → AI qualifies → books the call → updates the CRM\n- Inbox triage → AI drafts replies → human approves\n- Content or reports → AI turns raw data into a weekly summary\n\nRecord a 2-minute Loom of each one working. That's your portfolio. No website needed.\n\n4. GET THE FIRST CLIENT\n\nMessage 20 businesses a day in your niche.\n\nDon't pitch AI. Pitch the outcome:\n\"Noticed you reply to leads manually. I can make that instant. Want to see a 2-min demo?\"\n\nDo the first one cheap or free in exchange for a testimonial and real numbers. Hours saved and leads converted are your new sales deck.\n\n5. TURN IT INTO RETAINERS\n\nSetup fee to build it. Monthly fee to maintain, monitor and improve it.\n\nAutomations break. APIs change. New tools drop every week. That's why clients keep paying.\n\n5 retainer clients and you've got a real business. 10 and you're hiring.\n\nWhen you hit client 3, check:\n\n- Are they all asking for the same workflow? Productize it and sell it on repeat\n- Is sales slow? Fix your offer and your outreach before you change niche\n- Drowning in delivery? Template everything and raise your prices\n\nThe other four goals never needed a guide. You already know you want them.\n\nEvery company on earth is trying to figure out AI right now. Most have no idea where to start.\n\nBe the person who shows them.\n\nEXECUTE.",
+   "date": "Mon Dec 07 17:18:22 +0000 2026",
+   "likes": 147,
+   "views": 7258,
+   "replies": 9,
+   "has_video": false,
+   "avatar": "r1-avatar.jpg",
+   "image": null
+  }
+ ],
+ "quotes": [],
+ "query": "n8n since:2026-12-05 -filter:replies lang:en"
+}

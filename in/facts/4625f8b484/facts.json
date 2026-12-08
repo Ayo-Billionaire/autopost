@@ -1,0 +1,62 @@
+{
+ "key": "4625f8b484",
+ "url": "https://x.com/zapier/status/2130045060779540897",
+ "by": "Zapier",
+ "title": "AutomationBench 1.5 is live today: a harder version of our 1.0 benchmark, with stricter scoring👇\n\nIt's how we test which AI models you can r",
+ "kind": "news",
+ "viral": false,
+ "at": "2026-12-08T07:31:41.088399+00:00",
+ "source": {
+  "type": "x",
+  "id": "2130045060779540897",
+  "url": "https://x.com/zapier/status/2130045060779540897",
+  "name": "Zapier",
+  "handle": "zapier",
+  "verified": true,
+  "followers": 97723,
+  "text": "AutomationBench 1.5 is live today: a harder version of our 1.0 benchmark, with stricter scoring👇\n\nIt's how we test which AI models you can rely on to get work done when no one's watching\n\nWe ran 100 real workflows (the messy kind that trip agents up, spanning several apps and tools) and the results are in: \n\nGemini 4 Neon leads at 71%\n\nEvery other model scores below 50% right now\n\nHere's what's new in 1.5:\n\n• Reliability score: every model runs every task 5 times. It only counts if it gets it right all five\n\n• Efficiency score: how much effort a model wastes getting there (extra steps cost real time and money)\n\n• Human review: we checked our automatic grading against real people",
+  "date": "Mon Dec 07 21:01:31 +0000 2026",
+  "likes": 115,
+  "views": 16209,
+  "replies": 18,
+  "has_video": false,
+  "avatar": null,
+  "image": "src-img.jpg"
+ },
+ "reactions": [],
+ "quotes": [
+  {
+   "id": "2130047460328559029",
+   "url": "https://x.com/kaggle/status/2130047460328559029",
+   "name": "Kaggle",
+   "handle": "kaggle",
+   "verified": true,
+   "followers": 324778,
+   "text": "Can AI models complete real-world business workflows? That’s what AutomationBench 1.5 measures, with significant improvements over the 1.0.\n\nAutomationBench is a key industry benchmark and we’re thrilled to host it!\n\nCheck out the full benchmark here: https://t.co/DcqjnOE2IB",
+   "date": "Mon Dec 07 21:11:03 +0000 2026",
+   "likes": 119,
+   "views": 6529,
+   "replies": 5,
+   "has_video": false,
+   "avatar": "q0-avatar.jpg",
+   "image": "q0-img.jpg"
+  },
+  {
+   "id": "2130068580364628223",
+   "url": "https://x.com/local0ptimist/status/2130068580364628223",
+   "name": "kenneth",
+   "handle": "local0ptimist",
+   "verified": true,
+   "followers": 5435,
+   "text": "i don't think i've ever seen a model mog this hard",
+   "date": "Mon Dec 07 22:34:58 +0000 2026",
+   "likes": 103,
+   "views": 5454,
+   "replies": 7,
+   "has_video": false,
+   "avatar": "q1-avatar.jpg",
+   "image": null
+  }
+ ],
+ "query": "Zapier AutomationBench live since:2026-12-05 -filter:replies lang:en"
+}

@@ -1,0 +1,63 @@
+{
+ "key": "f84eb2e6b2",
+ "url": "https://x.com/OfficialLoganK/status/2128985771411673205",
+ "by": "Logan Kilpatrick",
+ "title": "We just rolled out instant quota tier upgrades in the Gemini API so you can keep scaling up Neon usage with zero friction.\n\nWe also made som",
+ "kind": "news",
+ "viral": false,
+ "at": "2026-12-08T07:31:41.088399+00:00",
+ "source": {
+  "type": "x",
+  "id": "2128985771411673205",
+  "url": "https://x.com/OfficialLoganK/status/2128985771411673205",
+  "name": "Logan Kilpatrick",
+  "handle": "OfficialLoganK",
+  "verified": true,
+  "followers": 433526,
+  "text": "We just rolled out instant quota tier upgrades in the Gemini API so you can keep scaling up Neon usage with zero friction.\n\nWe also made some caching improvements which is driving cache hit rates in many cases to be &gt;10% higher!",
+  "date": "Fri Dec 04 22:52:17 +0000 2026",
+  "likes": 8376,
+  "views": 810542,
+  "replies": 418,
+  "has_video": false,
+  "avatar": "src-avatar.jpg",
+  "image": null
+ },
+ "reactions": [
+  {
+   "id": "2130057797928685836",
+   "url": "https://x.com/IndependentEco/status/2130057797928685836",
+   "name": "Eco",
+   "handle": "IndependentEco",
+   "verified": true,
+   "followers": 5974,
+   "text": "Gemini 4 Neon is going to be pulverized by Sonnet 5.6\n\nAnthropic is putting the finishing touches on grey testing Sonnet and rumors have it being the next new model rolled out.\n\nNeon has already surpassed Opus 5.5 at most tasks and Sonnet 5.6 will be the model tasked with taking Neon down.\n\nWith Gemini 4 Krypton being on the horizon, Anthropic and Google are about to lock into a battle of the models.\n\nDo you have your money on Google or Anthropic?",
+   "date": "Mon Dec 07 21:52:08 +0000 2026",
+   "likes": 123,
+   "views": 13523,
+   "replies": 47,
+   "has_video": false,
+   "avatar": "r0-avatar.jpg",
+   "image": null
+  }
+ ],
+ "quotes": [
+  {
+   "id": "2129253859805589797",
+   "url": "https://x.com/JackWoth98/status/2129253859805589797",
+   "name": "Jack Wotherspoon",
+   "handle": "JackWoth98",
+   "verified": true,
+   "followers": 12947,
+   "text": "Improving Gemini cache rates has been a top priority for us!\n\nUpgrades landing constantly to get those %’s higher :)",
+   "date": "Sat Dec 05 16:37:34 +0000 2026",
+   "likes": 949,
+   "views": 31808,
+   "replies": 49,
+   "has_video": false,
+   "avatar": "q0-avatar.jpg",
+   "image": null
+  }
+ ],
+ "query": "Gemini rolled out since:2026-12-05 -filter:replies lang:en"
+}

@@ -1,0 +1,36 @@
+{
+ "key": "fa04f5328e",
+ "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.339",
+ "by": "Claude Code",
+ "title": "v2.1.339",
+ "kind": "builder",
+ "viral": false,
+ "at": "2026-12-08T07:31:41.088399+00:00",
+ "source": {
+  "type": "page",
+  "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.339",
+  "title": "Release v2.1.339 · anthropics/claude-code · GitHub",
+  "text": "v2.1.339 Latest Latest Compare Choose a tag to compare Sorry, something went wrong. Filter Loading Sorry, something went wrong. Uh oh! There was an error while loading. Please reload this page . No results found View all tags claude-code-publisher released this 07 Dec 21:23 · 2 commits to main since this release Immutable release. Only release title and notes can be modified. v2.1.339 ce0c995 What's changed Added Haiku 5.5 to /model on Bedrock, Vertex and Foundry Added a prompt in the terminal before a conversation continues on a different account or organization than it started on, with options to exit, change login or continue in a copy Added a \"don't ask again\" choice to the \"This session belongs to another account\" dialog, and CLAUDE_CODE_DISABLE_ACCOUNT_DIALOG=1 to turn the dialog off ( #113656 ) Added Remote Control, /background and /fork to Code Mode Added View live output to running commands in Remote Control sessions Added a warning that auto mode's built-in safety check is ending, in sessions that connect to Anthropic directly or through a gateway and don't get the server-side check that replaces it Added a warning about what will change for hooks that edit tool input after auto mode's built-in safety check ends, for sessions that connect to Anthropic directly or through a gateway Mods: Added messages, tools and a from option to $.model.complete and $.model.stream ; from continues a conversation from its cached prefix Self-hosted runner: Added a startup warning when the host config can't be copied; fix the cause before you next update Fixed worktrees being removed although work had just been saved in them, a workflow was running in them, or the session was launched in them Fixed Edit rewriting every line ending in files that mix CRLF and LF Fixed a partly shown reply disappearing when the connection drops and Claude can't finish it Fixed the first message after a pause, or after resuming a session, occasionally being sent twice and counted twice toward usage Fixed /btw after a break making your next message pay for the whole conversation again; it now follows promptCacheTtl , not subagentPromptCacheTtl Fixed recurring scheduled tasks skipping a run after a resume or restart, and firing extra times on */11 and */55 minute schedules Fixed conversations not being saved on encrypted Linux home folders when the project path is long Fixed text that you paste, dictate or type in Japanese, Chinese or Korean at a permission prompt being lost: it now goes to your message Fixed Ctrl+C and Ctrl+D doing nothing at permission prompts, in MCP server forms and in claude setup-token : pressed twice, they now cancel or exit Fixed more menus, lists and forms ignoring keys and clicks just after they open, and background sessions on Windows doing the same Fixed a multi-line paste being sent line by line when a slow connection interrupts it Fixed Page Up skipping messages in a fullscreen session reopened after a compaction Fixed the mouse wheel scrolling lists and panels that the pointer isn't over in fullscreen Fixed a middle click pasting twice in fullscreen in the VS Code and JetBrains terminals on Linux Fixed Ctrl+B not moving a command to the background when pressed in the command's first seconds Fixed usage limit warnings that came too early on phones, and that never came in the terminal for Team and Enterprise members whose usage credits won't cover them Fixed numeric environment variables dropping a unit: 64k now means 64000, and durations like 60s are ignored instead of read as 60 Fixed ~ not being expanded in some flags written with = , such as --settings=~/settings.json and --debug-file=~/debug.log Fixed /add-dir , /cd and /export not accepting a quoted or dragged-in path Fixed CLAUDE.md imports of Markdown files not loading when a comma or period follows, and @agent-name mentions being ignored when a period follows Fixed the external editor not opening on macOS and Linux when $EDITOR or $VISUAL contains quotes Fixed MCP prompt",
+  "og_image": "page-og.png"
+ },
+ "reactions": [
+  {
+   "id": "2130066760242258152",
+   "url": "https://x.com/TekonBurns/status/2130066760242258152",
+   "name": "Tekon Burns",
+   "handle": "TekonBurns",
+   "verified": true,
+   "followers": 6519,
+   "text": "🚨 Claude Code users !!\n\nUpdate to v2.1.339 right now on $20 Pro, $100 Max, or $200 Ultra.\n\n→ Stops resumed sessions from sending your first message twice and double-counting usage\n→ Fixes /btw after a break making your next turn repay full chat cache\n→ Cuts subagents picking a costlier model without asking\n\nUpdate before your next session.",
+   "date": "Mon Dec 07 22:27:45 +0000 2026",
+   "likes": 99,
+   "views": 14983,
+   "replies": 13,
+   "has_video": false,
+   "avatar": "r0-avatar.jpg",
+   "image": null
+  }
+ ],
+ "quotes": [],
+ "query": "\"Claude Code\" v2.1.339 since:2026-12-05 -filter:replies lang:en"
+}
