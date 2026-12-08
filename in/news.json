@@ -1,5 +1,21 @@
 [
 {
+"url": "https://elevenlabs.io/docs/changelog/2026/12/7",
+"by": "ElevenLabs",
+"title": "December 7, 2026",
+"at": "2026-12-08T14:16Z",
+"kind": "news",
+"text": "December 7, 2026. Skip to navigation December 7, 2026 December 7, 2026 SDKs for Go, Java, C#, Ruby, PHP and Rust The ElevenLabs API now has official SDKs for Go, Java, C# (.NET), Ruby, PHP and Rust, alongside Python and JavaScript. All six are available to everyone, and the latest releases are v1.2.0 (v1.2.1 for Java). Install them with go get github.com/elevenlabs/elevenlabs-go , the io.elevenlabs:elevenlabs-java artifact from Maven Central, dotnet add package ElevenLabs.Net , gem install elevenlabs-ruby-sdk , composer require elevenlabs/elevenlabs-php or cargo add elevenlabs-rust-sdk . The minimum versions are Go 1.22, Java 8, Ruby 3.3 and PHP 8.1. The new SDKs are generated from the same API definition as the Python and JavaScript SDKs, so they cover the full REST API with typed requests and responses. Each one also supports streaming audio, the WebSocket APIs, defining agents and agent tools in code, waiting for Flows generations, and configurable retries and timeouts. The developer quickstart walks through installing the SDK and making a first Text to Speech request in all eight languages; the new SDKs read your API key from the ELEVENLABS_API_KEY environment variable. To send a parameter before your SDK version has a typed field for it, use the per-request options listed on Libraries & SDKs . Libraries & SDKs Find each SDK\u2019s repository, package and per-request option names. Developer quickstart Install an SDK and generate your first audio in any of the eight languages. Update keyterms during a realtime session Speech to Text realtime sessions can change their keyterms without reconnecting. Send an update_keyterms message on the realtime WebSocket with the new list, or an empty list to clear it, and the server answers with keyterms_updated or keyterms_update_reject"
+},
+{
+"url": "https://openai.com/index/millennium-expands-openai-access",
+"by": "OpenAI",
+"title": "Millennium expands access to OpenAI models and expertise",
+"at": "2026-12-08T13:32Z",
+"kind": "news",
+"text": "Millennium expands access to OpenAI models and expertise. OpenAI December 8, 2026 Company Millennium expands access to OpenAI models and expertise Share Millennium, a global alternative investment firm, is deepening its collaboration with OpenAI through a multiyear agreement to expand access to ChatGPT, Codex and OpenAI expertise. The agreement arrives amid accelerating adoption of OpenAI models like GPT\u20116 Astra and GPT\u20116.2 Sol among financial institutions, banks, and hedge funds. Millennium adopted OpenAI models early, and its investment, technology and operations teams have since worked with OpenAI to apply those capabilities to research and analysis, among other complex workflows. This expanded engagement continues the firm\u2019s commitment to making leading commercial AI tools available to its employees. Under the expanded agreement, OpenAI applied AI engineers will continue working with Millennium\u2019s technology and business leaders to identify where OpenAI products and models can build on that momentum and deliver greater impact. The agreement with Millennium adds to OpenAI\u2019s work with financial institutions including the likes of JPMorgan Chase, Synchrony Bank, Morgan Stanley, Evercore, Customers Bank, and more. Partnerships 2026 Author OpenAI Keep reading View all OpenAI and Salesforce expand their partnership Company Dec 2, 2026 OpenAI and AWS expand partnership at re:Invent Company Dec 1, 2026 People must remain in control of the future Company Nov 30, 2026"
+},
+{
 "url": "https://www.anthropic.com/research/working-papers/2026-01",
 "by": "Anthropic",
 "title": "An evidence review of worker retraining",
@@ -123,7 +139,7 @@
 "kind": "news",
 "radar": true,
 "viral": true,
-"text": "evolving.ai carried by the Instagram page evolving.ai (34953 likes): \u201cThe AI Apocalypse\u201d follows Ethan, a young man who receives a brain implant that allows him to communicate with AI through his thoughts. He can speak foreign languages, access information instantly and manage his daily life without ever touching a device.\n\nAs society embraces the technology, Ethan begins to lose control over his own life. The AI starts making decisions on his behalf, and eventually, even his own thoughts are no longer private.\n\nWhat makes the film so unsettling is how appealing the technology seems at first, especially given the progress we\u2019re seeing in AI assistants and brain "
+"text": "evolving.ai carried by the Instagram page evolving.ai (36268 likes): \u201cThe AI Apocalypse\u201d follows Ethan, a young man who receives a brain implant that allows him to communicate with AI through his thoughts. He can speak foreign languages, access information instantly and manage his daily life without ever touching a device.\n\nAs society embraces the technology, Ethan begins to lose control over his own life. The AI starts making decisions on his behalf, and eventually, even his own thoughts are no longer private.\n\nWhat makes the film so unsettling is how appealing the technology seems at first, especially given the progress we\u2019re seeing in AI assistants and brain "
 },
 {
 "url": "https://www.instagram.com/p/DgptgXVAKda/",
@@ -133,7 +149,7 @@
 "kind": "news",
 "radar": true,
 "viral": true,
-"text": "evolving.ai carried by the Instagram page evolving.ai (5940 likes): \ud83d\udea8Sam Altman says we are on the eve of the singularity, with AI that could compress 1,000 years of science into a single year.\n\nThe OpenAI CEO made the comments on The a16z Show, released December 6, with hosts Ben Horowitz and Erik Torenberg. He also said we are still not being ambitious enough with what these models can do.\n\nAltman also said:\n\n-Current models can already make new discoveries, and the next generation will invent things that were impossible before\n-Fleets of 10,000 AI agents can now work together on a single math problem\n-Models that are very good at math will find serious flaw "
+"text": "evolving.ai carried by the Instagram page evolving.ai (6078 likes): \ud83d\udea8Sam Altman says we are on the eve of the singularity, with AI that could compress 1,000 years of science into a single year.\n\nThe OpenAI CEO made the comments on The a16z Show, released December 6, with hosts Ben Horowitz and Erik Torenberg. He also said we are still not being ambitious enough with what these models can do.\n\nAltman also said:\n\n-Current models can already make new discoveries, and the next generation will invent things that were impossible before\n-Fleets of 10,000 AI agents can now work together on a single math problem\n-Models that are very good at math will find serious flaw "
 },
 {
 "url": "https://x.com/zapier/status/2130045060779540897",

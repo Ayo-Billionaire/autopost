@@ -2,14 +2,14 @@
 "on": true,
 "pool": {
 "opinion": 35,
-"motivation": 29,
+"motivation": 28,
 "builder": 27,
 "lesson": 23,
 "news": 7
 },
-"pool_total": 121,
+"pool_total": 120,
 "booked": 14,
-"next": "2026-12-08T15:00:00Z",
+"next": "2026-12-08T19:00:00Z",
 "missed": [],
 "problems": [],
 "rejected": [
@@ -351,11 +351,11 @@
 "Before you build a spreadsheet of leads for new software, op",
 "ElevenLabs Studio can now design a voice from a written desc",
 "When you ask AI to help you sell, tell it which material to ",
+"Learn enough about your own bookkeeping to read the numbers,",
 "Hand a new helper a whole job from start to finish, not just",
 "Quote a fixed price for the job rather than an hourly rate, ",
 "Put your working hours in the first email you send any new c",
 "Choose one AI assistant for your whole business and learn it",
-"Learn enough about your own bookkeeping to read the numbers,",
 "When a job you handed over comes back wrong, read the instru",
 "Do not let people who have never sold anything tell you your",
 "Pay a new helper for one small trial job before you offer th",
@@ -473,5 +473,5 @@
 "Claude Code 2.1.339 now asks you before a conversation carri",
 "Google and Kaggle have opened sign ups for a free five day c"
 ],
-"at": "2026-12-08T13:24:18.598Z"
+"at": "2026-12-08T16:24:16.541Z"
 }
