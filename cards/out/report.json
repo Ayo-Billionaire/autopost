@@ -1475,5 +1475,22 @@
   "reel_s": 14.5,
   "audio_id": "290641658216199",
   "song": "Austin Woodward, Adam Griffith - Nacht"
+ },
+ {
+  "id": "w261126b18",
+  "lane": "lesson",
+  "ok": true,
+  "why": [],
+  "size": 72,
+  "font": true,
+  "photo": 432,
+  "margin": 134,
+  "text": "Before you build a spreadsheet of leads for new software, open the import layout that software expects.\n\nOne list was built with a row per company when the importer wanted a row per person, so the whole layout was wrong.",
+  "at": 1796708595,
+  "reel": "w261126b18-reel.mp4",
+  "reel_sheet": "w261126b18-reel-sheet.jpg",
+  "reel_s": 7.0,
+  "audio_id": "762434402313350",
+  "song": "Ross Lara - Vice City (feat. My City Glory)"
  }
 ]
