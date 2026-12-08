@@ -3,12 +3,12 @@
 "pool": {
 "opinion": 35,
 "motivation": 28,
-"builder": 27,
+"builder": 26,
 "lesson": 23,
 "news": 10
 },
-"pool_total": 123,
-"booked": 13,
+"pool_total": 122,
+"booked": 14,
 "next": "2026-12-08T23:00:00Z",
 "missed": [],
 "problems": [],
@@ -355,6 +355,7 @@
 "ElevenLabs Studio can now design a voice from a written desc",
 "When you ask AI to help you sell, tell it which material to ",
 "Learn enough about your own bookkeeping to read the numbers,",
+"A new automated test that passes the first time you run it h",
 "Hand a new helper a whole job from start to finish, not just",
 "Quote a fixed price for the job rather than an hourly rate, ",
 "Put your working hours in the first email you send any new c",
@@ -380,7 +381,6 @@
 "Pause new work for any customer whose last invoice is overdu",
 "Tell customers when an AI wrote the reply they are reading.\n",
 "Say no to a job you cannot finish on time, even when you nee",
-"A new automated test that passes the first time you run it h",
 "Before you pay for a real test of an AI automation, run ever",
 "An AI voice agent named an office the caller never mentioned",
 "When the same problem comes up in every team meeting, stop s",
@@ -479,5 +479,5 @@
 "Zapier's new AutomationBench 1.5, a test of which AI models ",
 "ElevenLabs now offers official SDKs, ready made code for con"
 ],
-"at": "2026-12-08T19:24:24.529Z"
+"at": "2026-12-08T22:24:13.659Z"
 }

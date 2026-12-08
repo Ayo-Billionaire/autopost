@@ -1,5 +1,13 @@
 [
 {
+"url": "https://openai.com/index/vulnerability-response-with-ai",
+"by": "OpenAI",
+"title": "Scaling a coordinated response to critical vulnerabilities",
+"at": "2026-12-08T21:12Z",
+"kind": "news",
+"text": "Scaling a coordinated response to critical vulnerabilities. OpenAI December 8, 2026 Security Scaling a coordinated response to critical vulnerabilities Share AI is helping security researchers uncover vulnerabilities in software that has been in use for decades. As the pace of discovery accelerates, so does the pressure on the people responsible for protecting customers. We want Codex to be as useful to the engineer receiving a vulnerability report as it is to the researcher who filed it. Some of the most time-consuming work in cybersecurity begins when that report arrives. A single flaw in widely used software can affect many different products, and even small differences in how those products are built or configured can change who\u2019s at risk and what it takes to protect them. We\u2019re continuing to coordinate \u2060 the response to some of the most serious vulnerabilities in software that much of the internet depends on. We bring security researchers, software developers and security providers together to share findings and prepare fixes ahead of public disclosure. Together, we use Codex and our frontier models to trace vulnerabilities across products, determine where customers are exposed and test ways to protect them before a patch is ready. Understanding how far a vulnerability reaches Recently, Adam Kues of Searchlight Cyber\u2019s research team \u2060 (opens in a new window) discovered a serious vulnerability in .NET on Windows using Codex and OpenAI\u2019s Daybreak \u2060 models. When Searchlight Cyber shared its discovery with us, we began working together to understand how far the vulnerability reached and what we could do to protect customers. The vulnerability, known as NemesIIS, involved a chain of logic flaws in software shared by Microsoft Exchange Server and SharePoint Server. Becau"
+},
+{
 "url": "https://www.anthropic.com/research/new-dwarf-planet-hidden-in-public-data",
 "by": "Anthropic",
 "title": "Using Claude to find a new dwarf planet candidate in public telescope data",
@@ -120,12 +128,12 @@
 "text": "Joint statement from Anthropic and OpenAI on recent advances in cryptography. In recent months, while testing unreleased models, researchers at Anthropic and OpenAI separately found weaknesses in some of the cryptography that protects the internet. The weaknesses are in the underlying mathematics and have always existed. These findings do not affect NIST\u2019s post-quantum standards and they aren\u2019t an immediate threat to the public. We promptly reported these weaknesses to the US government and have been working closely with them since then, including close consultation on what to disclose and when, while emphasizing the need to move responsibly and quickly. The government referred to these discoveries in its December 2 announcement . We strongly support the government\u2019s call to speed up the move to post-quantum cryptography\u2014 the new standards rely on different math principles that do not share the same weaknesses. These weaknesses are also unrelated to Anthropic\u2019s recent papers on lattice cryptography . AI is advancing quickly, and American labs are not the only research labs. We and everyone else can address these challenges by taking the steps the NSA has laid out. Anthropic and OpenAI are aggressively bringing forward the migration of our own systems from several years out to the first half of 2027, with critical systems finishing migration earlier. We test our models\u2019 cryptographic capabilities to learn what they can do before we release them, and because finding weaknesses early gives defenders time to act. This is best practice in cryptography: systems earn trust by surviving repeated attempts to break them. As the Turing Award-winning cryptographer Shafi Goldwasser wrote this week , slowing legitimate research will not prevent adversaries from making similar discove"
 },
 {
-"url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.339",
+"url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.340",
 "by": "Claude Code",
-"title": "v2.1.339",
-"at": "2026-12-07T21:23:46Z",
+"title": "v2.1.340",
+"at": "2026-12-08T22:05:51Z",
 "kind": "builder",
-"text": "Claude Code v2.1.339 published 2026-12-07. ## What's changed - Added Haiku 5.5 to `/model` on Bedrock, Vertex and Foundry - Added a prompt in the terminal before a conversation continues on a different account or organization than it started on, with options to exit, change login or continue in a copy - Added a \"don't ask again\" choice to the \"This session belongs to another account\" dialog, and `CLAUDE_CODE_DISABLE_ACCOUNT_DIALOG=1` to turn the dialog off (anthropics/claude-code#113656) - Added Remote Control, `/background` and `/fork` to Code Mode - Added View live output to running commands in Remote Control sessions - Added a warning that auto mode's built-in safety check is ending, in sessions that connect to Anthropic directly or through a gateway and don't get the server-side check that replaces it - Added a warning about what will change for hooks that edit tool input after auto mode's built-in safety check ends, for sessions that connect to Anthropic directly or through a gateway - Mods: Added messages, tools and a `from` option to `$.model.complete` and `$.model.stream`; `from` continues a conversation from its cached prefix - Self-hosted runner: Added a startup warning when the host config can't be copied; fix the cause before you next update - Fixed worktrees being removed although work had just been saved in them, a workflow was running in them, or the session was launched in them - Fixed Edit rewriting every line ending in files that mix CRLF and LF - Fixed a partly shown reply disappearing when the connection drops and Claude can't finish it - Fixed the first message after a pause, or after resuming a session, occasionally being sent twice and counted twice toward usage - Fixed `/btw` after a break "
+"text": "Claude Code v2.1.340 published 2026-12-08. ## What's changed - Added `lockedEffortLevel` to managed settings, so admins can lock the effort level for their organization - Added Google sign-in in `/login` for organizations that use Vertex AI and are managed in Anthropic's Enterprise Admin Console; it's used instead of your own gcloud credentials - Added warnings when a plugin that your organization set up can't be installed, and when `claude -p` can't save its transcript - Gateway: Added `managed.require_loaded_settings`, which refuses requests from people whose Claude Code hasn't loaded your organization's settings - Gateway: Added sign-ins, and each request's IP address and user agent, to the audit events - Gateway: Added startup warnings for four settings that Claude Desktop stops accepting on December 17, 2026, such as `chatTabEnabled` - Fixed Claude Code crashing in Intel (x64) Linux containers on Macs with Apple silicon - Fixed messages sometimes missing from a resumed conversation after Claude Code was killed in the middle of a response - Fixed Claude Code hanging when git doesn't respond, such as when you quit, resume a session or use a worktree - Fixed pasted text being lost when you paste twice in quick succession, and some garbled non-English characters - Fixed a message you type at startup being taken as your answer to the question about Remote Control - Fixed computer use not being available after you sign in until you restart Claude Code - Fixed Code Mode sometimes closing questions and permission prompts before you could answer, and holding back your messages while a background agent was busy - Fixed Code Mode stopping when it took over 20 seconds to read or edit a file; it now waits up to 5 minutes "
 },
 {
 "url": "https://github.com/n8n-io/n8n/releases/tag/v2",
@@ -134,15 +142,6 @@
 "at": "2026-12-07T08:20:55Z",
 "kind": "builder",
 "text": "n8n v2 published 2026-12-07. ## [2.50.8](https://github.com/n8n-io/n8n/compare/n8n@2.50.7...n8n@2.50.8) (2026-12-07) ### Bug Fixes * **core:** Check move permissions when a project is deleted with a transfer target ([#46364](https://github.com/n8n-io/n8n/issues/46364)) ([0f655e8](https://github.com/n8n-io/n8n/commit/0f655e88630cd28df2164256279350cb2cea4373)) * **core:** Point the Docker deployment notices to the one-line Docker install ([#46476](https://github.com/n8n-io/n8n/issues/46476)) ([e406fd1](https://github.com/n8n-io/n8n/commit/e406fd1498e2c6e28c0622424152e91b0ddfa7a6)) ### Features * **core:** Export a migration rule's affected workflows and owners as CSV ([#46442](https://github.com/n8n-io/n8n/issues/46442)) ([80ec4a8](https://github.com/n8n-io/n8n/commit/80ec4a883126a27c9cf874cb788c2898364e21f7)) * **core:** Turn on lazy isolate acquisition, native expression evaluation, and the compile cache by default ([#46485](https://github.com/n8n-io/n8n/issues/46485)) ([e614477](https://github.com/n8n-io/n8n/commit/e614477f796f8afbdc1d279eede554bdf11b474d)) <!-- This is an auto-generated description by cubic. --> <a href=\"https://cubic.dev/pr/n8n-io/n8n/pull/46550?utm_source=github\" target=\"_blank\" rel=\"noopener noreferrer\" data-no-image-dialog=\"true\"><picture><source media=\"(prefers-color-scheme: dark)\" srcset=\"https://www.cubic.dev/buttons/review-in-cubic-dark.svg\"><source media=\"(prefers-color-scheme: light)\" srcset=\"https://www.cubic.dev/buttons/review-in-cubic-light.svg\"><img alt=\"View guided diff\" src=\"https://www.cubic.dev/buttons/review-in-cubic-light.svg\"></picture></a> <a href=\"https://www.cubic.dev/action/auto-fix/pr/n8n-io/n8n/46550?returnTo=https%3A%2F%2Fgithub.com%2Fn8n-io%2Fn8n%2Fpull"
-},
-{
-"url": "https://x.com/OfficialLoganK/status/2128985771411673205",
-"by": "Logan Kilpatrick",
-"title": "We just rolled out instant quota tier upgrades in the Gemini API so you can keep scaling up Neon usage with zero friction.\n\nWe also made som",
-"at": "Fri Dec 04 22:52:17 +0000 2026",
-"kind": "news",
-"radar": true,
-"text": "Logan Kilpatrick posted on X (7189 likes): We just rolled out instant quota tier upgrades in the Gemini API so you can keep scaling up Neon usage with zero friction.\n\nWe also made some caching improvements which is driving cache hit rates in many cases to be &gt;10% higher! @OfficialLoganK replied: \"We just rolled out instant quota tier upgrades in the Gemini API so you can keep scaling up Neon usage with zero friction.\n\nWe also made some caching improvements which is driving cache hit rates in many cases to be &gt;10% higher!\""
 },
 {
 "url": "https://www.instagram.com/p/DgnA2tYAC4h/",
@@ -162,7 +161,7 @@
 "kind": "news",
 "radar": true,
 "viral": true,
-"text": "evolving.ai carried by the Instagram page evolving.ai (37272 likes): \u201cThe AI Apocalypse\u201d follows Ethan, a young man who receives a brain implant that allows him to communicate with AI through his thoughts. He can speak foreign languages, access information instantly and manage his daily life without ever touching a device.\n\nAs society embraces the technology, Ethan begins to lose control over his own life. The AI starts making decisions on his behalf, and eventually, even his own thoughts are no longer private.\n\nWhat makes the film so unsettling is how appealing the technology seems at first, especially given the progress we\u2019re seeing in AI assistants and brain "
+"text": "evolving.ai carried by the Instagram page evolving.ai (37972 likes): \u201cThe AI Apocalypse\u201d follows Ethan, a young man who receives a brain implant that allows him to communicate with AI through his thoughts. He can speak foreign languages, access information instantly and manage his daily life without ever touching a device.\n\nAs society embraces the technology, Ethan begins to lose control over his own life. The AI starts making decisions on his behalf, and eventually, even his own thoughts are no longer private.\n\nWhat makes the film so unsettling is how appealing the technology seems at first, especially given the progress we\u2019re seeing in AI assistants and brain "
 },
 {
 "url": "https://www.instagram.com/p/DgptgXVAKda/",
@@ -172,7 +171,7 @@
 "kind": "news",
 "radar": true,
 "viral": true,
-"text": "evolving.ai carried by the Instagram page evolving.ai (6198 likes): \ud83d\udea8Sam Altman says we are on the eve of the singularity, with AI that could compress 1,000 years of science into a single year.\n\nThe OpenAI CEO made the comments on The a16z Show, released December 6, with hosts Ben Horowitz and Erik Torenberg. He also said we are still not being ambitious enough with what these models can do.\n\nAltman also said:\n\n-Current models can already make new discoveries, and the next generation will invent things that were impossible before\n-Fleets of 10,000 AI agents can now work together on a single math problem\n-Models that are very good at math will find serious flaw "
+"text": "evolving.ai carried by the Instagram page evolving.ai (6309 likes): \ud83d\udea8Sam Altman says we are on the eve of the singularity, with AI that could compress 1,000 years of science into a single year.\n\nThe OpenAI CEO made the comments on The a16z Show, released December 6, with hosts Ben Horowitz and Erik Torenberg. He also said we are still not being ambitious enough with what these models can do.\n\nAltman also said:\n\n-Current models can already make new discoveries, and the next generation will invent things that were impossible before\n-Fleets of 10,000 AI agents can now work together on a single math problem\n-Models that are very good at math will find serious flaw "
 },
 {
 "url": "https://x.com/zapier/status/2130045060779540897",
@@ -182,15 +181,6 @@
 "kind": "news",
 "radar": true,
 "text": "Zapier posted on X (181 likes): AutomationBench 1.5 is live today: a harder version of our 1.0 benchmark, with stricter scoring\ud83d\udc47\n\nIt's how we test which AI models you can rely on to get work done when no one's watching\n\nWe ran 100 real workflows (the messy kind that trip agents up, spanning several apps and tools) and the results are in: \n\nGemini 4 Neon leads at 71%\n\nEvery other model scores below 50% right now\n\nHere's what's new in 1.5:\n\n\u2022 Reliability score: every model runs every task 5 times. It only counts if it gets it right all five\n\n\u2022 Efficiency score: how much effort a model wastes getting there (extra steps cost real time and money)\n\n\u2022 Human review: we checked our automatic grading against real people @zapier replied: \"AutomationBench 1.5 is live today: a harder version of our 1.0 benchmark, with stricter scoring\ud83d\udc47\n\nIt's how we test which AI models you can rely on to get work done when no one's watching\n\nWe ran 100 real workflows (the messy kind that trip agents up, spanning several apps and too\""
-},
-{
-"url": "https://x.com/claudeai/status/2130290328305565878",
-"by": "Claude",
-"title": "With QuickBooks in Claude, you can now categorize your business's transactions, reconcile your accounts, and manage your bills. You review a",
-"at": "Tue Dec 08 13:16:07 +0000 2026",
-"kind": "news",
-"radar": true,
-"text": "Claude posted on X (8484 likes): With QuickBooks in Claude, you can now categorize your business's transactions, reconcile your accounts, and manage your bills. You review and approve changes before they're saved.\n\nAvailable on all Claude plans in the US. "
 },
 {
 "url": "https://x.com/GoogleDeepMind/status/2130347348953845824",
@@ -209,5 +199,23 @@
 "kind": "news",
 "radar": true,
 "text": "Logan Kilpatrick posted on X (7840 likes): Introducing Nano Banana 3 \ud83c\udf4c, our new frontier image model featuring:\n\n- editable layers (via SVG)\n- transparent background support\n- multi-turn edit consistency\n- color and font control\n- adaptive scene effects\n\nAnd so much more! Nano Banana is back : ) "
+},
+{
+"url": "https://www.instagram.com/p/Dgsmyrzn0R8/",
+"by": "googlegemini",
+"title": "Nano Banana 3 is now rolling out in Gemini, alongside a fresh new image creation and editing experience \ud83c\udf4c Swipe to see what's new \u2192\n\nReady t",
+"at": "2026-12-08T18:04:52+0000",
+"kind": "news",
+"radar": true,
+"text": "googlegemini carried by the Instagram page googlegemini (6807 likes): Nano Banana 3 is now rolling out in Gemini, alongside a fresh new image creation and editing experience \ud83c\udf4c Swipe to see what's new \u2192\n\nReady to play? comment \ud83c\udf4c\ud83c\udf4c\ud83c\udf4c\n\nPinpoint and edit individual elements on your canvas, so you can\u00a0 select, recolor, resize, or erase details while keeping the rest of your image intact.\n\nBrowse curated templates and premade styles to restyle, design, or animate without starting from a blank prompt.\n\nUse fill-in-the-blank prompts to swap subjects, settings, or styles and generate up to 4 images at once (or up to 10 for Pro & Ultra)\n\nSave your go-to colors, references,  "
+},
+{
+"url": "https://www.youtube.com/watch?v=Np09kWcQXzU",
+"by": "Google DeepMind",
+"title": "Nano Banana 3: Built for creative work. Nano Banana 3 moves beyond one-shot image generation to give you hands-on control over your visuals.",
+"at": "2026-12-08T16:56:53+00:00",
+"kind": "news",
+"radar": true,
+"text": "Google DeepMind posted on X (7485 likes): Nano Banana 3: Built for creative work. Nano Banana 3 moves beyond one-shot image generation to give you hands-on control over your visuals. Instead of starting over with every turn, the model understands the individual parts of your image, so you can isolate, move, or resize elements while keeping the rest of your picture consistent, using a simple tap, movement, scribble, or prompt.\n\nNano Banana 3 is rolling out globally across Google "
 }
 ]
