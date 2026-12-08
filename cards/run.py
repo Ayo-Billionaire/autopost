@@ -20,6 +20,7 @@ for x in plan:
         # drawn the old way before 8 Dec and still waiting for a picture (the plan only lists posts with none taken): move it to news.py
         rep=[q for q in rep if q is not r]; seen.pop(x["id"],None); continue
     if r.get("news"):
+        if any(str(w).startswith("news.py crashed") for w in r.get("why") or []): rep=[q for q in rep if q is not r]; continue  # a crash is retried, never final
         if r.get("held") and not (H/"news"/x["id"]/"hold.json").exists(): rep=[q for q in rep if q is not r]; continue  # hold lifted: build again
         sp=H/"news"/x["id"]/"spec.json"
         import hashlib as _h  # git checkout resets file times, so the spec's own fingerprint decides

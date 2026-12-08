@@ -13,7 +13,7 @@ words sit on the frame only as tall as the text, live counts are written as a fl
 A slide that does not fit, a missing picture or a failed receipt fails the whole post: it is never redrawn as text (the Gemini post, 7 Dec).
 Writes <folder>/out/01.jpg ... and <folder>/out/report.json {ok, slides, why}.
 """
-import json, sys, html, re, pathlib
+import json, os, sys, html, re, pathlib
 from playwright.sync_api import sync_playwright
 sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
 from carousel import H, RECEIPT_JS, CHROME_JS, clear_page, page_top
@@ -173,7 +173,8 @@ def build(folder):
     why, n = [], len(spec["slides"])
     if not 2 <= n <= 10: why.append(f"{n} slides: Instagram takes 2 to 10")
     with sync_playwright() as p:
-        b = p.chromium.launch()
+        try: b = p.chromium.launch(channel=os.environ.get("CHROME_CHANNEL", "chrome"))  # the GitHub runner has Chrome installed, not Playwright's own
+        except Exception: b = p.chromium.launch()
         for i, s in enumerate(spec["slides"], 1):
             label = f"slide {i} ({s['type']})"
             try:
