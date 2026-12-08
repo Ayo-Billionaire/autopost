@@ -1473,5 +1473,16 @@
   "reel_s": 7.0,
   "audio_id": "762434402313350",
   "song": "Ross Lara - Vice City (feat. My City Glory)"
+ },
+ {
+  "id": "w261203a03",
+  "ok": false,
+  "news": true,
+  "held": true,
+  "why": [
+   "facts folder in/facts/fab4735056 missing; no source page text for a receipt"
+  ],
+  "text": "ElevenLabs Enterprise workspaces can now ask its API for their spend and billed usage, broken down day by day.\n\nElevenLabs says this new usage endpoint is more accurate and Enterprise workspaces must use it, so a workspace moving to Enterprise can switch early.",
+  "at": 1796715394
  }
 ]
