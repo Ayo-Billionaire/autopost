@@ -5,10 +5,10 @@
 "motivation": 29,
 "builder": 27,
 "lesson": 24,
-"news": 8
+"news": 7
 },
-"pool_total": 123,
-"booked": 13,
+"pool_total": 122,
+"booked": 14,
 "next": "2026-12-08T11:00:00Z",
 "missed": [],
 "problems": [],
@@ -349,6 +349,7 @@
 "A test script that writes to your database should create its",
 "OpenAI's Codex 0.174.0 turns its /status command into a tabb",
 "Before you build a spreadsheet of leads for new software, op",
+"ElevenLabs Studio can now design a voice from a written desc",
 "Hand a new helper a whole job from start to finish, not just",
 "Quote a fixed price for the job rather than an hourly rate, ",
 "Put your working hours in the first email you send any new c",
@@ -450,7 +451,6 @@
 "A faster AI model for your voice agent can be worse at recov",
 "Split a long instruction file for your AI assistant into a s",
 "When you tell AI helpers to save their results to a file, ch",
-"ElevenLabs Studio can now design a voice from a written desc",
 "Claude Code 2.1.337 lets you install a plugin, an add on for",
 "Claude posted on X that Claude is now on Apple Watch, so you",
 "Decide what you will say when a customer calls your price to",
@@ -473,5 +473,5 @@
 "Claude Code 2.1.339 now asks you before a conversation carri",
 "Google and Kaggle have opened sign ups for a free five day c"
 ],
-"at": "2026-12-08T07:31:40.407Z"
+"at": "2026-12-08T10:24:10.589Z"
 }
