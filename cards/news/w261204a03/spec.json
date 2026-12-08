@@ -1,22 +1,64 @@
 {
  "id": "w261204a03",
  "format": "drop",
- "score": {"turn": 2, "who_cares": 3, "hero": 3, "receipts": 4, "size": 2, "total": 14, "why": "release: built as a drop"},
+ "score": {
+  "turn": 2,
+  "who_cares": 3,
+  "hero": 3,
+  "receipts": 4,
+  "size": 2,
+  "total": 14,
+  "why": "release: built as a drop"
+ },
  "send_test": "Codex finally shows how much of your limit is left",
- "sources": {"release": "https://github.com/openai/codex/releases/tag/rust-v0.174.0", "reaction": "https://x.com/TheXSami/status/2129177094412247303"},
- "attempt": 1,
+ "sources": {
+  "release": "https://github.com/openai/codex/releases/tag/rust-v0.174.0",
+  "reaction": "https://x.com/TheXSami/status/2129177094412247303"
+ },
+ "attempt": 2,
  "slides": [
-  {"type": "cover", "image": "page-og.png", "fit": "contain", "badges": ["openai.jpg"],
+  {
+   "type": "cover",
+   "image": "page-og.png",
+   "fit": "contain",
+   "badges": [
+    "openai.jpg"
+   ],
    "headline": "OpenAI's Codex now shows your live usage limits in one place.",
-   "accent": ["one place"], "size": 86},
-  {"type": "receipt", "line": "One command opens tabs with usage, limits and permissions.", "accent": ["One command"],
+   "accent": [
+    "one place"
+   ],
+   "size": 86
+  },
+  {
+   "type": "receipt",
+   "line": "One command opens tabs with usage, limits and permissions.",
+   "accent": [
+    "One command"
+   ],
    "url": "https://github.com/openai/codex/releases/tag/rust-v0.174.0",
    "target": "/status opens a tabbed report with live usage, rate limits, and the active chat’s confirmed permissions.",
-   "site": "github.com"},
-  {"type": "tweet", "line": "It lands as paying users complain about sharing limits with ChatGPT.", "accent": ["sharing limits"],
-   "tweet": {"name": "Sami", "handle": "TheXSami", "avatar": "sami.jpg", "verified": true,
+   "site": "github.com"
+  },
+  {
+   "type": "tweet",
+   "line": "It lands as paying users complain about sharing limits with ChatGPT.",
+   "accent": [
+    "sharing limits"
+   ],
+   "tweet": {
+    "name": "Sami",
+    "handle": "TheXSami",
+    "avatar": "sami.jpg",
+    "verified": true,
     "text": "Merging ChatGPT and Codex usage limits is a terrible product decision, @OpenAI\n\nI should never hesitate to open ChatGPT for a quick everyday question because it drains the compute I need to ship apps..",
-    "date": "11:32 AM · Dec 5, 2026", "likes": 260, "views": 11189, "image": "sami-img.jpg"}},
-  {"type": "follow"}
+    "date": "11:32 AM · Dec 5, 2026",
+    "likes": 260,
+    "views": 11189
+   }
+  },
+  {
+   "type": "follow"
+  }
  ]
 }
