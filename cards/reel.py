@@ -66,3 +66,23 @@ def build(out, rid, slides):
 
 if __name__ == "__main__":
     print(json.dumps(build(sys.argv[1], sys.argv[2], sys.argv[3:])))
+
+
+def fb_mix(out, rid, track):
+    """Ayo 2026-12-08 ("the same reel goes to facebook" + "why has the facebook reel no sound?"): Facebook's Reels API has no library
+    song field, so Facebook gets <id>-reel-fb.mp4: the same pictures, with one of our own music beds (cards/music/*.mp3, made with
+    MusicGen on Ayo's Mac, so no licence) built into the sound. Loops the bed, fades in 0.5 s and out 1.5 s, evens the loudness to about
+    -16 LUFS. The video stream is copied, never re-encoded. Returns {reel_fb, ok, why}."""
+    out = pathlib.Path(out); src = out / f"{rid}-reel.mp4"; dst = out / f"{rid}-reel-fb.mp4"
+    if not src.exists(): return {"ok": False, "why": ["no Instagram reel to copy"]}
+    secs = float(json.loads(run(["ffprobe", "-v", "error", "-print_format", "json", "-show_format", str(src)]))["format"]["duration"])
+    run(["ffmpeg", "-y", "-loglevel", "error", "-i", str(src), "-stream_loop", "-1", "-i", str(track),
+         "-filter_complex", f"[1:a]atrim=0:{secs:.2f},asetpts=N/SR/TB,afade=t=in:d=0.5,afade=t=out:st={max(secs - 1.5, 0):.2f}:d=1.5,"
+                            "loudnorm=I=-16:TP=-1.5:LRA=11,aresample=48000[a]",
+         "-map", "0:v", "-map", "[a]", "-c:v", "copy", "-c:a", "aac", "-b:a", "160k", "-ac", "2", "-t", f"{secs:.2f}",
+         "-movflags", "+faststart", str(dst)])
+    # the check must be able to fail: the file has to carry real sound, not the silent track
+    vol = subprocess.run(["ffmpeg", "-i", str(dst), "-af", "volumedetect", "-f", "null", "-"], capture_output=True, text=True).stderr
+    mean = next((float(l.split(":")[1].split()[0]) for l in vol.splitlines() if "mean_volume" in l), -99.0)
+    if mean < -35: dst.unlink(missing_ok=True); return {"ok": False, "why": [f"Facebook reel came out silent (mean {mean} dB)"]}
+    return {"ok": True, "reel_fb": dst.name, "mean_db": mean, "why": []}

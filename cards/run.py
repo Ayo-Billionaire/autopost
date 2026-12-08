@@ -133,9 +133,18 @@ try:
             seen.pop(r["id"],None)  # the second look must open the Reel's frames too before the scheduler takes it (pictures already booked stay)
         else: print("reel refused",r["id"],res["why"])
     (O/"music_n.json").write_text(json.dumps(mc))
+    # Ayo 2026-12-08: Facebook gets the same Reel WITH sound (its API cannot attach a library song): <id>-reel-fb.mp4 with one of our
+    # own MusicGen beds (cards/music) built in. Also made for Reels drawn before today. No Facebook copy = Facebook gets the pictures.
+    beds=sorted((H/"music").glob("*.mp3"))
+    for r in rep:
+        if not beds or not r.get("reel") or r.get("reel_fb") or r["id"] not in plan_ids or not (O/r["reel"]).exists(): continue
+        bed=beds[sum(r["id"].encode())%len(beds)]
+        res=_reel.fb_mix(O,r["id"],bed)
+        if res["ok"]: r.update(reel_fb=res["reel_fb"],fb_music=bed.stem)
+        else: print("facebook reel refused",r["id"],res["why"])
 except Exception as e: print("reel step error",str(e)[:200])
 for r in [x for x in rep if time.time()-x["at"]>21*86400]:
-    for n in (r.get("images") or [f"{r['id']}.jpg"])+[r.get("reel"),r.get("reel_sheet")]:
+    for n in (r.get("images") or [f"{r['id']}.jpg"])+[r.get("reel"),r.get("reel_sheet"),r.get("reel_fb")]:
         if n: (O/n).unlink(missing_ok=True)
 rep=[x for x in rep if time.time()-x["at"]<=21*86400]
 (O/"report.json").write_text(json.dumps(rep,indent=1,ensure_ascii=False))
