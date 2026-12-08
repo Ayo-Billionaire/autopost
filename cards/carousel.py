@@ -1,4 +1,4 @@
-"""Carousels in the approved wave style (Ayo 2026-11-29: "Ensure that all future carousels follow this new style"; replaces the flat blue cards).
+"""Carousels in the navy style (Ayo 2026-12-08: "lets go with navy", same look as the approved news carousels in news.py; was the 29 Nov wave style (Ayo 2026-11-29: "Ensure that all future carousels follow this new style"; replaces the flat blue cards).
 python3 carousel.py posts.json outdir. Each post: {id, lane, text}. Text is already public on X and Threads.
 Slides: 1 cover (picture + photo badge + the first sentence as the headline), one slide per next sentence (at most 4), last slide "FOLLOW FOR MORE".
 Cover picture: kie.ai Seedream when KIE_API_KEY is set (about 7 credits, $0.035); if it fails or there is no key, a text cover. Never stops posting.
@@ -9,8 +9,11 @@ import json, os, re, sys, pathlib, time, urllib.request, urllib.parse, html
 from playwright.sync_api import sync_playwright
 
 H = pathlib.Path(__file__).resolve().parent
-NAVY, CORAL, PEACH, BLUE = "#2c3456", "#b94737", "#ffd7c2", "#4d6aa7"
-BASE = "background:linear-gradient(160deg,#f7f8fe 0%,#eef1fb 55%,#e6ebf8 100%)"
+NAVY, CORAL, PEACH, BLUE = "#141a3a", "#ff8a6b", "#ffd7c2", "#4d6aa7"  # navy family from news.py (Ayo 2026-12-08)
+INK, PALE = "#ffffff", "#bcc4db"
+BASE = f"background:radial-gradient(900px 700px at 85% 8%,rgba(77,106,167,.42),transparent 70%),radial-gradient(700px 600px at 10% 100%,rgba(77,106,167,.18),transparent 70%),{NAVY}"
+GRAIN = ("<svg class='grain' width='1080' height='1350'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2' stitchTiles='stitch'/></filter>"
+         "<rect width='100%' height='100%' filter='url(#n)'/></svg>")
 WAVES = [
     "<path d='M0 1010 C260 930 470 1000 680 1090 C840 1160 960 1170 1080 1130 L1080 1350 L0 1350Z' fill='#dce4f7'/>"
     "<path d='M0 1110 C240 1040 460 1110 660 1190 C820 1250 960 1250 1080 1215 L1080 1350 L0 1350Z' fill='#b9c8ee'/>"
@@ -98,26 +101,26 @@ CSS = f"""
 @font-face{{font-family:Inter;src:url('{(H/'fonts/Inter.ttf').as_uri()}')}}
 *{{margin:0;padding:0;box-sizing:border-box}}
 html,body{{width:1080px;height:1350px;overflow:hidden}}
-body{{position:relative;font-family:Inter;color:{NAVY}}}
-.bg{{position:absolute;inset:0;{BASE}}} svg.w{{position:absolute;inset:0}}
+body{{position:relative;font-family:Inter;color:{INK};background:{NAVY}}}
+.bg{{position:absolute;inset:0;{BASE}}} .grain{{position:absolute;inset:0;opacity:.09;mix-blend-mode:overlay}}
 .media{{position:absolute;left:0;top:0;width:1080px;object-fit:cover}}
-.real{{position:absolute;left:70px;width:940px;object-fit:contain;border-radius:24px;background:#fff;box-shadow:0 20px 50px rgba(44,52,86,.22)}}
-.fade{{position:absolute;left:0;width:1080px;height:260px;background:linear-gradient(to bottom,rgba(247,248,254,0),#f7f8fe)}}
-.badge{{position:absolute;left:50%;transform:translateX(-50%);width:180px;height:180px;border-radius:50%;border:6px solid #f7f8fe;overflow:hidden;box-shadow:0 10px 40px rgba(44,52,86,.35)}}
+.real{{position:absolute;left:70px;width:940px;object-fit:contain;border-radius:24px;background:#fff;box-shadow:0 24px 60px rgba(0,0,0,.45)}}
+.fade{{position:absolute;left:0;width:1080px;height:260px;background:linear-gradient(to bottom,rgba(20,26,58,0),{NAVY})}}
+.badge{{position:absolute;left:50%;transform:translateX(-50%);width:180px;height:180px;border-radius:50%;border:6px solid #fff;overflow:hidden;box-shadow:0 14px 40px rgba(0,0,0,.5)}}
 .badge img{{width:100%;height:100%;object-fit:cover}}
 .box{{position:absolute;left:70px;right:70px;display:flex;flex-direction:column;justify-content:center}}
 h1{{text-wrap:balance;font-family:Anton;font-weight:400;text-transform:uppercase;line-height:1.14;letter-spacing:.5px;width:100%}}
 h1 em,h2 em{{font-style:normal;color:{CORAL}}} .p{{display:block;text-wrap:balance}} .p+.p{{margin-top:.55em}} .c{{margin-right:.02em}}
 h2{{text-wrap:balance;font-family:Anton;font-weight:400;text-transform:uppercase;line-height:1.28;letter-spacing:.4px;width:100%}}
 h2 mark{{background:linear-gradient(to bottom,transparent 8%,{PEACH} 8%,{PEACH} 92%,transparent 92%);color:{NAVY};padding:0 .12em;box-decoration-break:clone;-webkit-box-decoration-break:clone}}
-.foot{{position:absolute;left:70px;right:70px;bottom:48px;display:flex;align-items:center;gap:16px;font-weight:700;font-size:24px;color:{NAVY}}}
-.foot img{{width:48px;height:48px;border-radius:50%;object-fit:cover;border:2px solid #7a93c8}}
+.foot{{position:absolute;left:70px;right:70px;bottom:48px;display:flex;align-items:center;gap:16px;font-weight:700;font-size:24px;color:{INK}}}
+.foot img{{width:48px;height:48px;border-radius:50%;object-fit:cover;border:2px solid #fff}}
 .foot .n{{margin-left:auto;opacity:.75;font-weight:600}}
-.card{{position:absolute;left:70px;right:70px;background:#fff;color:#0f1419;border-radius:28px;padding:44px 48px;box-shadow:0 20px 50px rgba(44,52,86,.22)}}
+.card{{position:absolute;left:70px;right:70px;background:#fff;color:#0f1419;border-radius:28px;padding:44px 48px;box-shadow:0 24px 60px rgba(0,0,0,.45)}}
 .card .hd{{display:flex;align-items:center;gap:18px;margin-bottom:24px}} .card .hd img,.card .hd .av{{width:84px;height:84px;border-radius:50%;object-fit:cover;background:{BLUE};color:#fff;display:flex;align-items:center;justify-content:center;font-weight:800;font-size:36px}}
 .card .nm{{font-weight:800;font-size:38px}} .card .hn{{font-size:28px;color:#536471;font-weight:500}} .card .tx{{font-size:44px;line-height:1.36;font-weight:500;overflow:hidden}}
 .card .tx mark{{background:{PEACH};color:{NAVY};padding:2px 6px;border-radius:6px}} .card .meta{{margin-top:24px;font-size:26px;color:#536471;font-weight:600}}
-.pill{{background:{CORAL};color:#fff;font-weight:800;font-size:40px;letter-spacing:1px;padding:22px 70px;border-radius:999px;box-shadow:0 12px 30px rgba(185,71,55,.35)}}
+.pill{{background:{CORAL};color:{NAVY};font-weight:800;font-size:42px;padding:22px 70px;border-radius:999px}}
 """
 FIT = """(id)=>{const e=document.getElementById(id),b=e.parentElement;let s=parseFloat(getComputedStyle(e).fontSize);
 while((e.scrollHeight>b.clientHeight||e.scrollWidth>b.clientWidth)&&s>40){s-=2;e.style.fontSize=s+'px';}
@@ -133,11 +136,11 @@ if(w.length>1&&w[w.length-1]<0.3*Math.max(...w))return true;}return false;}"""
 def page(i, inner):
     v = (i - 1) % 4
     return (f"<!doctype html><html><head><meta charset='utf-8'><style>{CSS}</style></head><body><div class='bg'></div>"
-            f"<svg class='w' width='1080' height='1350' viewBox='0 0 1080 1350'>{WAVES[v]}</svg>{inner}</body></html>"), v
+            f"{GRAIN}{inner}</body></html>"), v  # navy: no waves (Ayo 2026-12-08)
 
 
 def foot(i, n, v):
-    col = "color:#ffffff;opacity:.95" if v == 3 else ""
+    col = ""
     return f"<div class='foot'><img src='{(H/'avatar.png').as_uri()}'>@ayo_deshina<span class='n' style='{col}'>{i}/{n}</span></div>"
 
 
@@ -331,7 +334,7 @@ def proof(post, out, b):
         slides.append((f"<img class='real' style='top:110px;height:1000px;object-fit:cover;object-position:center' src='{rec.as_uri()}'>"
                        "<div style='position:absolute;left:70px;width:940px;top:110px;height:110px;border-radius:24px 24px 0 0;background:linear-gradient(#fff,rgba(255,255,255,0))'></div>"
                        "<div style='position:absolute;left:70px;width:940px;top:1000px;height:110px;border-radius:0 0 24px 24px;background:linear-gradient(rgba(255,255,255,0),#fff)'></div>"
-                       f"<p style='position:absolute;left:70px;top:1140px;font-size:30px;font-weight:600;color:{BLUE}'>{html.escape(site)}</p>", "proof"))
+                       f"<p style='position:absolute;left:70px;top:1140px;font-size:30px;font-weight:700;color:{PALE}'>{html.escape(site)}</p>", "proof"))
     if soc:  # Nate's proof: the real post, then what people replied (real replies only)
         if not post_on_cover: slides.append((social_card(soc, 300), "proof"))  # the cover already shows the post: replies only
         for r in (soc.get("replies") or [])[:2]:

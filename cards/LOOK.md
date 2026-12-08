@@ -6,7 +6,7 @@ Write "ok" only if all of these are true:
 1. Every word and every punctuation mark of the text is on the card, in order, and nothing else except Ayo's round photo, "Ayo Adesina" and @ayo_deshina.
 2. No letter is cut, overlapped or touching an edge, no word is split across lines, and no single word sits alone on the last line of a paragraph.
 3. The photo is a clear face in a white ring, not blank or broken.
-4. The style is the colour card (Ayo 2026-11-29, "what I wanted was for the AI news to have the format of nate herk"): one flat background from the five brand blues (#2C3456, #4D6AA7, #BCC4DB, #1C2240, #7A93C8), Ayo's round photo with "Ayo Adesina" and @ayo_deshina at the top left, the text in bold normal-case letters below. The wave style is for carousels only.
+4. The style is the colour card (Ayo 2026-11-29, "what I wanted was for the AI news to have the format of nate herk"): one flat background from the five brand blues (#2C3456, #4D6AA7, #BCC4DB, #1C2240, #7A93C8), Ayo's round photo with "Ayo Adesina" and @ayo_deshina at the top left, the text in bold normal-case letters below. Carousels are navy (Ayo 2026-12-08, "lets go with navy"): the dark navy background of the news carousels, white Anton lines, coral accents; the old light wave style is retired.
 5. The English is correct. Two sentences joined by only a comma is a fail. Any mention of politics, religion, a client name, a price promise or an invented event is a fail.
 
 Otherwise write "bad: " and the reason in under 15 words. Never write ok for a picture you did not open. Change only cards/out/seen.json.
@@ -14,7 +14,7 @@ Otherwise write "bad: " and the reason in under 15 words. Never write ok for a p
 ## Carousels (rows with "images" and NO "news": true, Ayo 2026-11-29)
 A row whose "images" list has more than one file and that has no "news": true is a carousel. Rows with "news": true are judged ONLY by the "News carousels" section at the end, never by this one. Open EVERY file in the list. Write "ok" only if all of these are true:
 1. Slide 1 (cover): the first sentence of the text as the headline, word for word, with a picture above it that belongs to the story (the source page's own picture or a photo) and Ayo's round photo on the seam. No stray text inside a generated photo. When the row's "cover" starts with "text", a cover with NO picture (Ayo's round photo above a big headline) is correct and passes (Ayo 2026-11-29 cover order: source picture, else kie, else text cover). Never fail a news carousel only for having a text cover (2 Dec: that sent the 8am Claude news out with no carousel).
-2. The proof slide (if present): a real web page in a white card, with one highlighted line that says the same thing as the post, and the site name in small blue letters under it. Cut lines at the top and bottom fade out.
+2. The proof slide (if present): a real web page in a white card, with one highlighted line that says the same thing as the post, and the site name in small pale letters under it. Cut lines at the top and bottom fade out.
 3. Every next slide holds the next sentence of the text, word for word, with at most one peach highlight.
 4. The last slide says FOLLOW FOR MORE with @ayo_deshina in a coral pill. Nothing else.
 5. Rules 2, 4 and 5 above apply to every slide. Slide numbers in the corner count up with no gap.
