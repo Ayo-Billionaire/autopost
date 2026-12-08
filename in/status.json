@@ -5,15 +5,13 @@
 "motivation": 29,
 "builder": 27,
 "lesson": 24,
-"news": 6
+"news": 8
 },
-"pool_total": 121,
-"booked": 14,
-"next": "2026-12-08T07:00:00Z",
+"pool_total": 123,
+"booked": 13,
+"next": "2026-12-08T11:00:00Z",
 "missed": [],
-"problems": [
-"X: Buffer refused the 2026-12-08T03:00:00Z X post: {\"errors\":[{\"message\":\"Too many requests from this client. Please try again later. You can raise your Buffer API limit: https://publish.buffer.com/settings/api?"
-],
+"problems": [],
 "rejected": [
 {
 "id": "planted-pol",
@@ -216,7 +214,9 @@
 "R26113001",
 "https://x.com/claudeai/status/2128554320027066723",
 "https://x.com/GoogleAI/status/2128874428620505359",
-"https://x.com/OfficialLoganK/status/2128985771411673205"
+"https://x.com/OfficialLoganK/status/2128985771411673205",
+"https://github.com/anthropics/claude-code/releases/tag/v2.1.339",
+"https://blog.google/innovation-and-ai/technology/developers-tools/kaggle-ai-evaluation-intensive-course-january-2027/"
 ],
 "recent": [
 "Before you hire someone for a task, do it yourself for a wee",
@@ -469,7 +469,9 @@
 "Before you run a deploy script, which pushes your changes li",
 "Personal Finance in Claude, still an early beta version, has",
 "Google AI posted on X that Gemini 4 Neon is now rolling out ",
-"Google's Gemini API team posted on X that you can now move u"
+"Google's Gemini API team posted on X that you can now move u",
+"Claude Code 2.1.339 now asks you before a conversation carri",
+"Google and Kaggle have opened sign ups for a free five day c"
 ],
-"at": "2026-12-08T04:24:13.087Z"
+"at": "2026-12-08T07:24:14.285Z"
 }
