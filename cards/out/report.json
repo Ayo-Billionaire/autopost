@@ -1476,16 +1476,24 @@
  },
  {
   "id": "w261203a03",
-  "ok": false,
+  "ok": true,
   "news": true,
   "spec": "c581fcc7c9501ae7e67e4e167ae1aaf2e3174b11",
-  "slides": 0,
-  "images": [],
-  "why": [
-   "news.py crashed: BrowserType.launch: Executable doesn't exist at /home/runner/.cache/ms-playwright/chromium_headless_shell-1187/chrome-linux/headless_shell\n╔════════════════════"
+  "slides": 4,
+  "images": [
+   "w261203a03-1.jpg",
+   "w261203a03-2.jpg",
+   "w261203a03-3.jpg",
+   "w261203a03-4.jpg"
   ],
+  "why": [],
   "cover": "news.py",
   "text": "ElevenLabs Enterprise workspaces can now ask its API for their spend and billed usage, broken down day by day.\n\nElevenLabs says this new usage endpoint is more accurate and Enterprise workspaces must use it, so a workspace moving to Enterprise can switch early.",
-  "at": 1796715627
+  "at": 1796716289,
+  "reel": "w261203a03-reel.mp4",
+  "reel_sheet": "w261203a03-reel-sheet.jpg",
+  "reel_s": 14.5,
+  "audio_id": "1108285910189784",
+  "song": "Adam Griffith - Knockout"
  }
 ]
