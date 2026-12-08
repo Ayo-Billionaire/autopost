@@ -46,9 +46,17 @@ todo=[x for x in plan if not any(r["id"]==x["id"] and r.get("text")==x["text"] f
 # skips it and Facebook / LinkedIn post the text (X and Threads are not affected). Never the old wave carousel, safe redraw or colour card.
 import hashlib
 NEWS=H/"news";need=[];drafts={d["id"]:d for d in load_drafts()}
+# Ayo 2026-12-08 ("how do we make sure the carousel style dont change"): the look of news.py is locked (style_lock.py). If it
+# changed without Ayo's approval, no news carousel is drawn: every news post is held with the reason, never drawn in a changed style.
+try:
+    sys.path.insert(0,str(H)); import style_lock as _sl; LOCKWHY=_sl.check()
+except Exception as e: LOCKWHY="style lock could not run: "+str(e)[:120]
+if LOCKWHY: print("NEWS HELD:",LOCKWHY)
 for x in [x for x in todo if x.get("lane")=="news"]:
     f=NEWS/x["id"];row=None
-    if (f/"hold.json").exists():
+    if LOCKWHY:
+        row={"id":x["id"],"ok":False,"news":True,"held":True,"why":[LOCKWHY]}
+    elif (f/"hold.json").exists():
         row={"id":x["id"],"ok":False,"news":True,"held":True,"why":[json.loads((f/"hold.json").read_text()).get("why","held by the builder")]}
     elif (f/"spec.json").exists():
         try:

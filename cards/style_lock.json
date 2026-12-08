@@ -1,0 +1,53 @@
+{
+ "fingerprint": "eeba78993e895f3a80e20110e1dd04804e0f4a98e2ac763ca28d733c2439bbc0",
+ "pieces": {
+  "const:INK": "f2074b6cef37b673311280d849d98b109a95413e0df8f8f9800dc1db789638b0",
+  "const:FRAME": "5ae50fc2f1c908b9ea1d00793dd10efcb9914ea2f957795d2961a9ee1df5a97a",
+  "const:ACCENT": "19f96265aae057ac78558cd2e57997c3807d06203311a07e6a14aa94399d9af3",
+  "const:PALE": "2f7956425e6a00084f6a5eb388e65549ce0e5be85c77a8b547130a1a2b53d045",
+  "const:CSS": "b8ea76c82403bf834c6bcf2794128198848ece321c70a4e6bdee94444facd68f",
+  "const:TXFIT": "ae04c39586c5c0e685cd7b59e481fe8ab4e67a0a3ae776ec745aa4ce487970da",
+  "const:CENTER": "6b7b33d428b304a1e0c5d9471d08f5d44629305c5d8bfc2fcff2bc4e223916d1",
+  "const:FIT": "7b31adaff3a454d100e551dfc6bf730d6caff7c68b41fea8505449edd66f4846",
+  "template:acc": "e83f8dac298d6b86b4bd2fbba11046797f9ca7b4f4fa5acace966e9f19550c47",
+  "template:foot": "01fea4262f7587129c501a62cde8f582807d8162496049bd58cf92e762b637c7",
+  "template:doc": "9154680c57ddb7a8e0ea53b5425c11c08713b8c27cbf57b9d8bff399b68eec14",
+  "template:line_block": "e685c6f05950d2ffdcb0c911a212a4e8ae05ebe4483495254a8a36d8f116610f",
+  "template:cover": "6e2c985eab2c6d9514a899aae6452d3579d8e54c236e2fde06400d81127f0b7c",
+  "template:tweet": "5b4eb111129eccecddea3a54bb0316e9459950f3a034d87422316b69354f55f8",
+  "template:receipt_slide": "2baa47cd4fbca3c6eed381b98323a74c44fb884416fbf306bce1ac4cb56de162",
+  "template:photo": "964b460abc4640963ec75d177a0d6ad1b0af5ace250d7d86b8f1ae8a56f215ba",
+  "template:follow": "cc796dbe99561964105b5ed95cbcbd9f0f26dc31cc698dab9633a13dbd72424d",
+  "file:fonts/Anton-Regular.ttf": "a4ba3a92350ebb031da0cb47630ac49eb265082ca1bc0450442f4a83ab947cab",
+  "file:fonts/Inter.ttf": "29160a80ff49ddcab2c97711247e08b1fab27a484a329ce8b813d820dc559031",
+  "file:avatar.png": "244fd02acdacad606810d2779ce28fbad796507407d1f06992dc64baff838832"
+ },
+ "history": [
+  {
+   "at": "2026-12-08 14:58 UTC",
+   "approval": "Ayo 2026-12-08: 'This is beautiful' on the navy news carousel (crypto weakness reference), plus the receipt edge fade added 8 Dec for his rule that cut lines fade out (LOOK rule 6)",
+   "changed": [
+    "const:ACCENT",
+    "const:CENTER",
+    "const:CSS",
+    "const:FIT",
+    "const:FRAME",
+    "const:INK",
+    "const:PALE",
+    "const:TXFIT",
+    "file:avatar.png",
+    "file:fonts/Anton-Regular.ttf",
+    "file:fonts/Inter.ttf",
+    "template:acc",
+    "template:cover",
+    "template:doc",
+    "template:follow",
+    "template:foot",
+    "template:line_block",
+    "template:photo",
+    "template:receipt_slide",
+    "template:tweet"
+   ]
+  }
+ ]
+}
