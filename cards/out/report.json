@@ -1478,11 +1478,14 @@
   "id": "w261203a03",
   "ok": false,
   "news": true,
-  "held": true,
+  "spec": "c581fcc7c9501ae7e67e4e167ae1aaf2e3174b11",
+  "slides": 0,
+  "images": [],
   "why": [
-   "Only a short changelog page; no announcement post and all reactions are off topic."
+   "news.py crashed: BrowserType.launch: Executable doesn't exist at /home/runner/.cache/ms-playwright/chromium_headless_shell-1187/chrome-linux/headless_shell\n╔════════════════════"
   ],
+  "cover": "news.py",
   "text": "ElevenLabs Enterprise workspaces can now ask its API for their spend and billed usage, broken down day by day.\n\nElevenLabs says this new usage endpoint is more accurate and Enterprise workspaces must use it, so a workspace moving to Enterprise can switch early.",
-  "at": 1796715554
+  "at": 1796715627
  }
 ]
