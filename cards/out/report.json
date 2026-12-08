@@ -1483,5 +1483,27 @@
   "reel_s": 14.5,
   "audio_id": "1127106596130760",
   "song": "half.cool - Move Ur Body (Instrumental)"
+ },
+ {
+  "id": "w261204a01",
+  "ok": false,
+  "news": true,
+  "held": true,
+  "why": [
+   "Page crops always show cut neighbour lines with no fade; a spec change cannot fix that."
+  ],
+  "text": "Google's Gemini API now lets an AI agent take new rules or new tools in the middle of a conversation, in preview through its Interactions API.\n\nBefore, changing them made the model read the whole chat again, which added cost and delay.",
+  "at": 1796733614
+ },
+ {
+  "id": "w261204a02",
+  "ok": false,
+  "news": true,
+  "held": true,
+  "why": [
+   "Release note crops always show cut neighbour items with no fade; a spec change cannot fix that."
+  ],
+  "text": "Claude Code 2.1.336 lets you answer an agent teammate's request for permission through Remote Control, so you are not tied to your keyboard while it waits.",
+  "at": 1796733614
  }
 ]
