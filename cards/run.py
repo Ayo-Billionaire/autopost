@@ -20,6 +20,7 @@ for x in plan:
         # drawn the old way before 8 Dec and still waiting for a picture (the plan only lists posts with none taken): move it to news.py
         rep=[q for q in rep if q is not r]; seen.pop(x["id"],None); continue
     if r.get("news"):
+        if r.get("held") and not (H/"news"/x["id"]/"hold.json").exists(): rep=[q for q in rep if q is not r]; continue  # hold lifted: build again
         sp=H/"news"/x["id"]/"spec.json"
         import hashlib as _h  # git checkout resets file times, so the spec's own fingerprint decides
         if sp.exists() and _h.sha1(sp.read_bytes()).hexdigest()!=r.get("spec"): rep=[q for q in rep if q is not r]; seen.pop(x["id"],None)  # the builder rewrote it: draw again
@@ -54,7 +55,13 @@ for x in [x for x in todo if x.get("lane")=="news"]:
         row={"id":x["id"],"ok":bool(res["ok"] and len(imgs)>1),"news":True,"spec":hashlib.sha1((f/"spec.json").read_bytes()).hexdigest(),"slides":res.get("slides"),"images":imgs,"why":res.get("why"),"cover":"news.py"}
     else:
         u=(drafts.get(x["id"]) or {}).get("url") or ""
-        need.append({"id":x["id"],"text":x["text"],"url":u,"facts":("in/facts/"+hashlib.sha1(u.encode()).hexdigest()[:10]) if u else None})
+        fk=("in/facts/"+hashlib.sha1(u.encode()).hexdigest()[:10]) if u else None
+        if u and not (H.parent/fk/"facts.json").exists():  # written days ago, its page has left in/news.json: gather the proof now
+            try:
+                sys.path.insert(0,str(H)); import facts as _facts
+                _facts.gather({"url":u,"title":x["text"].split("\n")[0][:140],"by":"","kind":"news"})
+            except Exception as e: print("facts for",x["id"],"failed",str(e)[:120])
+        need.append({"id":x["id"],"text":x["text"],"url":u,"facts":fk if fk and (H.parent/fk/"facts.json").exists() else None})
     if row:
         row.update(text=x["text"],at=int(time.time()));rep=[q for q in rep if q["id"]!=x["id"]]+[row];seen.pop(x["id"],None)
 oldneed=load("need.json",None)

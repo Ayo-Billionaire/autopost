@@ -17,7 +17,8 @@ jobs:
       - run: pip install -q playwright==1.55.0
       - run: command -v ffmpeg || (sudo apt-get update -q && sudo apt-get install -y -q ffmpeg)
       - run: python3 cards/run.py
+        env: { TWITTERAPI_IO_KEY: "${{ secrets.TWITTERAPI_IO_KEY }}" }   # facts for a planned news post whose page left in/news.json
       - run: |
           git config user.name autopost-feed && git config user.email autopost-feed@users.noreply.github.com
-          git add -A cards/out cards/news && (git diff --cached --quiet || (git commit -qm cards && git pull -q --rebase origin main && git push -q origin HEAD:main))
+          git add -A cards/out cards/news in/facts && (git diff --cached --quiet || (git commit -qm cards && git pull -q --rebase origin main && git push -q origin HEAD:main))
       - run: '[ "$(cat cards/out/alert.json)" = "[]" ] || { echo "POSTING PROBLEM"; cat cards/out/alert.json; exit 1; }'

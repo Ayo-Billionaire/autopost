@@ -71,10 +71,17 @@ def query(item):
 
 def main():
     if not KEY: print("facts: no TwitterAPI key, skipped"); return
-    news = json.load(open(ROOT / "in/news.json"))
-    for item in news:
+    for item in json.load(open(ROOT / "in/news.json")): gather(item)
+    for d in F.iterdir():
+        if d.is_dir() and NOW.timestamp() - d.stat().st_mtime > 8 * 86400: shutil.rmtree(d, ignore_errors=True)
+
+
+def gather(item):
+    """facts for one page; also called by cards/run.py for a planned news post whose page has left in/news.json"""
+    if not KEY: return None
+    if True:
         key = hashlib.sha1(item["url"].encode()).hexdigest()[:10]; folder = F / key
-        if (folder / "facts.json").exists(): continue
+        if (folder / "facts.json").exists(): return folder
         folder.mkdir(exist_ok=True); out = {"key": key, "url": item["url"], "by": item.get("by"), "title": item.get("title"), "kind": item.get("kind"),
                                              "viral": bool(item.get("viral")), "at": NOW.isoformat(), "source": None, "reactions": [], "quotes": []}
         try:
@@ -101,8 +108,7 @@ def main():
             out["error"] = str(e)[:200]; print("facts error", item["url"], out["error"])
         (folder / "facts.json").write_text(json.dumps(out, indent=1, ensure_ascii=False))
         print("facts", key, item["url"][:70], "reactions", len(out["reactions"]), "quotes", len(out["quotes"]))
-    for d in F.iterdir():
-        if d.is_dir() and NOW.timestamp() - d.stat().st_mtime > 8 * 86400: shutil.rmtree(d, ignore_errors=True)
+        return folder
 
 
 if __name__ == "__main__":
