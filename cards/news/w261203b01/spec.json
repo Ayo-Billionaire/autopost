@@ -1,0 +1,64 @@
+{
+ "id": "w261203b01",
+ "format": "drop",
+ "score": {
+  "turn": 2,
+  "who_cares": 3,
+  "hero": 3,
+  "receipts": 4,
+  "size": 2,
+  "total": 14,
+  "why": "release: built as a drop"
+ },
+ "send_test": "this free AI editor turns your long videos into shorts",
+ "sources": {
+  "post": "https://x.com/MatthewBerman/status/2128306630001594812",
+  "repo": "https://github.com/Forward-Future/scarlet"
+ },
+ "attempt": 1,
+ "slides": [
+  {
+   "type": "cover",
+   "image": "page-og.png",
+   "fit": "contain",
+   "badges": [
+    "src-avatar.jpg"
+   ],
+   "headline": "A free AI video editor now turns your long videos into shorts.",
+   "accent": [
+    "into shorts"
+   ],
+   "size": 86
+  },
+  {
+   "type": "tweet",
+   "line": "Its maker shipped over 500 updates in two weeks.",
+   "accent": [
+    "500 updates"
+   ],
+   "tweet": {
+    "name": "Matthew Berman",
+    "handle": "MatthewBerman",
+    "avatar": "src-avatar.jpg",
+    "verified": true,
+    "text": "Huge update to Scarlet, our free, open-source AI video editor.\n\nOver 500 updates in the last two weeks. Here's what's new:\n\n- Actually watches and hears your video (up to 30 min)\n- Mix and match AI models for different editing jobs\n- Reusable brand styles (graphics, transitions, captions, sounds, color)\n- Turn long videos into vertical shorts and clips automatically",
+    "date": "1:53 AM · Dec 3, 2026",
+    "likes": 803,
+    "views": 47816
+   }
+  },
+  {
+   "type": "receipt",
+   "line": "And it runs on the AI plan you already pay for.",
+   "accent": [
+    "already pay for"
+   ],
+   "url": "https://github.com/Forward-Future/scarlet",
+   "target": "Connect your existing Claude Code , Codex , or Gemini plan right from the welcome screen (or use local/hosted models via Ollama , LM Studio , OpenRouter , or your own Anthropic-compatible endpoint).",
+   "site": "github.com"
+  },
+  {
+   "type": "follow"
+  }
+ ]
+}

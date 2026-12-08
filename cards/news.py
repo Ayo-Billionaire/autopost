@@ -19,6 +19,29 @@ sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
 from carousel import H, RECEIPT_JS, CHROME_JS, clear_page, page_top
 
 
+# Highlight the whole target sentence even when it runs through bold words or links (8 Dec: the Scarlet page's sentence had bold
+# product names, and the old one-text-node highlight started mid-sentence). Best matching block, best sentence in it, every text
+# piece inside that sentence wrapped in its own mark.
+MARK_JS = """(target) => {
+ const W = t => (t.toLowerCase().match(/[a-z0-9]{4,}/g) || []); const want = new Set(W(target)); if (want.size < 3) return null;
+ let best = null, bs = 0;
+ for (const el of document.querySelectorAll('p,li,blockquote,td,dd,figcaption,h2,h3,h4')) {
+   if (el.closest('nav,header,footer')) continue; const t = el.textContent; if (t.length > 1500) continue;
+   const have = new Set(W(t)); let k = 0; for (const w of want) if (have.has(w)) k++;
+   if (k > bs || (k === bs && best && t.length < best.textContent.length)) { bs = k; best = el; } }
+ if (!best || bs < Math.max(3, want.size * 0.6)) return null;
+ const text = best.textContent; let s0 = 0, s1 = text.length, sk = -1;
+ const re = /[^.!?]+[.!?]*/g; let m; while ((m = re.exec(text))) { let k = 0; const h = new Set(W(m[0])); for (const w of want) if (h.has(w)) k++;
+   if (k > sk) { sk = k; s0 = m.index; s1 = m.index + m[0].length; } }
+ while (s0 < s1 && /\s/.test(text[s0])) s0++; while (s1 > s0 && /\s/.test(text[s1 - 1])) s1--;
+ const nodes = []; const w = document.createTreeWalker(best, NodeFilter.SHOW_TEXT); let pos = 0;
+ while (w.nextNode()) { const n = w.currentNode, a = pos, z = pos + n.data.length; pos = z; if (z <= s0 || a >= s1) continue; nodes.push([n, Math.max(0, s0 - a), Math.min(n.data.length, s1 - a)]); }
+ for (const [n, a, z] of nodes) { if (z <= a || !n.data.slice(a, z).trim()) continue; const r = document.createRange(); r.setStart(n, a); r.setEnd(n, z);
+   const mk = document.createElement('mark'); mk.style.cssText = 'background:#ffd7c2;color:inherit;padding:0;border-radius:3px;box-decoration-break:clone;-webkit-box-decoration-break:clone'; r.surroundContents(mk); }
+ const first = document.querySelector('mark'); if (!first) return null; first.scrollIntoView({block: 'center'});
+ return {score: bs, text: text.slice(s0, s1)}; }"""
+
+
 def page_receipt(b, url, target, out):
     """Phone-width screenshot of the source page cropped around the highlighted sentence (the shared receipt() lost the
     highlight: the page scrolled back after the cookie clean-up, 8 Dec). Crop is taken from the full page, so scrolling cannot move it."""
@@ -27,13 +50,14 @@ def page_receipt(b, url, target, out):
                        user_agent='Mozilla/5.0 (iPhone; CPU iPhone OS 18_0 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.0 Mobile/15E148 Safari/604.1')
         g.goto(url, wait_until='domcontentloaded', timeout=45000); g.wait_for_timeout(3500)
         clear_page(g); g.evaluate(CHROME_JS); clear_page(g); g.evaluate(CHROME_JS)
-        hit = g.evaluate(RECEIPT_JS, target)
+        hit = g.evaluate(MARK_JS, target) or g.evaluate(RECEIPT_JS, target)
         if not hit: g.close(); return None, None
         g.wait_for_timeout(400)
         # crop edges are moved off any line of text they would cut, so the card shows only whole lines (8 Dec: half lines at the edges)
-        r = g.evaluate("""()=>{const m=document.querySelector('mark'),b=m.getBoundingClientRect();let y0=b.top-28,y1=b.bottom+28;
+        r = g.evaluate("""()=>{const ms=[...document.querySelectorAll('mark')],m=ms[0],r0=ms[0].getBoundingClientRect(),r1=ms[ms.length-1].getBoundingClientRect();
+          const b={top:Math.min(...ms.map(x=>x.getBoundingClientRect().top)),bottom:Math.max(...ms.map(x=>x.getBoundingClientRect().bottom))};let y0=b.top-28,y1=b.bottom+28;
           const w=document.createTreeWalker(document.body,NodeFilter.SHOW_TEXT);const lines=[];
-          while(w.nextNode()){const n=w.currentNode;if(!n.textContent.trim()||m.contains(n))continue;const rg=document.createRange();rg.selectNodeContents(n);
+          while(w.nextNode()){const n=w.currentNode;if(!n.textContent.trim()||ms.some(x=>x.contains(n)))continue;const rg=document.createRange();rg.selectNodeContents(n);
             for(const q of rg.getClientRects()){if(q.bottom>b.top-120&&q.top<b.bottom+120&&q.width>0)lines.push([q.top,q.bottom]);}}
           for(const [t,bt] of lines){if(t<y0&&bt>y0)y0=bt+1;}
           for(const [t,bt] of lines){if(t<y1&&bt>y1)y1=t-1;}
@@ -136,7 +160,8 @@ def cover(s, f):
 
 def tweet(s, f):
     t = s["tweet"]
-    tx = html.escape(t["text"]); tx = re.sub(r"(@\w+|#\w+)", r"<b>\1</b>", tx)
+    tx = html.escape(t["text"], quote=False)  # apostrophes stay plain; '&#x27;' was read as a hashtag on 8 Dec
+    tx = re.sub(r"(?<![\w&])(@\w+|#[A-Za-z]\w*)", r"<b>\1</b>", tx)
     img = f"<img class='im' src='{uri(f, t['image'])}'>" if t.get("image") else ""
     meta = f"<div class='mt'><span>{html.escape(t.get('date', ''))}</span>" + (f"<span><b>{floor(t['likes'])}</b> likes</span>" if t.get("likes") else "") + \
            (f"<span><b>{floor(t['views'])}</b> views</span>" if t.get("views") else "") + "</div>"
