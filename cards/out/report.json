@@ -1495,5 +1495,16 @@
   "reel_s": 14.5,
   "audio_id": "1108285910189784",
   "song": "Adam Griffith - Knockout"
+ },
+ {
+  "id": "w261204b01",
+  "ok": false,
+  "news": true,
+  "held": true,
+  "why": [
+   "Only one short changelog paragraph and no on topic reaction, so two proof slides are impossible."
+  ],
+  "text": "ElevenLabs Studio can now design a voice from a written description, so you say what the voice should sound like and Studio makes it.\n\nThe new voice is saved to My Voices and can be picked for any speech in your project.",
+  "at": 1796717027
  }
 ]
