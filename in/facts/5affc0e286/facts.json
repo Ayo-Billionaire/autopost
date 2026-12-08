@@ -1,0 +1,68 @@
+{
+ "key": "5affc0e286",
+ "url": "https://www.instagram.com/p/DgnA2tYAC4h/",
+ "by": "evolving.ai",
+ "title": "🚨 A mysterious new AI video model called Black Falcon has appeared out of nowhere and is already beating Seedance 2.5 in blind comparisons.\n",
+ "kind": "news",
+ "viral": true,
+ "at": "2026-12-08T19:24:25.221867+00:00",
+ "source": {
+  "type": "page",
+  "url": "https://www.instagram.com/p/DgnA2tYAC4h/",
+  "title": "Instagram",
+  "text": "",
+  "og_image": "page-og.jpg"
+ },
+ "reactions": [
+  {
+   "id": "2130240254992908749",
+   "url": "https://x.com/ThePeterMick/status/2130240254992908749",
+   "name": "Peter Mick",
+   "handle": "ThePeterMick",
+   "verified": true,
+   "followers": 40144,
+   "text": "X AI ALGORITHM UPDATE 🚨\n\nAnother big one last night in the open source algo:\n183 files and 22K new lines, and posts X labels \"sexually suggestive\" no longer reach strangers who don't look at that kind of stuff (your followers still get them)\n\ntl;dr:\n\n- a \"sexually suggestive\" filter is now ON in For You\n- strangers who don't look at that kind of content no longer get those posts\n- your followers still see them\n- X doesn't say what gets the label\n- also built: a \"critic\" that would grade the top 200 posts X could show you, set to OFF for now\n- no points changed\n\nLesson learned: if you want to have a higher chance of reaching strangers in For You, keep your posts free of sexually suggestive content\n\nFull details:\n\n- The filter that just went live\n\nX has a label called \"soft NSFW\". In X's own words: \"Post detected by automated systems as one that may contain sexually suggestive content.\"\n\nSince last night, when X builds someone's For You, it drops posts with that label from accounts they don't follow. Unless X has them down as someone who looks at that kind of content.\n\nPeople with no such label count as \"doesn't look\". So that's most strangers.\n\nYour followers are untouched.\n\n(I go through every release of X's open source code with Claude, this one dropped late Monday)\n\n- What gets the label\n\nX doesn't say. The code only says \"automated systems\" and \"sexually suggestive\".\n\nOne more detail: X's own description says the filter is \"for new accounts with limited activity\". The code applies it to every viewer who isn't marked as looking at that kind of content.\n\n- Built and switched off\n\nA \"critic\": a second model that would grade the top 200 posts X could show you, then nudge the ones it rates above average up and the rest down. Its weight is 0. The code doesn't say what it grades.\n\nStill off from last week: a 70% cut for strangers' posts with lots of reposts per like, and one copy per feed when many accounts post the same image.\n\n- Also in this release\n\nAds won't sit right next to a post from the same account any more.\n\nThe rest was plumbing: big rewrites of the code that decides what can be shown, with no rule changed.\n\n- What didn't change\n\nLikes 0.708 points, replies 5, a reply between mutuals 20, copy link 20, \"not interested\" -55.72, a report -234. Strangers still get your originals at 75%, followers at 100%.\n\nWhat wins with the algorithm:\n\n- posts made for the people who already follow you, suggestive ones now mostly stay with them anyway\n- originals, since strangers never get your replies or reposts in For You\n- spacing your posts out, X scores your second one in a feed at 62.5%\n- replies on your originals from people you follow back, worth 20\n- a link someone copies to send your post on, another 20\n- a DM share of your post, 5\n- being quoted, 5\n- a follow earned by the post itself, 4\n- seconds people keep watching your video, 0.005 points each\n- seconds people spend on your profile after tapping it, 0.01 each\n- if you're under 50K, a fresh original that gets liked early, it's the one X tries on strangers who share your language\n- the first 2 hours or 200 views of a post, when that test happens\n- answering fast in your own threads, the reply spam labels leave you alone there\n- replying under a quote of your post, also left alone\n- a reply you thought about before typing\n- a profile and pinned post that explain who you are in one look\n\nWhat loses with the algorithm:\n\n- suggestive posts hoping to reach strangers, the new filter hides them from most\n- posts that push people to reply, share or click, those points get cancelled by a live label\n- going off topic, each likely \"not interested\" is -55.72\n- reposts as a growth tactic, strangers never get them\n- a reply seconds after a stranger posts, when they didn't tag you, quote you or reply to you\n- AI-written replies under big accounts, still checked for \"llm slop\"\n- the same short reply pasted everywhere\n- reposting your own old text word for word\n- asking people to copy your link, there's a named check for that\n- begging for likes in the post itself, X's engagement bait label has no exceptions\n- posts written for clicks, 0.274 points a click\n- relying on bookmarks, worth 0\n- stuffing in hashtags, X scores 30 things and hashtags aren't one\n- personal insults, the label keeps that post away from strangers\n- posts past 48 hours, For You stops showing them\n- people muting you -58.8, blocking you -31.2, reporting you -234",
+   "date": "Tue Dec 08 09:57:09 +0000 2026",
+   "likes": 955,
+   "views": 333294,
+   "replies": 258,
+   "has_video": false,
+   "avatar": "r0-avatar.jpg",
+   "image": "r0-img.png"
+  },
+  {
+   "id": "2129318709517070657",
+   "url": "https://x.com/asmeurer/status/2129318709517070657",
+   "name": "Aaron Meurer",
+   "handle": "asmeurer",
+   "verified": true,
+   "followers": 1975,
+   "text": "A lot of people are misunderstanding what's going on in this video. \n\nFirst, it's not just a random sequence of nonsense scenes. It's part of a larger universe by the author called \"The Fold\". He has a ton of videos about it on his YouTube channel https://t.co/UB4ZjGONBo. Now it is true that most of The Fold videos feel incoherent and dreamlike, but that's an intentional part of the world building, not because \"it's AI\". \n\nSecond, GLUMLOT (aka Dev Walker) did not just throw a single prompt at a video model to get this out. There's a reason the attempts you see on here to recreate this sort of thing look much, much worse. Instead he creates stills with Midjourney. He prompts Midjourney with very detailed and specific prompts to get exactly what he wants, and he uses character references to maintain consistency. He then films himself doing the performances and uses an AI model to transfer those performances to the characters. Finally, he edits the scenes together. This is all confirmed in this interview he gave several months ago (that was before this specific video, so it's possible some parts of his workflow have changed since then). https://t.co/BTexUsCXIh\n\nPeople assume that because it's possible to make AI generated content with zero creativity or work, that means all AI content involves zero creativity or work. But that just isn't the case, and you can see the difference in quality when someone actually applies their talent. Saying AI generated content cannot be art because anyone can do it without any effort would be like saying photography cannot be art because anyone can do it without any effort. Yes, most photographs aren't art, but some are made with intention and definitely are.",
+   "date": "Sat Dec 05 20:55:15 +0000 2026",
+   "likes": 402,
+   "views": 41277,
+   "replies": 14,
+   "has_video": false,
+   "avatar": "r1-avatar.png",
+   "image": null
+  },
+  {
+   "id": "2129227005941969070",
+   "url": "https://x.com/WolfRiccardo/status/2129227005941969070",
+   "name": "Riccardo Wolf",
+   "handle": "WolfRiccardo",
+   "verified": true,
+   "followers": 2866,
+   "text": "🚨 MYSTERY MODEL: Black Falcon\n\nI got early access to Black Falcon, a mysterious video model now being tested on Renoise. I put it to the test, and here's what I made with it 👇\n\nMystery model · Renoise test\nUp to 45 seconds · 1080P · With sound\n\nA 45-second African crime trailer, built from 3 Black Falcon generations:\n\n🎬 Multiple shots and cuts inside a single generation\n🗣️ Dialogue entirely in Swahili, synced to the lips\n🔊 Voices, ambience and music generated together with the video\n🎭 Every character stays true to its reference image\n🦁 Lions, hyenas, a leopard, and one very calm man with a napkin\n\nWhich scene hit you hardest? 👀\n\n@renoiseai #BlackFalcon #Renoise",
+   "date": "Sat Dec 05 14:50:51 +0000 2026",
+   "likes": 147,
+   "views": 19959,
+   "replies": 18,
+   "has_video": true,
+   "avatar": "r2-avatar.jpg",
+   "image": "r2-img.jpg"
+  }
+ ],
+ "quotes": [],
+ "query": "mysterious video model called since:2026-12-05 -filter:replies lang:en"
+}

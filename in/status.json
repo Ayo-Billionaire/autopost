@@ -5,11 +5,11 @@
 "motivation": 28,
 "builder": 27,
 "lesson": 23,
-"news": 7
+"news": 10
 },
-"pool_total": 120,
-"booked": 14,
-"next": "2026-12-08T19:00:00Z",
+"pool_total": 123,
+"booked": 13,
+"next": "2026-12-08T23:00:00Z",
 "missed": [],
 "problems": [],
 "rejected": [
@@ -216,7 +216,10 @@
 "https://x.com/GoogleAI/status/2128874428620505359",
 "https://x.com/OfficialLoganK/status/2128985771411673205",
 "https://github.com/anthropics/claude-code/releases/tag/v2.1.339",
-"https://blog.google/innovation-and-ai/technology/developers-tools/kaggle-ai-evaluation-intensive-course-january-2027/"
+"https://blog.google/innovation-and-ai/technology/developers-tools/kaggle-ai-evaluation-intensive-course-january-2027/",
+"https://x.com/claudeai/status/2130290328305565878",
+"https://x.com/zapier/status/2130045060779540897",
+"https://elevenlabs.io/docs/changelog/2026/12/7"
 ],
 "recent": [
 "Before you hire someone for a task, do it yourself for a wee",
@@ -471,7 +474,10 @@
 "Google AI posted on X that Gemini 4 Neon is now rolling out ",
 "Google's Gemini API team posted on X that you can now move u",
 "Claude Code 2.1.339 now asks you before a conversation carri",
-"Google and Kaggle have opened sign ups for a free five day c"
+"Google and Kaggle have opened sign ups for a free five day c",
+"You can now sort your business's transactions, reconcile you",
+"Zapier's new AutomationBench 1.5, a test of which AI models ",
+"ElevenLabs now offers official SDKs, ready made code for con"
 ],
-"at": "2026-12-08T16:24:16.541Z"
+"at": "2026-12-08T19:24:24.529Z"
 }
