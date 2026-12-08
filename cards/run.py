@@ -136,8 +136,10 @@ try:
     # Ayo 2026-12-08: Facebook gets the same Reel WITH sound (its API cannot attach a library song): <id>-reel-fb.mp4 with one of our
     # own MusicGen beds (cards/music) built in. Also made for Reels drawn before today. No Facebook copy = Facebook gets the pictures.
     beds=sorted((H/"music").glob("*.mp3"))
+    try: booked_ids={b["id"] for b in get("/meta/status").get("booked",[])}  # posts already booked need their Facebook copy too
+    except Exception: booked_ids=set()
     for r in rep:
-        if not beds or not r.get("reel") or r.get("reel_fb") or r["id"] not in plan_ids or not (O/r["reel"]).exists(): continue
+        if not beds or not r.get("reel") or r.get("reel_fb") or (r["id"] not in plan_ids and r["id"] not in booked_ids) or not (O/r["reel"]).exists(): continue
         bed=beds[sum(r["id"].encode())%len(beds)]
         res=_reel.fb_mix(O,r["id"],bed)
         if res["ok"]: r.update(reel_fb=res["reel_fb"],fb_music=bed.stem)
