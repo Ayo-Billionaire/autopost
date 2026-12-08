@@ -1345,46 +1345,6 @@
   "song": "Giulio Cercato - Check This Out"
  },
  {
-  "id": "w261204a02",
-  "lane": "news",
-  "ok": true,
-  "slides": 4,
-  "images": [
-   "w261204a02-1.jpg",
-   "w261204a02-2.jpg",
-   "w261204a02-3.jpg",
-   "w261204a02-4.jpg"
-  ],
-  "cover": "real",
-  "proof_line": "Added answering an in-process agent teammate's permission prompt from Remote Control",
-  "why": [],
-  "text": "Claude Code 2.1.336 lets you answer an agent teammate's request for permission through Remote Control, so you are not tied to your keyboard while it waits.",
-  "at": 1796632992,
-  "reel": "w261204a02-reel.mp4",
-  "reel_sheet": "w261204a02-reel-sheet.jpg",
-  "reel_s": 14.5,
-  "audio_id": "1007985500675299",
-  "song": "Flow Loris - Mira"
- },
- {
-  "id": "w261204a01",
-  "lane": "news",
-  "ok": true,
-  "why": [],
-  "size": 72,
-  "font": true,
-  "photo": 432,
-  "margin": 134,
-  "text": "Google's Gemini API now lets an AI agent take new rules or new tools in the middle of a conversation, in preview through its Interactions API.\n\nBefore, changing them made the model read the whole chat again, which added cost and delay.",
-  "at": 1796632992,
-  "fallback": true,
-  "reel": "w261204a01-reel.mp4",
-  "reel_sheet": "w261204a01-reel-sheet.jpg",
-  "reel_s": 7.0,
-  "audio_id": "458742983134920",
-  "song": "Chela Rivas - Up"
- },
- {
   "id": "w261126b17",
   "lane": "lesson",
   "ok": true,
@@ -1436,28 +1396,6 @@
   "song": "Giulio Cercato - Deep Blue"
  },
  {
-  "id": "w261204a03",
-  "lane": "news",
-  "ok": true,
-  "slides": 4,
-  "images": [
-   "w261204a03-1.jpg",
-   "w261204a03-2.jpg",
-   "w261204a03-3.jpg",
-   "w261204a03-4.jpg"
-  ],
-  "cover": "real",
-  "proof_line": " opens a tabbed report with live usage, rate limits, and the active chat’s confirmed permissions.",
-  "why": [],
-  "text": "OpenAI's Codex 0.174.0 turns its /status command into a tabbed report of your live usage and rate limits, which are the caps on how much you can use it.\n\nIt also shows the permissions the current chat has, and you can copy one field or the whole report.",
-  "at": 1796697750,
-  "reel": "w261204a03-reel.mp4",
-  "reel_sheet": "w261204a03-reel-sheet.jpg",
-  "reel_s": 14.5,
-  "audio_id": "290641658216199",
-  "song": "Austin Woodward, Adam Griffith - Nacht"
- },
- {
   "id": "w261126b18",
   "lane": "lesson",
   "ok": true,
@@ -1506,5 +1444,22 @@
   ],
   "text": "ElevenLabs Studio can now design a voice from a written description, so you say what the voice should sound like and Studio makes it.\n\nThe new voice is saved to My Voices and can be picked for any speech in your project.",
   "at": 1796717027
+ },
+ {
+  "id": "w261127a12",
+  "lane": "lesson",
+  "ok": true,
+  "why": [],
+  "size": 72,
+  "font": true,
+  "photo": 432,
+  "margin": 134,
+  "text": "When you ask AI to help you sell, tell it which material to trust first, such as your own training notes and then your own documents.\n\nAlso warn it that its default sales advice may not suit your customers, so it follows your way rather than its habits.",
+  "at": 1796732377,
+  "reel": "w261127a12-reel.mp4",
+  "reel_sheet": "w261127a12-reel-sheet.jpg",
+  "reel_s": 7.0,
+  "audio_id": "1696569997584136",
+  "song": "Megan Hamilton - Make It Out Alive"
  }
 ]
