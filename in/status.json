@@ -4,12 +4,12 @@
 "opinion": 35,
 "motivation": 29,
 "builder": 27,
-"lesson": 24,
+"lesson": 23,
 "news": 7
 },
-"pool_total": 122,
+"pool_total": 121,
 "booked": 14,
-"next": "2026-12-08T11:00:00Z",
+"next": "2026-12-08T15:00:00Z",
 "missed": [],
 "problems": [],
 "rejected": [
@@ -350,6 +350,7 @@
 "OpenAI's Codex 0.174.0 turns its /status command into a tabb",
 "Before you build a spreadsheet of leads for new software, op",
 "ElevenLabs Studio can now design a voice from a written desc",
+"When you ask AI to help you sell, tell it which material to ",
 "Hand a new helper a whole job from start to finish, not just",
 "Quote a fixed price for the job rather than an hourly rate, ",
 "Put your working hours in the first email you send any new c",
@@ -388,7 +389,6 @@
 "Never offer unlimited changes in a quote.\n\nSay how many roun",
 "When you buy an automation, pay for a month of support after",
 "Do not let AI write your replies to customer reviews.\n\nA sho",
-"When you ask AI to help you sell, tell it which material to ",
 "When AI writes text that goes straight to your customers, re",
 "Before you start a campaign made with an AI image or video t",
 "Advice an AI gave you about a customer goes out of date the ",
@@ -473,5 +473,5 @@
 "Claude Code 2.1.339 now asks you before a conversation carri",
 "Google and Kaggle have opened sign ups for a free five day c"
 ],
-"at": "2026-12-08T10:24:10.589Z"
+"at": "2026-12-08T13:24:18.598Z"
 }
