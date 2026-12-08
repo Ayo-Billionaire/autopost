@@ -1,6 +1,9 @@
 name: cards
 on:
   workflow_dispatch: {}
+  push:   # Ayo 2026-12-08: draw a news carousel as soon as the builder routine pushes its spec
+    branches: [main]
+    paths: ["cards/news/*/spec.json", "cards/news/*/hold.json"]
 permissions: { contents: write }
 concurrency: { group: cards }
 jobs:
@@ -16,5 +19,5 @@ jobs:
       - run: python3 cards/run.py
       - run: |
           git config user.name autopost-feed && git config user.email autopost-feed@users.noreply.github.com
-          git add -A cards/out && (git diff --cached --quiet || (git commit -qm cards && git pull -q --rebase origin main && git push -q origin HEAD:main))
+          git add -A cards/out cards/news && (git diff --cached --quiet || (git commit -qm cards && git pull -q --rebase origin main && git push -q origin HEAD:main))
       - run: '[ "$(cat cards/out/alert.json)" = "[]" ] || { echo "POSTING PROBLEM"; cat cards/out/alert.json; exit 1; }'

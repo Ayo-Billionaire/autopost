@@ -15,6 +15,9 @@ jobs:
       - id: f
         env: { GITHUB_TOKEN: "${{ github.token }}" }
         run: python3 fetch.py
+      - name: news carousel facts (Ayo 2026-12-08, proof for every news page)
+        env: { TWITTERAPI_IO_KEY: "${{ secrets.TWITTERAPI_IO_KEY }}" }
+        run: python3 cards/facts.py || true
       - if: github.event_name == 'workflow_dispatch' || (github.event.schedule && true)
         run: '[ "$(date -u +%u)" = 7 ] || [ ! -s in/reviews.json ] && python3 reviews.py || true'
       - run: |

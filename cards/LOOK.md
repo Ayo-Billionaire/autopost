@@ -23,3 +23,6 @@ Write the verdict once for the row id (seen.json key = the row id).
 
 ## Reels (rows with "reel", Ayo 2026-12-01: Instagram gets each card as a Reel with music)
 If the row has "reel_sheet", also open cards/out/<reel_sheet> (one frame a second of the Reel). Write "ok" only if every frame shows the same slides as the pictures, in order, whole and sharp in the middle of the frame, the bands above and below are plain colour with no smudge or stray picture, and no frame is black or blank.
+
+## News carousels (folders under cards/news/, Ayo 2026-12-08 "This is beautiful")
+Open `cards/news/approved/2026-12-08-crypto-weakness/` first and compare slide by slide. Say "bad" if a news carousel: is not the navy frame with Anton white lines and ONE coral accent phrase per slide; has a body slide without a real visual (tweet card, highlighted page crop, photo); has a highlight missing from a receipt; has a line cut in half at a card edge; has anything touching the footer; or is a text-only version of a news post. A bad news carousel is held, never redrawn as text.

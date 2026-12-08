@@ -43,6 +43,10 @@ GOSSIP = re.compile(r"reportedly|rumou?r|says we|singularity|viral|going viral|b
 TOOL_ACCOUNTS = {"OpenAI", "OpenAIDevs", "AnthropicAI", "claudeai", "GoogleDeepMind", "GoogleAI", "geminiapp", "OfficialLoganK", "perplexity_ai", "xai",
                  "MistralAI", "AIatMeta", "elevenlabsio", "n8n_io", "make_hq", "zapier", "cursor_ai", "Replit", "NotionHQ", "HubSpot", "bcherny", "alexalbert__"}
 TOOL_MIN_LIKES = 60
+# Ayo 2026-12-08 ("Add the viral stories and not just the product release too"): the biggest AI stories of the day go to the writer as
+# well, scored the Nate Herk way later by the carousel builder. Big traction only; roundups, compilations, politics and our competitors stay out.
+VIRAL_MIN_LIKES, VIRAL_MIN_VIEWS = 5000, 1000000
+ROUNDUP = re.compile(r"swipe|catch up|this week in|weekly|recap|biggest (ai|tech)? ?(and tech )?stories|ai news:|top \d+ ai|giveaway|follow (us|me)|link in bio", re.I)
 
 
 def get(url, headers=None, t=40):
@@ -149,6 +153,15 @@ def main():
         s["launch"] = bool(LAUNCH.search(s["text"])) and not GOSSIP.search(s["text"])
     # only launch stories go to the writer; the rest stay in radar.json as signal
     top = sorted([s for s in stories.values() if s["launch"] and (s.get("handle") or s.get("page")) not in SIGNAL_ONLY], key=lambda s: -s["score"])[:5]
+    def viral_ok(s):
+        if (s.get("handle") or s.get("page")) in SIGNAL_ONLY or s.get("source") == "youtube" or s["launch"]: return False
+        if NOISE.search(s["text"]) or ROUNDUP.search(s["text"]) or len(re.sub(r"https?://\S+", "", s["text"]).strip()) < 80: return False  # a bare link is not a story
+        if re.search(r"make\.com", s["text"], re.I): return False   # Ayo 2026-12-03: no Make.com news
+        age = (NOW - datetime.datetime.fromisoformat(s["seen"])).total_seconds()
+        return age < 2 * 86400 and (s["likes"] >= VIRAL_MIN_LIKES or (s.get("views") or 0) >= VIRAL_MIN_VIEWS)
+    viral = sorted([s for s in stories.values() if viral_ok(s)], key=lambda s: -(min(s["likes"], 200000) + (s.get("views") or 0) / 200 + 4000 * len(s["pages"])))[:3]
+    for s in viral: s["viral"] = True
+    top = top + [s for s in viral if s not in top]
     if ran_x:
         for s in top:
             if "top_replies" not in s and not s["id"].startswith("ig:"):

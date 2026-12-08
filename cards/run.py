@@ -16,6 +16,11 @@ for x in plan:
     r=next((r for r in rep if r["id"]==x["id"] and r.get("text")==x["text"]),None)
     if not r: continue
     bad=str(seen.get(x["id"],"")).startswith("bad")
+    if r.get("news"):
+        sp=H/"news"/x["id"]/"spec.json"
+        import hashlib as _h  # git checkout resets file times, so the spec's own fingerprint decides
+        if sp.exists() and _h.sha1(sp.read_bytes()).hexdigest()!=r.get("spec"): rep=[q for q in rep if q is not r]; seen.pop(x["id"],None)  # the builder rewrote it: draw again
+        continue  # Ayo 2026-12-08: a news carousel the look refused is held; never redrawn as text or a colour card
     if x.get("proof") and r.get("fallback") and not r.get("safe") and not r.get("images"):
         # drawn as the colour card under the old 1 Dec rule: redraw it as a carousel now (a refusal then gives the safe one)
         rep=[q for q in rep if q is not r]; seen.pop(x["id"],None)
@@ -24,6 +29,34 @@ for x in plan:
     elif len(r.get("images") or [])>1 and bad and r.get("safe") and not r.get("fallback"):
         rep=[q for q in rep if q is not r]; seen.pop(x["id"],None); x["fallback"]=True; x.pop("proof",None)
 todo=[x for x in plan if not any(r["id"]==x["id"] and r.get("text")==x["text"] for r in rep)]
+# Ayo 2026-12-08 ("This is beautiful ... make sure it never default from this new style"; "fix the gap"): every NEWS post is drawn by
+# news.py from cards/news/<id>/spec.json, written per story by the Claude routine "News carousel builder" from in/facts. No spec yet =
+# not drawn yet (listed in out/need.json for the builder). hold.json = the builder found no honest carousel: no picture, so Instagram
+# skips it and Facebook / LinkedIn post the text (X and Threads are not affected). Never the old wave carousel, safe redraw or colour card.
+import hashlib
+NEWS=H/"news";need=[];drafts={d["id"]:d for d in load_drafts()}
+for x in [x for x in todo if x.get("lane")=="news"]:
+    f=NEWS/x["id"];row=None
+    if (f/"hold.json").exists():
+        row={"id":x["id"],"ok":False,"news":True,"held":True,"why":[json.loads((f/"hold.json").read_text()).get("why","held by the builder")]}
+    elif (f/"spec.json").exists():
+        try:
+            sys.path.insert(0,str(H)); import news as _news
+            res=_news.build(f)
+        except Exception as e: res={"ok":False,"why":["news.py crashed: "+str(e)[:160]],"slides":0}
+        imgs=[]
+        if res["ok"]:
+            for i,j in enumerate(sorted((f/"out").glob("[0-9][0-9].jpg")),1):
+                n=f"{x['id']}-{i}.jpg";(O/n).write_bytes(j.read_bytes());imgs.append(n)
+        row={"id":x["id"],"ok":bool(res["ok"] and len(imgs)>1),"news":True,"spec":hashlib.sha1((f/"spec.json").read_bytes()).hexdigest(),"slides":res.get("slides"),"images":imgs,"why":res.get("why"),"cover":"news.py"}
+    else:
+        u=(drafts.get(x["id"]) or {}).get("url") or ""
+        need.append({"id":x["id"],"text":x["text"],"url":u,"facts":("in/facts/"+hashlib.sha1(u.encode()).hexdigest()[:10]) if u else None})
+    if row:
+        row.update(text=x["text"],at=int(time.time()));rep=[q for q in rep if q["id"]!=x["id"]]+[row];seen.pop(x["id"],None)
+oldneed=load("need.json",None)
+if oldneed!=need: (O/"need.json").write_text(json.dumps(need,indent=1,ensure_ascii=False))  # rewritten only on change: the push starts the builder
+todo=[x for x in todo if x.get("lane")!="news"]
 if todo:
     # Ayo 2026-11-29: posts with a source page (news, builder) get a proof carousel; the source link lives in the writer's out/drafts.json
     urls={d["id"]:d.get("url") for d in load_drafts()}

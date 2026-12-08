@@ -1,0 +1,131 @@
+{
+ "id": "2026-12-08-crypto-weakness",
+ "format": "receipt saga",
+ "score": {
+  "turn": 5,
+  "who_cares": 4,
+  "hero": 4,
+  "receipts": 5,
+  "size": 5,
+  "total": 23,
+  "why": "rival labs issue a joint statement that their AI found weak spots in internet encryption; 10M+ views on Anthropic's post, Reuters + NYT follow ups, on theaiautomationsociety's radar"
+ },
+ "send_test": "wait, AI found holes in internet security??",
+ "sources": {
+  "statement": "https://www.anthropic.com/news/joint-statement-cryptography",
+  "anthropic_post": "https://x.com/AnthropicAI/status/2129264898932899987",
+  "reuters_via_curran": "https://x.com/AndrewCurran_/status/2129694722918900210",
+  "nyt_via_polymarket": "https://x.com/Polymarket/status/2130096212598804939",
+  "angry_staffer": "https://x.com/Angry_Staffer/status/2129915314208968828",
+  "photos": "Wikimedia Commons: Dario Amodei in 2023 (cropped), UK Prime Minister, CC BY 2.0; Sam Altman speaking at TED (cropped), Steve Jurvetson, CC BY 2.0"
+ },
+ "slides": [
+  {
+   "type": "cover",
+   "image": "hero.jpg",
+   "badges": [
+    "anthropic.jpg",
+    "openai.jpg"
+   ],
+   "focus": "50% 20%",
+   "headline": "Anthropic and OpenAI say their AI found weak spots in some of the internet's locks.",
+   "accent": [
+    "weak spots"
+   ],
+   "size": 88
+  },
+  {
+   "type": "receipt",
+   "line": "Here's what they actually wrote.",
+   "accent": [
+    "actually wrote"
+   ],
+   "url": "https://www.anthropic.com/news/joint-statement-cryptography",
+   "target": "researchers at Anthropic and OpenAI separately found weaknesses in some of the cryptography that protects the internet",
+   "site": "anthropic.com"
+  },
+  {
+   "type": "tweet",
+   "line": "10 million people have seen the post.",
+   "accent": [
+    "10 million"
+   ],
+   "tweet": {
+    "name": "Anthropic",
+    "handle": "AnthropicAI",
+    "avatar": "anthropic.jpg",
+    "verified": true,
+    "text": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
+    "date": "5:21 PM · Dec 5, 2026",
+    "likes": 23840,
+    "views": 10018147
+   }
+  },
+  {
+   "type": "tweet",
+   "line": "Then Reuters said the labs had paused this research for the NSA.",
+   "accent": [
+    "paused"
+   ],
+   "tweet": {
+    "name": "Andrew Curran",
+    "handle": "AndrewCurran_",
+    "avatar": "curran.jpg",
+    "verified": true,
+    "text": "New reporting from Reuters:\n\n- Google, OpenAI, and Anthropic have frozen all cryptography research at the request of the NSA. Anthropic stopped in October. Google stopped in November.",
+    "date": "9:49 PM · Dec 6, 2026",
+    "likes": 3882,
+    "views": 852508
+   }
+  },
+  {
+   "type": "tweet",
+   "line": "Last night, a New York Times report said which lock.",
+   "accent": [
+    "which lock"
+   ],
+   "tweet": {
+    "name": "Polymarket",
+    "handle": "Polymarket",
+    "avatar": "polymarket.jpg",
+    "verified": true,
+    "text": "BREAKING: Anthropic & OpenAI have discovered a weakness in elliptic curve cryptography that could be exploited without quantum computers. — NYT",
+    "date": "12:24 AM · Dec 8, 2026",
+    "likes": 2491,
+    "views": 334767
+   }
+  },
+  {
+   "type": "tweet",
+   "line": "And people online split into two camps.",
+   "accent": [
+    "two camps"
+   ],
+   "tweet": {
+    "name": "Angry Staffer",
+    "handle": "Angry_Staffer",
+    "avatar": "staffer.jpg",
+    "verified": true,
+    "text": "Let’s talk encryption.\n\nOn social media you either get “there’s no threat to encryption, doomers!” Or “holy sh*t, we’re going back to the Stone Age!”\n\nNeither are true, but I do have some major concerns with the joint statement from OpenAI and Anthropic.",
+    "date": "12:25 PM · Dec 7, 2026",
+    "likes": 1223,
+    "views": 39662
+   },
+   "text_size": 38,
+   "vis_top": 400
+  },
+  {
+   "type": "receipt",
+   "line": "What they say they're doing about it.",
+   "accent": [
+    "doing about it"
+   ],
+   "url": "https://www.anthropic.com/news/joint-statement-cryptography",
+   "target": "Anthropic and OpenAI are aggressively bringing forward the migration of our own systems from several years out to the first half of 2027",
+   "site": "anthropic.com"
+  },
+  {
+   "type": "follow"
+  }
+ ]
+}

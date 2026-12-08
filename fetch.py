@@ -38,7 +38,7 @@ try:
         if re.search(r"make\.com|\bMake\b(?:\s+(?:scenario|Grid|AI|Academy|Help))", s["text"] + " " + s["url"] + " " + s["by"], re.I): continue  # Ayo 2026-12-03: no Make.com news
         reacts = " ".join(f'@{r["user"]} replied: "{r["text"]}"' for r in s.get("top_replies", [])[:2])
         src = "posted on X" if s.get("source") != "instagram" else f"carried by the Instagram page {s['by']}"
-        out.append({"url": s["url"], "by": s["by"], "title": s["text"][:140], "at": s["at"], "kind": "news", "radar": True,
+        out.append({"url": s["url"], "by": s["by"], "title": s["text"][:140], "at": s["at"], "kind": "news", "radar": True, **({"viral": True} if s.get("viral") else {}),
                     "text": (f"{s['by']} {src} ({s['likes']} likes): {s['text']} " + reacts)[:1800]})
 except Exception as e: print("radar skip", str(e)[:80])
 json.dump(out, open("in/news.json", "w"), indent=0); print(len(out), "pages")
