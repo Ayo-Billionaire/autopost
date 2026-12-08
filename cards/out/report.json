@@ -1238,25 +1238,6 @@
   "song": "Mike Floss - Big Leagues (Instrumental)"
  },
  {
-  "id": "w261203a03",
-  "lane": "news",
-  "ok": false,
-  "slides": 4,
-  "images": [
-   "w261203a03-1.jpg",
-   "w261203a03-2.jpg",
-   "w261203a03-3.jpg",
-   "w261203a03-4.jpg"
-  ],
-  "cover": "real",
-  "proof_line": "Enterprise workspaces must use this endpoint.",
-  "why": [
-   "slide 3: a word sits alone on the last line"
-  ],
-  "text": "ElevenLabs Enterprise workspaces can now ask its API for their spend and billed usage, broken down day by day.\n\nElevenLabs says this new usage endpoint is more accurate and Enterprise workspaces must use it, so a workspace moving to Enterprise can switch early.",
-  "at": 1796525001
- },
- {
   "id": "w261126a17",
   "lane": "lesson",
   "ok": true,
