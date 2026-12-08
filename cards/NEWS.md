@@ -16,6 +16,9 @@ title, text, og_image), linked (for an X post: the page it links to, usually the
    how people reacted, what they are doing about it. 5 to 8 slides. Score it first out of 25 (the turn, who cares, the hero, receipts,
    size, 1 to 5 each). Under 19, or size under 3: write hold.json instead.
 3. Every carousel: cover first, FOLLOW last, at least 2 proof slides (tweet or receipt), every body slide has a real visual.
+   Mix the proof like the approved post: when facts has a reaction or quote with 50+ likes that is about this exact thing, at least
+   one slide is that post as a tweet card. Never two receipt slides whose sentences sit within 3 lines of each other on the page
+   (the crops would repeat text): highlight one sentence that carries both points instead, or pick a sentence further away.
    If you cannot reach that honestly from the facts, write hold.json. Never pad with a weak or off topic post.
 
 ## 3. Slides (spec.json, same shape as the approved one)
@@ -38,7 +41,8 @@ title, text, og_image), linked (for an X post: the page it links to, usually the
 1. Each line is one short sentence, 4 to 12 words, that tells a stranger what this slide shows, and it answers the slide before it.
    Read all lines in order as one story before you save.
 2. Plain words a business owner understands. No jargon without the plain word (say "the internet's locks", not "ECC").
-3. Exactly ONE accent phrase per slide, copied word for word from that slide's line or headline.
+3. Exactly ONE accent phrase per slide, 1 to 3 words, copied word for word from that slide's line or headline (the punch of the line,
+   such as "day by day" or "switch over"; a longer accent breaks across lines and leaves a word alone).
 4. Only facts that are in facts.json or on the page. Counts as floors ("10 million people" only if views are 10,000,000 or more).
    Version numbers go in the caption, never in the headline.
 5. No dashes of any kind in your lines (no "—", no " - "). No quotation marks in lines. No emojis. No hashtags.
