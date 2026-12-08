@@ -7,6 +7,9 @@ def load_drafts():
     return json.loads(f.read_text()) if f.exists() else []
 load=lambda n,d:json.loads((O/n).read_text()) if (O/n).exists() else d
 plan=get("/meta/plan");rep=load("report.json",[]);seen=load("seen.json",{})
+# Ayo 2026-12-08 ("go on everything"): a spec news.py itself refused (ok false, not held) used to sit forever, because the builder only
+# saw need.json and look refusals. It now goes back on need.json with the reason ("fix"), at most 2 rewrites, then it stays held.
+fixes=load("fixes.json",{});redo=[]
 # Ayo 2026-12-01: a carousel the second look called bad left the post with no picture, so it skipped Instagram, Facebook and LinkedIn.
 # Now a bad carousel is redrawn once as the plain colour card, the look checks it again, and the post still goes out everywhere.
 # Ayo 2026-12-02 (angry, the 8am Claude news went out as a colour card): NEWS and other proof posts are ALWAYS carousels.
@@ -24,7 +27,10 @@ for x in plan:
         if r.get("held") and not (H/"news"/x["id"]/"hold.json").exists(): rep=[q for q in rep if q is not r]; continue  # hold lifted: build again
         sp=H/"news"/x["id"]/"spec.json"
         import hashlib as _h  # git checkout resets file times, so the spec's own fingerprint decides
-        if sp.exists() and _h.sha1(sp.read_bytes()).hexdigest()!=r.get("spec"): rep=[q for q in rep if q is not r]; seen.pop(x["id"],None)  # the builder rewrote it: draw again
+        if sp.exists() and _h.sha1(sp.read_bytes()).hexdigest()!=r.get("spec"):
+            rep=[q for q in rep if q is not r]; seen.pop(x["id"],None)  # the builder rewrote it: draw again
+            if not r.get("ok") and not r.get("held"): fixes[x["id"]]=fixes.get(x["id"],0)+1
+        elif not r.get("ok") and not r.get("held") and fixes.get(x["id"],0)<2: redo.append((x,r))
         continue  # Ayo 2026-12-08: a news carousel the look refused is held; never redrawn as text or a colour card
     if x.get("proof") and r.get("fallback") and not r.get("safe") and not r.get("images"):
         # drawn as the colour card under the old 1 Dec rule: redraw it as a carousel now (a refusal then gives the safe one)
@@ -65,6 +71,11 @@ for x in [x for x in todo if x.get("lane")=="news"]:
         need.append({"id":x["id"],"text":x["text"],"url":u,"facts":fk if fk and (H.parent/fk/"facts.json").exists() else None})
     if row:
         row.update(text=x["text"],at=int(time.time()));rep=[q for q in rep if q["id"]!=x["id"]]+[row];seen.pop(x["id"],None)
+for x,r in redo:
+    u=(drafts.get(x["id"]) or {}).get("url") or "";fk=("in/facts/"+hashlib.sha1(u.encode()).hexdigest()[:10]) if u else None
+    need.append({"id":x["id"],"text":x["text"],"url":u,"facts":fk if fk and (H.parent/fk/"facts.json").exists() else None,
+                 "fix":"news.py refused your spec: "+"; ".join(map(str,r.get("why") or []))[:300]+". Rewrite cards/news/"+x["id"]+"/spec.json to fix it, or write hold.json."})
+(O/"fixes.json").write_text(json.dumps({k:v for k,v in fixes.items() if any(p["id"]==k for p in plan)},indent=1))
 oldneed=load("need.json",None)
 if oldneed!=need: (O/"need.json").write_text(json.dumps(need,indent=1,ensure_ascii=False))  # rewritten only on change: the push starts the builder
 todo=[x for x in todo if x.get("lane")!="news"]

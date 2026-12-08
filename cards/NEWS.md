@@ -8,6 +8,7 @@ Also read cards/NEWS-LESSONS.md before you start: every line is a mistake that a
 
 ## 1. What you get
 cards/out/need.json lists posts waiting for a carousel: id, text (the post already going out on X and Threads), url, facts
+An entry with "fix" is a spec you already wrote that news.py refused to draw (the reason is in "fix"): rewrite that spec so it draws (for example a shorter tweet text or a smaller text_size when a card runs into the footer), or write hold.json when no honest fix exists. You get at most two tries.
 (a folder such as in/facts/ab12cd34ef with facts.json and downloaded pictures). facts.json holds: source (the X post or the page:
 title, text, og_image), linked (for an X post: the page it links to, usually the primary source for the receipt slide), reactions (the most liked posts about it, with avatar and image file names), quotes (quote posts of an X post).
 
