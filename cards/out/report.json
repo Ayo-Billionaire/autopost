@@ -1508,16 +1508,24 @@
  },
  {
   "id": "w261204a03",
-  "ok": false,
+  "ok": true,
   "news": true,
-  "spec": "7f05667ac7cdea47ef70f7d913074a145d906762",
+  "spec": "2578c45ec53e09afffa837794a82bdab18f0b92f",
   "slides": 4,
-  "images": [],
-  "why": [
-   "slide 3 (tweet): the card runs 128px into the footer"
+  "images": [
+   "w261204a03-1.jpg",
+   "w261204a03-2.jpg",
+   "w261204a03-3.jpg",
+   "w261204a03-4.jpg"
   ],
+  "why": [],
   "cover": "news.py",
   "text": "OpenAI's Codex 0.174.0 turns its /status command into a tabbed report of your live usage and rate limits, which are the caps on how much you can use it.\n\nIt also shows the permissions the current chat has, and you can copy one field or the whole report.",
-  "at": 1796732654
+  "at": 1796733279,
+  "reel": "w261204a03-reel.mp4",
+  "reel_sheet": "w261204a03-reel-sheet.jpg",
+  "reel_s": 14.5,
+  "audio_id": "1127106596130760",
+  "song": "half.cool - Move Ur Body (Instrumental)"
  }
 ]
