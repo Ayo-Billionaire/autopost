@@ -1,19 +1,5 @@
 [
  {
-  "id": "w261125b09",
-  "lane": "opinion",
-  "text": "Hire your first helper for the job you do worst, not the job you hate most.\n\nThe job you hate still gets done in the end, but the job you do badly is quietly costing you customers.",
-  "means": "Your first hire should cover your weakest area, because poor work loses business while disliked work merely annoys you.",
-  "at": "2026-11-25T14:57:41Z"
- },
- {
-  "id": "w261125b10",
-  "lane": "opinion",
-  "text": "Let go of the customer who disputes every invoice, because the time spent chasing them is taken from customers who pay on time.",
-  "means": "Some clients cost more than they bring, so release the constant arguers and give that energy to reliable payers.",
-  "at": "2026-11-25T14:57:41Z"
- },
- {
   "id": "w261125b11",
   "lane": "opinion",
   "text": "Stop giving discounts to win a first job.\n\nThe customer who came for the low price expects it on the next job too, and raising it then feels like a broken promise.",
@@ -1516,5 +1502,21 @@
   "text": "Google's Gemini API team posted on X that you can now move up a quota tier instantly, which is the level that sets how much you may use the API.\n\nSo a business building on Gemini Neon can raise its usage at once instead of waiting.",
   "means": "Developers who hit their Gemini allowance can step up to a bigger limit straight away and keep their product running without delay.",
   "at": "2026-12-07T04:42:24Z"
+ },
+ {
+  "id": "w261208a01",
+  "lane": "news",
+  "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.339",
+  "text": "Claude Code 2.1.339 now asks you before a conversation carries on under a different account or organisation than the one it started on.\n\nYou can exit, change your login or continue in a copy, so work for one business stays out of another business's account.",
+  "means": "People who use Claude Code with more than one login get a warning before a chat moves between them after updating, and can choose what happens next.",
+  "at": "2026-12-08T04:42:12Z"
+ },
+ {
+  "id": "w261208a02",
+  "lane": "news",
+  "url": "https://blog.google/innovation-and-ai/technology/developers-tools/kaggle-ai-evaluation-intensive-course-january-2027/",
+  "text": "Google and Kaggle have opened sign ups for a free five day course on testing AI agents, running from the 25th to the 29th of January 2027.\n\nIt teaches developers to build repeatable tests that show whether their agents work, whatever model they are built on.",
+  "means": "Anyone building AI agents can register now at no cost and spend a week in January learning how to check that their agents actually work.",
+  "at": "2026-12-08T04:42:12Z"
  }
 ]
