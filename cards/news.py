@@ -53,7 +53,9 @@ def page_receipt(b, url, target, out):
         hit = g.evaluate(MARK_JS, target) or g.evaluate(RECEIPT_JS, target)
         if not hit: g.close(); return None, None
         g.wait_for_timeout(400)
-        # crop edges are moved off any line of text they would cut, so the card shows only whole lines (8 Dec: half lines at the edges)
+        # crop edges are moved off any line of text they would cut, so the card shows only whole lines (8 Dec: half lines at the edges);
+        # the lines around the highlight still stop mid sentence, so the card fades its top and bottom 60px to white (.rc::before/::after,
+        # LOOK.md rule 6, the look refused w261204a01/a02 for it on 8 Dec)
         r = g.evaluate("""()=>{const ms=[...document.querySelectorAll('mark')],m=ms[0],r0=ms[0].getBoundingClientRect(),r1=ms[ms.length-1].getBoundingClientRect();
           const b={top:Math.min(...ms.map(x=>x.getBoundingClientRect().top)),bottom:Math.max(...ms.map(x=>x.getBoundingClientRect().bottom))};let y0=b.top-28,y1=b.bottom+28;
           const w=document.createTreeWalker(document.body,NodeFilter.SHOW_TEXT);const lines=[];
@@ -89,7 +91,7 @@ h1 em,h2 em{{font-style:normal;color:{ACCENT}}}
 .tw .im{{margin-top:24px;width:100%;max-height:330px;object-fit:cover;border-radius:18px}}
 .tw .mt{{margin-top:24px;padding-top:20px;border-top:2px solid #eff3f4;font-size:30px;color:#536471;display:flex;gap:34px;font-weight:600}}
 .tw .mt span b{{color:#0f1419}}
-.rc{{background:#fff;padding:0}} .rc img{{display:block;width:100%}} .site{{position:absolute;left:64px;font-size:30px;font-weight:700;color:{PALE}}}
+.rc{{background:#fff;padding:0}} .rc img{{display:block;width:100%}} .rc::before,.rc::after{{content:'';position:absolute;left:0;right:0;height:60px;z-index:2;pointer-events:none}} .rc::before{{top:0;background:linear-gradient(180deg,#fff 45%,rgba(255,255,255,0))}} .rc::after{{bottom:0;background:linear-gradient(0deg,#fff 45%,rgba(255,255,255,0))}} .site{{position:absolute;left:64px;font-size:30px;font-weight:700;color:{PALE}}}
 """
 GRAIN = ("<svg class='grain' width='1080' height='1350'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2' stitchTiles='stitch'/></filter>"
          "<rect width='100%' height='100%' filter='url(#n)'/></svg>")

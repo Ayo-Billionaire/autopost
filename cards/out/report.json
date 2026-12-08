@@ -1463,50 +1463,6 @@
   "song": "Megan Hamilton - Make It Out Alive"
  },
  {
-  "id": "w261204a01",
-  "ok": true,
-  "news": true,
-  "spec": "cb49c751b6f4e396eba75776b7bc6f48ee0424f4",
-  "slides": 4,
-  "images": [
-   "w261204a01-1.jpg",
-   "w261204a01-2.jpg",
-   "w261204a01-3.jpg",
-   "w261204a01-4.jpg"
-  ],
-  "why": [],
-  "cover": "news.py",
-  "text": "Google's Gemini API now lets an AI agent take new rules or new tools in the middle of a conversation, in preview through its Interactions API.\n\nBefore, changing them made the model read the whole chat again, which added cost and delay.",
-  "at": 1796732626,
-  "reel": "w261204a01-reel.mp4",
-  "reel_sheet": "w261204a01-reel-sheet.jpg",
-  "reel_s": 14.5,
-  "audio_id": "1129088717889256",
-  "song": "Global Genius - Beach Bash"
- },
- {
-  "id": "w261204a02",
-  "ok": true,
-  "news": true,
-  "spec": "1c101a45987d0c5fa234e39f19c3ff86da9c06cc",
-  "slides": 4,
-  "images": [
-   "w261204a02-1.jpg",
-   "w261204a02-2.jpg",
-   "w261204a02-3.jpg",
-   "w261204a02-4.jpg"
-  ],
-  "why": [],
-  "cover": "news.py",
-  "text": "Claude Code 2.1.336 lets you answer an agent teammate's request for permission through Remote Control, so you are not tied to your keyboard while it waits.",
-  "at": 1796732643,
-  "reel": "w261204a02-reel.mp4",
-  "reel_sheet": "w261204a02-reel-sheet.jpg",
-  "reel_s": 14.5,
-  "audio_id": "476940304650643",
-  "song": "The K Club - Rolling Out (feat. Jacquire King, The Waterville Three)"
- },
- {
   "id": "w261204a03",
   "ok": true,
   "news": true,
