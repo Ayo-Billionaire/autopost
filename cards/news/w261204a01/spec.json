@@ -1,0 +1,22 @@
+{
+ "id": "w261204a01",
+ "format": "drop",
+ "score": {"turn": 2, "who_cares": 3, "hero": 3, "receipts": 4, "size": 2, "total": 14, "why": "release: built as a drop"},
+ "send_test": "Gemini can take new rules mid chat now without rereading everything",
+ "sources": {"blog": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/"},
+ "attempt": 1,
+ "slides": [
+  {"type": "cover", "image": "page-og.png", "fit": "contain", "badges": [],
+   "headline": "Google's Gemini AI can now take new rules in the middle of a chat.",
+   "accent": ["new rules"], "size": 86},
+  {"type": "receipt", "line": "Google says builders can try it now, in preview.", "accent": ["try it now"],
+   "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/",
+   "target": "Today, mid-conversation system instruction and tool changes are available in preview in the Gemini API through the Interactions API",
+   "site": "blog.google"},
+  {"type": "receipt", "line": "Before, every change made the AI reread the whole chat.", "accent": ["whole chat"],
+   "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/",
+   "target": "The model reprocesses the entire conversation history, adding cost and latency.",
+   "site": "blog.google"},
+  {"type": "follow"}
+ ]
+}
