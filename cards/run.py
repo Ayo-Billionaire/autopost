@@ -16,6 +16,9 @@ for x in plan:
     r=next((r for r in rep if r["id"]==x["id"] and r.get("text")==x["text"]),None)
     if not r: continue
     bad=str(seen.get(x["id"],"")).startswith("bad")
+    if x.get("lane")=="news" and not r.get("news"):
+        # drawn the old way before 8 Dec and still waiting for a picture (the plan only lists posts with none taken): move it to news.py
+        rep=[q for q in rep if q is not r]; seen.pop(x["id"],None); continue
     if r.get("news"):
         sp=H/"news"/x["id"]/"spec.json"
         import hashlib as _h  # git checkout resets file times, so the spec's own fingerprint decides
