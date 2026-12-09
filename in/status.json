@@ -4,12 +4,12 @@
 "opinion": 35,
 "motivation": 28,
 "builder": 26,
-"lesson": 22,
+"lesson": 21,
 "news": 11
 },
-"pool_total": 122,
+"pool_total": 121,
 "booked": 14,
-"next": "2026-12-09T11:00:00Z",
+"next": "2026-12-09T15:00:00Z",
 "missed": [],
 "problems": [],
 "rejected": [
@@ -363,6 +363,7 @@
 "Claude Code 2.1.337 lets you install a plugin, an add on for",
 "When AI writes text that goes straight to your customers, re",
 "Personal Finance in Claude, still an early beta version, has",
+"Before you start a campaign made with an AI image or video t",
 "Hand a new helper a whole job from start to finish, not just",
 "Quote a fixed price for the job rather than an hourly rate, ",
 "Put your working hours in the first email you send any new c",
@@ -399,7 +400,6 @@
 "Never offer unlimited changes in a quote.\n\nSay how many roun",
 "When you buy an automation, pay for a month of support after",
 "Do not let AI write your replies to customer reviews.\n\nA sho",
-"Before you start a campaign made with an AI image or video t",
 "Advice an AI gave you about a customer goes out of date the ",
 "When your automation posts to WordPress, open the site and l",
 "When an AI image or video API gives you a link to your file,",
@@ -486,5 +486,5 @@
 "Claude Code 2.1.340 lets a company's admins lock the effort ",
 "OpenAI's Codex 0.175.0 lets a script start a Codex Cloud tas"
 ],
-"at": "2026-12-09T10:24:20.561Z"
+"at": "2026-12-09T13:24:20.251Z"
 }
