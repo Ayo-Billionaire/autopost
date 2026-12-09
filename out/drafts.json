@@ -1,29 +1,5 @@
 [
  {
-  "id": "w261125b15",
-  "lane": "lesson",
-  "seed": "N25112501",
-  "text": "A booking automation is only proven when it has made a real booking that you can find in your real calendar with the right details.\n\nAsk to see that booking before you call the job finished, because a test that only finds free times proves nothing about booking.",
-  "means": "Insist on seeing a genuine appointment created in your live calendar before accepting any scheduling automation as complete.",
-  "at": "2026-11-25T14:57:41Z"
- },
- {
-  "id": "w261125b16",
-  "lane": "lesson",
-  "seed": "N25112511",
-  "text": "In a long set of instructions for an AI assistant, an old rule can quietly cancel a new one.\n\nA rule that bans talking about money will stop the assistant saying a price you add later, so look for clashes before you add a line.",
-  "means": "Before adding to your assistant's instructions, read existing rules for anything that contradicts the new one, or it may be silently ignored.",
-  "at": "2026-11-25T14:57:41Z"
- },
- {
-  "id": "w261125b17",
-  "lane": "lesson",
-  "seed": "L0693",
-  "text": "Never let AI describe your business as the largest or the most experienced unless you can point to where that is true.\n\nRead every AI written page for boasts like these, because one wrong claim makes a customer doubt everything else you say.",
-  "means": "Remove unsupported bragging from AI produced marketing, since a single false boast damages trust in all your other claims.",
-  "at": "2026-11-25T14:57:41Z"
- },
- {
   "id": "w261125b18",
   "lane": "lesson",
   "seed": "L0831",
@@ -1514,5 +1490,37 @@
   "text": "ElevenLabs now offers official SDKs, ready made code for connecting an app to it, in six more languages, including Go, Java, Ruby and Rust.\n\nThey are available to everyone, so more developers can add ElevenLabs voices and voice agents without writing that code by hand.",
   "means": "Teams whose apps are not built in Python or JavaScript can now plug in ElevenLabs speech and agents using supported packages instead of building the link themselves.",
   "at": "2026-12-08T16:42:32Z"
+ },
+ {
+  "id": "w261209a01",
+  "lane": "news",
+  "url": "https://deepmind.google/blog/nano-banana-3-brings-precise-creative-control-to-your-images/",
+  "text": "Google's new Nano Banana 3 image model lets you pick out one object in a picture and change it while the rest of the scene stays as it was.\n\nIt can also make transparent backgrounds, and you can try it today in the Gemini app, Google AI Studio, Google Flow and the Gemini API.",
+  "means": "Owners who make their own product photos or adverts can now fix one detail in an image without the whole picture being redrawn.",
+  "at": "2026-12-09T04:43:06Z"
+ },
+ {
+  "id": "w261209a02",
+  "lane": "news",
+  "url": "https://blog.google/products/marketingplatform/analytics/end-of-year-analytics/",
+  "text": "Google Analytics now has Ask Advisor, a beta built with Gemini, so you can ask in plain words why fewer visitors bought in a certain week and where they dropped off.\n\nIt explains the change rather than only showing numbers, and works on properties set up in English.",
+  "means": "Before planning next year, an owner can question their website figures like talking to an analyst and learn what caused a drop, not just see it.",
+  "at": "2026-12-09T04:43:06Z"
+ },
+ {
+  "id": "w261209a03",
+  "lane": "news",
+  "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.340",
+  "text": "Claude Code 2.1.340 lets a company's admins lock the effort level for their whole organisation, so nobody on the team can change how hard Claude works on a task.\n\nThey set it once in the managed settings, which apply to everyone in the organisation.",
+  "means": "Businesses paying for Claude Code across a team can now fix one effort setting for all staff, keeping work and usage consistent.",
+  "at": "2026-12-09T04:43:06Z"
+ },
+ {
+  "id": "w261209a04",
+  "lane": "news",
+  "url": "https://github.com/openai/codex/releases/tag/rust-v0.175.0",
+  "text": "OpenAI's Codex 0.175.0 lets a script start a Codex Cloud task with codex exec --cloud and stream the results back as JSON, a format other programs can read.\n\nIt can also resume an existing Cloud conversation, so a scheduled job can hand work to Codex with nobody typing.",
+  "means": "People who automate their coding work can now trigger Codex Cloud jobs from their own scripts and feed the output straight into other steps.",
+  "at": "2026-12-09T04:43:06Z"
  }
 ]
