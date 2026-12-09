@@ -4,12 +4,12 @@
 "opinion": 35,
 "motivation": 28,
 "builder": 26,
-"lesson": 23,
+"lesson": 22,
 "news": 9
 },
-"pool_total": 121,
+"pool_total": 120,
 "booked": 14,
-"next": "2026-12-09T03:00:00Z",
+"next": "2026-12-09T07:00:00Z",
 "missed": [],
 "problems": [],
 "rejected": [
@@ -357,6 +357,7 @@
 "Learn enough about your own bookkeeping to read the numbers,",
 "A new automated test that passes the first time you run it h",
 "Claude Code 2.1.337 lets you install a plugin, an add on for",
+"When AI writes text that goes straight to your customers, re",
 "Hand a new helper a whole job from start to finish, not just",
 "Quote a fixed price for the job rather than an hourly rate, ",
 "Put your working hours in the first email you send any new c",
@@ -393,7 +394,6 @@
 "Never offer unlimited changes in a quote.\n\nSay how many roun",
 "When you buy an automation, pay for a month of support after",
 "Do not let AI write your replies to customer reviews.\n\nA sho",
-"When AI writes text that goes straight to your customers, re",
 "Before you start a campaign made with an AI image or video t",
 "Advice an AI gave you about a customer goes out of date the ",
 "When your automation posts to WordPress, open the site and l",
@@ -479,5 +479,5 @@
 "Zapier's new AutomationBench 1.5, a test of which AI models ",
 "ElevenLabs now offers official SDKs, ready made code for con"
 ],
-"at": "2026-12-09T01:24:13.325Z"
+"at": "2026-12-09T04:24:16.328Z"
 }
