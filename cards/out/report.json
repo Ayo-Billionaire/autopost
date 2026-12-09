@@ -1602,5 +1602,24 @@
   ],
   "text": "Claude Code 2.1.337 lets you install a plugin, an add on for Claude Code, by pasting its git address after the /plugin install command in the terminal.\n\nThe plugin is ready to use straight away, and a GitHub owner and repository name also works as the address.",
   "at": 1796784296
+ },
+ {
+  "id": "w261127a13",
+  "lane": "lesson",
+  "ok": true,
+  "why": [],
+  "size": 72,
+  "font": true,
+  "photo": 432,
+  "margin": 176,
+  "text": "When AI writes text that goes straight to your customers, read one finished example where customers will see it.\n\nAI sometimes hands back a list as one block of text, and a stray bracket can end up published under your name.",
+  "at": 1796793495,
+  "reel": "w261127a13-reel.mp4",
+  "reel_sheet": "w261127a13-reel-sheet.jpg",
+  "reel_s": 7.0,
+  "audio_id": "377300859387530",
+  "song": "Brent Bourgeois - Happy Birthday Piano",
+  "reel_fb": "w261127a13-reel-fb.mp4",
+  "fb_music": "pulse"
  }
 ]
