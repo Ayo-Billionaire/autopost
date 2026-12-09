@@ -5,11 +5,11 @@
 "motivation": 28,
 "builder": 26,
 "lesson": 23,
-"news": 10
+"news": 9
 },
-"pool_total": 122,
+"pool_total": 121,
 "booked": 14,
-"next": "2026-12-08T23:00:00Z",
+"next": "2026-12-09T03:00:00Z",
 "missed": [],
 "problems": [],
 "rejected": [
@@ -356,6 +356,7 @@
 "When you ask AI to help you sell, tell it which material to ",
 "Learn enough about your own bookkeeping to read the numbers,",
 "A new automated test that passes the first time you run it h",
+"Claude Code 2.1.337 lets you install a plugin, an add on for",
 "Hand a new helper a whole job from start to finish, not just",
 "Quote a fixed price for the job rather than an hourly rate, ",
 "Put your working hours in the first email you send any new c",
@@ -454,7 +455,6 @@
 "A faster AI model for your voice agent can be worse at recov",
 "Split a long instruction file for your AI assistant into a s",
 "When you tell AI helpers to save their results to a file, ch",
-"Claude Code 2.1.337 lets you install a plugin, an add on for",
 "Claude posted on X that Claude is now on Apple Watch, so you",
 "Decide what you will say when a customer calls your price to",
 "Stop checking what your competitors post and spend that time",
@@ -479,5 +479,5 @@
 "Zapier's new AutomationBench 1.5, a test of which AI models ",
 "ElevenLabs now offers official SDKs, ready made code for con"
 ],
-"at": "2026-12-08T22:24:13.659Z"
+"at": "2026-12-09T01:24:13.325Z"
 }
