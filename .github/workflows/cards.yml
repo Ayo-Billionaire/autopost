@@ -18,14 +18,15 @@ jobs:
       # 8 Dec 14:57 run 48087707940 hung in apt-get for 20 min and was cancelled; now a static build with a hard time limit,
       # apt only as a fallback, also time limited, 3 tries
       - name: ffmpeg
-        timeout-minutes: 6
+        timeout-minutes: 8
         run: |
           command -v ffmpeg && command -v ffprobe && exit 0
           for i in 1 2 3; do
-            curl -fsSL --max-time 90 https://johnvansickle.com/ffmpeg/releases/ffmpeg-release-amd64-static.tar.xz -o /tmp/ff.tar.xz \
-              && tar -xJf /tmp/ff.tar.xz -C /tmp && sudo cp /tmp/ffmpeg-*-static/ffmpeg /tmp/ffmpeg-*-static/ffprobe /usr/local/bin/ \
+            # johnvansickle.com sent a non-archive page to the runner on 9 Dec; GitHub-hosted builds download reliably from Actions
+            curl -fsSL --max-time 90 https://github.com/BtbN/FFmpeg-Builds/releases/download/latest/ffmpeg-master-latest-linux64-gpl.tar.xz -o /tmp/ff.tar.xz \
+              && tar -xJf /tmp/ff.tar.xz -C /tmp && sudo cp /tmp/ffmpeg-master-latest-linux64-gpl/bin/ffmpeg /tmp/ffmpeg-master-latest-linux64-gpl/bin/ffprobe /usr/local/bin/ \
               && ffmpeg -version | head -1 && exit 0
-            timeout 120 sudo apt-get install -y -q --no-install-recommends ffmpeg && exit 0
+            timeout 90 sudo apt-get update -q && timeout 150 sudo apt-get install -y -q --no-install-recommends ffmpeg && exit 0
             sleep 10
           done
           exit 1
