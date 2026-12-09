@@ -1591,5 +1591,16 @@
   "song": "Giulio Cercato - Sweet Lover",
   "reel_fb": "w261126b20-reel-fb.mp4",
   "fb_music": "pulse"
+ },
+ {
+  "id": "w261205a01",
+  "ok": false,
+  "news": true,
+  "held": true,
+  "why": [
+   "Release notes give one line; no on topic post or second receipt for two honest proofs."
+  ],
+  "text": "Claude Code 2.1.337 lets you install a plugin, an add on for Claude Code, by pasting its git address after the /plugin install command in the terminal.\n\nThe plugin is ready to use straight away, and a GitHub owner and repository name also works as the address.",
+  "at": 1796784296
  }
 ]
