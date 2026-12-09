@@ -1,5 +1,5 @@
 {
- "fingerprint": "eeba78993e895f3a80e20110e1dd04804e0f4a98e2ac763ca28d733c2439bbc0",
+ "fingerprint": "120ce4f6be9a5f27a29c75fd9ec54a43c4ed369f790c0b8db23c9d828c0e8124",
  "pieces": {
   "const:INK": "f2074b6cef37b673311280d849d98b109a95413e0df8f8f9800dc1db789638b0",
   "const:FRAME": "5ae50fc2f1c908b9ea1d00793dd10efcb9914ea2f957795d2961a9ee1df5a97a",
@@ -17,7 +17,7 @@
   "template:tweet": "5b4eb111129eccecddea3a54bb0316e9459950f3a034d87422316b69354f55f8",
   "template:receipt_slide": "2baa47cd4fbca3c6eed381b98323a74c44fb884416fbf306bce1ac4cb56de162",
   "template:photo": "964b460abc4640963ec75d177a0d6ad1b0af5ace250d7d86b8f1ae8a56f215ba",
-  "template:follow": "cc796dbe99561964105b5ed95cbcbd9f0f26dc31cc698dab9633a13dbd72424d",
+  "template:follow": "03671d246febffccd0938f3a4e250a9ad67c337ff8142e24607231b16f0e7476",
   "file:fonts/Anton-Regular.ttf": "a4ba3a92350ebb031da0cb47630ac49eb265082ca1bc0450442f4a83ab947cab",
   "file:fonts/Inter.ttf": "29160a80ff49ddcab2c97711247e08b1fab27a484a329ce8b813d820dc559031",
   "file:avatar.png": "244fd02acdacad606810d2779ce28fbad796507407d1f06992dc64baff838832"
@@ -47,6 +47,13 @@
     "template:photo",
     "template:receipt_slide",
     "template:tweet"
+   ]
+  },
+  {
+   "at": "2026-12-09 12:48 UTC",
+   "approval": "Ayo 2026-12-09: 'lets remove anything follow for more in our caerousels o0r reels. looks unprofesdsional' then 'lets go with option 2' (name slide: photo, I AUTOMATE THE MANUAL WORK IN SMALL BUSINESSES, @ayo_deshina) and 'yes' to keep small businesses",
+   "changed": [
+    "template:follow"
    ]
   }
  ]

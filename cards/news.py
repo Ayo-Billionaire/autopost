@@ -188,8 +188,9 @@ def photo(s, f):
 
 
 def follow(s, f):
-    return doc(f"<div style='position:absolute;left:0;right:0;top:400px;text-align:center'><img src='{(H/'avatar.png').as_uri()}' style='width:220px;height:220px;border-radius:50%;border:6px solid #fff'>"
-               f"<h1 style='font-size:128px;margin-top:50px'>FOLLOW FOR <em>MORE</em></h1>"
+    # Ayo 2026-12-09: no more FOLLOW FOR MORE; the last slide says who he is (his LinkedIn headline), option 2 of the samples
+    return doc(f"<div style='position:absolute;left:0;right:0;top:330px;text-align:center'><img src='{(H/'avatar.png').as_uri()}' style='width:220px;height:220px;border-radius:50%;border:6px solid #fff'>"
+               f"<h1 style='font-size:100px;line-height:1.08;margin:50px 90px 0'>I AUTOMATE THE <em>MANUAL WORK</em> IN SMALL BUSINESSES</h1>"
                f"<div style='display:inline-block;margin-top:44px;background:{ACCENT};color:{FRAME};font-weight:800;font-size:42px;padding:22px 70px;border-radius:999px'>@ayo_deshina</div></div>")
 
 

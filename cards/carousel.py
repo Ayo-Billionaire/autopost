@@ -1,6 +1,6 @@
 """Carousels in the navy style (Ayo 2026-12-08: "lets go with navy", same look as the approved news carousels in news.py; was the 29 Nov wave style (Ayo 2026-11-29: "Ensure that all future carousels follow this new style"; replaces the flat blue cards).
 python3 carousel.py posts.json outdir. Each post: {id, lane, text}. Text is already public on X and Threads.
-Slides: 1 cover (picture + photo badge + the first sentence as the headline), one slide per next sentence (at most 4), last slide "FOLLOW FOR MORE".
+Slides: 1 cover (picture + photo badge + the first sentence as the headline), one slide per next sentence (at most 4), last slide = the name slide (photo, NAME_LINE, handle; was "Follow for more" until 9 Dec).
 Cover picture: kie.ai Seedream when KIE_API_KEY is set (about 7 credits, $0.035); if it fails or there is no key, a text cover. Never stops posting.
 Backgrounds: the 4 wave styles from Ayo's reference picture, shuffled per slide. A slide that fails its layout check fails the whole carousel.
 Writes <id>-1.jpg ... <id>-N.jpg and report.json rows {id, lane, ok, slides, cover, text, why}.
@@ -25,6 +25,11 @@ WAVES = [
     "<path d='M330 1350 C560 1250 820 1140 1080 1050 L1080 1350Z' fill='#4d6ec4'/><path d='M560 1350 C760 1270 930 1200 1080 1150 L1080 1350Z' fill='#2f4c9e'/>",
 ]
 NUM = r"(?<![\w$.])\$?\d(?:[\d,.]*\d)?%?"  # only real digits go coral ("every one", "a quick one" are not numbers)
+
+
+# Ayo 2026-12-09 ("lets remove anything follow for more ... looks unprofessional like I am just doing it for followers", then picked
+# option 2 of the samples): the last slide no longer asks for a follow; it says who Ayo is in his LinkedIn headline's words.
+NAME_LINE = "I automate the <em>manual work</em> in small businesses"
 
 
 def sentences(text, split_one=True):
@@ -295,7 +300,7 @@ def post_cover(b, soc, out):
 
 def proof(post, out, b):
     """Ayo 2026-11-29: posts with real material get a carousel with proof: cover with the source's own picture, the source page
-    with the key line highlighted, the post's other sentences, Follow for more."""
+    with the key line highlighted, the post's other sentences, the name slide."""
     ss = sentences(post["text"]); url = post["url"]; soc = post.get("social")
     # Ayo 2026-12-02 ("generate carousels for news before posting"): a news carousel the look refused is redrawn as a SAFE
     # carousel (text cover, the sentences, follow slide; no screenshots, so no page chrome can fail it), never the colour card
@@ -341,11 +346,11 @@ def proof(post, out, b):
             slides.append((social_card({**r, "reply_to": soc.get("handle")}, 380, 42, False), "proof"))
     for x in ss[1:1 + max(0, 4 - len(slides))]:  # at most 5 slides: the scheduler's run budget fits a 5 slide carousel on all three platforms in one run
         slides.append((f"<div class='box' style='top:150px;bottom:190px'><h2 id='t' style='font-size:150px'>{accent(x)}</h2></div>", "point"))
-    # Ayo 2026-12-01: the follow slide repeated the cover screenshot; it carries only the photo, FOLLOW FOR MORE and the handle
+    # Ayo 2026-12-01: the follow slide repeated the cover screenshot; it carries only the photo, the name line (since 9 Dec) and the handle
     top = f"<div class='badge' style='top:380px'><img src='{av}'></div>"
     y = 640
     slides.append((top + f"<div style='position:absolute;left:0;right:0;top:{y}px;display:flex;flex-direction:column;align-items:center;gap:60px'>"
-                   f"<h1 style='font-size:120px;text-align:center'>Follow for <em>more</em></h1><div class='pill'>@ayo_deshina</div></div>", "follow"))
+                   f"<div style='padding:0 120px;box-sizing:border-box;width:100%'><h1 style='font-size:96px;line-height:1.08;text-align:center'>{NAME_LINE}</h1></div><div class='pill'>@ayo_deshina</div></div>", "follow"))
     n, names, why = len(slides), [], []
     for i, (inner, kind) in enumerate(slides, 1):
         doc, v = page(i, inner + (foot(i, n, (i - 1) % 4) if kind in ("proof", "point") else ""))
@@ -390,7 +395,7 @@ def build(post, out, b):
            f"<div class='badge' style='top:630px'><img src='{av}'></div>") if pic else f"<div class='badge' style='top:380px'><img src='{av}'></div>"
     y = 850 if pic else 640
     slides.append((top + f"<div style='position:absolute;left:0;right:0;top:{y}px;display:flex;flex-direction:column;align-items:center;gap:60px'>"
-                   f"<h1 style='font-size:120px;text-align:center'>Follow for <em>more</em></h1><div class='pill'>@ayo_deshina</div></div>", None))
+                   f"<div style='padding:0 120px;box-sizing:border-box;width:100%'><h1 style='font-size:{80 if pic else 96}px;line-height:1.08;text-align:center'>{NAME_LINE}</h1></div><div class='pill'>@ayo_deshina</div></div>", None))
     names, why = [], []
     for i, (inner, is_cover) in enumerate(slides, 1):
         doc, v = page(i, inner + (foot(i, n, (i - 1) % 4) if is_cover is False else ""))
