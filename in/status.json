@@ -5,11 +5,11 @@
 "motivation": 27,
 "builder": 26,
 "lesson": 21,
-"news": 11
+"news": 13
 },
-"pool_total": 120,
-"booked": 14,
-"next": "2026-12-09T19:00:00Z",
+"pool_total": 122,
+"booked": 13,
+"next": "2026-12-09T23:00:00Z",
 "missed": [],
 "problems": [],
 "rejected": [
@@ -223,7 +223,9 @@
 "https://deepmind.google/blog/nano-banana-3-brings-precise-creative-control-to-your-images/",
 "https://blog.google/products/marketingplatform/analytics/end-of-year-analytics/",
 "https://github.com/anthropics/claude-code/releases/tag/v2.1.340",
-"https://github.com/openai/codex/releases/tag/rust-v0.175.0"
+"https://github.com/openai/codex/releases/tag/rust-v0.175.0",
+"https://x.com/AnthropicAI/status/2130380794904317956",
+"https://blog.google/products-and-platforms/products/search/nano-banana-3-search/"
 ],
 "recent": [
 "Before you hire someone for a task, do it yourself for a wee",
@@ -484,7 +486,9 @@
 "Google's new Nano Banana 3 image model lets you pick out one",
 "Google Analytics now has Ask Advisor, a beta built with Gemi",
 "Claude Code 2.1.340 lets a company's admins lock the effort ",
-"OpenAI's Codex 0.175.0 lets a script start a Codex Cloud tas"
+"OpenAI's Codex 0.175.0 lets a script start a Codex Cloud tas",
+"Anthropic posted on X that a PhD student who studies galaxie",
+"You can now create and edit images right inside Google Searc"
 ],
-"at": "2026-12-09T16:24:15.641Z"
+"at": "2026-12-09T19:24:17.156Z"
 }
