@@ -1,21 +1,5 @@
 [
  {
-  "id": "w261125b18",
-  "lane": "lesson",
-  "seed": "L0831",
-  "text": "Blog lists of free business tools often disagree with the prices on the companies' own websites.\n\nCheck the price on the company's own pricing page before you choose, because that is the price you will actually be charged.",
-  "means": "Roundup articles are unreliable about cost, so confirm pricing directly with the vendor before committing to any tool.",
-  "at": "2026-11-25T14:57:41Z"
- },
- {
-  "id": "w261125b19",
-  "lane": "builder",
-  "seed": "L1346",
-  "text": "When you send email through Resend, store the message id it gives back for every send.\n\nWithout it you cannot tell an email Resend accepted from one that was delivered, and test sends to a dead domain bounce and hurt delivery for real recipients.",
-  "means": "Keep Resend's returned identifier so you can trace delivery, and send tests only to working addresses to protect inbox placement.",
-  "at": "2026-11-25T14:57:41Z"
- },
- {
   "id": "w261125b20",
   "lane": "builder",
   "seed": "L1126",
@@ -1522,5 +1506,21 @@
   "text": "OpenAI's Codex 0.175.0 lets a script start a Codex Cloud task with codex exec --cloud and stream the results back as JSON, a format other programs can read.\n\nIt can also resume an existing Cloud conversation, so a scheduled job can hand work to Codex with nobody typing.",
   "means": "People who automate their coding work can now trigger Codex Cloud jobs from their own scripts and feed the output straight into other steps.",
   "at": "2026-12-09T04:43:06Z"
+ },
+ {
+  "id": "w261209b01",
+  "lane": "news",
+  "url": "https://x.com/AnthropicAI/status/2130380794904317956",
+  "text": "Anthropic posted on X that a PhD student who studies galaxies used Claude to find a new dwarf planet candidate hidden in public telescope data.\n\nThe find was sitting in data anyone could look at, so it is worth asking Claude what your own old orders and enquiries might be hiding.",
+  "means": "An AI assistant helped spot something new in records that already existed, so owners can point it at their own past sales data for missed patterns.",
+  "at": "2026-12-09T16:42:16Z"
+ },
+ {
+  "id": "w261209b02",
+  "lane": "news",
+  "url": "https://blog.google/products-and-platforms/products/search/nano-banana-3-search/",
+  "text": "You can now create and edit images right inside Google Search with Nano Banana 3, Google's newest image model.\n\nTap the plus button in the Search box to upload a photo and change it, and it works for signed in users aged 18 or over wherever AI Mode is available.",
+  "means": "Owners can mock up product shots or shop changes from a normal Google search, without opening a separate design app or learning new software.",
+  "at": "2026-12-09T16:42:16Z"
  }
 ]
