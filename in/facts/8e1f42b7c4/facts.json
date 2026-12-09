@@ -1,0 +1,46 @@
+{
+ "key": "8e1f42b7c4",
+ "url": "https://x.com/claudeai/status/2128554320027066723",
+ "by": "",
+ "title": "Personal Finance in Claude, still an early beta version, has now reached every user on the Pro, Max and Ultra paid plans in the US, Claude p",
+ "kind": "news",
+ "viral": false,
+ "at": "2026-12-09T08:42:22.443882+00:00",
+ "source": {
+  "type": "x",
+  "id": "2128554320027066723",
+  "url": "https://x.com/claudeai/status/2128554320027066723",
+  "name": "Claude",
+  "handle": "claudeai",
+  "verified": true,
+  "followers": 2146510,
+  "text": "Personal Finance in Claude has now rolled out in beta to 100% of Pro, Max, and Ultra users in the US.",
+  "date": "Thu Dec 03 18:17:51 +0000 2026",
+  "likes": 10533,
+  "views": 1211046,
+  "replies": 586,
+  "has_video": false,
+  "avatar": "src-avatar.jpg",
+  "image": null
+ },
+ "reactions": [
+  {
+   "id": "2129643569757753825",
+   "url": "https://x.com/LearnWithBrij/status/2129643569757753825",
+   "name": "Brij Pandey",
+   "handle": "LearnWithBrij",
+   "verified": true,
+   "followers": 5480,
+   "text": "Most developers use Claude Code to write, debug, and refactor code.\n\nBut there's much more to Claude Code than just giving it prompts.\n\nThe way you structure your project can make a huge difference in how Claude understands your codebase, follows your coding standards, uses external tools, and handles complex tasks.\n\nIf you're building serious projects with Claude Code, understanding these files and folders is worth your time.\n\nHere's a breakdown of the Claude Code project structure and what each part actually does.\n\n1. CLAUDE.md\n\nThink of this as the main instruction manual for Claude.\n\nIt is loaded at the start of a session and provides important context about your project.\n\nYou can use it to define:\n• Project overview and purpose\n• Tech stack and architecture\n• Coding conventions\n• Folder structure\n• Important development commands\n• Rules Claude should follow while writing code\n\nFor example, if you're building a MERN application, you can explain how your frontend, backend, APIs, and database are organized.\n\nThis helps Claude understand your project before making changes.\n\n2. CLAUDE.local.md\n\nThis is useful for personal project-specific instructions that you don't necessarily want to share with the entire team.\n\nIt can contain local preferences, development notes, or machine-specific context.\n\n3. .mcp.json\n\nMCP allows Claude Code to connect with external tools and services.\n\nThis file stores project-level MCP server configurations.\n\nYou can connect Claude to tools such as:\n• GitHub\n• Jira\n• Slack\n• Databases\n• Other MCP-compatible services\n\nThis allows Claude to access external context and interact with connected tools instead of working only with your local codebase.\n\n4. .claude/settings.json\n\nThis file controls project-level Claude Code settings.\n\nYou can configure:\n• Tool permissions\n• Allowed and denied operations\n• Model selection\n• Hooks\n• Other project settings\n\nYou can also use settings.local.json for personal overrides that should not be shared with the team.\n\n5. .claude/rules/\n\nAs projects grow, keeping every instruction inside one CLAUDE.md file becomes difficult.\n\nThat's where rules come in.\n\nYou can split instructions into smaller Markdown files based on different areas of development.\n\nFor example:\n\n• code-style.md → Naming conventions and coding standards\n• testing.md → Testing requirements\n• api-conventions.md → API design and response formats\n\nYou can also target rules to specific files or paths, so Claude gets relevant instructions for the code it's working on.\n\n6. .claude/commands/\n\nDo you repeatedly ask Claude to perform the same tasks?\n\nYou can create custom slash commands for reusable workflows.\n\nFor example:\n\n• /review → Review code and identify potential issues\n• /fix-issue → Investigate and fix a specific issue\n\nInstead of writing the same detailed prompt every time, you can reuse your predefined workflow.\n\n7. .claude/skills/\n\nSkills provide reusable instructions and workflows for specific tasks.\n\nThey can be loaded when relevant to the current task, helping keep unnecessary instructions out of the context.\n\nFor example:\n\n• Deploying an application\n• Generating documentation\n• Running code reviews\n• Working with a specific framework\n\nA skill can also include supporting files and scripts.\n\n8. .claude/agents/\n\nYou can create specialized sub-agents for different responsibilities.\n\nFor example:\n\n• code-reviewer.md → Reviews code quality and identifies bugs\n• security-auditor.md → Checks for potential security issues\n\nEach sub-agent can have its own role, instructions, tools, and model preferences.\n\nThis is useful when you want to break a complex task into smaller, specialized tasks.\n\n9. .claude/hooks/\n\nHooks let you automate actions around specific events in Claude Code.\n\nFor example:\n\n• Run formatting after file changes\n• Validate code before or after tool execution\n• Run linting checks\n• Block potentially unsafe operations\n\nInstead of relying entirely on Claude to remember every step, hooks can enforce certain workflows automatically.\n\n---\n\nThe bigger picture:\n\nClaude Code is not just an AI coding assistant.\n\nWith the right project structure, you can build a development environment where:\n\n→ CLAUDE.md provides project context.\n→ Rules define coding standards.\n→ MCP connects external tools.\n→ Settings control permissions.\n→ Commands automate repetitive workflows.\n→ Skills provide reusable expertise.\n→ Agents handle specialized tasks.\n→ Hooks automate validation and safety checks.\n\nOne important tip: Don't add everything to your CLAUDE.md.\n\nKeep the main instructions concise, move detailed guidance into rules and skills, and give specialized tasks to agents.\n\nThe goal is not to give Claude more instructions.\n\nIt's to give Claude the right instructions at the right time.\n\nIf you're serious about AI-assisted development, save this structure for your next project.\n\nWhich part of Claude Code are you using the most: MCP, Skills, Agents, or Hooks?",
+   "date": "Sun Dec 06 18:26:08 +0000 2026",
+   "likes": 496,
+   "views": 51275,
+   "replies": 42,
+   "has_video": true,
+   "avatar": "r0-avatar.jpg",
+   "image": "r0-img.jpg"
+  }
+ ],
+ "quotes": [],
+ "query": "Claude Personal Finance since:2026-12-06 -filter:replies lang:en"
+}
