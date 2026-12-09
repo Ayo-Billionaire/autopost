@@ -2,14 +2,14 @@
 "on": true,
 "pool": {
 "opinion": 35,
-"motivation": 28,
+"motivation": 27,
 "builder": 26,
 "lesson": 21,
 "news": 11
 },
-"pool_total": 121,
+"pool_total": 120,
 "booked": 14,
-"next": "2026-12-09T15:00:00Z",
+"next": "2026-12-09T19:00:00Z",
 "missed": [],
 "problems": [],
 "rejected": [
@@ -364,11 +364,11 @@
 "When AI writes text that goes straight to your customers, re",
 "Personal Finance in Claude, still an early beta version, has",
 "Before you start a campaign made with an AI image or video t",
+"When a job you handed over comes back wrong, read the instru",
 "Hand a new helper a whole job from start to finish, not just",
 "Quote a fixed price for the job rather than an hourly rate, ",
 "Put your working hours in the first email you send any new c",
 "Choose one AI assistant for your whole business and learn it",
-"When a job you handed over comes back wrong, read the instru",
 "Do not let people who have never sold anything tell you your",
 "Pay a new helper for one small trial job before you offer th",
 "Every account your business runs on should be in your name, ",
@@ -486,5 +486,5 @@
 "Claude Code 2.1.340 lets a company's admins lock the effort ",
 "OpenAI's Codex 0.175.0 lets a script start a Codex Cloud tas"
 ],
-"at": "2026-12-09T13:24:20.251Z"
+"at": "2026-12-09T16:24:15.641Z"
 }
