@@ -3,12 +3,12 @@
 "pool": {
 "opinion": 35,
 "motivation": 27,
-"builder": 26,
+"builder": 25,
 "lesson": 21,
 "news": 13
 },
-"pool_total": 122,
-"booked": 13,
+"pool_total": 121,
+"booked": 14,
 "next": "2026-12-09T23:00:00Z",
 "missed": [],
 "problems": [],
@@ -367,6 +367,7 @@
 "Personal Finance in Claude, still an early beta version, has",
 "Before you start a campaign made with an AI image or video t",
 "When a job you handed over comes back wrong, read the instru",
+"Before you pay for a real test of an AI automation, run ever",
 "Hand a new helper a whole job from start to finish, not just",
 "Quote a fixed price for the job rather than an hourly rate, ",
 "Put your working hours in the first email you send any new c",
@@ -391,7 +392,6 @@
 "Pause new work for any customer whose last invoice is overdu",
 "Tell customers when an AI wrote the reply they are reading.\n",
 "Say no to a job you cannot finish on time, even when you nee",
-"Before you pay for a real test of an AI automation, run ever",
 "An AI voice agent named an office the caller never mentioned",
 "When the same problem comes up in every team meeting, stop s",
 "Before you add a new service, write one sentence saying why ",
@@ -490,5 +490,5 @@
 "Anthropic posted on X that a PhD student who studies galaxie",
 "You can now create and edit images right inside Google Searc"
 ],
-"at": "2026-12-09T19:24:17.156Z"
+"at": "2026-12-09T22:24:28.230Z"
 }

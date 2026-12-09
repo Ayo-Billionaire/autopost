@@ -1,0 +1,36 @@
+{
+ "key": "e76431827b",
+ "url": "https://openai.com/index/how-much-water-and-electricity-does-ai-use",
+ "by": "OpenAI",
+ "title": "How much water and electricity does AI use?",
+ "kind": "news",
+ "viral": false,
+ "at": "2026-12-09T22:24:29.175344+00:00",
+ "source": {
+  "type": "page",
+  "url": "https://openai.com/index/how-much-water-and-electricity-does-ai-use",
+  "title": "How much water and electricity does AI use? | OpenAI",
+  "text": "OpenAI December 9, 2026 Global Affairs Company How much water and electricity does AI use? Read the report (opens in a new window) Share Since we launched ChatGPT four years ago, people have wondered how much water and power it takes for AI to answer a question. Early on, some estimates suggested that generating a single 100-word email used the equivalent of a bottle of water ⁠ (opens in a new window) , or that creating a five-second AI video used as much electricity as running a microwave ⁠ (opens in a new window) for more than an hour. More recently, AI companies have published much smaller numbers, like five drops of water ⁠ (opens in a new window) for a typical prompt. So which is it? And why are the numbers so far apart? The short answer is that different studies measure different things. Some only look at direct use—the water and electricity it takes to run and cool a data center—while others also include indirect use—like the water power plants consume to generate the electricity. And every study uses different assumptions, different locations, and different energy sources. That’s why we wanted to put together our best estimate of how much water and electricity it actually took to answer a query in ChatGPT and Codex in July 2026, based on real requests and records from the data centers that handled them. 1 We believe this is the first industry study to report both the water consumed at data centers and the water consumed to generate the electricity used to answer AI queries. You can read the full technical report ⁠ (opens in a new window) here, and we’re sharing the highlights below: What we found It may sound obvious, but the amount of water and power it takes to answer a ChatGPT or Codex query depends on the query. If you’re overhauling code, you’re going to use far more resources than if you’re asking ChatGPT for recipe advice. That’s why we’re reporting three numbers for each measure: the median, or typical query (half used less, half used more); the average; and the 90th percentile, which includes some of the biggest queries. A query counts as one request and everything it takes to answer it (i.e., multiple steps, web searches, images, audio) plus the cooling and spare equipment needed to serve it. And because each median is separate rather than different pieces of the same query, they shouldn't be added together. Electricity: Median: 0.33 watt-hours, about as much as a TV uses in 15 seconds. Average: 2.9 watt-hours, a little over two minutes of TV. 90th percentile: 2.7 watt-hours, about two minutes of TV. Water consumed at the data center: Median: 0.002 milliliters, a drop about the size of a sesame seed. Average: 0.97 milliliters, about a fifth of a teaspoon. 90th percentile: 1.0 milliliter, also about a fifth of a teaspoon. Water consumed to generate electricity (U.S. sites only): 2 Median: 0.91 milliliters, about a fifth of a teaspoon. Average: 11 milliliters, a little over two teaspoons. 90th percentile: 11 milliliters, a little over two teaspoons. Emissions (U.S. sites only): Median: 0.15 grams of CO₂ equivalent, about what a gas-powered car emits driving two feet. Average: 1.5 grams, about 20 feet of driving. 90th percentile: 1.5 grams, about 20 feet of driving. The median and average electricity numbers are far apart because a small share of long, demanding jobs, like asking Codex to select a leading drug candidate based on lab data, use a lot more power than the typical query. This brings the average up, in some cases even above the 90th percentile. Water use varies even more, in part because the data centers in our study use different cooling systems. Some use closed-loop cooling, recirculating the same water with very little ongoing water consumption. Others cool through evaporation, which consumes water but can use less electricity. Our figures reflect that mix. How it adds up Watt-hours, milliliters, and grams of CO₂ can be hard to picture, especially when you’re talking about more than one query. So w",
+  "og_image": "page-og.png"
+ },
+ "reactions": [
+  {
+   "id": "2130769873542205743",
+   "url": "https://x.com/OpenAI/status/2130769873542205743",
+   "name": "OpenAI",
+   "handle": "OpenAI",
+   "verified": true,
+   "followers": 5608594,
+   "text": "We’ve gotten a lot of questions about how much power and water ChatGPT uses to answer your questions.\n\nSo we studied it—and we’ve published a full technical report on the energy, water, and greenhouse gas emissions used to answer a typical ChatGPT or Codex query:",
+   "date": "Wed Dec 09 21:01:40 +0000 2026",
+   "likes": 7974,
+   "views": 490942,
+   "replies": 484,
+   "has_video": false,
+   "avatar": "r0-avatar.jpg",
+   "image": "r0-img.png"
+  }
+ ],
+ "quotes": [],
+ "query": "OpenAI much water since:2026-12-06 -filter:replies lang:en"
+}

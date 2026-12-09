@@ -1,5 +1,13 @@
 [
 {
+"url": "https://openai.com/index/how-much-water-and-electricity-does-ai-use",
+"by": "OpenAI",
+"title": "How much water and electricity does AI use?",
+"at": "2026-12-09T21:12Z",
+"kind": "news",
+"text": "How much water and electricity does AI use?. OpenAI December 9, 2026 Global Affairs Company How much water and electricity does AI use? Read the report (opens in a new window) Share Since we launched ChatGPT four years ago, people have wondered how much water and power it takes for AI to answer a question. Early on, some estimates suggested that generating a single 100-word email used the equivalent of a bottle of water \u2060 (opens in a new window) , or that creating a five-second AI video used as much electricity as running a microwave \u2060 (opens in a new window) for more than an hour. More recently, AI companies have published much smaller numbers, like five drops of water \u2060 (opens in a new window) for a typical prompt. So which is it? And why are the numbers so far apart? The short answer is that different studies measure different things. Some only look at direct use\u2014the water and electricity it takes to run and cool a data center\u2014while others also include indirect use\u2014like the water power plants consume to generate the electricity. And every study uses different assumptions, different locations, and different energy sources. That\u2019s why we wanted to put together our best estimate of how much water and electricity it actually took to answer a query in ChatGPT and Codex in July 2026, based on real requests and records from the data centers that handled them. 1 We believe this is the first industry study to report both the water consumed at data centers and the water consumed to generate the electricity used to answer AI queries. You can read the full technical report \u2060 (opens in a new window) here, and we\u2019re sharing the highlights below: What we found It may sound obvious, but the amount of water and power it takes to answer a ChatGPT or Codex query depends on the query. I"
+},
+{
 "url": "https://www.anthropic.com/research/multi-agent-governance",
 "by": "Anthropic",
 "title": "The political economy of multi-agent governance",
@@ -120,12 +128,12 @@
 "text": "Manus 2.0 Ranks #1 on DesignArena\u2019s Slides Leaderboard. Introducing Manus 2.0 Product \u00b7 Monday, December 07 Manus 2.0 Ranks #1 on DesignArena\u2019s Slides Leaderboard Manus 2.0 ranked #1 overall on the December 7 slides leaderboard from Intelligence, the team behind DesignArena. Manus earned an Elo rating of 1315, ahead of Claude Opus 5.5 in Claude Code (1311), Playyy (1285) and Gamma 5 (1248). Across more than 2,400 blind comparisons, voters preferred the Manus 2.0 presentation 61.8% of the time . When the two Manus versions went head to head, voters chose 2.0 over 1.6 in 76% of matchups. Manus 1.6 ranked eighth overall with a score of 1199. \ufeff Manus ranked first in four of seven categories Manus led the Corporate, Educational, General Purpose and Social Media categories. It ranked second in Marketing and Medical, and fourth in Technical. In Corporate, voters preferred Manus in 64.2% of matchups. \ufeff Examples of how Manus stands out in the evaluation For a marketing team presenting an ad budget, the numbers on the slide need to match the plan. In one winning deck, Manus charted the split exactly as the brief specified: 60% for Google Ads and 40% for Meta Ads. It also flagged a missing worksheet rather than inventing the social posts it was supposed to contain. In a separate market research deck, Manus put 15 companies in comparison tables and included a source on every slide. That gave the presenter a way to answer two likely questions in the room: how the companies compared and where the figures came from. Why use Manus for Slides Our team has spent a significant amount of time making sure Manus creates high-quality, visually appealing slides that follow your instructions precisely. Create Slides Right Where You Work. Slide decks often come from work you\u2019re already doing, wh"
 },
 {
-"url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.340",
+"url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.341",
 "by": "Claude Code",
-"title": "v2.1.340",
-"at": "2026-12-08T22:05:51Z",
+"title": "v2.1.341",
+"at": "2026-12-09T20:25:55Z",
 "kind": "builder",
-"text": "Claude Code v2.1.340 published 2026-12-08. ## What's changed - Added `lockedEffortLevel` to managed settings, so admins can lock the effort level for their organization - Added Google sign-in in `/login` for organizations that use Vertex AI and are managed in Anthropic's Enterprise Admin Console; it's used instead of your own gcloud credentials - Added warnings when a plugin that your organization set up can't be installed, and when `claude -p` can't save its transcript - Gateway: Added `managed.require_loaded_settings`, which refuses requests from people whose Claude Code hasn't loaded your organization's settings - Gateway: Added sign-ins, and each request's IP address and user agent, to the audit events - Gateway: Added startup warnings for four settings that Claude Desktop stops accepting on December 17, 2026, such as `chatTabEnabled` - Fixed Claude Code crashing in Intel (x64) Linux containers on Macs with Apple silicon - Fixed messages sometimes missing from a resumed conversation after Claude Code was killed in the middle of a response - Fixed Claude Code hanging when git doesn't respond, such as when you quit, resume a session or use a worktree - Fixed pasted text being lost when you paste twice in quick succession, and some garbled non-English characters - Fixed a message you type at startup being taken as your answer to the question about Remote Control - Fixed computer use not being available after you sign in until you restart Claude Code - Fixed Code Mode sometimes closing questions and permission prompts before you could answer, and holding back your messages while a background agent was busy - Fixed Code Mode stopping when it took over 20 seconds to read or edit a file; it now waits up to 5 minutes "
+"text": "Claude Code v2.1.341 published 2026-12-09. ## What's changed - Added `customHeadersHelper`, a setting for a command that adds HTTP headers to model requests, for gateways that need a short-lived token - Fixed sessions starting in auto mode when `\"defaultMode\": \"default\"` is at the top level of your managed or user settings; they now start in manual mode - Fixed plugins and skills from your claude.ai account not syncing when `DISABLE_TELEMETRY` or `DO_NOT_TRACK` is set, or when your editor's telemetry is off in VS Code - Fixed remote MCP servers asking you to sign in again after several sessions used them at once, and your answer to a server's question sometimes being lost - Fixed images sometimes being dropped from the conversation - Fixed compaction failing in conversations with many large images, and some turns that read many large files ending with \"Autocompact is thrashing\" - Fixed scheduled tasks sometimes running in several sessions at once, or not running in a background session that was restarted - Fixed background sessions sometimes repeating their first prompt or a tool call after a restart - Fixed background sessions on macOS losing their sign-in and network access after you log out of your Mac; they now restart the next time you open `claude agents` - Fixed auto mode denying some actions on models such as Sonnet 5.5 and Haiku 5.5; its notice about billed safety checks now waits for your answer - Fixed \"Always allow\" rules being asked for again after you accept a plan in the desktop app or an IDE - Fixed resumed sessions sometimes missing earlier messages in `claude -p`, and refusing edits to files that hadn't changed - Fixed `claude -p` printing a blank line, instead of the error, when a built-in comma"
 },
 {
 "url": "https://github.com/n8n-io/n8n/releases/tag/stable",
@@ -172,15 +180,6 @@
 "text": "Google DeepMind posted on X (35429 likes): Nano Banana 3 is here. \ud83c\udf4c\n\nOur most precise image model yet is built for step-by-step editing - letting you isolate objects, split scenes into layers, and create transparent backgrounds. "
 },
 {
-"url": "https://x.com/OfficialLoganK/status/2130348107565293715",
-"by": "Logan Kilpatrick",
-"title": "Introducing Nano Banana 3 \ud83c\udf4c, our new frontier image model featuring:\n\n- editable layers (via SVG)\n- transparent background support\n- multi-t",
-"at": "Tue Dec 08 17:05:43 +0000 2026",
-"kind": "news",
-"radar": true,
-"text": "Logan Kilpatrick posted on X (13694 likes): Introducing Nano Banana 3 \ud83c\udf4c, our new frontier image model featuring:\n\n- editable layers (via SVG)\n- transparent background support\n- multi-turn edit consistency\n- color and font control\n- adaptive scene effects\n\nAnd so much more! Nano Banana is back : ) "
-},
-{
 "url": "https://www.instagram.com/p/DgsuA9UACaA/",
 "by": "evolving.ai",
 "title": "\ud83d\udea8 JUST IN: Google just dropped Nano Banana 3, and it could fundamentally change how we edit AI-generated images.\n\nThe new model can reported",
@@ -188,7 +187,7 @@
 "kind": "news",
 "radar": true,
 "viral": true,
-"text": "evolving.ai carried by the Instagram page evolving.ai (12529 likes): \ud83d\udea8 JUST IN: Google just dropped Nano Banana 3, and it could fundamentally change how we edit AI-generated images.\n\nThe new model can reportedly turn flat images into editable designs, allowing users to move individual objects, change text, adjust colors and edit specific elements without recreating the entire image.\n\nIt can also generate images with transparent backgrounds, produce editable SVG files, upscale images to 8K and maintain better character consistency across multiple edits.\n\nFor designers, this means being able to upload an existing image, separate its elements and make precise chan "
+"text": "evolving.ai carried by the Instagram page evolving.ai (12628 likes): \ud83d\udea8 JUST IN: Google just dropped Nano Banana 3, and it could fundamentally change how we edit AI-generated images.\n\nThe new model can reportedly turn flat images into editable designs, allowing users to move individual objects, change text, adjust colors and edit specific elements without recreating the entire image.\n\nIt can also generate images with transparent backgrounds, produce editable SVG files, upscale images to 8K and maintain better character consistency across multiple edits.\n\nFor designers, this means being able to upload an existing image, separate its elements and make precise chan "
 },
 {
 "url": "https://www.instagram.com/p/Dgsmyrzn0R8/",
@@ -197,7 +196,16 @@
 "at": "2026-12-08T18:04:52+0000",
 "kind": "news",
 "radar": true,
-"text": "googlegemini carried by the Instagram page googlegemini (14489 likes): Nano Banana 3 is now rolling out in Gemini, alongside a fresh new image creation and editing experience \ud83c\udf4c Swipe to see what's new \u2192\n\nReady to play? comment \ud83c\udf4c\ud83c\udf4c\ud83c\udf4c\n\nPinpoint and edit individual elements on your canvas, so you can\u00a0 select, recolor, resize, or erase details while keeping the rest of your image intact.\n\nBrowse curated templates and premade styles to restyle, design, or animate without starting from a blank prompt.\n\nUse fill-in-the-blank prompts to swap subjects, settings, or styles and generate up to 4 images at once (or up to 10 for Pro & Ultra)\n\nSave your go-to colors, references,  "
+"text": "googlegemini carried by the Instagram page googlegemini (14787 likes): Nano Banana 3 is now rolling out in Gemini, alongside a fresh new image creation and editing experience \ud83c\udf4c Swipe to see what's new \u2192\n\nReady to play? comment \ud83c\udf4c\ud83c\udf4c\ud83c\udf4c\n\nPinpoint and edit individual elements on your canvas, so you can\u00a0 select, recolor, resize, or erase details while keeping the rest of your image intact.\n\nBrowse curated templates and premade styles to restyle, design, or animate without starting from a blank prompt.\n\nUse fill-in-the-blank prompts to swap subjects, settings, or styles and generate up to 4 images at once (or up to 10 for Pro & Ultra)\n\nSave your go-to colors, references,  "
+},
+{
+"url": "https://www.youtube.com/watch?v=Np09kWcQXzU",
+"by": "Google DeepMind",
+"title": "Nano Banana 3: Built for creative work. Nano Banana 3 moves beyond one-shot image generation to give you hands-on control over your visuals.",
+"at": "2026-12-08T16:56:53+00:00",
+"kind": "news",
+"radar": true,
+"text": "Google DeepMind posted on X (24267 likes): Nano Banana 3: Built for creative work. Nano Banana 3 moves beyond one-shot image generation to give you hands-on control over your visuals. Instead of starting over with every turn, the model understands the individual parts of your image, so you can isolate, move, or resize elements while keeping the rest of your picture consistent, using a simple tap, movement, scribble, or prompt.\n\nNano Banana 3 is rolling out globally across Google "
 },
 {
 "url": "https://x.com/DarioAmodei/status/2130409054237298715",
