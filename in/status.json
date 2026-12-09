@@ -5,10 +5,10 @@
 "motivation": 28,
 "builder": 26,
 "lesson": 22,
-"news": 12
+"news": 11
 },
-"pool_total": 123,
-"booked": 13,
+"pool_total": 122,
+"booked": 14,
 "next": "2026-12-09T11:00:00Z",
 "missed": [],
 "problems": [],
@@ -362,6 +362,7 @@
 "A new automated test that passes the first time you run it h",
 "Claude Code 2.1.337 lets you install a plugin, an add on for",
 "When AI writes text that goes straight to your customers, re",
+"Personal Finance in Claude, still an early beta version, has",
 "Hand a new helper a whole job from start to finish, not just",
 "Quote a fixed price for the job rather than an hourly rate, ",
 "Put your working hours in the first email you send any new c",
@@ -473,7 +474,6 @@
 "When you write the prompt for an AI agent that runs on a sch",
 "Create every new scheduled AI job switched off.\n\nRun it once",
 "Before you run a deploy script, which pushes your changes li",
-"Personal Finance in Claude, still an early beta version, has",
 "Google AI posted on X that Gemini 4 Neon is now rolling out ",
 "Google's Gemini API team posted on X that you can now move u",
 "Claude Code 2.1.339 now asks you before a conversation carri",
@@ -486,5 +486,5 @@
 "Claude Code 2.1.340 lets a company's admins lock the effort ",
 "OpenAI's Codex 0.175.0 lets a script start a Codex Cloud tas"
 ],
-"at": "2026-12-09T07:24:22.165Z"
+"at": "2026-12-09T10:24:20.561Z"
 }

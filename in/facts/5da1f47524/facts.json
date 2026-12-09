@@ -1,0 +1,19 @@
+{
+ "key": "5da1f47524",
+ "url": "https://github.com/n8n-io/n8n/releases/tag/stable",
+ "by": "n8n",
+ "title": "stable",
+ "kind": "builder",
+ "viral": false,
+ "at": "2026-12-09T10:24:21.475283+00:00",
+ "source": {
+  "type": "page",
+  "url": "https://github.com/n8n-io/n8n/releases/tag/stable",
+  "title": "Release stable · n8n-io/n8n · GitHub",
+  "text": "stable Compare Choose a tag to compare Sorry, something went wrong. Filter Loading Sorry, something went wrong. Uh oh! There was an error while loading. Please reload this page . No results found View all tags n8n-assistant released this 09 Dec 08:33 stable 43405b0 This commit was created on GitHub.com and signed with GitHub’s verified signature . GPG key ID: B5690EEEBB952194 Verified Learn about vigilant mode . 3.5.5 (2026-12-09) Bug Fixes editor: Collapse resolved rules in the migration report by default ( #46704 ) ( b8b1d2b ) editor: Leave hidden archived workflows out of migration rule quick filter counts ( #46554 ) ( 315e9bc ) editor: Show resolved rules in their own section of the migration report ( #46640 ) ( 1e9b4de ) OpenAI Chat Model Node: Update default model to gpt-6.1-terra ( #46603 ) ( d80f056 ) Assets 2 Loading Uh oh! There was an error while loading. Please reload this page . -->",
+  "og_image": "page-og.png"
+ },
+ "reactions": [],
+ "quotes": [],
+ "query": "n8n stable since:2026-12-06 -filter:replies lang:en"
+}
