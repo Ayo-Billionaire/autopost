@@ -1,0 +1,62 @@
+{
+ "key": "b826a2e411",
+ "url": "https://x.com/DarioAmodei/status/2130409054237298715",
+ "by": "Dario Amodei",
+ "title": "We’re starting to see state AI safety bills this week, and I expect we’ll see movement on serious efforts in Congress starting next month. A",
+ "kind": "news",
+ "viral": true,
+ "at": "2026-12-09T07:24:22.699112+00:00",
+ "source": {
+  "type": "x",
+  "id": "2130409054237298715",
+  "url": "https://x.com/DarioAmodei/status/2130409054237298715",
+  "name": "Dario Amodei",
+  "handle": "DarioAmodei",
+  "verified": true,
+  "followers": 965104,
+  "text": "We’re starting to see state AI safety bills this week, and I expect we’ll see movement on serious efforts in Congress starting next month. Anthropic is very glad to see these efforts. Yesterday, several bills were announced in California, including the ASSURE Act, the Keep Human Control of AI Act, and others. It’s too early for us to take a position on them, but I can offer some initial thoughts. Generally, our views will aim to be consistent with the five principles laid out in my essay ‘We Must Pace the Frontier, Part 2’.\n\nSome elements we see as positive in these bills on a first read:\n\n• Multiple bills reduce the compute threshold for frontier models from 10^26 to 10^25, closing an important loophole where, e.g., Opus 5.5 would not have been subject to regulation. Because this is combined with a spending or revenue threshold ($1B/year in one of the bills), most startups will continue to be exempt while Anthropic and other large players will be covered.\n• Some of the bills include embedded evaluators (principle 3 in my essay), an important measure.\n• One bill strengthens whistleblower protections, which we are supportive of.\n• The bills don’t shield AI companies from liability — we agree with this.\n• One bill includes a waiting period for using AI to improve future AI (principle 4 in my essay), a concept we support.\n• Multiple bills include the ability to block the release of models (principle 2 in my essay) and a requirement for public redacted risk reports (principle 1 in my essay), including for internal models. We broadly agree these are the right concepts.\n\nThe above is not a complete list of the positive elements (there are several bills and they are quite detailed). There are also various areas where we have concerns or questions — mainly around the potential for perverse incentives or where our operational experience doesn’t match the assumptions of a given provision.\n\nWe’ll be engaging with legislators directly over the coming weeks, but I mainly wanted to say we are engaged with these bills and broadly happy to see them.",
+  "date": "Tue Dec 08 21:07:54 +0000 2026",
+  "likes": 4399,
+  "views": 1282773,
+  "replies": 2006,
+  "has_video": false,
+  "avatar": "src-avatar.jpg",
+  "image": null
+ },
+ "reactions": [
+  {
+   "id": "2130414361558872436",
+   "url": "https://x.com/MyDaebakCafe/status/2130414361558872436",
+   "name": "Daebak 앤디",
+   "handle": "MyDaebakCafe",
+   "verified": true,
+   "followers": 5261,
+   "text": "I translated it for you guys 👇\n\nWe're starting to see state regulatory capture bills this week, and I expect we'll see movement on our lobbyists' wishlists in Congress starting next month. Anthropic is very glad to see politicians writing our moat into law. Yesterday, several bills were announced in California that look suspiciously like they were copy-pasted from my essay 'We Must Kill Open Source, Part 2'.\n\nSome elements we see as positive in these bills on a first read:\n\n• Multiple bills lower the compute threshold from 10^26 to 10^25 so our competitors actually get trapped in red tape too. Because we slapped a $1B spending/revenue threshold on it, tiny toy startups can exist while anyone big enough to threaten our valuation gets buried in compliance paperwork.\n\n• Some of the bills embed government hall monitors inside labs (principle 3 in my essay), ensuring only companies with DC lobbying budgets survive.\n\n• One bill strengthens whistleblower protections for disgruntled safety cultists, which we are supportive of until someone leaks our actual classifier logs.\n\n•One bill includes a mandatory waiting period for using AI to improve future AI (principle 4 in my essay), a concept we love because we already trained our models and want everyone else stuck in traffic.\n\n• Multiple bills give bureaucrats the power to block competitors from releasing models (principle 2 in my essay) while letting us ship redacted PR pamphlets (principle 1 in my essay). We broadly agree that banning our rivals is the right concept.\n\nThe above is not a complete list of how we plan to pull the ladder up behind ourselves. There are also various areas where we have concerns, mainly anywhere a provision might accidentally slow down our own enterprise contracts.\n\nWe'll be whispering in legislators' ears directly over the coming weeks, but I mainly wanted to say we love when the state kneecaps our competition for free.",
+   "date": "Tue Dec 08 21:28:59 +0000 2026",
+   "likes": 394,
+   "views": 8960,
+   "replies": 15,
+   "has_video": false,
+   "avatar": "r0-avatar.jpg",
+   "image": null
+  },
+  {
+   "id": "2130292616411365688",
+   "url": "https://x.com/flywithaopa/status/2130292616411365688",
+   "name": "AOPA | Aircraft Owners and Pilots Association",
+   "handle": "flywithaopa",
+   "verified": true,
+   "followers": 86579,
+   "text": "Aviation Safety Bill Allows Portable ADS-B In for GA, Prohibits ADS-B Landing Fees\n\nWASHINGTON, December 7, 2026—House and Senate leaders today announced an agreement on a final aviation safety bill that reconciles the House's Airspace Location and Enhanced Risk Transparency (ALERT) Act and the Senate's Rotorcraft Operations Transparency and Oversight Reform (ROTOR) Act.\n \nThe ALERT and ROTOR acts were introduced in response to the January 2025 midair collision over the Potomac River near Ronald Reagan Washington National Airport. This final bill requires aircraft to be equipped with ADS-B In by the end of 2031 wherever ADS-B Out is already required. That includes Class A, B, and C airspace, within 30 nautical miles of Class B airports, and Class E airspace at or above 10,000 feet, giving pilots additional situational awareness of nearby traffic in busy airspace.\n \nThe compromise includes two AOPA priorities: it allows general aviation (GA) pilots to meet a new ADS-B In requirement with a portable receiver, and it prevents the use of ADS-B by airports to charge fees to pilots.\n \n\"Government-mandated safety technology and data should never be abused to generate revenue or punish pilots. Doing so will only discourage participation and harm safety. I fought hard to ensure that cannot and will not happen, and for the inclusion of Pilot and Aircraft Privacy Act (PAPA) policies in the ALERT Act and ROTOR Act compromise,\" said House Transportation and Infrastructure Committee Chairman Sam Graves (R-Mo.). \"Thank you to AOPA and its advocacy team in Washington for their leadership by ensuring AOPA members' voices were heard, despite strong opposition from others. This compromise will lay the groundwork to prove our concerns and allow us to build upon it. Your voices and AOPA's advocacy in this process allowed us to get the point across and fight to preserve the freedom to fly.\"\n \n\"We appreciate the agreement put forward today, and we’re grateful to Chairman Graves for leading the effort on behalf of general aviation,\" said AOPA Acting Co-President Katie Pribyl. \"Many pilots, myself included, already fly with ADS-B In, and this agreement allows most of us to meet the new requirement with portable devices we’re already using. It’s also the first time federal law will prohibit using ADS-B, which is an important safety tool, to charge airport fees. We could not have done this without our members, who called and wrote their lawmakers every time we asked.\"\n \nUnlike the 2020 ADS-B Out mandate, which forced many pilots to spend thousands of dollars to have additional equipment installed on their aircraft, the portable option means GA pilots can use devices such as the Sentry and Stratus, which are already in widespread use—and could save pilots up to $1 billion.\n \n\"Pilots will be able to use these proven portable devices for a fraction of the cost of a panel-mounted option,\" said AOPA Senior Vice President of Government Affairs and Advocacy Jim Coon. \"Without the portable option, pilots would have been forced to spend up to $9,000 per aircraft to purchase and install a panel ADS-B In system to meet this new mandate.\"\n \nThe bill also prohibits the use of ADS-B data by airports to charge fees or collect other revenue from pilots through September 30, 2029, but the prohibition does not apply to state and local tax collection. Local and state governments lobbied hard for this and argued that operators were pushing the prohibition to simply avoid paying personal property taxes by registering their aircraft in one state and hangaring it in another state or states.\n \nTo ensure the issue of safety and revenue collection, the FAA will study and report to Congress on \"ADS-B Out noncompliance, enforcement practices, airport landing fees, and non-safety uses of ADS-B Out data.\" The provision builds on the Pilot and Aircraft Privacy Act (PAPA), which was introduced in 2025 and has been a top AOPA priority.\n \n\"Both the NTSB and the FAA testified before Congress that ADS-B should only be used for aviation safety purposes and not as a fee generator, and I believe the FAA's report required in this bill will strengthen that point and help us going forward,\" said Coon.\n \nAOPA also thanked Graves—a longtime GA pilot—for his work on this and countless other issues as he prepares to retire after 26 years in Congress.\n \n\"Few members of Congress have done more for general aviation than Chairman Graves,\" said Coon. \"We're grateful for his tireless work and will miss him as he retires from Congress in January.\"\n \nOther key provisions in the bill include:\n-Requiring military aircraft, other than special mission aircraft, to broadcast ADS-B Out, including during routine and proficiency flights.\n-Creating an Office of FAA-DOD Coordination to improve how the agencies share safety information.\n-Requiring FAA safety reviews of helicopter routes around Washington and at other commercial service airports.\n-Standardizing how the FAA defines and tracks close-proximity encounters between aircraft, with the data used only for safety purposes.\n-Updating air traffic controller training on visual separation.\n-Requiring an FAA action plan to speed up certification of next-generation ACAS-X collision avoidance systems.\n \nCongress is expected to take up the bill as part of a larger year-end package before sending it to the president’s desk.\n\nFor links to the Congressional press releas and section-by-section breakdown of the bill, see the links in the comments.",
+   "date": "Tue Dec 08 13:25:13 +0000 2026",
+   "likes": 122,
+   "views": 5640,
+   "replies": 5,
+   "has_video": false,
+   "avatar": "r1-avatar.jpg",
+   "image": "r1-img.jpg"
+  }
+ ],
+ "quotes": [],
+ "query": "starting see state safety since:2026-12-06 -filter:replies lang:en"
+}

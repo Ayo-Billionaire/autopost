@@ -5,11 +5,11 @@
 "motivation": 28,
 "builder": 26,
 "lesson": 22,
-"news": 9
+"news": 12
 },
-"pool_total": 120,
-"booked": 14,
-"next": "2026-12-09T07:00:00Z",
+"pool_total": 123,
+"booked": 13,
+"next": "2026-12-09T11:00:00Z",
 "missed": [],
 "problems": [],
 "rejected": [
@@ -219,7 +219,11 @@
 "https://blog.google/innovation-and-ai/technology/developers-tools/kaggle-ai-evaluation-intensive-course-january-2027/",
 "https://x.com/claudeai/status/2130290328305565878",
 "https://x.com/zapier/status/2130045060779540897",
-"https://elevenlabs.io/docs/changelog/2026/12/7"
+"https://elevenlabs.io/docs/changelog/2026/12/7",
+"https://deepmind.google/blog/nano-banana-3-brings-precise-creative-control-to-your-images/",
+"https://blog.google/products/marketingplatform/analytics/end-of-year-analytics/",
+"https://github.com/anthropics/claude-code/releases/tag/v2.1.340",
+"https://github.com/openai/codex/releases/tag/rust-v0.175.0"
 ],
 "recent": [
 "Before you hire someone for a task, do it yourself for a wee",
@@ -455,7 +459,6 @@
 "A faster AI model for your voice agent can be worse at recov",
 "Split a long instruction file for your AI assistant into a s",
 "When you tell AI helpers to save their results to a file, ch",
-"Claude posted on X that Claude is now on Apple Watch, so you",
 "Decide what you will say when a customer calls your price to",
 "Stop checking what your competitors post and spend that time",
 "Raising your price will cost you some of the customers you h",
@@ -477,7 +480,11 @@
 "Google and Kaggle have opened sign ups for a free five day c",
 "You can now sort your business's transactions, reconcile you",
 "Zapier's new AutomationBench 1.5, a test of which AI models ",
-"ElevenLabs now offers official SDKs, ready made code for con"
+"ElevenLabs now offers official SDKs, ready made code for con",
+"Google's new Nano Banana 3 image model lets you pick out one",
+"Google Analytics now has Ask Advisor, a beta built with Gemi",
+"Claude Code 2.1.340 lets a company's admins lock the effort ",
+"OpenAI's Codex 0.175.0 lets a script start a Codex Cloud tas"
 ],
-"at": "2026-12-09T04:24:16.328Z"
+"at": "2026-12-09T07:24:22.165Z"
 }
