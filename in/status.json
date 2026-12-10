@@ -2,14 +2,14 @@
 "on": true,
 "pool": {
 "opinion": 35,
-"motivation": 27,
+"motivation": 33,
 "builder": 25,
-"lesson": 20,
-"news": 12
+"lesson": 24,
+"news": 14
 },
-"pool_total": 119,
-"booked": 14,
-"next": "2026-12-10T07:00:00Z",
+"pool_total": 131,
+"booked": 13,
+"next": "2026-12-10T11:00:00Z",
 "missed": [],
 "problems": [],
 "rejected": [
@@ -225,7 +225,13 @@
 "https://github.com/anthropics/claude-code/releases/tag/v2.1.340",
 "https://github.com/openai/codex/releases/tag/rust-v0.175.0",
 "https://x.com/AnthropicAI/status/2130380794904317956",
-"https://blog.google/products-and-platforms/products/search/nano-banana-3-search/"
+"https://blog.google/products-and-platforms/products/search/nano-banana-3-search/",
+"https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/",
+"https://github.com/anthropics/claude-code/releases/tag/v2.1.341",
+"N26120720",
+"N26121018",
+"N26121020",
+"N26121019"
 ],
 "recent": [
 "Before you hire someone for a task, do it yourself for a wee",
@@ -488,7 +494,19 @@
 "Claude Code 2.1.340 lets a company's admins lock the effort ",
 "OpenAI's Codex 0.175.0 lets a script start a Codex Cloud tas",
 "Anthropic posted on X that a PhD student who studies galaxie",
-"You can now create and edit images right inside Google Searc"
+"You can now create and edit images right inside Google Searc",
+"Google AI Ultra subscribers can now use Gemini 4 models insi",
+"Claude Code 2.1.341 fixes scheduled tasks that sometimes ran",
+"Read a rude message from a customer twice before you reply, ",
+"Write down the kinds of jobs you will not take, and keep tha",
+"Offer your happiest customers the bigger version of what you",
+"Send a customer to a competitor when that competitor suits t",
+"When a customer says your price is too much, offer a smaller",
+"Growing your business will cost you some of the work you enj",
+"Ask an AI chat assistant the questions your buyers would ask",
+"When a customer asks what your monthly maintenance fee cover",
+"Once a customer has settled what they want and asked for you",
+"When someone says their unfinished job is 80 to 90 percent d"
 ],
-"at": "2026-12-10T04:24:20.084Z"
+"at": "2026-12-10T07:24:17.886Z"
 }
