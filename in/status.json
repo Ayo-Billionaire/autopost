@@ -3,12 +3,13 @@
 "pool": {
 "opinion": 35,
 "motivation": 33,
-"builder": 25,
+"builder": 29,
 "lesson": 24,
-"news": 14
+"news": 13,
+"buyers": 1
 },
-"pool_total": 131,
-"booked": 13,
+"pool_total": 135,
+"booked": 14,
 "next": "2026-12-10T11:00:00Z",
 "missed": [],
 "problems": [],
@@ -231,7 +232,12 @@
 "N26120720",
 "N26121018",
 "N26121020",
-"N26121019"
+"N26121019",
+"N26121001",
+"N26121011",
+"N26121022",
+"N26121015",
+"R26121004"
 ],
 "recent": [
 "Before you hire someone for a task, do it yourself for a wee",
@@ -376,6 +382,7 @@
 "Before you pay for a real test of an AI automation, run ever",
 "Google AI posted on X that Gemini 4 Neon is now rolling out ",
 "Advice an AI gave you about a customer goes out of date the ",
+"Google's Gemini API team posted on X that you can now move u",
 "Hand a new helper a whole job from start to finish, not just",
 "Quote a fixed price for the job rather than an hourly rate, ",
 "Put your working hours in the first email you send any new c",
@@ -483,7 +490,6 @@
 "When you write the prompt for an AI agent that runs on a sch",
 "Create every new scheduled AI job switched off.\n\nRun it once",
 "Before you run a deploy script, which pushes your changes li",
-"Google's Gemini API team posted on X that you can now move u",
 "Claude Code 2.1.339 now asks you before a conversation carri",
 "Google and Kaggle have opened sign ups for a free five day c",
 "You can now sort your business's transactions, reconcile you",
@@ -506,7 +512,12 @@
 "Ask an AI chat assistant the questions your buyers would ask",
 "When a customer asks what your monthly maintenance fee cover",
 "Once a customer has settled what they want and asked for you",
-"When someone says their unfinished job is 80 to 90 percent d"
+"When someone says their unfinished job is 80 to 90 percent d",
+"Before you build any job that watches another service, multi",
+"When one bad item makes a whole batch of 25 fail, the batch ",
+"Fire a new follow up step by hand with test inboxes before i",
+"After an AI assistant builds a project board for you, read b",
+"Out of 258 public reviews of automation sellers, 13 said the"
 ],
-"at": "2026-12-10T07:24:17.886Z"
+"at": "2026-12-10T10:24:14.542Z"
 }
