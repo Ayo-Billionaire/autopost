@@ -5,11 +5,11 @@
 "motivation": 32,
 "builder": 29,
 "lesson": 22,
-"news": 13
+"news": 14
 },
-"pool_total": 131,
-"booked": 14,
-"next": "2026-12-10T19:00:00Z",
+"pool_total": 132,
+"booked": 13,
+"next": "2026-12-10T23:00:00Z",
 "missed": [],
 "problems": [],
 "rejected": [
@@ -248,7 +248,8 @@
 "N26121011",
 "N26121022",
 "N26121015",
-"R26121004"
+"R26121004",
+"https://x.com/OpenAI/status/2130769873542205743"
 ],
 "recent": [
 "Before you hire someone for a task, do it yourself for a wee",
@@ -528,7 +529,8 @@
 "Before you build any job that watches another service, multi",
 "When one bad item makes a whole batch of 25 fail, the batch ",
 "Fire a new follow up step by hand with test inboxes before i",
-"After an AI assistant builds a project board for you, read b"
+"After an AI assistant builds a project board for you, read b",
+"OpenAI posted on X that it has published a full technical re"
 ],
-"at": "2026-12-10T16:24:23.586Z"
+"at": "2026-12-10T19:24:22.793Z"
 }

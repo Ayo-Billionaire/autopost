@@ -1,0 +1,19 @@
+{
+ "key": "d6611e3edd",
+ "url": "https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector/",
+ "by": "Google AI",
+ "title": "New updates to SynthID Detector",
+ "kind": "news",
+ "viral": false,
+ "at": "2026-12-10T19:24:23.659765+00:00",
+ "source": {
+  "type": "page",
+  "url": "https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector/",
+  "title": "SynthID Detector adds C2PA content credentials",
+  "text": "New updates to SynthID Detector Dec 10, 2026 SynthID Detector now checks uploaded images, video and audio for C2PA Content Credentials alongside imperceptible SynthID watermarks from Google and partners, including OpenAI, NVIDIA, Kakao, Apple, and new partner HeyGen — giving you more context in one place. Today, Google Cloud is also making the Verify AI API generally available for images, bringing together C2PA Content Credentials and broader AI image detection in a single API. Posted in: Related stories AI Playground is expanding to more countries and languages around the world. Search Search Live adds new visual responses for your voice conversations. By Tejas Mehta Global Network Our work with the Farm Bureau to support U.S. farmers By Daniel Nibarger Developer tools Try your Google AI Ultra plan in eligible coding agents By Seth Odoom & Evan Otero",
+  "og_image": "page-og.png"
+ },
+ "reactions": [],
+ "quotes": [],
+ "query": "Google updates SynthID since:2026-12-07 -filter:replies lang:en"
+}
