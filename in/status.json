@@ -2,14 +2,14 @@
 "on": true,
 "pool": {
 "opinion": 35,
-"motivation": 33,
+"motivation": 32,
 "builder": 29,
-"lesson": 24,
+"lesson": 22,
 "news": 13
 },
-"pool_total": 134,
+"pool_total": 131,
 "booked": 14,
-"next": "2026-12-10T15:00:00Z",
+"next": "2026-12-10T19:00:00Z",
 "missed": [],
 "problems": [],
 "rejected": [
@@ -73,6 +73,18 @@
 "id": "w261125a18",
 "why": [
 "dropped by hand: repeats an earlier idea or states vendor behaviour that may be out of date"
+]
+},
+{
+"id": "w261205a01",
+"why": [
+"news carousel held or refused: slot given to a ready post"
+]
+},
+{
+"id": "w261207a01",
+"why": [
+"news carousel held or refused: slot given to a ready post"
 ]
 }
 ],
@@ -383,11 +395,13 @@
 "Advice an AI gave you about a customer goes out of date the ",
 "Google's Gemini API team posted on X that you can now move u",
 "Out of 258 public reviews of automation sellers, 13 said the",
+"When you put an example sentence inside your instructions to",
+"Have someone who knows the subject check AI written training",
+"Do not let people who have never sold anything tell you your",
 "Hand a new helper a whole job from start to finish, not just",
 "Quote a fixed price for the job rather than an hourly rate, ",
 "Put your working hours in the first email you send any new c",
 "Choose one AI assistant for your whole business and learn it",
-"Do not let people who have never sold anything tell you your",
 "Pay a new helper for one small trial job before you offer th",
 "Every account your business runs on should be in your name, ",
 "Use AI to read your customer complaints and reviews before y",
@@ -428,8 +442,6 @@
 "Do not buy an AI chatbot for your website until you have wri",
 "Pay to automate a job away completely before you pay to make",
 "Record a voice note after each sales call and let AI turn it",
-"When you put an example sentence inside your instructions to",
-"Have someone who knows the subject check AI written training",
 "Checking that the numbers in a report add up does not prove ",
 "Give each AI helper only the instructions its one job needs.",
 "Shortening a voice agent's prompt by 25% will not make it an",
@@ -518,5 +530,5 @@
 "Fire a new follow up step by hand with test inboxes before i",
 "After an AI assistant builds a project board for you, read b"
 ],
-"at": "2026-12-10T13:24:19.657Z"
+"at": "2026-12-10T16:24:23.586Z"
 }
