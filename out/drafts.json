@@ -1,13 +1,5 @@
 [
  {
-  "id": "w261125c14",
-  "lane": "lesson",
-  "seed": "L1694",
-  "text": "Once someone corrects a generated document by hand, running the tool that made it again will wipe every correction without any warning.\n\nKeep the hand edited copy as the master and compare each new version against it.",
-  "means": "Regenerating a file erases manual fixes silently, so treat the corrected copy as the original and check fresh output against it.",
-  "at": "2026-11-25T16:45:09Z"
- },
- {
   "id": "w261125c15",
   "lane": "lesson",
   "seed": "N25112512",
@@ -1527,5 +1519,13 @@
   "text": "Out of 258 public reviews of automation sellers, 13 said the work came out exactly as they asked or needed, and all 13 gave 5 out of 5.\n\nSo write down what the finished automation must do before you hire anyone, because that list is what you will judge the work against.",
   "means": "Buyers who are clear about requirements end up happiest, so prepare a written description of the result before hiring a builder.",
   "at": "2026-12-10T04:47:00Z"
+ },
+ {
+  "id": "w261210b01",
+  "lane": "news",
+  "url": "https://x.com/OpenAI/status/2130769873542205743",
+  "text": "OpenAI posted on X that it has published a full technical report on the energy and water used to answer a typical ChatGPT or Codex question.\n\nSo when someone quotes you a scary figure about AI and water, you can now check it against the company's own numbers.",
+  "means": "There is now an official study of what one AI answer costs in power and water, useful when staff or customers raise the worry.",
+  "at": "2026-12-10T17:05:00Z"
  }
 ]
