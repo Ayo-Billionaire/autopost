@@ -1,130 +1,5 @@
 [
  {
-  "id": "w261125b20",
-  "lane": "builder",
-  "seed": "L1126",
-  "text": "When an automation writes rows to Google Sheets, add the row first and mark it as written only after that works.\n\nMark it first and a failed Sheets call loses that row for good, because a row marked written is never tried again.",
-  "means": "Order the steps so the record is saved before it is flagged done, otherwise a failure leaves data permanently skipped.",
-  "at": "2026-11-25T14:57:41Z"
- },
- {
-  "id": "w261125b21",
-  "lane": "builder",
-  "seed": "N25112510",
-  "text": "When an AI voice agent must open every call with the same words, set them as its fixed first message instead of a rule in the prompt.\n\nIn one test, an agent followed the prompt rule for its opening only 1 time in 8.",
-  "means": "Put a required greeting in the agent's first message setting, because prompt instructions for exact wording are followed unreliably.",
-  "at": "2026-11-25T14:57:41Z"
- },
- {
-  "id": "w261125b22",
-  "lane": "builder",
-  "url": "https://github.com/n8n-io/n8n/releases/tag/stable",
-  "text": "n8n 2.49.6 makes the new expression engine give the same results as the old one for base64, urlEncode and format.\n\nSo if those expressions gave you different output on the newer engine, update n8n and run the workflow again to check.",
-  "means": "This n8n release fixes mismatched encoding and formatting results, so builders who saw odd output should upgrade and retest.",
-  "at": "2026-11-25T14:57:41Z"
- },
- {
-  "id": "w261125b23",
-  "lane": "buyers",
-  "seed": "R25112501",
-  "text": "Out of 190 public reviews of automation sellers, 7 scored below 4 out of 5, and 3 of those 7 complained about slow delivery.\n\nAnother 8 praised delivery on time or early, so give buyers a date you know you can beat.",
-  "means": "Late delivery drives many poor ratings while punctual work earns praise, so promise realistic deadlines and finish ahead of them.",
-  "at": "2026-11-25T14:57:41Z"
- },
- {
-  "id": "w261125c01",
-  "lane": "motivation",
-  "text": "Answer an angry customer with a phone call rather than a longer written reply.\n\nMost anger in a message comes from how it was read, and your voice fixes that faster than more careful words.",
-  "means": "Tone causes most written disputes, so ring upset customers instead of drafting long replies, and settle things by speaking.",
-  "at": "2026-11-25T16:45:09Z"
- },
- {
-  "id": "w261125c02",
-  "lane": "motivation",
-  "text": "If a customer needs several meetings before they buy, turn up to every one with the same care.\n\nA slow yes pays exactly the same invoice as a quick one.",
-  "means": "Customers who take time to decide are worth the same money, so keep giving them full attention instead of losing patience.",
-  "at": "2026-11-25T16:45:09Z"
- },
- {
-  "id": "w261125c03",
-  "lane": "motivation",
-  "text": "Before you finish work today, write down the name of the first customer you will contact tomorrow.\n\nYou will start the morning with a sales message instead of a slow hour deciding what to do.",
-  "means": "Choosing tonight who you will reach out to first removes morning hesitation and puts selling at the top of your day.",
-  "at": "2026-11-25T16:45:09Z"
- },
- {
-  "id": "w261125c04",
-  "lane": "motivation",
-  "text": "Spend time with owners whose businesses are a size bigger than yours.\n\nThe problems they complain about are the ones you will meet next, and hearing them early lets you prepare.",
-  "means": "Talking with slightly larger businesses shows you upcoming trouble ahead of time, so you can get ready before it reaches you.",
-  "at": "2026-11-25T16:45:09Z"
- },
- {
-  "id": "w261125c05",
-  "lane": "motivation",
-  "text": "A lost quote tells you something, so ask the customer what made them choose someone else.\n\nPut their answer into your next quote, because the reason you lost is usually something you can change.",
-  "means": "Treat a rejected proposal as feedback, find out why it lost, and adjust your following proposals using that reason.",
-  "at": "2026-11-25T16:45:09Z"
- },
- {
-  "id": "w261125c06",
-  "lane": "motivation",
-  "text": "If you keep getting customers you do not enjoy working with, change where you find customers before you change anything else.\n\nThe place you advertise decides who answers.",
-  "means": "Unwanted customers usually come from the channel you use, so move your marketing elsewhere before rethinking prices or services.",
-  "at": "2026-11-25T16:45:09Z"
- },
- {
-  "id": "w261125c07",
-  "lane": "opinion",
-  "text": "Answer your own phone for the first month of any new service you sell.\n\nThe questions customers ask in that month become the training for whoever you hire to take the calls later.",
-  "means": "Handle early enquiries personally so you learn what buyers want to know, then teach a future employee from those real conversations.",
-  "at": "2026-11-25T16:45:09Z"
- },
- {
-  "id": "w261125c08",
-  "lane": "opinion",
-  "text": "Add a rush fee to any job a customer wants sooner than your normal turnaround.\n\nThe evenings you give up to finish it early have a cost, and customers who truly need speed will pay it.",
-  "means": "Faster delivery takes your personal time, so price it separately and let urgent buyers cover that extra effort.",
-  "at": "2026-11-25T16:45:09Z"
- },
- {
-  "id": "w261125c09",
-  "lane": "opinion",
-  "text": "Choose one AI assistant for your whole business and learn it properly before you pay for a second.\n\nSeveral half learned tools just give you several different kinds of mistake to check.",
-  "means": "Master a single AI product across the company first, since juggling many unfamiliar ones multiplies the errors you must catch.",
-  "at": "2026-11-25T16:45:09Z"
- },
- {
-  "id": "w261125c10",
-  "lane": "opinion",
-  "text": "Put your working hours in the first email you send any new customer.\n\nA customer who knows them from the start does not feel ignored when you leave a message unanswered at night.",
-  "means": "Tell buyers early when you are available, so evening silence reads as normal rather than neglect and trust stays intact.",
-  "at": "2026-11-25T16:45:09Z"
- },
- {
-  "id": "w261125c11",
-  "lane": "opinion",
-  "text": "Hand a new helper a whole job from start to finish, not just the dull steps you want gone.\n\nSomeone who only does the boring half never learns why it matters, so they cannot spot when it goes wrong.",
-  "means": "Give staff complete tasks so they understand the purpose behind each step and can notice problems you would otherwise miss.",
-  "at": "2026-11-25T16:45:09Z"
- },
- {
-  "id": "w261125c12",
-  "lane": "lesson",
-  "seed": "L0563",
-  "text": "When you ask an AI to redo a draft, give it every correction you have made so far, plus the draft you turned down.\n\nPass on only your newest complaint and it fixes that one while the earlier mistakes come back.",
-  "means": "Each revision request to an assistant should carry all past feedback and the rejected version, or old errors quietly return.",
-  "at": "2026-11-25T16:45:09Z"
- },
- {
-  "id": "w261125c13",
-  "lane": "lesson",
-  "seed": "L0486",
-  "text": "A blank box in an AI writing template does not stay blank, because the AI may fill it with a story it made up.\n\nWhen a template asks ChatGPT to write about you, fill in every part it reads from.",
-  "means": "Missing details in a prompt invite invented facts, so complete every field a template uses before letting the assistant write.",
-  "at": "2026-11-25T16:45:09Z"
- },
- {
   "id": "w261125c14",
   "lane": "lesson",
   "seed": "L1694",
@@ -1522,5 +1397,135 @@
   "text": "You can now create and edit images right inside Google Search with Nano Banana 3, Google's newest image model.\n\nTap the plus button in the Search box to upload a photo and change it, and it works for signed in users aged 18 or over wherever AI Mode is available.",
   "means": "Owners can mock up product shots or shop changes from a normal Google search, without opening a separate design app or learning new software.",
   "at": "2026-12-09T16:42:16Z"
+ },
+ {
+  "id": "w261210a01",
+  "lane": "news",
+  "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/",
+  "text": "Google AI Ultra subscribers can now use Gemini 4 models inside other coding agents, such as Amp, OpenCode and Pi, in a pilot that runs until the 9th of January 2027.\n\nIt comes with a separate monthly allowance, so your usual Gemini app limits stay the same.",
+  "means": "People paying for Google's top plan can try its newest models in the coding apps they already prefer, without spending their normal allowance.",
+  "at": "2026-12-10T04:47:00Z"
+ },
+ {
+  "id": "w261210a02",
+  "lane": "news",
+  "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.341",
+  "text": "Claude Code 2.1.341 fixes scheduled tasks that sometimes ran in several sessions at once.\n\nSo a job you set to run on a timer no longer risks doing its work twice, and it also runs in a background session after that session restarts.",
+  "means": "Anyone running timed jobs in Claude Code should update, because the duplicate runs that could send or change things twice are now fixed.",
+  "at": "2026-12-10T04:47:00Z"
+ },
+ {
+  "id": "w261210a03",
+  "lane": "motivation",
+  "text": "Read a rude message from a customer twice before you reply, and answer only the question inside it.\n\nThe bad mood belongs to them, but the reply with your name on it stays in their inbox for good.",
+  "means": "Stay calm with difficult customers by replying to what they actually need, since your written words outlast their temper.",
+  "at": "2026-12-10T04:47:00Z"
+ },
+ {
+  "id": "w261210a04",
+  "lane": "motivation",
+  "text": "Write down the kinds of jobs you will not take, and keep that list where you can see it.\n\nA slow week makes every bad job look tempting, so decide in a calm week rather than a desperate one.",
+  "means": "Set your limits on unsuitable work ahead of time, so money worries do not push you into jobs you will regret.",
+  "at": "2026-12-10T04:47:00Z"
+ },
+ {
+  "id": "w261210a05",
+  "lane": "motivation",
+  "text": "Offer your happiest customers the bigger version of what you already do for them.\n\nThey already trust your work, so asking them is far easier than finding a stranger who might say yes.",
+  "means": "Grow sales by going back to satisfied buyers with a larger offer, instead of spending all your effort chasing new people.",
+  "at": "2026-12-10T04:47:00Z"
+ },
+ {
+  "id": "w261210a06",
+  "lane": "motivation",
+  "text": "Send a customer to a competitor when that competitor suits the job better.\n\nYou lose one job, but people remember who was honest with them when the next job comes up.",
+  "means": "Turning away work that fits someone else better builds trust, and trust brings people back later with work that suits you.",
+  "at": "2026-12-10T04:47:00Z"
+ },
+ {
+  "id": "w261210a07",
+  "lane": "motivation",
+  "text": "When a customer says your price is too much, offer a smaller job at the same rate instead of a lower price.\n\nA discount tells them your price was never real, but a smaller job keeps your price and still lets them start.",
+  "means": "Protect your rates by cutting the size of the work rather than the price whenever someone says they cannot afford it.",
+  "at": "2026-12-10T04:47:00Z"
+ },
+ {
+  "id": "w261210a08",
+  "lane": "motivation",
+  "text": "Growing your business will cost you some of the work you enjoy most.\n\nSomeone else will have to do it while you sell and manage, so accept that before you hire rather than after.",
+  "means": "Expanding means letting go of favourite tasks, and being ready for that makes hiring and handing over much smoother.",
+  "at": "2026-12-10T04:47:00Z"
+ },
+ {
+  "id": "w261210a09",
+  "lane": "lesson",
+  "seed": "N26120720",
+  "text": "Ask an AI chat assistant the questions your buyers would ask, and see whether it names your business.\n\nWhen I asked two of them 44 such questions, my business came up in 0 answers.\n\nLog out before you test, because a chat that remembers you will lean towards you.",
+  "means": "Buyers now ask chatbots for recommendations, so check honestly whether those chatbots know you exist, and fix your presence if not.",
+  "at": "2026-12-10T04:47:00Z"
+ },
+ {
+  "id": "w261210a10",
+  "lane": "lesson",
+  "seed": "N26121018",
+  "text": "When a customer asks what your monthly maintenance fee covered, answer with what you actually did.\n\nName each safeguard and what it protects them from, and give the number of runs and errors for that month.",
+  "means": "A customer questioning a recurring charge wants proof of value, so show concrete protections and real activity figures instead of reassurance.",
+  "at": "2026-12-10T04:47:00Z"
+ },
+ {
+  "id": "w261210a11",
+  "lane": "lesson",
+  "seed": "N26121020",
+  "text": "Once a customer has settled what they want and asked for your price, give them one number.\n\nWrite the unknowns into the quote as plain assumptions, and if the risk worries you, split the payment into stages rather than cutting the price.",
+  "means": "Do not stall or hedge when someone is ready to buy, and handle uncertainty through stated conditions and staged payments.",
+  "at": "2026-12-10T04:47:00Z"
+ },
+ {
+  "id": "w261210a12",
+  "lane": "lesson",
+  "seed": "N26121019",
+  "text": "When someone says their unfinished job is 80 to 90 percent done, do not price the rest from that.\n\nIf it were nearly done they would point at one broken part, so price from what actually works today.",
+  "means": "Taking over someone else's half done work needs your own inspection, because their estimate of progress will usually be too hopeful.",
+  "at": "2026-12-10T04:47:00Z"
+ },
+ {
+  "id": "w261210a13",
+  "lane": "builder",
+  "seed": "N26121001",
+  "text": "Before you build any job that watches another service, multiply its calls per run by its runs per month.\n\nOne watcher called a vendor API 3 times every 30 minutes, used up the 2,000 calls a month on its key and stopped the very work it was meant to watch.",
+  "means": "Monitoring can starve the thing it monitors, so budget API usage for a watcher before switching it on.",
+  "at": "2026-12-10T04:47:00Z"
+ },
+ {
+  "id": "w261210a14",
+  "lane": "builder",
+  "seed": "N26121011",
+  "text": "When one bad item makes a whole batch of 25 fail, the batch can retry forever and nothing gets through.\n\nRetry a failed batch one item at a time and set the failures aside, so the good items still go out.",
+  "means": "Split failed groups into single retries, so one broken record cannot hold every other record hostage.",
+  "at": "2026-12-10T04:47:00Z"
+ },
+ {
+  "id": "w261210a15",
+  "lane": "builder",
+  "seed": "N26121022",
+  "text": "Fire a new follow up step by hand with test inboxes before its first real run.\n\nOne such test showed every follow up would have gone to our own inbox, because a reply goes to whoever sent the last message on the thread.",
+  "means": "Run new email sequences yourself with dummy addresses, since reply threading can quietly send messages to the wrong person.",
+  "at": "2026-12-10T04:47:00Z"
+ },
+ {
+  "id": "w261210a16",
+  "lane": "builder",
+  "seed": "N26121015",
+  "text": "After an AI assistant builds a project board for you, read back every column and automation it made.\n\nOne build had the same column twice and automations nobody asked for, and they were only found a day later.",
+  "means": "Treat anything an AI set up as unchecked until you have inspected each part it created yourself.",
+  "at": "2026-12-10T04:47:00Z"
+ },
+ {
+  "id": "w261210a17",
+  "lane": "buyers",
+  "seed": "R26121004",
+  "text": "Out of 258 public reviews of automation sellers, 13 said the work came out exactly as they asked or needed, and all 13 gave 5 out of 5.\n\nSo write down what the finished automation must do before you hire anyone, because that list is what you will judge the work against.",
+  "means": "Buyers who are clear about requirements end up happiest, so prepare a written description of the result before hiring a builder.",
+  "at": "2026-12-10T04:47:00Z"
  }
 ]
