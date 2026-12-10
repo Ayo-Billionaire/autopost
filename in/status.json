@@ -3,12 +3,12 @@
 "pool": {
 "opinion": 35,
 "motivation": 32,
-"builder": 29,
+"builder": 28,
 "lesson": 22,
 "news": 14
 },
-"pool_total": 132,
-"booked": 13,
+"pool_total": 131,
+"booked": 14,
 "next": "2026-12-10T23:00:00Z",
 "missed": [],
 "problems": [],
@@ -399,6 +399,7 @@
 "When you put an example sentence inside your instructions to",
 "Have someone who knows the subject check AI written training",
 "Do not let people who have never sold anything tell you your",
+"An AI voice agent named an office the caller never mentioned",
 "Hand a new helper a whole job from start to finish, not just",
 "Quote a fixed price for the job rather than an hourly rate, ",
 "Put your working hours in the first email you send any new c",
@@ -422,7 +423,6 @@
 "Pause new work for any customer whose last invoice is overdu",
 "Tell customers when an AI wrote the reply they are reading.\n",
 "Say no to a job you cannot finish on time, even when you nee",
-"An AI voice agent named an office the caller never mentioned",
 "When the same problem comes up in every team meeting, stop s",
 "Before you add a new service, write one sentence saying why ",
 "Sell the smallest useful version of your service first, such",
@@ -532,5 +532,5 @@
 "After an AI assistant builds a project board for you, read b",
 "OpenAI posted on X that it has published a full technical re"
 ],
-"at": "2026-12-10T19:24:22.793Z"
+"at": "2026-12-10T22:24:14.231Z"
 }

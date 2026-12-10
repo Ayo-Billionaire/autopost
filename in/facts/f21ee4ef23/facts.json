@@ -1,0 +1,52 @@
+{
+ "key": "f21ee4ef23",
+ "url": "https://openai.com/index/reconstructing-molecular-structures-with-ai",
+ "by": "OpenAI",
+ "title": "Reconstructing molecular structures with AI",
+ "kind": "news",
+ "viral": false,
+ "at": "2026-12-10T22:24:15.023831+00:00",
+ "source": {
+  "type": "page",
+  "url": "https://openai.com/index/reconstructing-molecular-structures-with-ai",
+  "title": "Reconstructing molecular structures with AI | OpenAI",
+  "text": "OpenAI December 10, 2026 Research Publication Reconstructing molecular structures with AI Benchmark suggests GPT‑6.2 Astra can reconstruct molecular structures from experimental cryo-electron microscopy data, demonstrating results comparable to those of experts. Read the preprint (opens in a new window) Share Accelerating breakthroughs across life sciences will be a defining impact of AGI. If developed and deployed effectively, AI has the potential to amplify the work of scientists and help bring new medicines to patients faster. Benchmarks are critical to understanding where AI can contribute and where further improvements are needed. We are introducing CryoAnalysisBench, focused on understanding how GPT‑6.2 Astra can contribute to the study of molecular structures, work that underpins drug discovery work across the industry. The research specifically looks at where AI agents built on these frontier models have practical utility. Introducing CryoAnalysisBench Understanding biological processes and disease depends on knowing the structures of the molecules that underpin them. Scientists use cryo-electron microscopy (cryo-EM) to visualize large molecular structures of biological complexes in near-native conditions. Turning microscope data into a structure requires substantial computation and expert judgment. Analyzing cryo-EM data can take weeks, limiting how quickly scientists can turn experimental data into biological understanding. In this blog, we are demonstrating the capability of AI agents to independently carry out much of the cryo-EM analysis. GPT‑6.2 Astra can reconstruct density maps from raw microscope movies and build atomic models from supplied maps and protein sequences. GPT‑6.2 Astra approached or matched the performance of experts without relying on specialized software such as RELION or Coot, suggesting that the GPT‑6.2 family of models has intrinsic reasoning capabilities over raw cryo-EM data. Rather than relying on established cryo-EM software, Astra developed its own computational methods, writing code and using intermediate results to guide its analysis. It processed thousands of raw movies, performed motion correction, picked and classified particles, and refined densities and atomic models. On some datasets, it completed analyses in just a few hours. To assess these capabilities systematically, we built CryoAnalysisBench with Ligo Biosciences: a benchmark of 100 tasks that span map reconstruction, atomic model building, and local resolution improvement. CryoAnalysisBench evaluates the agents’ outputs against expert-produced structures across a diverse set of molecular complexes. Agentic cryo-EM analysis with GPT‑6.2 Astra Cryo-EM allows scientists to determine molecular structures by imaging particles in a thin layer of ice. The microscope records noisy, two-dimensional images of particles in different orientations. To reconstruct a density map, scientists must recover the molecule’s structure from terabytes of noisy images. They repeatedly inspect intermediate results and adjust the analysis, deciding which particles to retain, which symmetries to apply and whether further refinement improves the map. Once the map is sufficiently detailed, scientists can build an atomic model that fits the density, describing the positions of individual atoms within the molecular complex. These steps require substantial computation and expert judgment, and can take weeks of work. One of GPT‑6.2 Astra’s trajectories, from raw microscope movies of the 20S proteasome to a 2.2 Å map that matches the experts’ resolution. Astra completes an end-to-end map reconstruction in hours, writing its own code for each step. We asked GPT‑6.2 Astra to autonomously reconstruct density maps from raw microscope movies and build atomic models from supplied maps and protein sequences. We explored how AI agents analyze data with and without specialized cryo-EM software, allowing us to test both their ability to use existing tools and their a",
+  "og_image": "page-og.png"
+ },
+ "reactions": [
+  {
+   "id": "2131129311134650805",
+   "url": "https://x.com/OpenAI/status/2131129311134650805",
+   "name": "OpenAI",
+   "handle": "OpenAI",
+   "verified": true,
+   "followers": 5612864,
+   "text": "GPT-6.2 Astra wrote its own software to analyze raw cryo-electron microscopy images into a 3D map of a protein in hours—an analysis that usually takes weeks.\n\nIts maps capture fine molecular details that can help scientists understand how drugs bind to proteins and guide the design of more potent compounds. Accelerating this process could help bring new medicines to patients faster.\n\nWe built CryoAnalysisBench with @ligobiosciences to measure how well AI can help scientists turn microscope data into detailed molecular structures. It covers 100 tasks, from reconstructing 3D maps to building models that show where individual atoms sit.\n\nOver time, faster molecular structure reconstruction could give researchers insights into these dynamic interactions and help our understanding of cellular biological processes to deliver promising drug candidates.",
+   "date": "Thu Dec 10 20:49:56 +0000 2026",
+   "likes": 2480,
+   "views": 129627,
+   "replies": 210,
+   "has_video": true,
+   "avatar": "r0-avatar.jpg",
+   "image": "r0-img.jpg"
+  },
+  {
+   "id": "2131128675106214196",
+   "url": "https://x.com/ligobiosciences/status/2131128675106214196",
+   "name": "Ligo Biosciences",
+   "handle": "ligobiosciences",
+   "verified": true,
+   "followers": 676,
+   "text": "Turning terabytes of noisy cryo-EM movies into a 3D structure can take weeks. Together with @OpenAI, we show AI agents can run the analysis autonomously and match expert resolution in hours.\n\n𝗥𝗲𝗰𝗼𝗻𝘀𝘁𝗿𝘂𝗰𝘁𝗶𝗻𝗴 𝗠𝗼𝗹𝗲𝗰𝘂𝗹𝗮𝗿 𝗦𝘁𝗿𝘂𝗰𝘁𝘂𝗿𝗲𝘀 𝘄𝗶𝘁𝗵 𝗔𝗜 🧵",
+   "date": "Thu Dec 10 20:47:25 +0000 2026",
+   "likes": 111,
+   "views": 35457,
+   "replies": 20,
+   "has_video": true,
+   "avatar": "r1-avatar.jpg",
+   "image": "r1-img.jpg"
+  }
+ ],
+ "quotes": [],
+ "query": "OpenAI Reconstructing molecular since:2026-12-07 -filter:replies lang:en"
+}

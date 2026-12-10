@@ -1,5 +1,37 @@
 [
 {
+"url": "https://www.anthropic.com/research/acceleration-in-ai-capabilities",
+"by": "Anthropic",
+"title": "Understanding the acceleration in AI capabilities",
+"at": "2026-12-10T22:00Z",
+"kind": "news",
+"text": "Understanding the acceleration in AI capabilities. Charles I. Jones, Johannes Hermle, Benjamin F. Jones, Anton Korinek, Christopher Tonetti, Peter McCrory The views expressed here are those of the authors and do not necessarily represent the views of Anthropic or The Anthropic Institute. Demis Hassabis has argued recently that humanity is in the \u201c foothills of the singularity \u201d\u2014that we\u2019re likely only a few years away from AI systems that match the full range of human cognitive abilities. Dario Amodei recently warned , along similar lines, that \u201cthe rate of improvement [in AI capabilities] may become staggeringly fast,\u201d at least in the absence of substantial interventions to \u201c pace the frontier .\u201d This language captures the idea that the world is getting closer to what is called \u201crecursive self-improvement\u201d (RSI), in which AI models autonomously build their own successors. In line with these statements, the evidence indicates that Claude is increasingly speeding up AI research . The latest estimates suggest that AI may now be doubling Anthropic\u2019s overall rate of capabilities progress. Under what circumstances should we expect the acceleration in AI progress to continue, and where might it take the world if it does? To answer these questions, we use a state-of-the-art model of AI and R&D. The model features four channels that influence the evolution of AI capabilities: Research inputs: The key inputs that push AI capabilities forward are researchers and the quantity of computing resources (or \u201ccompute\u201d). At any given time, however, these inputs might run into diminishing returns, which would mean that doubling them would result in less than a doubling of AI progress. Ideas get harder to find: Progress, generally speaking, tends to get harder over time as the low-hanging f"
+},
+{
+"url": "https://www.anthropic.com/research/working-papers/2026-04",
+"by": "Anthropic",
+"title": "Recursive Self-Improvement and the Pace of AI Progress",
+"at": "2026-12-10T22:00Z",
+"kind": "news",
+"text": "Recursive Self-Improvement and the Pace of AI Progress. Published Dec 10, 2026 Series No. 2026-04 See version history Abstract This paper uses an economic model of recursive self-improvement (RSI) to interpret the recent acceleration in Anthropic\u2019s version of the Epoch Capabilities Index (AECI), an overall measure of AI performance. In the model, capabilities accelerate when growing research inputs and the feedback from AI automating research outweigh the fact that ideas get harder to find. Absent efforts to pace AI\u2019s progress, we find that the AECI, around 186 today, exceeds 300 by the end of 2028 in 69 percent of the cases we examine. For comparison, this is at least as far above today\u2019s frontier as today\u2019s frontier is above GPT-2, a 2019 model that could barely string together a few coherent sentences. Keywords artificial intelligence, recursive self-improvement, intelligence explosion, automation of research, weak links, ideas getting harder to find JEL codes O31, O32, O33, O38, O41 Citation BibTeX Copy @techreport{jones2026recursive, author = {Jones, Charles I. and Hermle, Johannes and Jones, Benjamin F. and Korinek, Anton and Tonetti, Christopher and McCrory, Peter}, title = {{Recursive self-improvement and the pace of AI progress}}, institution = {The Anthropic Institute}, type = {Working Paper}, number = {2026-04}, year = {2026}, url = {https://www.anthropic.com/research/working-papers/2026-04} } Acknowledgements We are grateful to Joel Becker, Brian Calvert, Francesco Mosconi, Jun Shern Chan, and the economics team at Anthropic for helpful discussions and comments. We used Claude extensively as a research and writing assistant. The views expressed in this paper are those of the authors and do not necessarily represent the views of Anthropic or The Anthropic Ins"
+},
+{
+"url": "https://openai.com/policies/au-privacy-information",
+"by": "OpenAI",
+"title": "Additional privacy information for Australian users",
+"at": "2026-12-10T20:57Z",
+"kind": "news",
+"text": "Additional privacy information for Australian users. OpenAI Select language \u2026 Effective date: December 10, 2026 Additional privacy information for Australian users We have provided the following information to give our Australian users transparency about our management of their personal information in accordance with Australian privacy law. Your personal information may be used by our computer programs to support us in managing our relationship with you, including helping us determine: Whether to take an enforcement action on your account, including where we detect fraud, misuse or breaches of our Terms of Use or Usage Policies; Whether to flag potentially harmful activity for review and possible referral to law enforcement or other relevant authorities; Whether we apply age-appropriate protections; and Your access to models and features, your usage limits, and any refund entitlements in accordance with your plan. Your personal information may also be used by our computer programs to personalise our services for you, including providing tailored responses and advertising. The kinds of personal information we may use include: Your account details and settings, including your inferred age; Your usage data such as login activity and location, device and IP address information; Any identity or verification information you provide; Your prompts, uploaded files, conversation history, saved memories and custom instructions (which may include sensitive information); and Your payment and transaction information."
+},
+{
+"url": "https://openai.com/index/reconstructing-molecular-structures-with-ai",
+"by": "OpenAI",
+"title": "Reconstructing molecular structures with AI",
+"at": "2026-12-10T20:57Z",
+"kind": "news",
+"text": "Reconstructing molecular structures with AI. OpenAI December 10, 2026 Research Publication Reconstructing molecular structures with AI Benchmark suggests GPT\u20116.2 Astra can reconstruct molecular structures from experimental cryo-electron microscopy data, demonstrating results comparable to those of experts. Read the preprint (opens in a new window) Share Accelerating breakthroughs across life sciences will be a defining impact of AGI. If developed and deployed effectively, AI has the potential to amplify the work of scientists and help bring new medicines to patients faster. Benchmarks are critical to understanding where AI can contribute and where further improvements are needed. We are introducing CryoAnalysisBench, focused on understanding how GPT\u20116.2 Astra can contribute to the study of molecular structures, work that underpins drug discovery work across the industry. The research specifically looks at where AI agents built on these frontier models have practical utility. Introducing CryoAnalysisBench Understanding biological processes and disease depends on knowing the structures of the molecules that underpin them. Scientists use cryo-electron microscopy (cryo-EM) to visualize large molecular structures of biological complexes in near-native conditions. Turning microscope data into a structure requires substantial computation and expert judgment. Analyzing cryo-EM data can take weeks, limiting how quickly scientists can turn experimental data into biological understanding. In this blog, we are demonstrating the capability of AI agents to independently carry out much of the cryo-EM analysis. GPT\u20116.2 Astra can reconstruct density maps from raw microscope movies and build atomic models from supplied maps and protein sequences. GPT\u20116.2 Astra approached or matched the p"
+},
+{
 "url": "https://deepmind.google/blog/accurate-robust-transcription-for-real-world-audio/",
 "by": "Google DeepMind",
 "title": "Accurate, robust transcription for real-world audio",
@@ -200,12 +232,12 @@
 "text": "Manus 2.0 Ranks #1 on DesignArena\u2019s Slides Leaderboard. Introducing Manus 2.0 Product \u00b7 Monday, December 07 Manus 2.0 Ranks #1 on DesignArena\u2019s Slides Leaderboard Manus 2.0 ranked #1 overall on the December 7 slides leaderboard from Intelligence, the team behind DesignArena. Manus earned an Elo rating of 1315, ahead of Claude Opus 5.5 in Claude Code (1311), Playyy (1285) and Gamma 5 (1248). Across more than 2,400 blind comparisons, voters preferred the Manus 2.0 presentation 61.8% of the time . When the two Manus versions went head to head, voters chose 2.0 over 1.6 in 76% of matchups. Manus 1.6 ranked eighth overall with a score of 1199. \ufeff Manus ranked first in four of seven categories Manus led the Corporate, Educational, General Purpose and Social Media categories. It ranked second in Marketing and Medical, and fourth in Technical. In Corporate, voters preferred Manus in 64.2% of matchups. \ufeff Examples of how Manus stands out in the evaluation For a marketing team presenting an ad budget, the numbers on the slide need to match the plan. In one winning deck, Manus charted the split exactly as the brief specified: 60% for Google Ads and 40% for Meta Ads. It also flagged a missing worksheet rather than inventing the social posts it was supposed to contain. In a separate market research deck, Manus put 15 companies in comparison tables and included a source on every slide. That gave the presenter a way to answer two likely questions in the room: how the companies compared and where the figures came from. Why use Manus for Slides Our team has spent a significant amount of time making sure Manus creates high-quality, visually appealing slides that follow your instructions precisely. Create Slides Right Where You Work. Slide decks often come from work you\u2019re already doing, wh"
 },
 {
-"url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.341",
+"url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.345",
 "by": "Claude Code",
-"title": "v2.1.341",
-"at": "2026-12-09T20:25:55Z",
+"title": "v2.1.345",
+"at": "2026-12-10T22:04:55Z",
 "kind": "builder",
-"text": "Claude Code v2.1.341 published 2026-12-09. ## What's changed - Added `customHeadersHelper`, a setting for a command that adds HTTP headers to model requests, for gateways that need a short-lived token - Fixed sessions starting in auto mode when `\"defaultMode\": \"default\"` is at the top level of your managed or user settings; they now start in manual mode - Fixed plugins and skills from your claude.ai account not syncing when `DISABLE_TELEMETRY` or `DO_NOT_TRACK` is set, or when your editor's telemetry is off in VS Code - Fixed remote MCP servers asking you to sign in again after several sessions used them at once, and your answer to a server's question sometimes being lost - Fixed images sometimes being dropped from the conversation - Fixed compaction failing in conversations with many large images, and some turns that read many large files ending with \"Autocompact is thrashing\" - Fixed scheduled tasks sometimes running in several sessions at once, or not running in a background session that was restarted - Fixed background sessions sometimes repeating their first prompt or a tool call after a restart - Fixed background sessions on macOS losing their sign-in and network access after you log out of your Mac; they now restart the next time you open `claude agents` - Fixed auto mode denying some actions on models such as Sonnet 5.5 and Haiku 5.5; its notice about billed safety checks now waits for your answer - Fixed \"Always allow\" rules being asked for again after you accept a plan in the desktop app or an IDE - Fixed resumed sessions sometimes missing earlier messages in `claude -p`, and refusing edits to files that hadn't changed - Fixed `claude -p` printing a blank line, instead of the error, when a built-in comma"
+"text": "Claude Code v2.1.345 published 2026-12-10. ## What's changed - Added a way to resume workflows that failed or that you stopped: press `p` in `/workflows`. Agents that had finished don't run again - Added Shift-click to select text in fullscreen mode without dragging. Click the start, then Shift-click the end. Works in terminals that pass Shift-clicks to Claude Code - Added a notice for subscribers that fast mode draws from usage credits: at startup when it's on, and in `/fast` - Added automatic model switching for messages that safeguards flag as cryptanalysis: Fable 5.2 switches to Fable 5.1, and Opus 5.5 to Opus 5 - Added Workforce Identity (Vertex AI) and Microsoft Entra ID (Foundry) sign-in to `/login`, for organizations managed in Anthropic's Enterprise Admin Console; it replaces gcloud or az - Added `permissions.webFetchAllowRulesSkipAsk` to managed settings: Claude then fetches the sites that you allow without asking, even if a rule makes it ask about all others - Added the managed setting `sandbox.allowManagedExcludedCommandsOnly`: with it, only admins can exclude commands from the sandbox - Added `model` and `context_window.context_window_size` to what tool, permission and Stop hooks receive - Added to OpenTelemetry: `canonical_model`, which names a model the same way on every provider, each request's cost and context window size, and an event for plugins that don't load - Added warnings on Bedrock and Vertex when your region settings don't fit your model, or when only some of your model settings have `[1m]` - Fixed `npm install` on Node.js 18 and 20 installing 2.1.197, a version from June: unless you pin a version, you now get the current one - Fixed conversations staying stuck on \"Prompt is too long\" wh"
 },
 {
 "url": "https://github.com/n8n-io/n8n/releases/tag/v2",
@@ -232,16 +264,6 @@
 "kind": "news",
 "radar": true,
 "text": "Google DeepMind posted on X (35429 likes): Nano Banana 3 is here. \ud83c\udf4c\n\nOur most precise image model yet is built for step-by-step editing - letting you isolate objects, split scenes into layers, and create transparent backgrounds. "
-},
-{
-"url": "https://www.instagram.com/p/DgsuA9UACaA/",
-"by": "evolving.ai",
-"title": "\ud83d\udea8 JUST IN: Google just dropped Nano Banana 3, and it could fundamentally change how we edit AI-generated images.\n\nThe new model can reported",
-"at": "2026-12-08T19:07:58+0000",
-"kind": "news",
-"radar": true,
-"viral": true,
-"text": "evolving.ai carried by the Instagram page evolving.ai (13019 likes): \ud83d\udea8 JUST IN: Google just dropped Nano Banana 3, and it could fundamentally change how we edit AI-generated images.\n\nThe new model can reportedly turn flat images into editable designs, allowing users to move individual objects, change text, adjust colors and edit specific elements without recreating the entire image.\n\nIt can also generate images with transparent backgrounds, produce editable SVG files, upscale images to 8K and maintain better character consistency across multiple edits.\n\nFor designers, this means being able to upload an existing image, separate its elements and make precise chan "
 },
 {
 "url": "https://www.instagram.com/p/Dgsmyrzn0R8/",
@@ -289,5 +311,15 @@
 "radar": true,
 "viral": true,
 "text": "OpenAI posted on X (25389 likes): We\u2019ve gotten a lot of questions about how much power and water ChatGPT uses to answer your questions.\n\nSo we studied it\u2014and we\u2019ve published a full technical report on the energy, water, and greenhouse gas emissions used to answer a typical ChatGPT or Codex query: "
+},
+{
+"url": "https://www.instagram.com/p/DgvgHYLG_gm/",
+"by": "chatgpt",
+"title": "We\u2019ve gotten a lot of questions about how much power and water ChatGPT uses to answer your questions.\n\nSo we studied it\u2014and we\u2019ve published ",
+"at": "2026-12-09T21:04:14+0000",
+"kind": "news",
+"radar": true,
+"viral": true,
+"text": "chatgpt carried by the Instagram page chatgpt (25173 likes): We\u2019ve gotten a lot of questions about how much power and water ChatGPT uses to answer your questions.\n\nSo we studied it\u2014and we\u2019ve published a full technical report on the energy, water, and greenhouse gas emissions used to answer a typical ChatGPT or Codex query.\n\nSee the full report at the link in our bio. "
 }
 ]

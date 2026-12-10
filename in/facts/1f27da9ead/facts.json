@@ -1,0 +1,68 @@
+{
+ "key": "1f27da9ead",
+ "url": "https://www.anthropic.com/research/working-papers/2026-04",
+ "by": "Anthropic",
+ "title": "Recursive Self-Improvement and the Pace of AI Progress",
+ "kind": "news",
+ "viral": false,
+ "at": "2026-12-10T22:24:15.023831+00:00",
+ "source": {
+  "type": "page",
+  "url": "https://www.anthropic.com/research/working-papers/2026-04",
+  "title": "Recursive Self-Improvement and the Pace of AI Progress \\ Anthropic",
+  "text": "Published Dec 10, 2026 Series No. 2026-04 See version history Abstract This paper uses an economic model of recursive self-improvement (RSI) to interpret the recent acceleration in Anthropic’s version of the Epoch Capabilities Index (AECI), an overall measure of AI performance. In the model, capabilities accelerate when growing research inputs and the feedback from AI automating research outweigh the fact that ideas get harder to find. Absent efforts to pace AI’s progress, we find that the AECI, around 186 today, exceeds 300 by the end of 2028 in 69 percent of the cases we examine. For comparison, this is at least as far above today’s frontier as today’s frontier is above GPT-2, a 2019 model that could barely string together a few coherent sentences. Keywords artificial intelligence, recursive self-improvement, intelligence explosion, automation of research, weak links, ideas getting harder to find JEL codes O31, O32, O33, O38, O41 Citation BibTeX Copy @techreport{jones2026recursive, author = {Jones, Charles I. and Hermle, Johannes and Jones, Benjamin F. and Korinek, Anton and Tonetti, Christopher and McCrory, Peter}, title = {{Recursive self-improvement and the pace of AI progress}}, institution = {The Anthropic Institute}, type = {Working Paper}, number = {2026-04}, year = {2026}, url = {https://www.anthropic.com/research/working-papers/2026-04} } Acknowledgements We are grateful to Joel Becker, Brian Calvert, Francesco Mosconi, Jun Shern Chan, and the economics team at Anthropic for helpful discussions and comments. We used Claude extensively as a research and writing assistant. The views expressed in this paper are those of the authors and do not necessarily represent the views of Anthropic or The Anthropic Institute. Any remaining errors are ours. The views expressed in this paper are those of the authors and do not necessarily represent the views of Anthropic or The Anthropic Institute.",
+  "og_image": "page-og.jpg"
+ },
+ "reactions": [
+  {
+   "id": "2130010968424157291",
+   "url": "https://x.com/gavinlweinberg/status/2130010968424157291",
+   "name": "Gavin Weinberg",
+   "handle": "gavinlweinberg",
+   "verified": true,
+   "followers": 5799,
+   "text": "In February, I joined Anthropic to help shape the development of AI for the better. In September, I quit. AI companies are letting AI build itself without a good plan to prevent catastrophe. We need the government to step in to keep the public safe. That’s why I’m so thrilled to be joining Encode, the team at the forefront of pushing for AI guardrails, alongside @j_asminewang  (formerly at OpenAI)!\n\nWhen I joined Anthropic in February, Claude \"led\" under 1% of the company's AI R&D work. By August, a month before I left, it led more than a quarter. Without intervention, this process of recursive self-improvement is on track to produce technology more powerful than all of humanity. We won’t be able to understand it, control it, or ensure it shares our values.\n\nMy former colleagues at Anthropic are talented and well-intentioned. But I now believe the power to get humanity out of this race lies outside any company building superintelligence. AI companies are making world-historic decisions behind closed doors with little external oversight. Even if a company chooses to act responsibly, they have no guarantee their competitors will do the same. Government can do what these companies cannot be trusted to do on their own: set rules that give Americans confidence in their future.\n\nWe may only have months to put these rules in place. Like Paul Christiano, one of the field’s most respected researchers, I think the most likely reason I will die is an AI accident. And given the recent rate of progress, I think AI systems could be powerful enough to cause one by this summer.\n\nOver the last few months, I’ve been speaking with elected officials, and I’m confident they’re well placed to meet the moment. And I've seen that Encode is the right team to support them. They helped pass many of the key AI laws, including California's SB 53, New York's RAISE Act, and Illinois's SB 315. They held OpenAI accountable to its mission through Not For Private Gain. And they co-organized Pacing the Frontier, the letter in which 1,300+ lab employees called on the government to build the tools to pace AI.\n\nOver the next few months, my top priority will be supporting Encode in passing urgent and forceful AI legislation, with an immediate focus on California. To do my work properly, I think it’s important not to have any stake in Anthropic’s financial success, so I am pledging to donate 100% of my Anthropic equity to charity.\n\nResearchers at AI companies have much more power than they realize as both internal and external advocates; now is the time to use it. If you work at an AI company and want lawmakers to hear what you’re seeing at the frontier and how urgent it is that we get significant action, DM me or message me on Signal at gavinw.63!",
+   "date": "Mon Dec 07 18:46:03 +0000 2026",
+   "likes": 3333,
+   "views": 1015722,
+   "replies": 257,
+   "has_video": false,
+   "avatar": "r0-avatar.jpg",
+   "image": null
+  },
+  {
+   "id": "2130135771319320729",
+   "url": "https://x.com/dummerspast39/status/2130135771319320729",
+   "name": "Binkg",
+   "handle": "dummerspast39",
+   "verified": true,
+   "followers": 32997,
+   "text": "We just watched AGI happen tonight, and I don't think anyone is EVER catching Anthropic. They turned Lean into an infinite training data machine for reasoning no human could ever grade. Tonight it's generalizing\n\nLevent Alpöge says days after Riemann Claude helped find ONE definition that unlocked a stack of the hardest unsolved problems ever, worth more combined than the Riemann Hypothesis itself. Claude went through the 41 Lean files and abc is what unlocked the rest. 12 of the other files reuse the abc definitions by name, including the Mordell files and the Skolem file. The Szpiro file has the exact same constant as the abc file, 2^2^2^(12n+90). One of Erdős's biggest open problems is used for a free side result\n\nEvery normal training set hits a wall because humans have to write or grade the data, so models cap out at what humans can understand. With Lean you don't need humans for that. Claude writes reasoning 100x more complex than any human brain can hold, Lean checks every single step, and I'm convinced Anthropic feeds that straight back into training the next model. Every round the model understands logic and the laws of the universe a bit deeper than anything written in human text so it can make huge leaps on its own. Riemann took 40 days, and Levent says this came just a couple days after. Recursive self-improvement is paused right now, but the loop is built and the data is still being generated.",
+   "date": "Tue Dec 08 03:01:58 +0000 2026",
+   "likes": 2800,
+   "views": 342803,
+   "replies": 116,
+   "has_video": false,
+   "avatar": "r1-avatar.jpg",
+   "image": null
+  },
+  {
+   "id": "2130665599273464156",
+   "url": "https://x.com/mauuxbt/status/2130665599273464156",
+   "name": "mauu",
+   "handle": "mauuxbt",
+   "verified": true,
+   "followers": 115,
+   "text": "This is f*cking insane. Jaan Tallinn, the Skype co-founder who was one of Anthropic's earliest investors, just told the BBC:\n\n\"If there isn't action, I'd expect human extinction in the next few years\n\nI don't think any government on this planet has now realized what is actually going to happen in the next few years\"\n\nIn under 3 minutes, he puts the odds of extinction \"between 10 and 90%\" and explains RSI, recursive self-improvement, the point where \"the smartest AIs on this planet will no longer be human created\"\n\nHumans In The Loop → Recursive Self-Improvement → Self-Replicating Data Centers → No Humans\n\nThe man who helped fund the AI race is now asking governments to stop it\n\nThis 3-minute interview is worth more than most $1,000 AI courses\n\nBookmark it and watch it today\n\nThen read the full Harness Engineering article below ↓",
+   "date": "Wed Dec 09 14:07:19 +0000 2026",
+   "likes": 452,
+   "views": 223163,
+   "replies": 92,
+   "has_video": true,
+   "avatar": "r2-avatar.jpg",
+   "image": "r2-img.jpg"
+  }
+ ],
+ "quotes": [],
+ "query": "Anthropic Recursive Self-Improvement since:2026-12-07 -filter:replies lang:en"
+}
