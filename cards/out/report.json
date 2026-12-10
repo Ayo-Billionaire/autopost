@@ -1806,5 +1806,24 @@
   "song": "Giulio Cercato - Level Up",
   "reel_fb": "w261126a06-reel-fb.mp4",
   "fb_music": "bright"
+ },
+ {
+  "id": "w261126b22",
+  "lane": "builder",
+  "ok": true,
+  "why": [],
+  "size": 72,
+  "font": true,
+  "photo": 432,
+  "margin": 134,
+  "text": "An AI voice agent named an office the caller never mentioned in 3 of 6 test chats, even with strict wording in its prompt.\n\nA code check that the office appears in the caller's own words, asking when it does not, fixed it in 3 out of 3 tests.",
+  "at": 1796935345,
+  "reel": "w261126b22-reel.mp4",
+  "reel_sheet": "w261126b22-reel-sheet.jpg",
+  "reel_s": 7.0,
+  "audio_id": "1579921342191993",
+  "song": "Giulio Cercato - Motive (Instrumental)",
+  "reel_fb": "w261126b22-reel-fb.mp4",
+  "fb_music": "pulse"
  }
 ]
