@@ -4,12 +4,12 @@
 "opinion": 35,
 "motivation": 27,
 "builder": 25,
-"lesson": 21,
+"lesson": 20,
 "news": 12
 },
-"pool_total": 120,
+"pool_total": 119,
 "booked": 14,
-"next": "2026-12-10T03:00:00Z",
+"next": "2026-12-10T07:00:00Z",
 "missed": [],
 "problems": [],
 "rejected": [
@@ -369,6 +369,7 @@
 "When a job you handed over comes back wrong, read the instru",
 "Before you pay for a real test of an AI automation, run ever",
 "Google AI posted on X that Gemini 4 Neon is now rolling out ",
+"Advice an AI gave you about a customer goes out of date the ",
 "Hand a new helper a whole job from start to finish, not just",
 "Quote a fixed price for the job rather than an hourly rate, ",
 "Put your working hours in the first email you send any new c",
@@ -403,7 +404,6 @@
 "Never offer unlimited changes in a quote.\n\nSay how many roun",
 "When you buy an automation, pay for a month of support after",
 "Do not let AI write your replies to customer reviews.\n\nA sho",
-"Advice an AI gave you about a customer goes out of date the ",
 "When your automation posts to WordPress, open the site and l",
 "When an AI image or video API gives you a link to your file,",
 "If your web app uses single key shortcuts, make the handler ",
@@ -490,5 +490,5 @@
 "Anthropic posted on X that a PhD student who studies galaxie",
 "You can now create and edit images right inside Google Searc"
 ],
-"at": "2026-12-10T01:24:20.639Z"
+"at": "2026-12-10T04:24:20.084Z"
 }
