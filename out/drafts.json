@@ -1,83 +1,5 @@
 [
  {
-  "id": "w261125c21",
-  "lane": "buyers",
-  "seed": "R25112503",
-  "text": "Only 5 of 190 public reviews of automation sellers praised the seller for testing the automation before handing it over.\n\nSo ask your builder to show you a working test run before you pay the final invoice.",
-  "means": "Testing before delivery is rarely mentioned by buyers, so request a live demonstration of the finished automation before making the last payment.",
-  "at": "2026-11-25T16:45:09Z"
- },
- {
-  "id": "w261126a01",
-  "lane": "motivation",
-  "text": "Read the first quote you ever sent a customer, because it shows how much better at the work you have become since.\n\nIf your quotes today still sound like that one, rewrite them this week around what you can do now.",
-  "means": "Your skills have grown faster than your paperwork, so update how you describe your work to match the level you actually deliver today.",
-  "at": "2026-11-26T04:44:10Z"
- },
- {
-  "id": "w261126a02",
-  "lane": "motivation",
-  "text": "One big customer who pays most of your bills feels safe right up to the week they leave.\n\nGo and win a second customer of the same size while the first one is still happy.",
-  "means": "Depending on a single large account is a hidden danger, so look for another account of similar size before you are forced to.",
-  "at": "2026-11-26T04:44:10Z"
- },
- {
-  "id": "w261126a03",
-  "lane": "motivation",
-  "text": "Nobody will tell people about your best work while you keep quiet about it.\n\nAsk every happy customer for a review on the day you finish the job, while they still remember how it felt.",
-  "means": "Praise from customers fades quickly, so request feedback straight away when they are pleased and let it speak for your business.",
-  "at": "2026-11-26T04:44:10Z"
- },
- {
-  "id": "w261126a04",
-  "lane": "motivation",
-  "text": "Learn enough about your own bookkeeping to read the numbers, even if you pay someone else to keep them.\n\nYou cannot judge the person you hire for a job you do not understand at all.",
-  "means": "Handing over your accounts is fine, but know the basics yourself so you can spot when the person doing them gets it wrong.",
-  "at": "2026-11-26T04:44:10Z"
- },
- {
-  "id": "w261126a05",
-  "lane": "motivation",
-  "text": "When a job you handed over comes back wrong, read the instructions you gave before you blame the person who followed them.\n\nA lot of handover mistakes start with something you knew and never wrote down.",
-  "means": "Poor results from staff often trace back to unclear briefs, so check your own directions first and add the missing detail.",
-  "at": "2026-11-26T04:44:10Z"
- },
- {
-  "id": "w261126a06",
-  "lane": "motivation",
-  "text": "Do not let people who have never sold anything tell you your price is too high.\n\nAsk the customers who already pay you what the work saved them, and set your price from their answer.",
-  "means": "Pricing advice should come from paying buyers, not from friends who have never charged, so base your rate on real customer value.",
-  "at": "2026-11-26T04:44:10Z"
- },
- {
-  "id": "w261126a07",
-  "lane": "opinion",
-  "text": "Quote a fixed price for the job rather than an hourly rate, because your customer is buying the result and not your time.\n\nAn hourly rate also punishes you for getting faster at your own work.",
-  "means": "Charging per outcome rewards skill and speed, while charging per hour earns you less as you improve, so price the finished job.",
-  "at": "2026-11-26T04:44:10Z"
- },
- {
-  "id": "w261126a08",
-  "lane": "opinion",
-  "text": "Do not pay for an automation of a job your team still does in different ways.\n\nAgree on one way to do it by hand first, or the automation will just repeat the confusion faster.",
-  "means": "Settle on a single agreed process with your staff before buying software to run it, otherwise you pay to speed up a mess.",
-  "at": "2026-11-26T04:44:10Z"
- },
- {
-  "id": "w261126a09",
-  "lane": "opinion",
-  "text": "Pay a new helper for one small trial job before you offer them regular work.\n\nYou learn more from how they handle a real task than from anything they say in an interview.",
-  "means": "A short paid test shows how someone actually works, which tells you far more than talk, so try them before committing.",
-  "at": "2026-11-26T04:44:10Z"
- },
- {
-  "id": "w261126a10",
-  "lane": "opinion",
-  "text": "Every account your business runs on should be in your name, even when someone else set it up for you.\n\nIf the builder leaves, you should still be able to log in, pay the bill and hand it to someone new.",
-  "means": "Own the logins and billing for all your software yourself, so nobody walking away can lock you out of your own business.",
-  "at": "2026-11-26T04:44:10Z"
- },
- {
   "id": "w261126a11",
   "lane": "opinion",
   "text": "Use AI to read your customer complaints and reviews before you use it to write your marketing.\n\nIt will show you what customers keep asking for, and that is what your marketing should say.",
@@ -1527,5 +1449,93 @@
   "text": "Search Live in the Google app now shows short steps, comparisons and links on your screen while you talk to it, using the new Gemini 4 Live model.\n\nIt works wherever Google's AI Mode does, so a person asking out loud for a local shop sees a list of stores as they speak.",
   "means": "Spoken searches now come with a list on screen, so local businesses should make sure Google has their details right.",
   "at": "2026-12-11T04:42:19Z"
+ },
+ {
+  "id": "w261211b01",
+  "lane": "pain",
+  "text": "The shop closes, and the real work starts at the kitchen table, packing orders after everyone is in bed.\n\nEvery parcel needs wrapping and a label, and the tape loses its end when you are at your most tired.\n\nThe orders are good news, but that is hard to feel at midnight.",
+  "long": "The shop closes for the day, and then the second shift begins at the kitchen table with a pile of orders that need packing.\n\nEach one gets wrapped, labelled and checked against the order, because a wrong item in the wrong box costs more than the sale was worth.\n\nThe tape loses its end, the printer runs out of labels, and the stack of boxes by the door grows slower than you hoped.\n\nEverything has to be ready before the post office opens, so going to bed waits until the last parcel is sealed.\n\nThe orders are exactly what you wanted when you opened the shop, but at midnight they feel like a second job nobody pays you for.",
+  "means": "Packing orders after hours is a hidden cost of selling online, and naming it helps an owner decide which part to simplify or hand off.",
+  "at": "2026-12-11T06:13:07Z"
+ },
+ {
+  "id": "w261211b02",
+  "lane": "pain",
+  "text": "The job was finished weeks ago, and the money still has not landed in the account.\n\nYou have rewritten the reminder in your head again and again, trying to sound firm without sounding desperate.\n\nThe supplier you owe does not care who owes you.",
+  "long": "The work was done and the customer said they were happy, but weeks later the payment still has not arrived.\n\nThe first invoice went out on time, and the polite nudge after it got no reply at all.\n\nSo you open a blank message, type a line, delete it, and try again with softer words because you do not want to lose them.\n\nWhile you wait, your own bills keep their dates, and the supplier who sold you the materials expects to be paid this month.\n\nThe longer it goes on, the more it feels like you are the one who did something wrong.",
+  "means": "Late payers drain cash and confidence, and an owner who sees the pattern can set clear payment terms before the next job starts.",
+  "at": "2026-12-11T06:13:07Z"
+ },
+ {
+  "id": "w261211b03",
+  "lane": "pain",
+  "text": "A quiet afternoon in the shop turns into opening the sales app every few minutes to see if anything has changed.\n\nNothing has, and the photos for the new listings are still sitting on your phone.",
+  "long": "A slow afternoon starts with one quick look at the sales app, just to check.\n\nThen it becomes a habit, and you are opening it again before you have even put the phone down properly.\n\nThe numbers barely move, because buyers do not shop faster when you watch.\n\nMeanwhile the photos you took for the new listings stay on your phone, and the descriptions you meant to write stay in your head.\n\nThe work that would bring the next sale is exactly the work that refreshing the screen pushes back.",
+  "means": "Checking sales over and over feels like work but changes nothing, so the quiet hours are better spent getting new products online.",
+  "at": "2026-12-11T06:13:07Z"
+ },
+ {
+  "id": "w261211b04",
+  "lane": "pain",
+  "text": "The receipts for the year are in a shoebox, the glovebox and the bottom of a few different bags.\n\nEvery one you cannot find is money you spent and cannot claim back, and the slips that faded in the sun are no help either.\n\nSo the evening goes on sorting crumpled paper by month.",
+  "long": "Somewhere in the house there is a shoebox of receipts, and more are hiding in the car and in old coat pockets.\n\nAll year it felt fine to keep them that way, because the deadline was months off.\n\nNow the bookkeeping has to be done, and every missing slip is something you paid for and cannot claim against your tax.\n\nSome of the paper ones have faded so badly that you cannot read the amount any more.\n\nThe evening you planned for something else goes on laying receipts out across the floor and guessing which month each one belongs to.",
+  "means": "Loose receipts cost owners money at tax time, so a simple habit of keeping them in one place each week saves both cash and evenings.",
+  "at": "2026-12-11T06:13:07Z"
+ },
+ {
+  "id": "w261211b05",
+  "lane": "pain",
+  "text": "Your ten o'clock never turned up, and you had turned away someone else who wanted that exact slot.\n\nThere is no text and no answer when you ring, so you stand there with an empty chair and an hour you cannot sell again.",
+  "long": "Your ten o'clock booking was in the diary, the chair was ready and everything you needed was laid out.\n\nYou had told another customer that slot was taken, because you keep your word to the people who book first.\n\nTen minutes pass, then twenty, and there is no message to say they are running late.\n\nWhen you ring, it goes to voicemail, and the person you turned away has already booked somewhere else.\n\nThat hour is gone for good, because nobody walks in off the street to fill a gap at short notice.",
+  "means": "A missed appointment costs the owner the slot and the customer they turned away, so it is worth deciding now what happens when someone does not show.",
+  "at": "2026-12-11T06:13:07Z"
+ },
+ {
+  "id": "w261211b06",
+  "lane": "fix",
+  "text": "Put a small card in every parcel asking the buyer to share a photo of their order and tag your shop.\n\nPeople like showing off something they have just bought, and the card tells them exactly where to send friends who ask where it came from.",
+  "long": "Print a small card to go in every parcel you send out.\n\nOn it, ask the buyer to share a photo of what they bought and tag your shop when they post it.\n\nPeople enjoy showing off something new, and most of them simply never think of naming the shop unless something reminds them.\n\nWhen a friend asks where it came from, the tag answers for you and sends that friend straight to your page.\n\nSign each card by hand if you have the time, because a few words in your own writing make the whole parcel feel less like a warehouse sent it.",
+  "means": "A printed note inside each order turns happy buyers into people who point their friends to the shop, at almost no cost.",
+  "at": "2026-12-11T06:13:07Z"
+ },
+ {
+  "id": "w261211b07",
+  "lane": "fix",
+  "text": "Add a sign up form for launch news to your profile before your next new product goes live.\n\nThe app decides who sees your launch post, but everyone on that list gets an email from you the morning it goes on sale.",
+  "long": "Before your next new product goes on sale, put a sign up form for launch news on your profile.\n\nKeep the form short, with nothing more than a name and an email address to fill in.\n\nThe social app decides how many of your followers see your launch post, and on a busy day that can be very few.\n\nAn email lands in the inbox of every person who signed up, whatever the app is doing that week.\n\nSo on launch morning you send one short email with the product, the price and where to buy it, and the people who asked to know are the first to hear.",
+  "means": "Owners who collect email addresses ahead of a launch can reach every interested buyer directly instead of hoping a post gets seen.",
+  "at": "2026-12-11T06:13:07Z"
+ },
+ {
+  "id": "w261211b08",
+  "lane": "fix",
+  "text": "If you never put a price slip in the parcel, add one line to your listings saying the order arrives ready to gift.\n\nBuyers shopping for someone else this month want to send it straight to that person, and that line answers their worry before they think to message you.",
+  "long": "Check what goes inside your parcels, and if there is never a price or a receipt in the box, say so in your listings.\n\nA short line saying it arrives ready to gift, with no price inside, is enough.\n\nThis month a lot of your buyers are shopping for someone else and want the parcel to go straight to that person.\n\nWithout that line, some of them hold back, or they order to their own address and post it on again, which costs them time and money.\n\nWith it, they put in the gift address at checkout, and you get one less message asking whether the price will show.",
+  "means": "Telling buyers plainly that an order can go straight to the person receiving it removes a doubt that stops some holiday sales.",
+  "at": "2026-12-11T06:13:07Z"
+ },
+ {
+  "id": "w261211b09",
+  "lane": "fix",
+  "text": "Put your last order date for delivery before the holidays at the top of your shop page and in the order confirmation email.\n\nWrite it as a real date rather than a number of working days, because nobody counts working days in December.",
+  "long": "Look up the last posting days for the delivery services you use, and pick your own last order date a little before them.\n\nPut that date at the top of your shop page where buyers see it before they add anything to the basket.\n\nAdd the same date to your order confirmation email, so the buyer has it in writing as well.\n\nWrite it as a calendar date, because asking people to count working days in December only leads to mistakes.\n\nThe buyers who leave it late then know where they stand, and you are not answering worried messages about missing parcels when you should be resting.",
+  "means": "A clear cutoff date shown before checkout stops disappointed buyers and saves the owner a flood of messages about parcels that will arrive late.",
+  "at": "2026-12-11T06:13:07Z"
+ },
+ {
+  "id": "w261211b10",
+  "lane": "fix",
+  "text": "Ask for a review at the moment the customer says thank you, rather than a week later in an email they will never open.\n\nKeep the review page saved on your phone, so you can send it to them before they have even walked out the door.",
+  "long": "The best time to ask for a review is the moment a customer tells you they are happy with the work.\n\nAt that point the good feeling is fresh, and saying yes costs them nothing.\n\nA week later the same person is busy, the job is a memory, and your email sits unread with the rest.\n\nSave the page where customers leave reviews on your phone, so it takes you seconds to send it.\n\nThen when someone says thank you, reply that it would really help if they shared that in a review, and send the page while they are still standing there.",
+  "means": "Owners get more reviews by asking in person while the customer is pleased, and having the page ready on the phone makes it quick.",
+  "at": "2026-12-11T06:13:07Z"
+ },
+ {
+  "id": "w261211b11",
+  "lane": "fix",
+  "text": "Keep a list of your regulars and roughly how often each of them usually books.\n\nWhen one of them goes quiet for longer than normal, send a short message offering a time this week, because regulars who drift away almost never say goodbye.",
+  "long": "Write down the names of your regular customers and how often each one normally books with you.\n\nA notebook works, and so does a simple spreadsheet or the notes in your booking app.\n\nOnce a week, look down the list for anyone who is overdue compared with their usual gap.\n\nSend each of them a short, friendly message with a couple of free times this week, so booking takes them one reply.\n\nA regular who stops coming rarely tells you why, so this small habit is often the only thing that brings them back before they settle in somewhere else.",
+  "means": "Noticing when a loyal customer has gone quiet, and reaching out with an easy time to book, keeps regulars from slipping away unnoticed.",
+  "at": "2026-12-11T06:13:07Z"
  }
 ]
