@@ -5,11 +5,11 @@
 "motivation": 32,
 "builder": 28,
 "lesson": 22,
-"news": 14
+"news": 13
 },
-"pool_total": 131,
+"pool_total": 130,
 "booked": 14,
-"next": "2026-12-10T23:00:00Z",
+"next": "2026-12-11T03:00:00Z",
 "missed": [],
 "problems": [],
 "rejected": [
@@ -400,6 +400,7 @@
 "Have someone who knows the subject check AI written training",
 "Do not let people who have never sold anything tell you your",
 "An AI voice agent named an office the caller never mentioned",
+"Claude Code 2.1.339 now asks you before a conversation carri",
 "Hand a new helper a whole job from start to finish, not just",
 "Quote a fixed price for the job rather than an hourly rate, ",
 "Put your working hours in the first email you send any new c",
@@ -503,7 +504,6 @@
 "When you write the prompt for an AI agent that runs on a sch",
 "Create every new scheduled AI job switched off.\n\nRun it once",
 "Before you run a deploy script, which pushes your changes li",
-"Claude Code 2.1.339 now asks you before a conversation carri",
 "Google and Kaggle have opened sign ups for a free five day c",
 "You can now sort your business's transactions, reconcile you",
 "Zapier's new AutomationBench 1.5, a test of which AI models ",
@@ -532,5 +532,5 @@
 "After an AI assistant builds a project board for you, read b",
 "OpenAI posted on X that it has published a full technical re"
 ],
-"at": "2026-12-10T22:24:14.231Z"
+"at": "2026-12-11T01:24:23.715Z"
 }

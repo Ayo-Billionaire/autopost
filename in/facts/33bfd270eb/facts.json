@@ -1,0 +1,52 @@
+{
+ "key": "33bfd270eb",
+ "url": "https://www.instagram.com/reel/Dgx9ApQhsxf/",
+ "by": "claudeai",
+ "title": "Claude Duet, a proactive agent for work, is out of research preview.\n\nMuch of the workday goes into keeping track of what’s happening, updat",
+ "kind": "news",
+ "viral": false,
+ "at": "2026-12-11T01:24:24.581678+00:00",
+ "source": {
+  "type": "page",
+  "url": "https://www.instagram.com/reel/Dgx9ApQhsxf/",
+  "title": "Instagram",
+  "text": "",
+  "og_image": "page-og.jpg"
+ },
+ "reactions": [
+  {
+   "id": "2131090969177334183",
+   "url": "https://x.com/claudeai/status/2131090969177334183",
+   "name": "Claude",
+   "handle": "claudeai",
+   "verified": true,
+   "followers": 2158673,
+   "text": "Claude Duet is out of research preview.\n\nIt's a proactive agent for work that checks connected tools like your email and calendar and picks up tasks without waiting to be asked.\n\nAvailable in more than 150 countries for Pro, Max, Ultra, and Team plans, with no waitlist.",
+   "date": "Thu Dec 10 18:17:35 +0000 2026",
+   "likes": 19656,
+   "views": 2843233,
+   "replies": 963,
+   "has_video": true,
+   "avatar": "r0-avatar.jpg",
+   "image": "r0-img.jpg"
+  },
+  {
+   "id": "2131105031025811770",
+   "url": "https://x.com/MystiqueMide/status/2131105031025811770",
+   "name": "MystiqueMide",
+   "handle": "MystiqueMide",
+   "verified": true,
+   "followers": 5067,
+   "text": "so, for a test run, i tried out claude duet. here are some observations so far:\n\n-it’s fast af.\n-runs on opus 5.5 with medium effort.\n-you can create channels.\n-voice mode is surprisingly fast and understandable.\n-it’s proactive.\n-has access to claude code, including remote cloud. i use the remote environment a lot, but haven’t figured out local computer access yet.\n-you can configure it.\n-has access to a wide range of plugins.\n-can launch subagents inside claude code remote.\n\na few limitations i’ve noticed:\n\n>you can’t switch models.\n>you can’t change effort levels.\n\ni’m still exploring it, so this is just my initial experience. \n\ni’ll share more as i put it through different  of my workflows",
+   "date": "Thu Dec 10 19:13:28 +0000 2026",
+   "likes": 244,
+   "views": 38867,
+   "replies": 36,
+   "has_video": false,
+   "avatar": "r1-avatar.jpg",
+   "image": "r1-img.jpg"
+  }
+ ],
+ "quotes": [],
+ "query": "Claude Duet proactive since:2026-12-08 -filter:replies lang:en"
+}

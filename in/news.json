@@ -1,5 +1,21 @@
 [
 {
+"url": "https://www.anthropic.com/news/risk-report-updates",
+"by": "Anthropic",
+"title": "Updating the alignment and AI R&D risk assessments from our August Risk Report",
+"at": "2026-12-11T00:31Z",
+"kind": "news",
+"text": "Updating the alignment and AI R&D risk assessments from our August Risk Report. In August 2026, we published our most recent Risk Report , a regular assessment of the level of catastrophic risk our AI systems pose and what we\u2019re doing to reduce it. Today, we\u2019re publishing two updates to that report to reflect how our newest internal models have changed our assessment of catastrophic risk from both misalignment and automated AI research and development (AI R&D). 1 Alignment. Our latest assessment is that catastrophic risk from misalignment is \u201clow\u201d but has increased since August. In August, we thought the evidence suggested \u201cvery low\u201d risk, although we rated it \u201clow\u201d as a precaution while we analyzed several cybersecurity evaluation incidents. This update is not based on any internal incident or specific observation about alignment-related behavior. Rather, our current best model (referred to as \u201cModel 7\u201d in our updates) is substantially more capable than the models covered by our August Risk Report, which makes it inherently harder than before to be confident in our assessments. In all, our evidence leaves room for a wide range of views about risk, and, as a result, our new assessment partly relies on subjective judgments. Our update details how we\u2019re improving our evaluations and mitigations to address this. We also describe some of that work below. Read the Alignment Risk Update here . Automated R&D. In our August Risk Report, we assessed the catastrophic risk from automating AI R&D\u2014using AI models to train their successors\u2014to be \u201clow.\u201d We now assess the risk to be \u201cuncertain,\u201d by which we mean that we can no longer confidently say that the risk is low, although we think calling it \u201cmedium\u201d or \u201chigh\u201d would be an overstatement. A central reason for the change in our ri"
+},
+{
+"url": "https://www.anthropic.com/news/risk-report-updates",
+"by": "Anthropic",
+"title": "Updating the alignment and AI R&D risk assessments from our August Risk Report",
+"at": "2026-12-11T00:30Z",
+"kind": "news",
+"text": "Updating the alignment and AI R&D risk assessments from our August Risk Report. In August 2026, we published our most recent Risk Report , a regular assessment of the level of catastrophic risk our AI systems pose and what we\u2019re doing to reduce it. Today, we\u2019re publishing two updates to that report to reflect how our newest internal models have changed our assessment of catastrophic risk from both misalignment and automated AI research and development (AI R&D). 1 Alignment. Our latest assessment is that catastrophic risk from misalignment is \u201clow\u201d but has increased since August. In August, we thought the evidence suggested \u201cvery low\u201d risk, although we rated it \u201clow\u201d as a precaution while we analyzed several cybersecurity evaluation incidents. This update is not based on any internal incident or specific observation about alignment-related behavior. Rather, our current best model (referred to as \u201cModel 7\u201d in our updates) is substantially more capable than the models covered by our August Risk Report, which makes it inherently harder than before to be confident in our assessments. In all, our evidence leaves room for a wide range of views about risk, and, as a result, our new assessment partly relies on subjective judgments. Our update details how we\u2019re improving our evaluations and mitigations to address this. We also describe some of that work below. Read the Alignment Risk Update here . Automated R&D. In our August Risk Report, we assessed the catastrophic risk from automating AI R&D\u2014using AI models to train their successors\u2014to be \u201clow.\u201d We now assess the risk to be \u201cuncertain,\u201d by which we mean that we can no longer confidently say that the risk is low, although we think calling it \u201cmedium\u201d or \u201chigh\u201d would be an overstatement. A central reason for the change in our ri"
+},
+{
 "url": "https://www.anthropic.com/research/acceleration-in-ai-capabilities",
 "by": "Anthropic",
 "title": "Understanding the acceleration in AI capabilities",
@@ -184,54 +200,6 @@
 "text": "Millennium expands access to OpenAI models and expertise. OpenAI December 8, 2026 Company Millennium expands access to OpenAI models and expertise Share Millennium, a global alternative investment firm, is deepening its collaboration with OpenAI through a multiyear agreement to expand access to ChatGPT, Codex and OpenAI expertise. The agreement arrives amid accelerating adoption of OpenAI models like GPT\u20116 Astra and GPT\u20116.2 Sol among financial institutions, banks, and hedge funds. Millennium adopted OpenAI models early, and its investment, technology and operations teams have since worked with OpenAI to apply those capabilities to research and analysis, among other complex workflows. This expanded engagement continues the firm\u2019s commitment to making leading commercial AI tools available to its employees. Under the expanded agreement, OpenAI applied AI engineers will continue working with Millennium\u2019s technology and business leaders to identify where OpenAI products and models can build on that momentum and deliver greater impact. The agreement with Millennium adds to OpenAI\u2019s work with financial institutions including the likes of JPMorgan Chase, Synchrony Bank, Morgan Stanley, Evercore, Customers Bank, and more. Partnerships 2026 Author OpenAI Keep reading View all OpenAI and Salesforce expand their partnership Company Dec 2, 2026 OpenAI and AWS expand partnership at re:Invent Company Dec 1, 2026 People must remain in control of the future Company Nov 30, 2026"
 },
 {
-"url": "https://www.anthropic.com/research/working-papers/2026-01",
-"by": "Anthropic",
-"title": "An evidence review of worker retraining",
-"at": "2026-12-07T21:35Z",
-"kind": "news",
-"text": "An evidence review of worker retraining. Published Aug 12, 2026 Series No. 2026-01 See version history Abstract Among experts and the public, worker retraining is the most popular policy for mitigating labor market disruption from AI. In this report, we ask if these efforts would work. We present a targeted review of the evidence on job training and a brief history of key programs. We screened the literature for high-quality randomized trials, drawing on 146 impact estimates from 56 randomized trials conducted in the United States from 1973 to the present. The programs trained job seekers\u2014mostly low-income adults and youth\u2014for positions such as nursing aides, IT support technicians, and welders. On average, they run six months and cost roughly $13,000 per person. Keywords job training, workforce development, meta-analysis JEL codes J24, I38, C93, H43 Citation BibTeX Copy @techreport{roodman2026evidence, author = {Roodman, David and Massenkoff, Maxim}, title = {{An evidence review of worker retraining}}, institution = {The Anthropic Institute}, type = {Working Paper}, number = {2026-01}, year = {2026}, url = {https://www.anthropic.com/research/working-papers/2026-01} } Additional resources Code and data Interactive meta-analysis results Acknowledgements We thank David Fein, Richard Hendra, and Evan Rose for invaluable comments on an earlier draft and Shad Ahmed, Jeremy Avins, Jon Baron, Michael Bernick, Adam Farina, Martha Gimbel, Rebecca Hiscott, Anders Humlum, Benjamin Hyman, Tamara Johnson, Molly Kinder, Sang Lee, Frieda Molina, Kathleen Nazar, Laura Peck, Kerry Persen, Sarah Pollack, Mette Rasmussen, Santi Ruiz, Szymon Sacher, Chase Sackett, Kelsey Schaberg, Monika Tuchowska, Garrett Warfield, Kim Withee, Heather Whitney, Nathan Wilmers, Peter McCrory, and Jack Clark"
-},
-{
-"url": "https://www.anthropic.com/research/working-papers/2026-02",
-"by": "Anthropic",
-"title": "Economic Scenarios for Transformative AI (placeholder SEO title)",
-"at": "2026-12-07T21:35Z",
-"kind": "news",
-"text": "Economic Scenarios for Transformative AI (placeholder SEO title). Published Sep 9, 2026 Series No. 2026-02 Markdown Download With figures (ZIP) See version history Abstract This paper presents a framework for assessing the economic consequences of AI between 2026 and 2030. In the model, AI automates a growing share of cognitive work, raising productivity and displacing workers who must search for jobs in other occupations. The model maps future paths of AI capabilities into implied paths for GDP, the labor share, wages, labor reallocation, and unemployment. We illustrate the framework by considering three scenarios: modest, substantial, and extreme. Under modest change, AI adds less than half a point to GDP growth by 2030 and raises unemployment by a tenth of a point. In the extreme change scenario, AI has transformative effects, with AI performing almost half of today\u2019s cognitive work by 2030. GDP growth then rises to 15 percent per year, the labor share of income falls from 60 to 45 percent, and nearly one in five cognitive workers is unemployed. We also surveyed US adults about their expectations for AI. Views vary widely, but the median respondent\u2019s answers are consistent with our substantial change scenario in which, by 2030, GDP rises by 8 percent and cognitive employment declines by 4 percent. The model offers a structured way to compare possibilities for our economic future under different expectations about AI. Keywords transformative AI, automation, labor share, labor reallocation JEL codes O33, E24, E25, J64, O41 Citation BibTeX Copy @techreport{korinek2026economic, author = {Korinek, Anton and Jones, Charles I. and Sacher, Szymon and Cotter, Tess and McCrory, Peter}, title = {{Economic Scenarios for Transformative AI}}, institution = {The Anthropic Institute"
-},
-{
-"url": "https://www.anthropic.com/research/social-science-rct",
-"by": "Anthropic",
-"title": "Can coding agents accelerate social science?",
-"at": "2026-12-07T20:15Z",
-"kind": "news",
-"text": "Can coding agents accelerate social science?. 01 Introduction Download the PDF . Over the last year, researchers have rapidly adopted coding agents. In March 2026, we launched a randomized controlled trial to study how these coding agents affect social science researchers\u2019 productivity. We recruited researchers who hadn\u2019t yet adopted coding agents and randomly gave 400 of them access to Claude Code. We then surveyed them and a control group over the following six months. We also followed around 250 researchers who had already adopted coding agents. We found: Regular coding agent use among the quantitative social scientists we surveyed increased from 20% in March 2026 to 40% in October 2026. Researchers who had already voluntarily adopted coding agents by the baseline survey produced more research than nonadopters. An automated LLM grader scored their work higher on quality. Researchers randomly given two months of Claude Code were more likely than the control group to use AI for data cleaning (34% vs. 25%), analysis (42% vs. 35%), and robustness checks (39% vs. 28%). After their free months ended, 31% paid for Claude Max, compared with 14% of the control group. Researchers who received Claude Code started 14% more empirical research projects than the control group but\u2014unlike early adopters\u2014hadn\u2019t submitted or posted more papers after six months. Our automated grader scored their work on par with the control group. These null results on research quality and papers submitted or posted could reflect the limited range of research tasks the treated researchers applied coding agents to. Participants reported that data availability and writing, rather than coding and data management, were the key barriers to producing more and better research. Introduction Ambitious promises o"
-},
-{
-"url": "https://blog.google/innovation-and-ai/technology/developers-tools/kaggle-ai-evaluation-intensive-course-january-2027/",
-"by": "Google AI",
-"title": "Join Google and Kaggle\u2019s new AI Evaluation Intensive",
-"at": "2026-12-07T19:44Z",
-"kind": "news",
-"text": "Join Google and Kaggle\u2019s new AI Evaluation Intensive. Join Google and Kaggle\u2019s new AI Evaluation Intensive Dec 07, 2026 | x.com Facebook LinkedIn Mail Copy link Google\u2019s new 5-Day AI Evaluation Intensive with Kaggle runs January 25 to 29, 2027, and registration is now open. Anant Nawalgaria Group Product Manager, Founder of GenAI Intensive Frank Guan Product Marketing Lead, AI Agents Share x.com Facebook LinkedIn Mail Copy link . Inlining them here makes them available in the DOM for the page. --> Your browser does not support the audio element. Listen to article [[duration]] minutes This content is generated by Google AI. Generative AI is experimental Voice Speed Voice Speed 0.75X 1X 1.5X 2X Read AI-generated summary We're teaming up with Kaggle to launch the 5-Day AI Evaluation Intensive, a free course running January 25 to 29, 2027. Designed by our researchers and engineers, it helps developers build rigorous, repeatable tests to evaluate AI agents across any model, framework, or tech stack. Visit our website to sign up and start testing your agents effectively. Summaries were generated by Google AI. Generative AI is experimental. We're launching a free five-day AI evaluation course with Kaggle from January 25 to 29. The course helps developers and engineers build rigorous, repeatable benchmarks for their deployed AI agents. Each day features a whitepaper, companion podcast, codelab, case study, and interactive livestream. You can register on our website today to learn how to test your agents effectively. Summaries were generated by Google AI. Generative AI is experimental. We're teaming up with Kaggle to launch a free five-day course that teaches creators how to test their artificial intelligence tools. Each day features written guides, podcasts, hands-on practice, "
-},
-{
-"url": "https://www.anthropic.com/research/working-papers/2026-03",
-"by": "Anthropic",
-"title": "Coding Agents in the Social Sciences",
-"at": "2026-12-07T19:00Z",
-"kind": "news",
-"text": "Coding Agents in the Social Sciences. Published Dec 7, 2026 Series No. 2026-03 Markdown Download With figures (ZIP) See version history Abstract How are AI coding agents transforming research? Starting in February 2026, we began surveying social scientists about their AI use. Regular use of coding agents increased from 20% to 40% over 6 months. Early adopters of coding agents started more empirical projects and submitted and posted more completed papers. The papers they wrote were higher quality and higher effort according to an automated LLM grader. Are these improvements causal? Among researchers who had not yet adopted coding agents for research, we randomly assigned 400 Claude Code accounts. Six months later, treated researchers use coding agents nearly twice as much even after their free period ended and start more empirical research projects. But they have not finished more papers and the papers' LLM-graded quality and effort measures are indistinguishable from the control group. Treated researchers use AI more for coding and data management. But unlike early adopters, they do not increase use on most non-coding tasks. Nor did treated researchers shift their research time away from coding. These results together suggest that AI acceleration of research may be concentrated among early adopters, and that research tasks for which researchers do not use coding agents dampen effects of coding agents. JEL codes O33, O31, I23, C93 Citation BibTeX Copy @techreport{lyttelton2026coding, author = {Lyttelton, Thomas and Massenkoff, Maxim and Wilmers, Nathan}, title = {{Coding Agents in the Social Sciences}}, institution = {The Anthropic Institute}, type = {Working Paper}, number = {2026-03}, year = {2026}, url = {https://www.anthropic.com/research/working-papers/2026-03} } Ac"
-},
-{
-"url": "https://manus.im/blog/manus-design-arena-slides",
-"by": "Manus",
-"title": "Manus 2.0 Ranks #1 on DesignArena\u2019s Slides Leaderboard",
-"at": "2026-12-07T16:14Z",
-"kind": "news",
-"text": "Manus 2.0 Ranks #1 on DesignArena\u2019s Slides Leaderboard. Introducing Manus 2.0 Product \u00b7 Monday, December 07 Manus 2.0 Ranks #1 on DesignArena\u2019s Slides Leaderboard Manus 2.0 ranked #1 overall on the December 7 slides leaderboard from Intelligence, the team behind DesignArena. Manus earned an Elo rating of 1315, ahead of Claude Opus 5.5 in Claude Code (1311), Playyy (1285) and Gamma 5 (1248). Across more than 2,400 blind comparisons, voters preferred the Manus 2.0 presentation 61.8% of the time . When the two Manus versions went head to head, voters chose 2.0 over 1.6 in 76% of matchups. Manus 1.6 ranked eighth overall with a score of 1199. \ufeff Manus ranked first in four of seven categories Manus led the Corporate, Educational, General Purpose and Social Media categories. It ranked second in Marketing and Medical, and fourth in Technical. In Corporate, voters preferred Manus in 64.2% of matchups. \ufeff Examples of how Manus stands out in the evaluation For a marketing team presenting an ad budget, the numbers on the slide need to match the plan. In one winning deck, Manus charted the split exactly as the brief specified: 60% for Google Ads and 40% for Meta Ads. It also flagged a missing worksheet rather than inventing the social posts it was supposed to contain. In a separate market research deck, Manus put 15 companies in comparison tables and included a source on every slide. That gave the presenter a way to answer two likely questions in the room: how the companies compared and where the figures came from. Why use Manus for Slides Our team has spent a significant amount of time making sure Manus creates high-quality, visually appealing slides that follow your instructions precisely. Create Slides Right Where You Work. Slide decks often come from work you\u2019re already doing, wh"
-},
-{
 "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.345",
 "by": "Claude Code",
 "title": "v2.1.345",
@@ -246,6 +214,14 @@
 "at": "2026-12-10T08:11:15Z",
 "kind": "builder",
 "text": "n8n v2 published 2026-12-10. ## [2.50.9](https://github.com/n8n-io/n8n/compare/n8n@2.50.8...n8n@2.50.9) (2026-12-10) ### Bug Fixes * Bump mysql2, alasql, brace-expansion, domutils and markdown-it ([#46677](https://github.com/n8n-io/n8n/issues/46677)) ([c7a93c1](https://github.com/n8n-io/n8n/commit/c7a93c1813ec284123abccbe38f2282b3635a1a1)) * **core:** Invalidate project-owner cache when global roles change ([#46933](https://github.com/n8n-io/n8n/issues/46933)) ([1b2d22a](https://github.com/n8n-io/n8n/commit/1b2d22af193a0a8f3968b8544ad8f21a10bc9326)) * **core:** Release Postgres connection when session setup fails ([#46251](https://github.com/n8n-io/n8n/issues/46251)) ([7c2ea57](https://github.com/n8n-io/n8n/commit/7c2ea5779b10180dfde5a7e73b10f589c0542668)) * **editor:** Collapse resolved rules in the migration report by default ([#46705](https://github.com/n8n-io/n8n/issues/46705)) ([8ebc0dc](https://github.com/n8n-io/n8n/commit/8ebc0dc87c92b1815bab8931c2e1db329394c997)) * **editor:** Leave hidden archived workflows out of migration rule quick filter counts ([#46556](https://github.com/n8n-io/n8n/issues/46556)) ([48b256c](https://github.com/n8n-io/n8n/commit/48b256c8d205f5a7be7d6998b015f60cebe20802)) * **editor:** Render shared and global credential indicators as badges ([#46848](https://github.com/n8n-io/n8n/issues/46848)) ([6ca2534](https://github.com/n8n-io/n8n/commit/6ca2534a5728c7334344e166d2035c70064556cd)) * **editor:** Show resolved rules in their own section of the migration report ([#46642](https://github.com/n8n-io/n8n/issues/46642)) ([3b78b18](https://github.com/n8n-io/n8n/commit/3b78b189933641355d8c0022754390f671b9e1e4)) ### Features * **core:** Support OTEL_TRACES_SAMPLER to choose the "
+},
+{
+"url": "https://github.com/openai/codex/releases/tag/rust-v0.177.0",
+"by": "OpenAI's Codex",
+"title": "0.177.0",
+"at": "2026-12-11T00:32:06Z",
+"kind": "builder",
+"text": "OpenAI's Codex rust-v0.177.0 published 2026-12-11. ## New Features - Search installed ChatGPT plugins with `/plugins` in Cloud and mention them using autocomplete. (#66558, #66567, #66589) - Switch between conversations, side chats, and Command Center tasks while preserving live output and editor state. (#66555, #66565, #66586, #66599) - Use numeric counts such as `3w` and `2dd` in Vim mode, alongside new `P`, `X`, and `S` bindings. (#66562, #66588) - View automation review cards and task statuses in Dot conversations. (#66536) - Export OpenTelemetry signals through your managed gateway using existing credentials. (#66513) ## Bug Fixes - Ensure steering messages sent during automatic compaction reach the next model request. (#66531) - Preserve plugin mentions when recalling, editing, and resubmitting prompts. (#66559) - Allow five minutes for loading project instructions, preventing premature timeouts on slow environments. (#66604) - Prevent hook-controlled shell and patch arguments from leaking into model metadata. (#66517) - Preserve sandbox protections for workspace metadata when resuming workers. (#66576) - Fix copied clipboard contents disappearing on OpenBSD. (#66545) ## Changelog Full Changelog: https://github.com/openai/codex/compare/rust-v0.176.0...rust-v0.177.0 - #66513 Export OpenTelemetry signals through the managed gateway @abhinav-oai - #66514 Keep the `never` approval warning when network access is restricted @goodman-oai - #66517 Omit hook-controlled shell and patch arguments from model metadata @Aismit - #66519 Bound MCP tool call arguments and errors in paginated history @owenlin0 - #66521 Test TUI status line reflow and rendering across resizes @joesavona - #66522 Add visual fixtures for the TUI's UI Tr"
 },
 {
 "url": "https://x.com/zapier/status/2130045060779540897",
@@ -264,15 +240,6 @@
 "kind": "news",
 "radar": true,
 "text": "Google DeepMind posted on X (35429 likes): Nano Banana 3 is here. \ud83c\udf4c\n\nOur most precise image model yet is built for step-by-step editing - letting you isolate objects, split scenes into layers, and create transparent backgrounds. "
-},
-{
-"url": "https://www.instagram.com/p/Dgsmyrzn0R8/",
-"by": "googlegemini",
-"title": "Nano Banana 3 is now rolling out in Gemini, alongside a fresh new image creation and editing experience \ud83c\udf4c Swipe to see what's new \u2192\n\nReady t",
-"at": "2026-12-08T18:04:52+0000",
-"kind": "news",
-"radar": true,
-"text": "googlegemini carried by the Instagram page googlegemini (15887 likes): Nano Banana 3 is now rolling out in Gemini, alongside a fresh new image creation and editing experience \ud83c\udf4c Swipe to see what's new \u2192\n\nReady to play? comment \ud83c\udf4c\ud83c\udf4c\ud83c\udf4c\n\nPinpoint and edit individual elements on your canvas, so you can\u00a0 select, recolor, resize, or erase details while keeping the rest of your image intact.\n\nBrowse curated templates and premade styles to restyle, design, or animate without starting from a blank prompt.\n\nUse fill-in-the-blank prompts to swap subjects, settings, or styles and generate up to 4 images at once (or up to 10 for Pro & Ultra)\n\nSave your go-to colors, references,  "
 },
 {
 "url": "https://www.youtube.com/watch?v=Np09kWcQXzU",
@@ -313,13 +280,22 @@
 "text": "OpenAI posted on X (25389 likes): We\u2019ve gotten a lot of questions about how much power and water ChatGPT uses to answer your questions.\n\nSo we studied it\u2014and we\u2019ve published a full technical report on the energy, water, and greenhouse gas emissions used to answer a typical ChatGPT or Codex query: "
 },
 {
-"url": "https://www.instagram.com/p/DgvgHYLG_gm/",
-"by": "chatgpt",
-"title": "We\u2019ve gotten a lot of questions about how much power and water ChatGPT uses to answer your questions.\n\nSo we studied it\u2014and we\u2019ve published ",
-"at": "2026-12-09T21:04:14+0000",
+"url": "https://x.com/claudeai/status/2131090969177334183",
+"by": "Claude",
+"title": "Claude Duet is out of research preview.\n\nIt's a proactive agent for work that checks connected tools like your email and calendar and picks ",
+"at": "Thu Dec 10 18:17:35 +0000 2026",
 "kind": "news",
 "radar": true,
 "viral": true,
-"text": "chatgpt carried by the Instagram page chatgpt (25173 likes): We\u2019ve gotten a lot of questions about how much power and water ChatGPT uses to answer your questions.\n\nSo we studied it\u2014and we\u2019ve published a full technical report on the energy, water, and greenhouse gas emissions used to answer a typical ChatGPT or Codex query.\n\nSee the full report at the link in our bio. "
+"text": "Claude posted on X (19655 likes): Claude Duet is out of research preview.\n\nIt's a proactive agent for work that checks connected tools like your email and calendar and picks up tasks without waiting to be asked.\n\nAvailable in more than 150 countries for Pro, Max, Ultra, and Team plans, with no waitlist. "
+},
+{
+"url": "https://www.instagram.com/reel/Dgx9ApQhsxf/",
+"by": "claudeai",
+"title": "Claude Duet, a proactive agent for work, is out of research preview.\n\nMuch of the workday goes into keeping track of what\u2019s happening, updat",
+"at": "2026-12-10T19:57:30+0000",
+"kind": "news",
+"radar": true,
+"text": "claudeai carried by the Instagram page claudeai (5664 likes): Claude Duet, a proactive agent for work, is out of research preview.\n\nMuch of the workday goes into keeping track of what\u2019s happening, updating documents, and communicating across different apps. We built Claude Duet to be a partner in that work, so more people can make room for the decisions and projects that matter most.\n\nIt\u2019s now available on iOS, Android, Mac, and web in more than 150 countries, and included in Pro, Max, Ultra, and Team plans with no waitlist. We\u2019re working to bring it to the EEA, the UK, and Switzerland next.\n\nGet the app at claude.com/claude-duet "
 }
 ]
