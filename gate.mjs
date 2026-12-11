@@ -1,5 +1,9 @@
 // The checks every post must pass. The writer runs this before it pushes, and the scheduler runs the same code again before it queues.
-export const LANES = ["motivation", "lesson", "builder", "opinion", "news", "session", "buyers"];
+export const LANES = ["motivation", "lesson", "builder", "opinion", "news", "session", "buyers", "pain", "fix", "story"];
+// Ayo 2026-12-11 ("every post looked like it was written to developers"): posts are for small business owners. pain = one owner pain in
+// their words, fix = one simple thing they can do today, story = a real client story from an S seed. No developer topics in any lane.
+const OWNER_ONLY = ["pain", "fix"];
+const DEV = /\b(?:APIs?|SDKs?|CLIs?|Claude Code|Codex|MCP|GitHub|repos?|repositor(?:y|ies)|deploy\w*|test scripts?|automated tests?|unit tests?|databases?|webhooks?|tokens?|LLMs?|JSON|endpoints?|coding|coders?|developers?|devs|source code|codebase|code base|open source|release notes|changelog|version \d|v\d+(?:\.\d+)+|\d+\.\d+\.\d+|AI agents?|agent teammates?|AI models?|model release|benchmarks?|context window|prompt caching|Remote Control|Python|JavaScript|SQL|server|command line|pull request|bug fix\w*|log files?|scheduled jobs?)\b/i;
 const BANNED = "leverage utilize delve foster streamline robust seamless comprehensive dynamic innovative scalable landscape ecosystem paradigm tapestry realm groundbreaking transformative pivotal crucial meticulous unlock empower harness elevate revolutionize navigate underscore".split(" ");
 const FILLER = /\b(game changer|at the end of the day|needless to say|in today's|move the needle|circle back|that being said|it's important to note|let that sink in|hot take|unpopular opinion|read that again|here's the thing|the truth is|most people)\b/i;
 const POLITICS = /\b(politic\w*|president\w*|elections?|votes?|voters?|voting|ballots?|senat\w+|congress\w*|parliament\w*|democrats?|republicans?|conservatives?|liberals?|labour party|trump|biden|harris|obama|putin|zelensky\w*|tinubu|obi|atiku|buhari|netanyahu|israel\w*|gaza|palestin\w*|ukrain\w*|russia\w*|iran\w*|immigra\w*|abortion|gun control|war|wars|military|minister|governor|government|protest\w*)\b/i;
@@ -41,6 +45,9 @@ export function check(p, { history = [], seedText = null, batch = [], priv = [] 
   if (t.length < 60) bad.push("too short to say anything");
   // Ayo 2026-12-03 ("leave make.com news out of every news. make.com is now becoming an outdated tool"): no news post about Make.com
   if (p.lane === "news" && /\bmake\.com\b|\bMake(?:'s)?\s+(?:scenario|Grid|AI Agents|AI Web Search|Academy|Help Center|plugin)/i.test(t)) bad.push("Make.com news: Ayo said leave Make.com out of every news");
+  if (DEV.test(t)) bad.push(`developer topic, write for a small business owner: ${t.match(DEV)[0]}`);
+  if (OWNER_ONLY.includes(p.lane) && /\b(?:told|asked|messaged|emailed|showed|sent) me\b|\bmy client/i.test(t)) bad.push("invented event or client in a pain or fix post");
+  if (p.lane === "story" && !/^S/.test(String(p.seed || ""))) bad.push("story needs a real client story seed (S id)");
   for (const [rx, why] of RULES) { const m = t.match(rx); if (m) bad.push(`${why}: ${m[0].trim()}`); }
   for (const w of BANNED) if (new RegExp(`\\b${w}\\w*`, "i").test(t)) bad.push(`AI word: ${w}`);
   if (FILLER.test(t)) bad.push(`filler: ${t.match(FILLER)[0]}`);
@@ -54,7 +61,7 @@ export function check(p, { history = [], seedText = null, batch = [], priv = [] 
   if (all.some((s) => s.split(/\s+/).length > 34)) bad.push("sentence over 34 words");
   const last = all[all.length - 1] || "";
   if (/\?["')]?$/.test(last)) bad.push("ends on a question");
-  if (p.lane === "motivation" || p.lane === "opinion") {
+  if (p.lane === "motivation" || p.lane === "opinion" || OWNER_ONLY.includes(p.lane)) {
     const claim = t.match(/\b(?:I|we|my|our)\b[^.]{0,40}\b(?:built|saw|found|told|asked|lost|earned|made|had|was|were|worked|tested|checked|learned|learnt|watched|spoke|met|paid|charged|hired|fired|started|quit|closed|won|signed|read|wrote|spent|said|did|went|got)\b/);
     if (claim) bad.push(`invented event: ${claim[0]}`);
     const n = numbers(t); if (n.length) bad.push(`number with nothing behind it: ${n[0]}`);
@@ -73,4 +80,13 @@ export function check(p, { history = [], seedText = null, batch = [], priv = [] 
     const s = n / Math.max(1, Math.min(mine.size, h.w.length)); if (s >= 0.55 && mine.size >= 5 && h.w.length >= 5) { bad.push(`too close to a live post (${s.toFixed(2)}): ${h.h}`); break; }
   }
   return [...new Set(bad)];
+}
+export // Ayo 2026-12-11: same story at each slot on all five, short on X and Threads, longer on LinkedIn, Instagram and Facebook.
+// The long version passes every rule of the short one except the X length and the 4 paragraph cap.
+function checkLong(p, { seedText = null, priv = [] } = {}) {
+  if (typeof p.long !== "string" || !p.long.trim()) return ["no long version"];
+  const r = check({ ...p, text: p.long }, { seedText, priv }).filter((w) => !/^too long for X|^more than 4 paragraphs/.test(w));
+  if (p.long.split("\n\n").length > 8) r.push("long version over 8 paragraphs");
+  if (p.long.length < p.text.length * 1.3) r.push("long version is not longer than the short one");
+  return r;
 }
