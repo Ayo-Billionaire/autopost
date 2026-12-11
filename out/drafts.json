@@ -1,53 +1,5 @@
 [
  {
-  "id": "w261125c15",
-  "lane": "lesson",
-  "seed": "N25112512",
-  "text": "A shortened copy of a long note can hide the part that mattered, because nothing shows where it was cut.\n\nWhenever you keep a short version of anything, mark clearly that it was cut.",
-  "means": "Trimmed records mislead people who read them later, so label every abbreviated copy so readers know something is missing.",
-  "at": "2026-11-25T16:45:09Z"
- },
- {
-  "id": "w261125c16",
-  "lane": "builder",
-  "seed": "L1512",
-  "text": "When an n8n step is only an HTTP call to an image or AI model API, test your fix by sending that exact request straight to the API.\n\nYou learn whether the fix works without paying for another full run of the workflow.",
-  "means": "Replaying the same payload directly checks a change cheaply, saving credits and time compared with executing the whole workflow again.",
-  "at": "2026-11-25T16:45:09Z"
- },
- {
-  "id": "w261125c17",
-  "lane": "builder",
-  "seed": "L1400",
-  "text": "Telling Claude Opus to avoid a generic look only swaps one default design for another.\n\nName the exact defaults you want gone in your brief, so it knows what to change.",
-  "means": "Vague instructions against bland design produce a different bland design, so list the specific habits you want removed.",
-  "at": "2026-11-25T16:45:09Z"
- },
- {
-  "id": "w261125c18",
-  "lane": "builder",
-  "seed": "L0874",
-  "text": "An expired GitHub token can be worse than no token, because calls that work anonymously start failing with error 401.\n\nWhen every GitHub API call suddenly returns 401, check for an old token left in your setup before anything else.",
-  "means": "A stale credential causes rejected requests that would succeed without it, so look for leftover tokens first when everything starts failing.",
-  "at": "2026-11-25T16:45:09Z"
- },
- {
-  "id": "w261125c19",
-  "lane": "builder",
-  "seed": "L0766",
-  "text": "When an AI coding agent tells you its git mistake cannot be undone, check before you believe it.\n\nA commit put on the main branch by mistake was moved back with a soft git reset, and nothing was lost.",
-  "means": "Coding assistants can wrongly declare an error permanent, so verify recovery options yourself, since a simple reset often restores everything.",
-  "at": "2026-11-25T16:45:09Z"
- },
- {
-  "id": "w261125c20",
-  "lane": "news",
-  "url": "https://blog.google/products-and-platforms/products/search/google-search-personal-intelligence-apps/",
-  "text": "Google Search can now answer from your Google Drive files and Google Wallet in AI Mode, once you choose to connect them.\n\nYou switch it on in your Search Personalization settings and can change what is connected at any time.",
-  "means": "Owners who opt in can ask Google about their own documents and spending, and stay able to disconnect those apps whenever they like.",
-  "at": "2026-11-25T16:45:09Z"
- },
- {
   "id": "w261125c21",
   "lane": "buyers",
   "seed": "R25112503",
@@ -1527,5 +1479,53 @@
   "text": "OpenAI posted on X that it has published a full technical report on the energy and water used to answer a typical ChatGPT or Codex question.\n\nSo when someone quotes you a scary figure about AI and water, you can now check it against the company's own numbers.",
   "means": "There is now an official study of what one AI answer costs in power and water, useful when staff or customers raise the worry.",
   "at": "2026-12-10T17:05:00Z"
+ },
+ {
+  "id": "w261211a01",
+  "lane": "news",
+  "url": "https://deepmind.google/blog/introducing-gemini-transcribe-live-1-and-gemini-transcribe-1/",
+  "text": "Google has released two models that turn speech into text, Gemini Transcribe Live 1 for live calls and Gemini Transcribe 1 for recordings.\n\nDevelopers can use them today in the Gemini API and add up to 1,000 of their own terms, such as product names, so they are spelled right.",
+  "means": "Anyone building a phone agent or meeting notes tool can now get cleaner written records of calls, including the unusual words their business uses.",
+  "at": "2026-12-11T04:42:19Z"
+ },
+ {
+  "id": "w261211a02",
+  "lane": "news",
+  "url": "https://x.com/claudeai/status/2131090969177334183",
+  "text": "Claude Duet, an agent that checks your connected email and calendar and picks up tasks without being asked, is out of research preview, Anthropic's Claude account posted on X.\n\nIt is included in the Pro, Max, Ultra and Team plans in more than 150 countries, with no waitlist.",
+  "means": "Owners on those Claude plans can now let an assistant watch their inbox and diary and start on routine work before they ask.",
+  "at": "2026-12-11T04:42:19Z"
+ },
+ {
+  "id": "w261211a03",
+  "lane": "news",
+  "url": "https://x.com/claudeai/status/2130738235211129256",
+  "text": "Explore, a new page for finding the artifacts people share in Claude and making your own version of them, is now in beta on web and desktop, Claude posted on X.\n\nCompanies on Team and Enterprise plans get their own Explore page, and anyone can browse the public one.",
+  "means": "Instead of building every Claude page from nothing, you can copy something another person already made and adapt it for your business.",
+  "at": "2026-12-11T04:42:19Z"
+ },
+ {
+  "id": "w261211a04",
+  "lane": "news",
+  "url": "https://github.com/openai/codex/releases/tag/rust-v0.177.0",
+  "text": "OpenAI's Codex 0.177.0 lets you switch between conversations, side chats and Command Center tasks without losing the live output or what you had typed.\n\nSo you can check on a long running task and come back to your work exactly where you left it.",
+  "means": "People coding with Codex can now jump between several jobs at once without the screen resetting each time they move.",
+  "at": "2026-12-11T04:42:19Z"
+ },
+ {
+  "id": "w261211a05",
+  "lane": "news",
+  "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.345",
+  "text": "Claude Code 2.1.345 lets you resume a workflow of agents that failed or that you stopped, by pressing p in the /workflows menu.\n\nAgents that had already finished do not run again, so only the unfinished part of the job is repeated.",
+  "means": "When a multi agent job breaks half way in Claude Code, restart it from the break instead of running everything from the beginning.",
+  "at": "2026-12-11T04:42:19Z"
+ },
+ {
+  "id": "w261211a06",
+  "lane": "news",
+  "url": "https://blog.google/products-and-platforms/products/search/search-live-visual-responses-gemini-4-live/",
+  "text": "Search Live in the Google app now shows short steps, comparisons and links on your screen while you talk to it, using the new Gemini 4 Live model.\n\nIt works wherever Google's AI Mode does, so a person asking out loud for a local shop sees a list of stores as they speak.",
+  "means": "Spoken searches now come with a list on screen, so local businesses should make sure Google has their details right.",
+  "at": "2026-12-11T04:42:19Z"
  }
 ]
