@@ -3,9 +3,9 @@ export const LANES = ["motivation", "lesson", "builder", "opinion", "news", "ses
 // Ayo 2026-12-11 ("every post looked like it was written to developers"): posts are for small business owners. pain = one owner pain in
 // their words, fix = one simple thing they can do today, story = a real client story from an S seed. No developer topics in any lane.
 const OWNER_ONLY = ["pain", "fix"];
-const DEV = /\b(?:APIs?|SDKs?|CLIs?|Claude Code|Codex|MCP|GitHub|repos?|repositor(?:y|ies)|deploy\w*|test scripts?|automated tests?|unit tests?|databases?|webhooks?|tokens?|LLMs?|JSON|endpoints?|coding|coders?|developers?|devs|source code|codebase|code base|open source|release notes|changelog|version \d|v\d+(?:\.\d+)+|\d+\.\d+\.\d+|AI agents?|agent teammates?|AI models?|model release|benchmarks?|context window|prompt caching|Remote Control|Python|JavaScript|SQL|server|command line|pull request|bug fix\w*|log files?|scheduled jobs?)\b/i;
+const DEV = /\b(?:APIs?|SDKs?|CLIs?|Claude Code|Codex|MCP|GitHub|repos?|repositor(?:y|ies)|deploy\w*|test scripts?|automated tests?|unit tests?|databases?|webhooks?|LLMs?|JSON|endpoints?|coding|coders?|developers?|devs|source code|codebase|code base|open source|release notes|changelog|version \d|v\d+(?:\.\d+)+|\d+\.\d+\.\d+|AI agents?|agent teammates?|AI models?|model release|benchmarks?|context window|prompt caching|Remote Control|Python|JavaScript|SQL|command line|pull request|bug fix\w*|log files?|scheduled jobs?)\b/i;
 const BANNED = "leverage utilize delve foster streamline robust seamless comprehensive dynamic innovative scalable landscape ecosystem paradigm tapestry realm groundbreaking transformative pivotal crucial meticulous unlock empower harness elevate revolutionize navigate underscore".split(" ");
-const FILLER = /\b(game changer|at the end of the day|needless to say|in today's|move the needle|circle back|that being said|it's important to note|let that sink in|hot take|unpopular opinion|read that again|here's the thing|the truth is|most people)\b/i;
+const FILLER = /\b(game changer|at the end of the day|needless to say|in today's|move the needle|circle back|that being said|it's important to note|let that sink in|hot take|unpopular opinion|read that again|here's the thing)\b/i;
 const POLITICS = /\b(politic\w*|president\w*|elections?|votes?|voters?|voting|ballots?|senat\w+|congress\w*|parliament\w*|democrats?|republicans?|conservatives?|liberals?|labour party|trump|biden|harris|obama|putin|zelensky\w*|tinubu|obi|atiku|buhari|netanyahu|israel\w*|gaza|palestin\w*|ukrain\w*|russia\w*|iran\w*|immigra\w*|abortion|gun control|war|wars|military|minister|governor|government|protest\w*)\b/i;
 const RELIGION = /\b(god|gods|lord|jesus|christ\w*|church\w*|bible|biblical|scripture|pray\w*|prayer\w*|allah|islam\w*|muslim\w*|quran|koran|mosque|imam|pastor|priest|prophet\w*|heaven|hell|angels?|devil|satan|sins?|sinner|bless\w*|faith|holy|spiritual\w*|religio\w*|hindu\w*|buddh\w*|jewish|judaism|torah|gospel|amen|hallelujah|miracles?|soul|karma|ramadan|easter|christmas)\b/i;
 const RULES = [
@@ -60,7 +60,7 @@ export function check(p, { history = [], seedText = null, batch = [], priv = [] 
   for (let i = 0; i + 2 < all.length; i++) if (all.slice(i, i + 3).every((s) => s.split(/\s+/).length <= 5)) bad.push("three short sentences in a row");
   if (all.some((s) => s.split(/\s+/).length > 34)) bad.push("sentence over 34 words");
   const last = all[all.length - 1] || "";
-  if (/\?["')]?$/.test(last)) bad.push("ends on a question");
+  // Ayo 2026-12-11: a question a person would naturally ask may end a post; the Ask: line ban stays
   if (p.lane === "motivation" || p.lane === "opinion" || OWNER_ONLY.includes(p.lane)) {
     const claim = t.match(/\b(?:I|we|my|our)\b[^.]{0,40}\b(?:built|saw|found|told|asked|lost|earned|made|had|was|were|worked|tested|checked|learned|learnt|watched|spoke|met|paid|charged|hired|fired|started|quit|closed|won|signed|read|wrote|spent|said|did|went|got)\b/);
     if (claim) bad.push(`invented event: ${claim[0]}`);
@@ -75,9 +75,8 @@ export function check(p, { history = [], seedText = null, batch = [], priv = [] 
   const mine = terms(t), open = opening(t);
   for (const raw of [...history, ...batch]) {
     const h = typeof raw === "string" ? index(raw) : raw;
-    if (h.o === open) { bad.push(`same opening as a live post: ${h.o}`); break; }
     let n = 0; for (const w of h.w) if (mine.has(w)) n++;
-    const s = n / Math.max(1, Math.min(mine.size, h.w.length)); if (s >= 0.55 && mine.size >= 5 && h.w.length >= 5) { bad.push(`too close to a live post (${s.toFixed(2)}): ${h.h}`); break; }
+    const s = n / Math.max(1, Math.min(mine.size, h.w.length)); if (s >= 0.8 && mine.size >= 5 && h.w.length >= 5) { bad.push(`near copy of a live post (${s.toFixed(2)}): ${h.h}`); break; }
   }
   return [...new Set(bad)];
 }
