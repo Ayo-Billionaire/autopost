@@ -1825,5 +1825,16 @@
   "song": "Giulio Cercato - Motive (Instrumental)",
   "reel_fb": "w261126b22-reel-fb.mp4",
   "fb_music": "pulse"
+ },
+ {
+  "id": "w261208a01",
+  "ok": false,
+  "news": true,
+  "held": true,
+  "why": [
+   "Only one on topic proof: changelog lines sit adjacent, the one reaction covers other fixes."
+  ],
+  "text": "Claude Code 2.1.339 now asks you before a conversation carries on under a different account or organisation than the one it started on.\n\nYou can exit, change your login or continue in a copy, so work for one business stays out of another business's account.",
+  "at": 1796957029
  }
 ]
