@@ -1,0 +1,54 @@
+{
+ "id": "w261209a02",
+ "format": "drop",
+ "score": {
+  "turn": 2,
+  "who_cares": 3,
+  "hero": 3,
+  "receipts": 4,
+  "size": 2,
+  "total": 14,
+  "why": "release: built as a drop"
+ },
+ "send_test": "you can just ask Google Analytics why sales dipped now",
+ "sources": {
+  "blog": "https://blog.google/products/marketingplatform/analytics/end-of-year-analytics/"
+ },
+ "attempt": 1,
+ "slides": [
+  {
+   "type": "cover",
+   "image": "page-og.png",
+   "fit": "contain",
+   "badges": [],
+   "headline": "Google Analytics can now explain why fewer visitors bought from you.",
+   "accent": [
+    "explain why"
+   ],
+   "size": 86
+  },
+  {
+   "type": "receipt",
+   "line": "It works like a chat, built with Google's Gemini.",
+   "accent": [
+    "like a chat"
+   ],
+   "url": "https://blog.google/products/marketingplatform/analytics/end-of-year-analytics/",
+   "target": "Ask Advisor in Google Analytics is an agentic, conversational experience built with Gemini capabilities — a year end review partner that helps uncover clear learnings and insights.",
+   "site": "blog.google"
+  },
+  {
+   "type": "receipt",
+   "line": "It is in beta now, for English language sites.",
+   "accent": [
+    "in beta"
+   ],
+   "url": "https://blog.google/products/marketingplatform/analytics/end-of-year-analytics/",
+   "target": "Ask Advisor is available in beta in Google Analytics for English-language properties.",
+   "site": "blog.google"
+  },
+  {
+   "type": "follow"
+  }
+ ]
+}

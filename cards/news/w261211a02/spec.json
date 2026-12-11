@@ -1,0 +1,90 @@
+{
+ "id": "w261211a02",
+ "format": "drop",
+ "score": {
+  "turn": 3,
+  "who_cares": 4,
+  "hero": 4,
+  "receipts": 4,
+  "size": 4,
+  "total": 19,
+  "why": "release with 2.8M views on Claude's post: built as a drop"
+ },
+ "send_test": "Claude can now check your email and calendar and just do stuff",
+ "sources": {
+  "claude_post": "https://x.com/claudeai/status/2131090969177334183",
+  "lydia": "https://x.com/lydiahallie/status/2131108642862854295",
+  "boris": "https://x.com/bcherny/status/2131105499487887415"
+ },
+ "attempt": 1,
+ "slides": [
+  {
+   "type": "cover",
+   "image": "src-img.jpg",
+   "fit": "contain",
+   "badges": [
+    "src-avatar.jpg"
+   ],
+   "headline": "Claude now has an agent that picks up work without being asked.",
+   "accent": [
+    "without being asked"
+   ],
+   "size": 86
+  },
+  {
+   "type": "tweet",
+   "line": "Anthropic posted it, and 2 million people have seen it.",
+   "accent": [
+    "2 million"
+   ],
+   "tweet": {
+    "name": "Claude",
+    "handle": "claudeai",
+    "avatar": "src-avatar.jpg",
+    "verified": true,
+    "text": "Claude Duet is out of research preview.\n\nIt's a proactive agent for work that checks connected tools like your email and calendar and picks up tasks without waiting to be asked.\n\nAvailable in more than 150 countries for Pro, Max, Ultra, and Team plans, with no waitlist.",
+    "date": "6:17 PM · Dec 10, 2026",
+    "likes": 19655,
+    "views": 2843233
+   }
+  },
+  {
+   "type": "tweet",
+   "line": "Early users are already sharing how they use it.",
+   "accent": [
+    "already sharing"
+   ],
+   "tweet": {
+    "name": "Lydia Hallie ✨",
+    "handle": "lydiahallie",
+    "avatar": "lydia.jpg",
+    "verified": true,
+    "text": "So happy Claude Duet is finally out! 🎉\n\nI've seen some questions about how it's different from Claude Code Projects, so here's how I've been using it :)",
+    "date": "7:27 PM · Dec 10, 2026",
+    "likes": 2945,
+    "views": 180841,
+    "image": "lydia-img.jpg"
+   }
+  },
+  {
+   "type": "tweet",
+   "line": "One talks through a to do list on walks.",
+   "accent": [
+    "on walks"
+   ],
+   "tweet": {
+    "name": "Boris Cherny",
+    "handle": "bcherny",
+    "avatar": "boris.jpg",
+    "verified": true,
+    "text": "I talk through my to-do list with Duet on walks, and by the time I’m back Claude either has a working PR or the code is already landed and ready for me to use.",
+    "date": "7:15 PM · Dec 10, 2026",
+    "likes": 1444,
+    "views": 133127
+   }
+  },
+  {
+   "type": "follow"
+  }
+ ]
+}

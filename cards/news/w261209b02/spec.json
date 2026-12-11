@@ -1,0 +1,82 @@
+{
+ "id": "w261209b02",
+ "format": "drop",
+ "score": {
+  "turn": 2,
+  "who_cares": 4,
+  "hero": 3,
+  "receipts": 4,
+  "size": 2,
+  "total": 15,
+  "why": "release: built as a drop"
+ },
+ "send_test": "you can edit your photos right in Google Search now",
+ "sources": {
+  "blog": "https://blog.google/products-and-platforms/products/search/nano-banana-3-search/",
+  "googleai": "https://x.com/GoogleAI/status/2130347339936088108",
+  "insider_paper": "https://x.com/TheInsiderPaper/status/2130361370835390759"
+ },
+ "attempt": 1,
+ "slides": [
+  {
+   "type": "cover",
+   "image": "page-og.png",
+   "fit": "contain",
+   "badges": [
+    "googleai.jpg"
+   ],
+   "headline": "You can now create and edit images right inside Google Search.",
+   "accent": [
+    "right inside"
+   ],
+   "size": 86
+  },
+  {
+   "type": "tweet",
+   "line": "Google says you can change one detail and keep the rest.",
+   "accent": [
+    "one detail"
+   ],
+   "tweet": {
+    "name": "Google AI",
+    "handle": "GoogleAI",
+    "avatar": "googleai.jpg",
+    "verified": true,
+    "text": "You asked for more precision and control over your creations — say hello to Nano Banana 3, our best and most precise image model yet 🍌\n\nIt turns image generation into a true editing workflow. No more starting over just to refine one small detail.",
+    "date": "5:02 PM · Dec 8, 2026",
+    "likes": 1044,
+    "views": 45047
+   }
+  },
+  {
+   "type": "receipt",
+   "line": "To start, tap the plus button in the Search box.",
+   "accent": [
+    "plus button"
+   ],
+   "url": "https://blog.google/products-and-platforms/products/search/nano-banana-3-search/",
+   "target": "You can also tap the plus (+) menu in the Search box (or within AI Mode ) to upload an image and make edits, or select the Create option in Google Lens.",
+   "site": "blog.google"
+  },
+  {
+   "type": "tweet",
+   "line": "News sites called it Google's most advanced image model yet.",
+   "accent": [
+    "most advanced"
+   ],
+   "tweet": {
+    "name": "Insider Paper",
+    "handle": "TheInsiderPaper",
+    "avatar": "insider.jpg",
+    "verified": true,
+    "text": "BREAKING: Google launches Nano Banana 3, its most advanced AI image model yet, allowing users to edit individual objects without altering the rest of the image, separate images into layers, create transparent backgrounds and upscale images to 8K.",
+    "date": "5:58 PM · Dec 8, 2026",
+    "likes": 55,
+    "views": 8833
+   }
+  },
+  {
+   "type": "follow"
+  }
+ ]
+}
