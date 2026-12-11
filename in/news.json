@@ -1,5 +1,13 @@
 [
 {
+"url": "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/",
+"by": "Google DeepMind",
+"title": "Easing power grid congestion",
+"at": "2026-12-11T15:03Z",
+"kind": "news",
+"text": "Easing power grid congestion. December 11, 2026 Research Easing power grid congestion The Energy Grids Team Read the CANOS-PST paper Read the CANOS-Switch paper Share Introducing two new methods that help relieve power grid congestion in milliseconds Today, we introduce two new machine learning models, CANOS-PST and CANOS-Switch , that could help grid operators relieve power congestion in a fraction of the time traditional tools take. By finding smarter ways to route electricity around bottlenecks, these models could support more affordable, reliable, and clean energy. As demand for electricity grows, power grids face a problem: even when they have enough power to meet demand, they often lack the transmission capacity to route that power where it needs to go. This problem is called congestion: each power line can carry only a limited amount of power, and beyond that limit it begins to overheat. Because even a single overloaded line threatens the safety of the entire grid, operators must take actions, such as cutting or adjusting power plant output, to address congestion. These actions are often costly: in 2025, U.S. grid congestion costs exceeded $17 billion , while European congestion management reached an estimated \u20ac8.9 billion in 2024. Unfortunately, consumers often bear these costs either directly through their bills or indirectly through premiums built into supply contracts. In day-to-day operations, operators usually relieve congestion through last-minute adjustments to power generation schedules, turning down generation on one side of a bottleneck and ramping it up on the other. While there are methods to reroute power without this cost, they are often too slow to use in practice. With CANOS-PST and CANOS-Switch, we address this tradeoff: in simulations based on "
+},
+{
 "url": "https://www.anthropic.com/news/risk-report-updates",
 "by": "Anthropic",
 "title": "Updating the alignment and AI R&D risk assessments from our August Risk Report",
@@ -224,13 +232,13 @@
 "text": "OpenAI's Codex rust-v0.177.0 published 2026-12-11. ## New Features - Search installed ChatGPT plugins with `/plugins` in Cloud and mention them using autocomplete. (#66558, #66567, #66589) - Switch between conversations, side chats, and Command Center tasks while preserving live output and editor state. (#66555, #66565, #66586, #66599) - Use numeric counts such as `3w` and `2dd` in Vim mode, alongside new `P`, `X`, and `S` bindings. (#66562, #66588) - View automation review cards and task statuses in Dot conversations. (#66536) - Export OpenTelemetry signals through your managed gateway using existing credentials. (#66513) ## Bug Fixes - Ensure steering messages sent during automatic compaction reach the next model request. (#66531) - Preserve plugin mentions when recalling, editing, and resubmitting prompts. (#66559) - Allow five minutes for loading project instructions, preventing premature timeouts on slow environments. (#66604) - Prevent hook-controlled shell and patch arguments from leaking into model metadata. (#66517) - Preserve sandbox protections for workspace metadata when resuming workers. (#66576) - Fix copied clipboard contents disappearing on OpenBSD. (#66545) ## Changelog Full Changelog: https://github.com/openai/codex/compare/rust-v0.176.0...rust-v0.177.0 - #66513 Export OpenTelemetry signals through the managed gateway @abhinav-oai - #66514 Keep the `never` approval warning when network access is restricted @goodman-oai - #66517 Omit hook-controlled shell and patch arguments from model metadata @Aismit - #66519 Bound MCP tool call arguments and errors in paginated history @owenlin0 - #66521 Test TUI status line reflow and rendering across resizes @joesavona - #66522 Add visual fixtures for the TUI's UI Tr"
 },
 {
-"url": "https://x.com/claudeai/status/2130290328305565878",
-"by": "Claude",
-"title": "With QuickBooks in Claude, you can now categorize your business's transactions, reconcile your accounts, and manage your bills. You review a",
-"at": "Tue Dec 08 13:16:07 +0000 2026",
+"url": "https://x.com/zapier/status/2130045060779540897",
+"by": "Zapier",
+"title": "AutomationBench 1.5 is live today: a harder version of our 1.0 benchmark, with stricter scoring\ud83d\udc47\n\nIt's how we test which AI models you can r",
+"at": "Mon Dec 07 21:01:31 +0000 2026",
 "kind": "news",
 "radar": true,
-"text": "Claude posted on X (12602 likes): With QuickBooks in Claude, you can now categorize your business's transactions, reconcile your accounts, and manage your bills. You review and approve changes before they're saved.\n\nAvailable on all Claude plans in the US. "
+"text": "Zapier posted on X (181 likes): AutomationBench 1.5 is live today: a harder version of our 1.0 benchmark, with stricter scoring\ud83d\udc47\n\nIt's how we test which AI models you can rely on to get work done when no one's watching\n\nWe ran 100 real workflows (the messy kind that trip agents up, spanning several apps and tools) and the results are in: \n\nGemini 4 Neon leads at 71%\n\nEvery other model scores below 50% right now\n\nHere's what's new in 1.5:\n\n\u2022 Reliability score: every model runs every task 5 times. It only counts if it gets it right all five\n\n\u2022 Efficiency score: how much effort a model wastes getting there (extra steps cost real time and money)\n\n\u2022 Human review: we checked our automatic grading against real people @zapier replied: \"AutomationBench 1.5 is live today: a harder version of our 1.0 benchmark, with stricter scoring\ud83d\udc47\n\nIt's how we test which AI models you can rely on to get work done when no one's watching\n\nWe ran 100 real workflows (the messy kind that trip agents up, spanning several apps and too\""
 },
 {
 "url": "https://x.com/GoogleDeepMind/status/2130347348953845824",
