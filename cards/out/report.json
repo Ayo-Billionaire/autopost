@@ -2072,23 +2072,34 @@
  },
  {
   "id": "w261211a02",
-  "ok": false,
+  "ok": true,
   "news": true,
-  "spec": "56445041f1323fd2a52028bcc26832ca54a5ba20",
+  "spec": "7732bf983ed2e52e7ea028f45d399a82e8a9dcac",
   "slides": 5,
-  "images": [],
-  "why": [
-   "slide 3 (tweet): the card runs 1px into the footer"
+  "images": [
+   "w261211a02-1.jpg",
+   "w261211a02-2.jpg",
+   "w261211a02-3.jpg",
+   "w261211a02-4.jpg",
+   "w261211a02-5.jpg"
   ],
+  "why": [],
   "cover": "news.py",
   "text": "Claude Duet, an agent that checks your connected email and calendar and picks up tasks without being asked, is out of research preview, Anthropic's Claude account posted on X.\n\nIt is included in the Pro, Max, Ultra and Team plans in more than 150 countries, with no waitlist.",
-  "at": 1796976061
+  "at": 1796978714,
+  "reel": "w261211a02-reel.mp4",
+  "reel_sheet": "w261211a02-reel-sheet.jpg",
+  "reel_s": 18.5,
+  "audio_id": "1060743318649873",
+  "song": "Maxsickboy - Climb",
+  "reel_fb": "w261211a02-reel-fb.mp4",
+  "fb_music": "pulse"
  },
  {
   "id": "w261209b02",
   "ok": true,
   "news": true,
-  "spec": "6d99b31a676ec75238970927575c123c6573818a",
+  "spec": "cd14d52bbb66bed434a633aa6050a69c32909d1e",
   "slides": 5,
   "images": [
    "w261209b02-1.jpg",
@@ -2100,12 +2111,12 @@
   "why": [],
   "cover": "news.py",
   "text": "You can now create and edit images right inside Google Search with Nano Banana 3, Google's newest image model.\n\nTap the plus button in the Search box to upload a photo and change it, and it works for signed in users aged 18 or over wherever AI Mode is available.",
-  "at": 1796976072,
+  "at": 1796978724,
   "reel": "w261209b02-reel.mp4",
   "reel_sheet": "w261209b02-reel-sheet.jpg",
   "reel_s": 18.5,
-  "audio_id": "2793991050742744",
-  "song": "Giulio Cercato - Back To The Good Times",
+  "audio_id": "1181805310306191",
+  "song": "Giulio Cercato - Side By Side",
   "reel_fb": "w261209b02-reel-fb.mp4",
   "fb_music": "pulse"
  }

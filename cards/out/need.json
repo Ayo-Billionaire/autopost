@@ -1,9 +1,1 @@
-[
- {
-  "id": "w261211a02",
-  "text": "Claude Duet, an agent that checks your connected email and calendar and picks up tasks without being asked, is out of research preview, Anthropic's Claude account posted on X.\n\nIt is included in the Pro, Max, Ultra and Team plans in more than 150 countries, with no waitlist.",
-  "url": "https://x.com/claudeai/status/2131090969177334183",
-  "facts": "in/facts/980c15083b",
-  "fix": "news.py refused your spec: slide 3 (tweet): the card runs 1px into the footer. Rewrite cards/news/w261211a02/spec.json to fix it, or write hold.json."
- }
-]
+[]
