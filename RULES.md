@@ -38,3 +38,5 @@ I read 35 reviews that people left after buying an automation.
 12 praised it for working as expected on their real data, and 8 praised the builder for understanding what they needed.
 
 Only 1 mentioned an alert for when something fails.
+
+Endings (Ayo 11 December 2026): pain and fix posts end on one natural owner question; a client story ends with exactly "Free 15 minute call, link in bio." as its last paragraph, and that line appears on no other post type; news never sells.

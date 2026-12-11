@@ -35,13 +35,18 @@ const opening = (t) => (t.toLowerCase().match(/[a-z0-9']+/g) || []).slice(0, 5).
 const sents = (p) => (p.replace(/\b(?:\d+\.\d+(?:\.\d+)*|Make\.com|n8n\.io|e\.g\.|i\.e\.)/g, (m) => m.replace(/\./g, "_")).match(/[^.!?]+[.!?]+["')]*/g) || [p]).map((s) => s.trim()).filter(Boolean);
 export const numbers = (t) => [...new Set((t.match(/\d[\d,]*(?:\.\d+)*/g) || []).map((n) => n.replace(/,/g, "")))];
 // seedText: what the writer was given for this post (seed or vendor page). Motivation and opinion posts carry none.
+export const CALL_LINE = "Free 15 minute call, link in bio.";
 export function check(p, { history = [], seedText = null, batch = [], priv = [] } = {}) {
-  const bad = [], t = p && p.text;
-  if (!p || typeof t !== "string" || !t.trim()) return ["no text"];
+  const full = p && p.text;
+  if (!p || typeof full !== "string" || !full.trim()) return ["no text"];
+  // Ayo 2026-12-11: a client story (12pm, once a day) ends with exactly this call line; every other check runs on the story without it,
+  // and "link in bio" still fails as engagement bait on every other post type
+  const bad = [], hasCall = full.endsWith("\n\n" + CALL_LINE), t = p.lane === "story" && hasCall ? full.slice(0, -(CALL_LINE.length + 2)) : full;
+  if (p.lane === "story" && !hasCall) bad.push(`story must end with the call line: ${CALL_LINE}`);
   if (!/^[a-z0-9][a-z0-9-]{3,40}$/.test(p.id || "")) bad.push("bad id");
   if (!LANES.includes(p.lane)) bad.push("unknown lane");
   if (t !== t.trim() || /\n{3,}|[^\n]\n[^\n]|[ \t]{2,}/.test(t)) bad.push("layout: one blank line between paragraphs");
-  if (xlen(t) > 280) bad.push(`too long for X: ${xlen(t)}`);
+  if (xlen(full) > 280) bad.push(`too long for X: ${xlen(t)}`);
   if (t.length < 60) bad.push("too short to say anything");
   // Ayo 2026-12-03 ("leave make.com news out of every news. make.com is now becoming an outdated tool"): no news post about Make.com
   if (p.lane === "news" && /\bmake\.com\b|\bMake(?:'s)?\s+(?:scenario|Grid|AI Agents|AI Web Search|Academy|Help Center|plugin)/i.test(t)) bad.push("Make.com news: Ayo said leave Make.com out of every news");
