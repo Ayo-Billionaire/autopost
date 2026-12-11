@@ -4,12 +4,12 @@
 "opinion": 35,
 "motivation": 32,
 "builder": 28,
-"lesson": 22,
+"lesson": 21,
 "news": 13
 },
-"pool_total": 130,
+"pool_total": 129,
 "booked": 14,
-"next": "2026-12-11T03:00:00Z",
+"next": "2026-12-11T07:00:00Z",
 "missed": [],
 "problems": [],
 "rejected": [
@@ -401,6 +401,7 @@
 "Do not let people who have never sold anything tell you your",
 "An AI voice agent named an office the caller never mentioned",
 "Claude Code 2.1.339 now asks you before a conversation carri",
+"Checking that the numbers in a report add up does not prove ",
 "Hand a new helper a whole job from start to finish, not just",
 "Quote a fixed price for the job rather than an hourly rate, ",
 "Put your working hours in the first email you send any new c",
@@ -444,7 +445,6 @@
 "Do not buy an AI chatbot for your website until you have wri",
 "Pay to automate a job away completely before you pay to make",
 "Record a voice note after each sales call and let AI turn it",
-"Checking that the numbers in a report add up does not prove ",
 "Give each AI helper only the instructions its one job needs.",
 "Shortening a voice agent's prompt by 25% will not make it an",
 "On a phone menu, make the language key work however many tim",
@@ -532,5 +532,5 @@
 "After an AI assistant builds a project board for you, read b",
 "OpenAI posted on X that it has published a full technical re"
 ],
-"at": "2026-12-11T01:24:23.715Z"
+"at": "2026-12-11T04:24:26.508Z"
 }
