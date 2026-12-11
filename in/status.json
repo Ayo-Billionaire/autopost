@@ -13,7 +13,9 @@
 "booked": 14,
 "next": "2026-12-11T11:00:00Z",
 "missed": [],
-"problems": [],
+"problems": [
+"news slot 2026-12-11T07:00:00Z went out without news (it was lesson)"
+],
 "rejected": [
 {
 "id": "planted-pol",
@@ -560,5 +562,5 @@
 "Claude Code 2.1.345 lets you resume a workflow of agents tha",
 "Search Live in the Google app now shows short steps, compari"
 ],
-"at": "2026-12-11T07:24:19.756Z"
+"at": "2026-12-11T10:24:10.347Z"
 }
