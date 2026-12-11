@@ -2045,5 +2045,68 @@
   "song": "COACH - Good Day",
   "reel_fb": "w261211b11-reel-fb.mp4",
   "fb_music": "bright"
+ },
+ {
+  "id": "w261209a02",
+  "ok": true,
+  "news": true,
+  "spec": "a731fac2c821202620291f2bd8459425e27ae576",
+  "slides": 4,
+  "images": [
+   "w261209a02-1.jpg",
+   "w261209a02-2.jpg",
+   "w261209a02-3.jpg",
+   "w261209a02-4.jpg"
+  ],
+  "why": [],
+  "cover": "news.py",
+  "text": "Google Analytics now has Ask Advisor, a beta built with Gemini, so you can ask in plain words why fewer visitors bought in a certain week and where they dropped off.\n\nIt explains the change rather than only showing numbers, and works on properties set up in English.",
+  "at": 1796976057,
+  "reel": "w261209a02-reel.mp4",
+  "reel_sheet": "w261209a02-reel-sheet.jpg",
+  "reel_s": 14.5,
+  "audio_id": "593371403855914",
+  "song": "T.H.E. - Go Go Go",
+  "reel_fb": "w261209a02-reel-fb.mp4",
+  "fb_music": "bright"
+ },
+ {
+  "id": "w261211a02",
+  "ok": false,
+  "news": true,
+  "spec": "56445041f1323fd2a52028bcc26832ca54a5ba20",
+  "slides": 5,
+  "images": [],
+  "why": [
+   "slide 3 (tweet): the card runs 1px into the footer"
+  ],
+  "cover": "news.py",
+  "text": "Claude Duet, an agent that checks your connected email and calendar and picks up tasks without being asked, is out of research preview, Anthropic's Claude account posted on X.\n\nIt is included in the Pro, Max, Ultra and Team plans in more than 150 countries, with no waitlist.",
+  "at": 1796976061
+ },
+ {
+  "id": "w261209b02",
+  "ok": true,
+  "news": true,
+  "spec": "6d99b31a676ec75238970927575c123c6573818a",
+  "slides": 5,
+  "images": [
+   "w261209b02-1.jpg",
+   "w261209b02-2.jpg",
+   "w261209b02-3.jpg",
+   "w261209b02-4.jpg",
+   "w261209b02-5.jpg"
+  ],
+  "why": [],
+  "cover": "news.py",
+  "text": "You can now create and edit images right inside Google Search with Nano Banana 3, Google's newest image model.\n\nTap the plus button in the Search box to upload a photo and change it, and it works for signed in users aged 18 or over wherever AI Mode is available.",
+  "at": 1796976072,
+  "reel": "w261209b02-reel.mp4",
+  "reel_sheet": "w261209b02-reel-sheet.jpg",
+  "reel_s": 18.5,
+  "audio_id": "2793991050742744",
+  "song": "Giulio Cercato - Back To The Good Times",
+  "reel_fb": "w261209b02-reel-fb.mp4",
+  "fb_music": "pulse"
  }
 ]
