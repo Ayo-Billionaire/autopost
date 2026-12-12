@@ -1,15 +1,14 @@
 {
 "on": true,
 "pool": {
-"fix": 10,
-"pain": 9
+"pain": 9,
+"fix": 9
 },
-"pool_total": 19,
-"booked": 13,
+"pool_total": 18,
+"booked": 14,
 "next": "2026-12-12T11:00:00Z",
 "missed": [],
 "problems": [
-"news slot 2026-12-11T07:00:00Z went out without news (it was lesson)",
 "news slot 2026-12-11T15:00:00Z went out without news (it was pain)"
 ],
 "rejected": [
@@ -265,7 +264,6 @@
 "https://x.com/GoogleAI/status/2131399907919426034"
 ],
 "recent": [
-"Charge a deposit before you start any job, even for customer",
 "Out of 190 public reviews of automation sellers, 7 scored be",
 "Saying your price out loud feels heavy only until you hear t",
 "At the end of the week, count the invoices you sent and the ",
@@ -435,5 +433,5 @@
 "Offer to book the next appointment while the customer is sti",
 "Put a coloured card on the shelf behind the last few of each"
 ],
-"at": "2026-12-12T07:24:22.920Z"
+"at": "2026-12-12T10:24:20.289Z"
 }
