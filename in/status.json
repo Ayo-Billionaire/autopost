@@ -2,11 +2,11 @@
 "on": true,
 "pool": {
 "pain": 5,
-"fix": 4
+"fix": 3
 },
-"pool_total": 9,
+"pool_total": 8,
 "booked": 14,
-"next": "2026-12-11T23:00:00Z",
+"next": "2026-12-12T03:00:00Z",
 "missed": [],
 "problems": [
 "news slot 2026-12-11T07:00:00Z went out without news (it was lesson)",
@@ -264,7 +264,6 @@
 "https://blog.google/products-and-platforms/products/search/search-live-visual-responses-gemini-4-live/"
 ],
 "recent": [
-"A run of twenty follow ups does little if eleven of them onl",
 "In n8n, a node you switch off for a safe test still shows as",
 "Let AI write the first draft of your customer emails, but ne",
 "Charge a deposit before you start any job, even for customer",
@@ -414,15 +413,15 @@
 "Another enquiry comes in for a job you priced last week, and",
 "Take a small deposit when someone books, and the no shows st",
 "Send every new customer a short message straight after they ",
+"Ask every new customer how they heard about you, and write t",
 "The shop closes, and the real work starts at the kitchen tab",
 "The tracking says delivered, and the buyer says nothing arri",
 "Saturday is your busiest day, and the message comes in befor",
 "A message lands late at night asking if you have this in a s",
 "Someone asks if they can pick your brain for five minutes, a",
-"Ask every new customer how they heard about you, and write t",
 "Send the invoice the same day you finish the job, while the ",
 "For one week, keep a note on your phone of every task you do",
 "Keep a short list of customers who would happily come in soo"
 ],
-"at": "2026-12-11T22:24:11.970Z"
+"at": "2026-12-12T01:24:32.305Z"
 }
