@@ -1,12 +1,12 @@
 {
 "on": true,
 "pool": {
-"pain": 5,
+"pain": 4,
 "fix": 3
 },
-"pool_total": 8,
+"pool_total": 7,
 "booked": 14,
-"next": "2026-12-12T03:00:00Z",
+"next": "2026-12-12T07:00:00Z",
 "missed": [],
 "problems": [
 "news slot 2026-12-11T07:00:00Z went out without news (it was lesson)",
@@ -264,7 +264,6 @@
 "https://blog.google/products-and-platforms/products/search/search-live-visual-responses-gemini-4-live/"
 ],
 "recent": [
-"In n8n, a node you switch off for a safe test still shows as",
 "Let AI write the first draft of your customer emails, but ne",
 "Charge a deposit before you start any job, even for customer",
 "Out of 190 public reviews of automation sellers, 7 scored be",
@@ -423,5 +422,5 @@
 "For one week, keep a note on your phone of every task you do",
 "Keep a short list of customers who would happily come in soo"
 ],
-"at": "2026-12-12T01:24:32.305Z"
+"at": "2026-12-12T04:24:15.792Z"
 }
