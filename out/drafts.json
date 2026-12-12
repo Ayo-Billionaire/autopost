@@ -1,90 +1,5 @@
 [
  {
-  "id": "w261126b12",
-  "lane": "opinion",
-  "text": "Pause new work for any customer whose last invoice is overdue, however friendly they are.\n\nCarrying on teaches them that paying late changes nothing.",
-  "means": "Stopping fresh jobs until the old bill is paid shows customers that late payment has a real consequence.",
-  "at": "2026-11-26T16:43:56Z"
- },
- {
-  "id": "w261126b13",
-  "lane": "opinion",
-  "text": "Tell customers when an AI wrote the reply they are reading.\n\nThey forgive clumsy wording from a machine far more easily than they forgive feeling tricked.",
-  "means": "Being open about AI written messages protects trust, since people mind deception much more than imperfect phrasing.",
-  "at": "2026-11-26T16:43:56Z"
- },
- {
-  "id": "w261126b14",
-  "lane": "opinion",
-  "text": "Say no to a job you cannot finish on time, even when you need the money.\n\nA late job costs you the customer and their referrals, while a polite no often brings them back later.",
-  "means": "Turning down work you cannot deliver on schedule keeps your reputation intact and leaves the door open for future jobs.",
-  "at": "2026-11-26T16:43:56Z"
- },
- {
-  "id": "w261126b15",
-  "lane": "lesson",
-  "seed": "L0333",
-  "text": "When you want an AI to write more simply, give it a hard limit it can count, such as a word limit for each sentence.\n\nSoft wording that asks for the same thing often changes nothing.",
-  "means": "AI follows measurable targets far better than vague requests, so turn style wishes into firm limits it can check.",
-  "at": "2026-11-26T16:43:56Z"
- },
- {
-  "id": "w261126b16",
-  "lane": "lesson",
-  "seed": "L0689",
-  "text": "Ignore the score out of 10 that an AI gives your writing.\n\nThe same letter got 8 from one AI judge and 6 from another, so ask it to list false claims and broken rules instead.",
-  "means": "Numeric ratings from AI swing too much to trust, whereas a list of specific mistakes gives you something real to fix.",
-  "at": "2026-11-26T16:43:56Z"
- },
- {
-  "id": "w261126b17",
-  "lane": "lesson",
-  "seed": "L1762",
-  "text": "Never tell an AI to check a website when it cannot open websites.\n\nIt will still report a check, because the instruction leaves it nothing to do except invent the result.",
-  "means": "Only ask an AI for checks it can actually perform, or it will make up a confident answer to satisfy you.",
-  "at": "2026-11-26T16:43:56Z"
- },
- {
-  "id": "w261126b18",
-  "lane": "lesson",
-  "seed": "L1571",
-  "text": "Before you build a spreadsheet of leads for new software, open the import layout that software expects.\n\nOne list was built with a row per company when the importer wanted a row per person, so the whole layout was wrong.",
-  "means": "Check how the receiving program wants data arranged before collecting it, which saves rebuilding the sheet later.",
-  "at": "2026-11-26T16:43:56Z"
- },
- {
-  "id": "w261126b19",
-  "lane": "builder",
-  "seed": "L1475",
-  "text": "A test script that writes to your database should create its own test record first.\n\nIf it grabs the first row it finds and edits that, it is changing real data.",
-  "means": "Give write tests a record made just for them, so running a check never quietly alters live information.",
-  "at": "2026-11-26T16:43:56Z"
- },
- {
-  "id": "w261126b20",
-  "lane": "builder",
-  "seed": "L0108",
-  "text": "A new automated test that passes the first time you run it has not proven anything yet.\n\nRun it once on an input you know is wrong, and trust it only after you have seen it fail.",
-  "means": "A test is only useful if it can catch a problem, so confirm it fails on bad input before relying on it.",
-  "at": "2026-11-26T16:43:56Z"
- },
- {
-  "id": "w261126b21",
-  "lane": "builder",
-  "seed": "N25112502",
-  "text": "Before you pay for a real test of an AI automation, run every step once with made up AI replies, which costs nothing.\n\nThen deploy it and check it live, and only after that spend money on the real test.",
-  "means": "Use free fake responses to prove the whole flow works, so paid testing is not wasted on simple wiring faults.",
-  "at": "2026-11-26T16:43:56Z"
- },
- {
-  "id": "w261126b22",
-  "lane": "builder",
-  "seed": "N25112508",
-  "text": "An AI voice agent named an office the caller never mentioned in 3 of 6 test chats, even with strict wording in its prompt.\n\nA code check that the office appears in the caller's own words, asking when it does not, fixed it in 3 out of 3 tests.",
-  "means": "Prompt wording alone did not stop invented details, but checking the caller's actual words in code and asking when missing did.",
-  "at": "2026-11-26T16:43:56Z"
- },
- {
   "id": "w261126b23",
   "lane": "buyers",
   "seed": "R26112604",
@@ -1552,5 +1467,93 @@
   "long": "Google AI posted on X that Pomelli, the AI marketing tool made by Google Labs, now supports three new video formats.\n\nYou can now ask it for a promo video built from several scenes, or for a highlight reel.\n\nThe third format is a hands on product demo, the kind of clip that shows an item being used.\n\nFor a shop owner, that means a demo of one of your products is now something Pomelli can make for you.\n\nThe news came in Google AI's weekly round up of announcements, and the post did not mention a price.",
   "means": "Google's marketing tool Pomelli adds new video types, so an owner can now ask it for promotional clips, highlight reels and product demonstration videos.",
   "at": "2026-12-12T04:44:34Z"
+ },
+ {
+  "id": "w261212b01",
+  "lane": "pain",
+  "text": "By half past three in December the daylight has gone, and the new stock is still waiting to be photographed.\n\nPhotos taken under the kitchen bulb come out yellow, so the listing stays unfinished for another day.\n\nWhen do you find time to photograph new stock in winter?",
+  "long": "New stock arrives in the morning, but the morning goes on orders, messages and the post.\n\nBy the time you clear a space on the table, it is already getting dark outside.\n\nYou try the kitchen light and every photo comes out yellow and flat.\n\nThe colours look nothing like the real thing, and you know buyers will notice when it arrives.\n\nSo the photos wait for tomorrow, and the listing waits with them.\n\nWhen do you find time to photograph new stock in winter?",
+  "means": "Short winter days leave little good light for product photos, so new items sit unlisted while the owner waits for a bright morning.",
+  "at": "2026-12-12T16:44:30Z"
+ },
+ {
+  "id": "w261212b02",
+  "lane": "pain",
+  "text": "A one star review appears on your page from someone you cannot find anywhere in your orders.\n\nIt sits right at the top, where every new customer sees it before they see anything you have made.\n\nHow do you reply to a review that seems to come from a stranger?",
+  "long": "You open your page and there is a new review with one star and two angry lines.\n\nYou search your orders for the name and find nothing at all.\n\nYou check the bookings and the messages too, and still nobody by that name has ever bought from you.\n\nThe review sits above all the kind ones, so it is the first thing a new visitor reads.\n\nYou want to answer it, but you are worried that anything you write will look defensive.\n\nHow do you reply to a review that seems to come from a stranger?",
+  "means": "An unfair bad review from someone who never bought can be the first thing new customers read, and owners struggle to answer it.",
+  "at": "2026-12-12T16:44:30Z"
+ },
+ {
+  "id": "w261212b03",
+  "lane": "pain",
+  "text": "Your supplier sends a new price list, and half your range now earns you less than it did last month.\n\nPutting your own prices up means redoing every label, and you already know which regulars will mention it.\n\nHow long do you wait before passing a supplier's price rise on?",
+  "long": "The email from your supplier is short and polite, with a new price list attached.\n\nYou go down it line by line and work out what each item now costs you.\n\nOn half of what you sell, the gap between cost and price has shrunk without you doing anything.\n\nChanging your own prices means new labels, updated listings and a few awkward chats at the counter.\n\nSo you leave it another week, and every sale that week earns you a little less.\n\nHow long do you wait before passing a supplier's price rise on?",
+  "means": "When suppliers raise prices, every day an owner waits to change their own prices quietly costs them money on each sale.",
+  "at": "2026-12-12T16:44:30Z"
+ },
+ {
+  "id": "w261212b04",
+  "lane": "pain",
+  "text": "The phone rings while you are halfway through someone's colour, and you cannot pick it up with dye on your gloves.\n\nBy the time you ring back, the caller has already booked with whoever answered first.\n\nWhat happens to the calls you miss while you are with a customer?",
+  "long": "You are in the middle of an appointment, gloves on and colour going on.\n\nThe phone on the side starts ringing and you can see it is a number you do not know.\n\nStopping to answer would mean leaving the person in your chair, so you let it ring out.\n\nAn hour later you call back, but they have already booked somewhere else.\n\nThat was a new customer, and nobody will ever tell you how many others went the same way.\n\nWhat happens to the calls you miss while you are with a customer?",
+  "means": "Owners who work with their hands miss calls during appointments, and new callers simply book with whoever picks up first.",
+  "at": "2026-12-12T16:44:30Z"
+ },
+ {
+  "id": "w261212b05",
+  "lane": "pain",
+  "text": "A customer picks up two of your pieces at the stall and asks what you can do on the price.\n\nYou worked that price out carefully, but saying no to someone holding the money feels like turning the sale away.\n\nWhat do you say when someone asks for money off at the stall?",
+  "long": "Someone stops at your stall, picks up two of your pieces and turns them over in their hands.\n\nThen they smile and ask what you could do if they took both.\n\nYou know what the materials cost and how many evenings went into making them.\n\nYou also know the next stall sells something similar for less.\n\nSo you stand there doing sums in your head while they wait for an answer.\n\nWhat do you say when someone asks for money off at the stall?",
+  "means": "Being asked for a discount face to face puts makers on the spot, torn between a fair price and losing the sale.",
+  "at": "2026-12-12T16:44:30Z"
+ },
+ {
+  "id": "w261212b06",
+  "lane": "fix",
+  "text": "Save a ready reply in your messages app for the question you get asked most, such as how long delivery takes.\n\nNext time it comes in, you tap once and send a full, friendly answer instead of typing it all out again at the till.\n\nWhich question lands in your messages most often?",
+  "long": "Look back through last week's messages and find the question that came up again and again.\n\nFor most shops it is about delivery times, opening hours or whether something is in stock.\n\nWrite one clear, friendly answer to it, with everything the customer needs to know.\n\nSave that answer as a quick reply in the messages app you use for your shop.\n\nThe next time the question arrives, you pick the saved reply and send it in seconds.\n\nThe customer gets a proper answer straight away, and you get back to whatever you were doing.\n\nWhich question lands in your messages most often?",
+  "means": "A saved answer to the most common customer question lets an owner reply properly in seconds instead of typing it out every time.",
+  "at": "2026-12-12T16:44:30Z"
+ },
+ {
+  "id": "w261212b07",
+  "lane": "fix",
+  "text": "Pick one time each weekday to pack and post orders, and write that time on your shop page.\n\nBuyers know when their parcel will leave, and you stop dropping whatever you are doing every time a new order comes in.\n\nWhen in the day do your orders usually get packed?",
+  "long": "Choose one fixed time each weekday for packing and posting, such as straight after lunch.\n\nPut it on your shop page and in your order confirmation, so buyers know when their parcel goes out.\n\nWhen an order arrives in the morning, you leave it until packing time instead of stopping straight away.\n\nAt packing time you do the whole pile in one go, with the tape, boxes and labels already out.\n\nOne trip to the post office covers the day, and the rest of your hours are free for making and selling.\n\nWhen in the day do your orders usually get packed?",
+  "means": "Packing every order at one set time each day saves the owner constant interruptions and tells buyers exactly when parcels leave.",
+  "at": "2026-12-12T16:44:30Z"
+ },
+ {
+  "id": "w261212b08",
+  "lane": "fix",
+  "text": "Save every quote you send as a template named after the job, with your materials and price already filled in.\n\nWhen the same kind of enquiry arrives next month, you change the name and the date and send it within the hour.\n\nHow long does a quote take you to write at the moment?",
+  "long": "After you send a quote, save a copy of it straight away before you forget.\n\nName the copy after the kind of job, such as bathroom tiling or a full house clean.\n\nKeep the materials, the hours and your price in it, and only clear out the customer's details.\n\nWhen a similar enquiry comes in, open that copy instead of starting with a blank page.\n\nYou adjust what is different about this job, add the new name and send it while the customer is still keen.\n\nHow long does a quote take you to write at the moment?",
+  "means": "Keeping old quotes as ready templates lets an owner answer a repeat enquiry quickly, while the customer is still interested.",
+  "at": "2026-12-12T16:44:30Z"
+ },
+ {
+  "id": "w261212b09",
+  "lane": "fix",
+  "text": "Print a payment link as a code customers can scan, and tape it to the front of your stall.\n\nWhen the card reader loses signal, people pay on their own phone instead of putting your things back on the table.\n\nWhere do you sell that has the worst signal?",
+  "long": "Set up a payment link with your card provider, then turn it into a code that a phone can scan.\n\nPrint that code large enough to read from a step away and tape it to the front of your stall.\n\nKeep a second copy in your cash box in case the first one gets wet or torn.\n\nWhen the card reader starts spinning, point the customer to the code instead.\n\nTheir phone uses its own signal, so the sale goes through while your reader catches up.\n\nWhere do you sell that has the worst signal?",
+  "means": "A printed scan to pay code gives market customers another way to pay when the card reader drops its signal, so sales are not lost.",
+  "at": "2026-12-12T16:44:30Z"
+ },
+ {
+  "id": "w261212b10",
+  "lane": "fix",
+  "text": "Update your opening hours for the holidays on your Google listing this week.\n\nPeople check it before they make the trip, and a listing that says open when the door is locked loses that customer for a lot longer than one day.\n\nWhich days will you close over the holidays?",
+  "long": "Open your Google Business Profile and find the section for special opening hours.\n\nAdd every day you will close or open late over the holidays, including the days after the new year.\n\nDo it now, because people start checking before they set off to buy presents.\n\nIf you post on social media, put the same hours there so the two never disagree.\n\nA customer who arrives at a locked door after Google said open rarely comes back to try again.\n\nWhich days will you close over the holidays?",
+  "means": "Putting holiday opening hours on Google now stops customers making a wasted trip and deciding not to bother with the shop again.",
+  "at": "2026-12-12T16:44:30Z"
+ },
+ {
+  "id": "w261212b11",
+  "lane": "fix",
+  "text": "Put your payment terms on the quote, so the customer agrees to when they pay before the work starts.\n\nThe invoice then holds no surprise, and chasing a late payment just reminds them of what they already agreed.\n\nWhen do your customers first hear how soon they need to pay?",
+  "long": "Add a short line about payment to every quote you send, not only to the invoice at the end.\n\nSay how many days they have to pay once the work is done, and how they can pay you.\n\nIf you take a deposit, say how much and when it is due in the same line.\n\nThe customer reads it before they say yes, so the terms are part of the deal from the start.\n\nWhen the invoice arrives, nothing on it is new to them.\n\nIf it still runs late, your reminder simply points back to the quote they accepted.\n\nWhen do your customers first hear how soon they need to pay?",
+  "means": "Stating payment terms on the quote means customers agree to them upfront, which makes invoices and late payment reminders far easier.",
+  "at": "2026-12-12T16:44:30Z"
  }
 ]
