@@ -2,11 +2,11 @@
 "on": true,
 "pool": {
 "pain": 9,
-"fix": 9
+"fix": 8
 },
-"pool_total": 18,
+"pool_total": 17,
 "booked": 14,
-"next": "2026-12-12T11:00:00Z",
+"next": "2026-12-12T15:00:00Z",
 "missed": [],
 "problems": [
 "news slot 2026-12-11T15:00:00Z went out without news (it was pain)"
@@ -264,7 +264,6 @@
 "https://x.com/GoogleAI/status/2131399907919426034"
 ],
 "recent": [
-"Out of 190 public reviews of automation sellers, 7 scored be",
 "Saying your price out loud feels heavy only until you hear t",
 "At the end of the week, count the invoices you sent and the ",
 "OpenAI's Codex 0.172.0 now says which API spend limit you re",
@@ -414,11 +413,11 @@
 "The shop closes, and the real work starts at the kitchen tab",
 "Pomelli, the AI marketing tool from Google Labs, can now mak",
 "Keep a list of your regulars and roughly how often each of t",
+"Send the invoice the same day you finish the job, while the ",
 "The tracking says delivered, and the buyer says nothing arri",
 "Saturday is your busiest day, and the message comes in befor",
 "A message lands late at night asking if you have this in a s",
 "Someone asks if they can pick your brain for five minutes, a",
-"Send the invoice the same day you finish the job, while the ",
 "For one week, keep a note on your phone of every task you do",
 "Keep a short list of customers who would happily come in soo",
 "Your lunch break goes on a post office queue that reaches th",
@@ -433,5 +432,5 @@
 "Offer to book the next appointment while the customer is sti",
 "Put a coloured card on the shelf behind the last few of each"
 ],
-"at": "2026-12-12T10:24:20.289Z"
+"at": "2026-12-12T13:24:34.012Z"
 }
