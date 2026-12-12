@@ -184,15 +184,6 @@
 "text": "OpenAI's Codex rust-v0.177.3 published 2026-12-11. ## New Features - GPT-6.3 Astra is now the default model in the bundled catalog and is available on Amazon Bedrock and Google Vertex AI. (#67276) ## Bug Fixes - Hide unsupported Persistent reasoning options on Bedrock and Vertex AI, and Fast mode on Vertex AI. (#67276) ## Changelog Full Changelog: https://github.com/openai/codex/compare/rust-v0.177.1...rust-v0.177.3 "
 },
 {
-"url": "https://x.com/zapier/status/2130045060779540897",
-"by": "Zapier",
-"title": "AutomationBench 1.5 is live today: a harder version of our 1.0 benchmark, with stricter scoring\ud83d\udc47\n\nIt's how we test which AI models you can r",
-"at": "Mon Dec 07 21:01:31 +0000 2026",
-"kind": "news",
-"radar": true,
-"text": "Zapier posted on X (181 likes): AutomationBench 1.5 is live today: a harder version of our 1.0 benchmark, with stricter scoring\ud83d\udc47\n\nIt's how we test which AI models you can rely on to get work done when no one's watching\n\nWe ran 100 real workflows (the messy kind that trip agents up, spanning several apps and tools) and the results are in: \n\nGemini 4 Neon leads at 71%\n\nEvery other model scores below 50% right now\n\nHere's what's new in 1.5:\n\n\u2022 Reliability score: every model runs every task 5 times. It only counts if it gets it right all five\n\n\u2022 Efficiency score: how much effort a model wastes getting there (extra steps cost real time and money)\n\n\u2022 Human review: we checked our automatic grading against real people @zapier replied: \"AutomationBench 1.5 is live today: a harder version of our 1.0 benchmark, with stricter scoring\ud83d\udc47\n\nIt's how we test which AI models you can rely on to get work done when no one's watching\n\nWe ran 100 real workflows (the messy kind that trip agents up, spanning several apps and too\""
-},
-{
 "url": "https://x.com/claudeai/status/2131090969177334183",
 "by": "Claude",
 "title": "Claude Duet is out of research preview.\n\nIt's a proactive agent for work that checks connected tools like your email and calendar and picks ",
@@ -213,13 +204,22 @@
 "text": "OpenAI posted on X (8215 likes): GPT-6.2 Astra wrote its own software to analyze raw cryo-electron microscopy images into a 3D map of a protein in hours\u2014an analysis that usually takes weeks.\n\nIts maps capture fine molecular details that can help scientists understand how drugs bind to proteins and guide the design of more potent compounds. Accelerating this process could help bring new medicines to patients faster.\n\nWe built CryoAnalysisBench with @ligobiosciences to measure how well AI can help scientists turn microscope data into detailed molecular structures. It covers 100 tasks, from reconstructing 3D maps to building models that show where individual atoms sit.\n\nOver time, faster molecular structure reconstruction could give researchers insights into these dynamic interactions and help our understanding of cellular biological processes to deliver promising drug candidates. "
 },
 {
+"url": "https://www.instagram.com/reel/Dgx9ApQhsxf/",
+"by": "claudeai",
+"title": "Claude Duet, a proactive agent for work, is out of research preview.\n\nMuch of the workday goes into keeping track of what\u2019s happening, updat",
+"at": "2026-12-10T19:57:30+0000",
+"kind": "news",
+"radar": true,
+"text": "claudeai carried by the Instagram page claudeai (9996 likes): Claude Duet, a proactive agent for work, is out of research preview.\n\nMuch of the workday goes into keeping track of what\u2019s happening, updating documents, and communicating across different apps. We built Claude Duet to be a partner in that work, so more people can make room for the decisions and projects that matter most.\n\nIt\u2019s now available on iOS, Android, Mac, and web in more than 150 countries, and included in Pro, Max, Ultra, and Team plans with no waitlist. We\u2019re working to bring it to the EEA, the UK, and Switzerland next.\n\nGet the app at claude.com/claude-duet "
+},
+{
 "url": "https://x.com/OpenAI/status/2131466959531442389",
 "by": "OpenAI",
 "title": "GPT-6.3 Astra can build things end to end that no model could before.\n\nIncluding this video.\n\nIt sets the frontier across coding, visual des",
 "at": "Fri Dec 11 19:11:38 +0000 2026",
 "kind": "news",
 "radar": true,
-"text": "OpenAI posted on X (58112 likes): GPT-6.3 Astra can build things end to end that no model could before.\n\nIncluding this video.\n\nIt sets the frontier across coding, visual design, and professional work\u2014and is a better collaborator along the way.\n\nRolling out today, with 3x more usage for Plus, Pro, and Business vs GPT-6.2 Astra on the same plan. "
+"text": "OpenAI posted on X (73456 likes): GPT-6.3 Astra can build things end to end that no model could before.\n\nIncluding this video.\n\nIt sets the frontier across coding, visual design, and professional work\u2014and is a better collaborator along the way.\n\nRolling out today, with 3x more usage for Plus, Pro, and Business vs GPT-6.2 Astra on the same plan. "
 },
 {
 "url": "https://x.com/GoogleAI/status/2131399907919426034",
@@ -228,7 +228,7 @@
 "at": "Fri Dec 11 14:45:12 +0000 2026",
 "kind": "news",
 "radar": true,
-"text": "Google AI posted on X (511 likes): Happy Friday \ud83c\udf89 Here\u2019s a look at this week\u2019s announcements:\n\n\u2014 Nano Banana 3, our best and most precise image model yet, turns image generation into a true editing workflow\n\n\u2014 AlphaFold Kinome, our AI model from @GoogleDeepMind, predicts how cells process signals, bringing us one step closer to creating a virtual cell\n\n\u2014 We\u2019ve expanded global access to the Gemini agent across @GoogleWorkspace and enterprise tools, with specialized agents called minis, expanded model choice, built-in governance, and simple onboarding\n\n\u2014 We\u2019ve launched a new 30-day pilot that lets Google AI Ultra subscribers use their personal plan to access Gemini 4 models directly inside eligible third-party coding tools and agents\n\n\u2014 Gemini Transcribe 1 and Gemini Transcribe Live 1, our next generation of speech-to-text models, are designed for more accurate and robust transcription in real-world environments\n\n\u2014 Pomelli, our AI-powered marketing tool from @GoogleLabs, now supports three new video formats (multi-scene promo videos, highlight reels, and hands-on product demos) @ale_foto replied: \"You forgot:\n- We shadow nerfed all quotas on Antigravity! Again!\""
+"text": "Google AI posted on X (576 likes): Happy Friday \ud83c\udf89 Here\u2019s a look at this week\u2019s announcements:\n\n\u2014 Nano Banana 3, our best and most precise image model yet, turns image generation into a true editing workflow\n\n\u2014 AlphaFold Kinome, our AI model from @GoogleDeepMind, predicts how cells process signals, bringing us one step closer to creating a virtual cell\n\n\u2014 We\u2019ve expanded global access to the Gemini agent across @GoogleWorkspace and enterprise tools, with specialized agents called minis, expanded model choice, built-in governance, and simple onboarding\n\n\u2014 We\u2019ve launched a new 30-day pilot that lets Google AI Ultra subscribers use their personal plan to access Gemini 4 models directly inside eligible third-party coding tools and agents\n\n\u2014 Gemini Transcribe 1 and Gemini Transcribe Live 1, our next generation of speech-to-text models, are designed for more accurate and robust transcription in real-world environments\n\n\u2014 Pomelli, our AI-powered marketing tool from @GoogleLabs, now supports three new video formats (multi-scene promo videos, highlight reels, and hands-on product demos) @ale_foto replied: \"You forgot:\n- We shadow nerfed all quotas on Antigravity! Again!\""
 },
 {
 "url": "https://www.youtube.com/watch?v=DqJv5m-Tr6s",
@@ -247,7 +247,7 @@
 "kind": "news",
 "radar": true,
 "viral": true,
-"text": "evolving.ai carried by the Instagram page evolving.ai (41772 likes): \ud83d\ude97\ud83c\udde8\ud83c\uddf3 A German car reviewer test-drove a Chinese electric SUV and broke down in tears.\n\nThomas Majchrzak (autogefuehl), host of one of Germany\u2019s biggest automotive YouTube channels, was testing the Li Auto L8 Livis, a luxury SUV featuring AI-powered driving assistance, autonomous parking, intelligent suspension that scans the road ahead and ultra-fast charging.\n\nDuring the test drive, he passed Ford\u2019s factory in Cologne, which has been building cars for nearly 100 years but is set to end vehicle production in 2028.\n\n\u201cThis is the first time I\u2019ve cried during a test drive for a car review. Is this "
+"text": "evolving.ai carried by the Instagram page evolving.ai (44199 likes): \ud83d\ude97\ud83c\udde8\ud83c\uddf3 A German car reviewer test-drove a Chinese electric SUV and broke down in tears.\n\nThomas Majchrzak (autogefuehl), host of one of Germany\u2019s biggest automotive YouTube channels, was testing the Li Auto L8 Livis, a luxury SUV featuring AI-powered driving assistance, autonomous parking, intelligent suspension that scans the road ahead and ultra-fast charging.\n\nDuring the test drive, he passed Ford\u2019s factory in Cologne, which has been building cars for nearly 100 years but is set to end vehicle production in 2028.\n\n\u201cThis is the first time I\u2019ve cried during a test drive for a car review. Is this "
 },
 {
 "url": "https://www.instagram.com/reel/Dg0c__Lpbzi/",
@@ -256,6 +256,6 @@
 "at": "2026-12-11T19:14:51+0000",
 "kind": "news",
 "radar": true,
-"text": "openai carried by the Instagram page openai (39892 likes): GPT-6.3 Astra can build things end to end no model could complete before.\n\nIncluding this video.\n\nIt set the frontier across coding, visual design, and professional work\u2014and is a better collaborator along the way.\n\nRolling out today, with 3x more usage for Plus, Pro, and Business vs GPT-6.2 Astra on the same plan. "
+"text": "openai carried by the Instagram page openai (47748 likes): GPT-6.3 Astra can build things end to end no model could complete before.\n\nIncluding this video.\n\nIt set the frontier across coding, visual design, and professional work\u2014and is a better collaborator along the way.\n\nRolling out today, with 3x more usage for Plus, Pro, and Business vs GPT-6.2 Astra on the same plan. "
 }
 ]

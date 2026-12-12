@@ -1,12 +1,12 @@
 {
 "on": true,
 "pool": {
-"pain": 4,
-"fix": 3
+"fix": 10,
+"pain": 9
 },
-"pool_total": 7,
-"booked": 14,
-"next": "2026-12-12T07:00:00Z",
+"pool_total": 19,
+"booked": 13,
+"next": "2026-12-12T11:00:00Z",
 "missed": [],
 "problems": [
 "news slot 2026-12-11T07:00:00Z went out without news (it was lesson)",
@@ -261,10 +261,10 @@
 "https://x.com/claudeai/status/2130738235211129256",
 "https://github.com/openai/codex/releases/tag/rust-v0.177.0",
 "https://github.com/anthropics/claude-code/releases/tag/v2.1.345",
-"https://blog.google/products-and-platforms/products/search/search-live-visual-responses-gemini-4-live/"
+"https://blog.google/products-and-platforms/products/search/search-live-visual-responses-gemini-4-live/",
+"https://x.com/GoogleAI/status/2131399907919426034"
 ],
 "recent": [
-"Let AI write the first draft of your customer emails, but ne",
 "Charge a deposit before you start any job, even for customer",
 "Out of 190 public reviews of automation sellers, 7 scored be",
 "Saying your price out loud feels heavy only until you hear t",
@@ -414,13 +414,26 @@
 "Send every new customer a short message straight after they ",
 "Ask every new customer how they heard about you, and write t",
 "The shop closes, and the real work starts at the kitchen tab",
+"Pomelli, the AI marketing tool from Google Labs, can now mak",
+"Keep a list of your regulars and roughly how often each of t",
 "The tracking says delivered, and the buyer says nothing arri",
 "Saturday is your busiest day, and the message comes in befor",
 "A message lands late at night asking if you have this in a s",
 "Someone asks if they can pick your brain for five minutes, a",
 "Send the invoice the same day you finish the job, while the ",
 "For one week, keep a note on your phone of every task you do",
-"Keep a short list of customers who would happily come in soo"
+"Keep a short list of customers who would happily come in soo",
+"Your lunch break goes on a post office queue that reaches th",
+"Your best seller sells out in the middle of December, and th",
+"You arrive to clean the kitchen you quoted for, and the cust",
+"The card reader loses its signal at the market just as the q",
+"You have not had a proper day off in months, because nobody ",
+"Once your last posting day has passed, put a gift voucher at",
+"Put a starting price for each service on your website and pr",
+"Take a photo of each order before you seal it, with the addr",
+"Put a few of your items that go well together into a ready m",
+"Offer to book the next appointment while the customer is sti",
+"Put a coloured card on the shelf behind the last few of each"
 ],
-"at": "2026-12-12T04:24:15.792Z"
+"at": "2026-12-12T07:24:22.920Z"
 }
