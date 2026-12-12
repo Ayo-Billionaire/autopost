@@ -184,14 +184,14 @@
 "text": "OpenAI's Codex rust-v0.177.3 published 2026-12-11. ## New Features - GPT-6.3 Astra is now the default model in the bundled catalog and is available on Amazon Bedrock and Google Vertex AI. (#67276) ## Bug Fixes - Hide unsupported Persistent reasoning options on Bedrock and Vertex AI, and Fast mode on Vertex AI. (#67276) ## Changelog Full Changelog: https://github.com/openai/codex/compare/rust-v0.177.1...rust-v0.177.3 "
 },
 {
-"url": "https://x.com/claudeai/status/2131090969177334183",
-"by": "Claude",
-"title": "Claude Duet is out of research preview.\n\nIt's a proactive agent for work that checks connected tools like your email and calendar and picks ",
-"at": "Thu Dec 10 18:17:35 +0000 2026",
+"url": "https://x.com/OpenAI/status/2131129311134650805",
+"by": "OpenAI",
+"title": "GPT-6.2 Astra wrote its own software to analyze raw cryo-electron microscopy images into a 3D map of a protein in hours\u2014an analysis that usu",
+"at": "Thu Dec 10 20:49:56 +0000 2026",
 "kind": "news",
 "radar": true,
 "viral": true,
-"text": "Claude posted on X (24626 likes): Claude Duet is out of research preview.\n\nIt's a proactive agent for work that checks connected tools like your email and calendar and picks up tasks without waiting to be asked.\n\nAvailable in more than 150 countries for Pro, Max, Ultra, and Team plans, with no waitlist. "
+"text": "OpenAI posted on X (8215 likes): GPT-6.2 Astra wrote its own software to analyze raw cryo-electron microscopy images into a 3D map of a protein in hours\u2014an analysis that usually takes weeks.\n\nIts maps capture fine molecular details that can help scientists understand how drugs bind to proteins and guide the design of more potent compounds. Accelerating this process could help bring new medicines to patients faster.\n\nWe built CryoAnalysisBench with @ligobiosciences to measure how well AI can help scientists turn microscope data into detailed molecular structures. It covers 100 tasks, from reconstructing 3D maps to building models that show where individual atoms sit.\n\nOver time, faster molecular structure reconstruction could give researchers insights into these dynamic interactions and help our understanding of cellular biological processes to deliver promising drug candidates. "
 },
 {
 "url": "https://x.com/OpenAI/status/2131466959531442389",
@@ -201,16 +201,6 @@
 "kind": "news",
 "radar": true,
 "text": "OpenAI posted on X (80334 likes): GPT-6.3 Astra can build things end to end that no model could before.\n\nIncluding this video.\n\nIt sets the frontier across coding, visual design, and professional work\u2014and is a better collaborator along the way.\n\nRolling out today, with 3x more usage for Plus, Pro, and Business vs GPT-6.2 Astra on the same plan. "
-},
-{
-"url": "https://x.com/OpenAIDevs/status/2131467777986945381",
-"by": "OpenAI Developers",
-"title": "GPT-6.3 Astra is our new flagship model for coding, professional work, and design.\n\nIt\u2019s better at understanding what you want, following yo",
-"at": "Fri Dec 11 19:14:53 +0000 2026",
-"kind": "news",
-"radar": true,
-"viral": true,
-"text": "OpenAI Developers posted on X (10441 likes): GPT-6.3 Astra is our new flagship model for coding, professional work, and design.\n\nIt\u2019s better at understanding what you want, following your instructions, and explaining its work. It also natively understands audio and video.\n\nGPT-6.3 Astra is our fastest frontier model to date, and is available in Codex and the API today. "
 },
 {
 "url": "https://x.com/GoogleAI/status/2131399907919426034",
@@ -228,7 +218,7 @@
 "at": "2026-12-11T19:26:15+00:00",
 "kind": "news",
 "radar": true,
-"text": "OpenAI posted on X (35675 likes): GPT-6.3 Astra made this entire video. GPT-6.3 Astra is all you need. It made this entire video.\n\nIt\u2019s a faster, better collaborator on the rest of your project, and advances the frontier on coding, visual design, and professional work. It picks up on the context you\u2019ve already shared, whether you\u2019re refining an animation or building a site where people will see it.\n\nGPT-6.3 Astra is rolling out today in ChatGPT Work and Codex. If you\u2019 "
+"text": "OpenAI posted on X (39179 likes): GPT-6.3 Astra made this entire video. GPT-6.3 Astra is all you need. It made this entire video.\n\nIt\u2019s a faster, better collaborator on the rest of your project, and advances the frontier on coding, visual design, and professional work. It picks up on the context you\u2019ve already shared, whether you\u2019re refining an animation or building a site where people will see it.\n\nGPT-6.3 Astra is rolling out today in ChatGPT Work and Codex. If you\u2019 "
 },
 {
 "url": "https://www.youtube.com/watch?v=DqJv5m-Tr6s",
@@ -237,7 +227,7 @@
 "at": "2026-12-11T18:59:32+00:00",
 "kind": "news",
 "radar": true,
-"text": "OpenAI posted on X (94730 likes): Introducing GPT-6.3 Astra. GPT-6.3 Astra is building things end to end no model could complete before.\n\nIncluding this video.\n\nIt advances the frontier across coding, visual design, and professional work\u2014and is a better collaborator along the way.\n\nRolling out today, with 3x more usage for Plus, Pro, and Business vs GPT-6.2 Astra on the same plan.\n\nhttps://openai.com/index/introducing-gpt-6-3-astra/ "
+"text": "OpenAI posted on X (101383 likes): Introducing GPT-6.3 Astra. GPT-6.3 Astra is building things end to end no model could complete before.\n\nIncluding this video.\n\nIt advances the frontier across coding, visual design, and professional work\u2014and is a better collaborator along the way.\n\nRolling out today, with 3x more usage for Plus, Pro, and Business vs GPT-6.2 Astra on the same plan.\n\nhttps://openai.com/index/introducing-gpt-6-3-astra/ "
 },
 {
 "url": "https://www.instagram.com/reel/Dgz7leoA7MY/",
@@ -247,7 +237,7 @@
 "kind": "news",
 "radar": true,
 "viral": true,
-"text": "evolving.ai carried by the Instagram page evolving.ai (50008 likes): \ud83d\ude97\ud83c\udde8\ud83c\uddf3 A German car reviewer test-drove a Chinese electric SUV and broke down in tears.\n\nThomas Majchrzak (autogefuehl), host of one of Germany\u2019s biggest automotive YouTube channels, was testing the Li Auto L8 Livis, a luxury SUV featuring AI-powered driving assistance, autonomous parking, intelligent suspension that scans the road ahead and ultra-fast charging.\n\nDuring the test drive, he passed Ford\u2019s factory in Cologne, which has been building cars for nearly 100 years but is set to end vehicle production in 2028.\n\n\u201cThis is the first time I\u2019ve cried during a test drive for a car review. Is this "
+"text": "evolving.ai carried by the Instagram page evolving.ai (50509 likes): \ud83d\ude97\ud83c\udde8\ud83c\uddf3 A German car reviewer test-drove a Chinese electric SUV and broke down in tears.\n\nThomas Majchrzak (autogefuehl), host of one of Germany\u2019s biggest automotive YouTube channels, was testing the Li Auto L8 Livis, a luxury SUV featuring AI-powered driving assistance, autonomous parking, intelligent suspension that scans the road ahead and ultra-fast charging.\n\nDuring the test drive, he passed Ford\u2019s factory in Cologne, which has been building cars for nearly 100 years but is set to end vehicle production in 2028.\n\n\u201cThis is the first time I\u2019ve cried during a test drive for a car review. Is this "
 },
 {
 "url": "https://www.instagram.com/reel/Dg0c__Lpbzi/",
@@ -256,6 +246,16 @@
 "at": "2026-12-11T19:14:51+0000",
 "kind": "news",
 "radar": true,
-"text": "openai carried by the Instagram page openai (63305 likes): GPT-6.3 Astra can build things end to end no model could complete before.\n\nIncluding this video.\n\nIt set the frontier across coding, visual design, and professional work\u2014and is a better collaborator along the way.\n\nRolling out today, with 3x more usage for Plus, Pro, and Business vs GPT-6.2 Astra on the same plan. "
+"text": "openai carried by the Instagram page openai (66251 likes): GPT-6.3 Astra can build things end to end no model could complete before.\n\nIncluding this video.\n\nIt set the frontier across coding, visual design, and professional work\u2014and is a better collaborator along the way.\n\nRolling out today, with 3x more usage for Plus, Pro, and Business vs GPT-6.2 Astra on the same plan. "
+},
+{
+"url": "https://x.com/jobescape_ai/status/2123431013502361979",
+"by": "Jobescape",
+"title": "AI is rewriting every job. Don\u2019t get left behind. \n\nJobescape builds you a personalized plan to master Claude and real AI workflows \u2014 no tec",
+"at": "Thu Nov 19 14:59:39 +0000 2026",
+"kind": "news",
+"radar": true,
+"viral": true,
+"text": "Jobescape posted on X (11045 likes): AI is rewriting every job. Don\u2019t get left behind. \n\nJobescape builds you a personalized plan to master Claude and real AI workflows \u2014 no tech background needed. Take the free quiz, learn by doing, earn a certification you can put on LinkedIn. "
 }
 ]

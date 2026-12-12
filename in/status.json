@@ -1,16 +1,14 @@
 {
 "on": true,
 "pool": {
-"pain": 8,
-"fix": 7
+"pain": 13,
+"fix": 13
 },
-"pool_total": 15,
-"booked": 14,
-"next": "2026-12-12T19:00:00Z",
+"pool_total": 26,
+"booked": 13,
+"next": "2026-12-12T23:00:00Z",
 "missed": [],
-"problems": [
-"news slot 2026-12-11T15:00:00Z went out without news (it was pain)"
-],
+"problems": [],
 "rejected": [
 {
 "id": "planted-pol",
@@ -434,7 +432,18 @@
 "Take a photo of each order before you seal it, with the addr",
 "Put a few of your items that go well together into a ready m",
 "Offer to book the next appointment while the customer is sti",
-"Put a coloured card on the shelf behind the last few of each"
+"Put a coloured card on the shelf behind the last few of each",
+"By half past three in December the daylight has gone, and th",
+"A one star review appears on your page from someone you cann",
+"Your supplier sends a new price list, and half your range no",
+"The phone rings while you are halfway through someone's colo",
+"A customer picks up two of your pieces at the stall and asks",
+"Save a ready reply in your messages app for the question you",
+"Pick one time each weekday to pack and post orders, and writ",
+"Save every quote you send as a template named after the job,",
+"Print a payment link as a code customers can scan, and tape ",
+"Update your opening hours for the holidays on your Google li",
+"Put your payment terms on the quote, so the customer agrees "
 ],
-"at": "2026-12-12T16:24:19.495Z"
+"at": "2026-12-12T19:24:35.725Z"
 }
