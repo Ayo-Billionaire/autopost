@@ -2,11 +2,11 @@
 "on": true,
 "pool": {
 "pain": 17,
-"fix": 16
+"fix": 15
 },
-"pool_total": 33,
+"pool_total": 32,
 "booked": 14,
-"next": "2026-12-13T11:00:00Z",
+"next": "2026-12-13T15:00:00Z",
 "missed": [],
 "problems": [],
 "rejected": [
@@ -268,7 +268,6 @@
 "https://x.com/GoogleAI/status/2131399907919426034"
 ],
 "recent": [
-"You do not need a website to sell your first service.\n\nMessa",
 "AI can read your supplier invoices easily, but matching each",
 "When you send email through Resend, store the message id it ",
 "Let go of the customer who disputes every invoice, because t",
@@ -418,6 +417,7 @@
 "Once your last posting day has passed, put a gift voucher at",
 "Saturday is your busiest day, and the message comes in befor",
 "Put a starting price for each service on your website and pr",
+"Take a photo of each order before you seal it, with the addr",
 "A message lands late at night asking if you have this in a s",
 "Someone asks if they can pick your brain for five minutes, a",
 "Your lunch break goes on a post office queue that reaches th",
@@ -425,7 +425,6 @@
 "You arrive to clean the kitchen you quoted for, and the cust",
 "The card reader loses its signal at the market just as the q",
 "You have not had a proper day off in months, because nobody ",
-"Take a photo of each order before you seal it, with the addr",
 "Put a few of your items that go well together into a ready m",
 "Offer to book the next appointment while the customer is sti",
 "Put a coloured card on the shelf behind the last few of each",
@@ -452,5 +451,5 @@
 "Write down every question a customer asks you this week, in ",
 "Decide how late a customer can be before the appointment get"
 ],
-"at": "2026-12-13T10:24:25.586Z"
+"at": "2026-12-13T13:24:24.829Z"
 }
