@@ -1,14 +1,16 @@
 {
 "on": true,
 "pool": {
-"pain": 16,
-"fix": 15
+"pain": 21,
+"fix": 21
 },
-"pool_total": 31,
-"booked": 14,
-"next": "2026-12-13T19:00:00Z",
+"pool_total": 42,
+"booked": 13,
+"next": "2026-12-13T23:00:00Z",
 "missed": [],
-"problems": [],
+"problems": [
+"news slot 2026-12-13T15:00:00Z went out without news (it was fix)"
+],
 "rejected": [
 {
 "id": "planted-pol",
@@ -448,7 +450,18 @@
 "Open a second bank account and move a share of every payment",
 "Say on your shop page that presents bought this month can co",
 "Write down every question a customer asks you this week, in ",
-"Decide how late a customer can be before the appointment get"
+"Decide how late a customer can be before the appointment get",
+"The birthday cake has been ready since nine, and at closing ",
+"The forecast said dry, and by mid morning the rain is drippi",
+"You spent the busiest week of the year teaching a Saturday h",
+"The last week of the year goes on counting every jar on ever",
+"A parcel comes back marked not known at this address, and th",
+"Write the steps for opening up and cashing up on one sheet o",
+"Book jobs in the same part of town on the same day, so each ",
+"Move your best seller to the very first spot on your shop pa",
+"Take a before and after photo of every job, once the custome",
+"Answer every review, the good ones too, with a sentence that",
+"Go through last month's bank statement with a highlighter an"
 ],
-"at": "2026-12-13T16:24:24.861Z"
+"at": "2026-12-13T19:24:26.529Z"
 }
