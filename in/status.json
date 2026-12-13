@@ -1,12 +1,12 @@
 {
 "on": true,
 "pool": {
-"pain": 17,
+"pain": 16,
 "fix": 15
 },
-"pool_total": 32,
+"pool_total": 31,
 "booked": 14,
-"next": "2026-12-13T15:00:00Z",
+"next": "2026-12-13T19:00:00Z",
 "missed": [],
 "problems": [],
 "rejected": [
@@ -268,7 +268,6 @@
 "https://x.com/GoogleAI/status/2131399907919426034"
 ],
 "recent": [
-"AI can read your supplier invoices easily, but matching each",
 "When you send email through Resend, store the message id it ",
 "Let go of the customer who disputes every invoice, because t",
 "Stop giving discounts to win a first job.\n\nThe customer who ",
@@ -451,5 +450,5 @@
 "Write down every question a customer asks you this week, in ",
 "Decide how late a customer can be before the appointment get"
 ],
-"at": "2026-12-13T13:24:24.829Z"
+"at": "2026-12-13T16:24:24.861Z"
 }
