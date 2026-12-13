@@ -1,84 +1,5 @@
 [
  {
-  "id": "w261126b23",
-  "lane": "buyers",
-  "seed": "R26112604",
-  "text": "7 of 190 public reviews of automation sellers praised the seller for keeping them updated through the project.\n\nWhen you hire a builder, agree a day each week for a short update, so you never have to chase them to learn where things stand.",
-  "means": "Buyers value regular progress news, so set a fixed weekly check in with your builder from the start.",
-  "at": "2026-11-26T16:43:56Z"
- },
- {
-  "id": "w261127a01",
-  "lane": "motivation",
-  "text": "When the same problem comes up in every team meeting, stop saying that something must be done about it.\n\nGive it one owner and one date before the meeting ends, so the next meeting starts with an answer.",
-  "means": "A problem nobody owns never gets fixed, so leave each meeting with a single named person and a deadline for it.",
-  "at": "2026-11-27T04:43:48Z"
- },
- {
-  "id": "w261127a03",
-  "lane": "motivation",
-  "text": "Before you add a new service, write one sentence saying why a customer would pay for it.\n\nIf you cannot finish that sentence, keep selling what you already sell and come back to the idea later.",
-  "means": "Test a new idea against a plain reason to buy before spending time on it, and drop it if no reason comes.",
-  "at": "2026-11-27T04:43:48Z"
- },
- {
-  "id": "w261127a04",
-  "lane": "motivation",
-  "text": "Sell the smallest useful version of your service first, such as one session or one fixed job.\n\nA new customer can say yes to that without a big decision, and the bigger work comes after they trust you.",
-  "means": "Lower the first step for new buyers with a small paid starter, then offer larger work once they have seen you deliver.",
-  "at": "2026-11-27T04:43:48Z"
- },
- {
-  "id": "w261127a06",
-  "lane": "motivation",
-  "text": "When sales drop, look at what you changed in your own business before you blame the market.\n\nA price, an offer or a follow up you stopped sending is something you can fix tomorrow, while the market is not.",
-  "means": "Check your own recent changes first when sales fall, since those are within your control and can be reversed quickly.",
-  "at": "2026-11-27T04:43:48Z"
- },
- {
-  "id": "w261127a07",
-  "lane": "opinion",
-  "text": "Send your invoice on the day the job is finished, not at the end of the month.\n\nA customer pays fastest while the good work is still fresh in their mind, and a late invoice tells them you are in no hurry either.",
-  "means": "Bill straight away to get paid sooner, because waiting weeks lets the customer forget the value and signals that payment can wait.",
-  "at": "2026-11-27T04:43:48Z"
- },
- {
-  "id": "w261127a08",
-  "lane": "opinion",
-  "text": "Pay your helpers on time even in a bad month, before you pay yourself.\n\nLate pay costs you their care for your customers, and that is much harder to win back than the money.",
-  "means": "Treat staff wages as the first bill you settle, because unpaid helpers stop looking after customers properly.",
-  "at": "2026-11-27T04:43:48Z"
- },
- {
-  "id": "w261127a09",
-  "lane": "opinion",
-  "text": "Never offer unlimited changes in a quote.\n\nSay how many rounds of changes are included and what each extra round costs, so the customer thinks before asking instead of changing their mind for free.",
-  "means": "Put a clear limit and a price on revisions so customers decide carefully and your time is protected.",
-  "at": "2026-11-27T04:43:48Z"
- },
- {
-  "id": "w261127a10",
-  "lane": "opinion",
-  "text": "When you buy an automation, pay for a month of support after it goes live, not only for the build.\n\nThe problems show up once real customers start using it, and that is when you want the builder still answering.",
-  "means": "Budget for help in the weeks after launch, since real use exposes faults that testing missed and you need someone ready to fix them.",
-  "at": "2026-11-27T04:43:48Z"
- },
- {
-  "id": "w261127a11",
-  "lane": "opinion",
-  "text": "Do not let AI write your replies to customer reviews.\n\nA short answer in your own words that mentions what the customer bought shows every reader that a real person runs the business.",
-  "means": "Answer reviews personally and specifically, because readers trust a business more when the replies clearly come from the owner.",
-  "at": "2026-11-27T04:43:48Z"
- },
- {
-  "id": "w261127a12",
-  "lane": "lesson",
-  "seed": "L1100",
-  "text": "When you ask AI to help you sell, tell it which material to trust first, such as your own training notes and then your own documents.\n\nAlso warn it that its default sales advice may not suit your customers, so it follows your way rather than its habits.",
-  "means": "Give the assistant an order of trusted material and tell it to distrust its generic selling style, so its advice fits your market.",
-  "at": "2026-11-27T04:43:48Z"
- },
- {
   "id": "w261127a13",
   "lane": "lesson",
   "seed": "L0527",
@@ -1555,5 +1476,93 @@
   "long": "Add a short line about payment to every quote you send, not only to the invoice at the end.\n\nSay how many days they have to pay once the work is done, and how they can pay you.\n\nIf you take a deposit, say how much and when it is due in the same line.\n\nThe customer reads it before they say yes, so the terms are part of the deal from the start.\n\nWhen the invoice arrives, nothing on it is new to them.\n\nIf it still runs late, your reminder simply points back to the quote they accepted.\n\nWhen do your customers first hear how soon they need to pay?",
   "means": "Stating payment terms on the quote means customers agree to them upfront, which makes invoices and late payment reminders far easier.",
   "at": "2026-12-12T16:44:30Z"
+ },
+ {
+  "id": "w261213a01",
+  "lane": "pain",
+  "text": "A personalised order goes out spelt exactly as the buyer typed it, and days later they write to say the name is wrong.\n\nThe mistake is in their own order, but they still want a new one in time for the present.\n\nHow do you handle a mistake the customer made on their own order?",
+  "long": "A personalised order goes out spelt exactly the way the buyer typed it into the box.\n\nA few days later a message arrives saying the name on it is wrong.\n\nYou check the order, and the mistake is right there in their own typing.\n\nThey still want a new one in time to give it as a present, and they want it quickly.\n\nSo you either remake it at your own cost or risk an unhappy review in your busiest month.\n\nHow do you handle a mistake the customer made on their own order?",
+  "means": "Owners who make personalised items often pay twice when a buyer misspells a name, and this asks how they deal with it.",
+  "at": "2026-12-13T04:44:21Z"
+ },
+ {
+  "id": "w261213a02",
+  "lane": "pain",
+  "text": "You reach for another box at ten at night, and the shelf is empty with half the orders still to pack.\n\nThe packaging shop opens after your posting time, so parcels promised for today will leave a day late.\n\nWhere do you buy packaging when you run out in a hurry?",
+  "long": "You reach for another box at ten at night, and the shelf is empty with half the orders still to pack.\n\nEarlier in the week there seemed to be plenty, but December orders went through them faster than you counted.\n\nThe shop that sells them does not open until after your usual posting time tomorrow.\n\nSo parcels you promised would leave today will go out a day late, and some buyers will message to ask where they are.\n\nWhere do you buy packaging when you run out in a hurry?",
+  "means": "Running short of boxes during the busy season delays parcels already promised, so sellers should know where they can restock fast.",
+  "at": "2026-12-13T04:44:21Z"
+ },
+ {
+  "id": "w261213a03",
+  "lane": "pain",
+  "text": "December takings look healthy, and then the tax bill arrives in January, just as the shop goes quiet.\n\nThe busy month's money has already gone on stock and wages, so the bill gets paid from whatever comes in.\n\nHow do you plan for the quiet weeks after the holidays?",
+  "long": "December takings look healthy, and for once there is money sitting in the account.\n\nThen January arrives with the tax bill, in the same weeks the shop goes quiet.\n\nMost of the money from the busy month has already gone on restocking and paying for extra help.\n\nSo the bill gets paid from whatever trickles in, and the first weeks of the year feel tighter than the last weeks of the old one.\n\nHow do you plan for the quiet weeks straight after the holidays?",
+  "means": "A strong festive season can hide a cash squeeze, because the tax payment arrives just as sales slow down in the new year.",
+  "at": "2026-12-13T04:44:21Z"
+ },
+ {
+  "id": "w261213a04",
+  "lane": "pain",
+  "text": "Your first customer of the day turns up twenty minutes late, and every appointment after theirs starts late too.\n\nBy the afternoon people are waiting in the doorway, and lunch is a biscuit between bookings.\n\nWhat do you do when the first booking of the day arrives late?",
+  "long": "Your first customer of the day turns up twenty minutes late, full of apologies about the traffic.\n\nYou still give them the full appointment, because sending them away feels harsh.\n\nSo the next customer starts late, and the delay follows you through every booking after that.\n\nBy the afternoon someone is waiting in the doorway checking their watch, and your lunch has turned into a biscuit between bookings.\n\nWhat do you do when the first booking of the day arrives late?",
+  "means": "One late arrival in the morning pushes back the whole diary for salons and similar businesses, and this asks how owners respond.",
+  "at": "2026-12-13T04:44:21Z"
+ },
+ {
+  "id": "w261213a05",
+  "lane": "pain",
+  "text": "You sit down to post something for the shop, and most of an hour goes on staring at an empty caption box.\n\nIn the end you share a photo you have used before, or nothing at all, and the new stock stays unseen.\n\nWhat do you post on days when you have nothing new to show?",
+  "long": "You sit down to post something for the shop, and most of an hour goes on staring at an empty caption box.\n\nYou know you should post regularly, but every idea feels like something you have already said.\n\nThen a customer messages, and by the time you have answered, the moment has passed.\n\nIn the end you share a photo you have used before, or nothing at all, and the new stock stays unseen for another week.\n\nWhat do you post on days when you have nothing new to show?",
+  "means": "Deciding what to share online eats time owners do not have, and new products go unnoticed when nothing gets posted.",
+  "at": "2026-12-13T04:44:21Z"
+ },
+ {
+  "id": "w261213a06",
+  "lane": "fix",
+  "text": "Before you start a personalised order, send the buyer the exact wording back and wait for a yes.\n\nA spelling mistake gets caught while it costs one message, and if anything goes wrong you have their yes in writing.\n\nWhich detail do your buyers get wrong most often?",
+  "long": "Before you start any personalised order, send the buyer the exact wording back and wait for them to say yes.\n\nCopy it letter for letter from the order, including any dates.\n\nAsk them to check the names and the spelling before you start making it.\n\nA mistake caught at this point costs you one message instead of a whole remake.\n\nAnd if something does go wrong later, you have their yes in writing.\n\nWhich detail do buyers get wrong most often on personalised orders?",
+  "means": "Confirming custom text with the buyer before making anything stops costly remakes and gives the seller written agreement if there is a dispute.",
+  "at": "2026-12-13T04:44:21Z"
+ },
+ {
+  "id": "w261213a07",
+  "lane": "fix",
+  "text": "Send each customer a short reminder the afternoon before their appointment, with the time and a way to move it.\n\nForgetful people get a nudge, and anyone who cannot make it tells you in time to fill the slot.\n\nHow do your customers find out their appointment is tomorrow?",
+  "long": "Send each customer a short reminder the afternoon before their appointment.\n\nPut the time and your address in it, so nobody has to scroll back through old messages.\n\nAdd one line saying how to move the booking if something has come up.\n\nPeople who had forgotten get a nudge in time to turn up.\n\nThe ones who cannot make it tell you the day before, while there is still time to offer the slot to someone else.\n\nHow do your customers find out their appointment is tomorrow?",
+  "means": "A message the day before each booking means fewer empty slots, because cancellations come early enough for the owner to rebook them.",
+  "at": "2026-12-13T04:44:21Z"
+ },
+ {
+  "id": "w261213a08",
+  "lane": "fix",
+  "text": "Open a second bank account and move a share of every payment into it the day it arrives.\n\nThat money is only for the tax bill, so when the bill lands in January you pay it from there instead of from the quiet weeks.\n\nHow do you set money aside for tax at the moment?",
+  "long": "Open a second bank account for tax, separate from the one you spend from.\n\nEvery time a payment comes in, move a set share of it across that same day.\n\nLeave it alone, even for stock or a slow week.\n\nWhen the tax bill arrives, the money is already sitting there, and the busy months have paid for it.\n\nThe account you spend from then shows what you can really afford, rather than money that already belongs to the tax office.\n\nHow do you set money aside for tax at the moment?",
+  "means": "Keeping tax money in its own account, topped up with each sale, means the yearly bill is covered without draining January.",
+  "at": "2026-12-13T04:44:21Z"
+ },
+ {
+  "id": "w261213a09",
+  "lane": "fix",
+  "text": "Say on your shop page that presents bought this month can come back until well into January.\n\nBuyers stop worrying about choosing wrong for someone else, and you stop answering the same question about returns.\n\nWhat does your returns policy say about presents?",
+  "long": "Write on your shop page how long people have to return a present bought this month.\n\nLet the window run well into January, because most gifts are not opened until the end of December.\n\nPut the same line in the order confirmation, so the person receiving it can find it too.\n\nBuyers stop worrying about choosing the wrong size for someone else, and more of them go ahead and order.\n\nYou also stop answering the same question about gift returns several times a day.\n\nWhat does your returns policy say about presents?",
+  "means": "A clear, longer return period for festive gifts reassures shoppers buying for others and cuts repeated questions in the inbox.",
+  "at": "2026-12-13T04:44:21Z"
+ },
+ {
+  "id": "w261213a10",
+  "lane": "fix",
+  "text": "Write down every question a customer asks you this week, in the words they used.\n\nEach one is a ready made post, because for every person who asked out loud, others were wondering the same thing.\n\nWhich question do you think would make the best first post?",
+  "long": "Write down every question a customer asks you this week, in the words they used.\n\nIt might be how long something lasts or how to look after it.\n\nEach one is a ready made post, because for every person who asked out loud, others were wondering the same thing.\n\nAnswer one a day with a photo of the product it is about.\n\nBy the end of the week you have posts people actually wanted, and fewer of the same questions in your messages.\n\nWhich question do you think would make the best first post?",
+  "means": "Customer questions give owners an easy supply of things to share online, and answering them publicly also reduces repeat enquiries.",
+  "at": "2026-12-13T04:44:21Z"
+ },
+ {
+  "id": "w261213a11",
+  "lane": "fix",
+  "text": "Decide how late a customer can be before the appointment gets shortened, and say so in the booking confirmation.\n\nPeople plan their journey better once they know, and a late arrival no longer costs you the rest of the day.\n\nHow strict are you with people who arrive late?",
+  "long": "Decide how late a customer can be before their appointment gets shortened.\n\nWrite it in plain words, such as anything after a quarter of an hour means a shorter treatment at the same price.\n\nPut that line in the booking confirmation and the reminder, so nobody sees it for the first time at the door.\n\nPeople plan their journey better once they know the time matters.\n\nAnd when someone is late, you point to the line they already read instead of letting one late start push back every booking after it.\n\nHow strict are you with people who arrive late?",
+  "means": "A written lateness rule shared at booking keeps the diary on time and gives the owner something fair to point to.",
+  "at": "2026-12-13T04:44:21Z"
  }
 ]
