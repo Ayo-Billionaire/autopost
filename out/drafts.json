@@ -1,90 +1,5 @@
 [
  {
-  "id": "w261127a13",
-  "lane": "lesson",
-  "seed": "L0527",
-  "text": "When AI writes text that goes straight to your customers, read one finished example where customers will see it.\n\nAI sometimes hands back a list as one block of text, and a stray bracket can end up published under your name.",
-  "means": "Look at real published output, not just the setup, because formatting slips from AI can reach the public unnoticed.",
-  "at": "2026-11-27T04:43:48Z"
- },
- {
-  "id": "w261127a14",
-  "lane": "lesson",
-  "seed": "L1295",
-  "text": "Before you start a campaign made with an AI image or video tool, pick the exact model version and keep it fixed.\n\nA tool that moves to a newer version halfway through can change the look of your campaign between the first week and the second.",
-  "means": "Lock the model version at the start so every image or video in one campaign keeps the same style.",
-  "at": "2026-11-27T04:43:48Z"
- },
- {
-  "id": "w261127a15",
-  "lane": "lesson",
-  "seed": "L0564",
-  "text": "Advice an AI gave you about a customer goes out of date the moment that customer replies.\n\nAsk again with the new reply included before you act, because the old answer was right only for the conversation it saw.",
-  "means": "Refresh any AI suggestion after new messages arrive, since it cannot know about replies that came later.",
-  "at": "2026-11-27T04:43:48Z"
- },
- {
-  "id": "w261127a16",
-  "lane": "builder",
-  "seed": "L0329",
-  "text": "When your automation posts to WordPress, open the site and look for the post before you call it working.\n\nA post id coming back only proves the post was saved, and it may be sitting as a draft that nobody can see.",
-  "means": "Confirm the article is actually public on the website, because a returned id does not show whether it was published.",
-  "at": "2026-11-27T04:43:48Z"
- },
- {
-  "id": "w261127a17",
-  "lane": "builder",
-  "seed": "L1020",
-  "text": "When an AI image or video API gives you a link to your file, copy the file to storage you control straight away.\n\nLinks like that can expire, and a workflow that reuses one the next day breaks without telling you.",
-  "means": "Save generated media somewhere permanent at once, since temporary links stop working and quietly break later runs.",
-  "at": "2026-11-27T04:43:48Z"
- },
- {
-  "id": "w261127a18",
-  "lane": "builder",
-  "seed": "L0089",
-  "text": "If your web app uses single key shortcuts, make the handler ignore keys pressed with Cmd or Ctrl.\n\nOtherwise someone copying text with Cmd+C also fires your C shortcut, and only a test in a real browser shows it.",
-  "means": "Shortcut code must check for held modifier keys, and you should test it in an actual browser to catch the clash.",
-  "at": "2026-11-27T04:43:48Z"
- },
- {
-  "id": "w261127a19",
-  "lane": "builder",
-  "seed": "L1825",
-  "text": "A filter that blanks every message containing an angle bracket will also wipe out a patient writing that their pain is above 7.\n\nReject text shaped like a code tag instead of every less than or greater than sign.",
-  "means": "Block only input that looks like markup, so normal messages using comparison signs are kept intact.",
-  "at": "2026-11-27T04:43:48Z"
- },
- {
-  "id": "w261127a20",
-  "lane": "buyers",
-  "seed": "R26112601",
-  "text": "Of 11 public reviews that gave an automation seller 4 or lower out of 5, 4 described back and forth or a seller who missed what the buyer asked for.\n\nSo write down what you want before the first call and ask the builder to repeat it back.",
-  "means": "Many unhappy buyers were misunderstood, so put your needs in writing and have the builder confirm them in their own words.",
-  "at": "2026-11-27T04:43:48Z"
- },
- {
-  "id": "w261127a21",
-  "lane": "motivation",
-  "text": "Write every promise you make to a customer into your calendar the moment you make it, even a small promise to call back on Friday.\n\nSmall promises are the ones that slip, and customers remember them longer than the big ones.",
-  "means": "Capture each commitment right away, because forgotten minor promises damage trust more than people expect.",
-  "at": "2026-11-27T04:43:48Z"
- },
- {
-  "id": "w261127a22",
-  "lane": "opinion",
-  "text": "Hand your bookkeeping to someone else long before you hand over replying to customers.\n\nA mistake in the books can be put right quietly, but a careless reply to a customer is seen at once and remembered.",
-  "means": "Delegate back office work first and keep customer contact yourself longer, since errors there are public and hard to undo.",
-  "at": "2026-11-27T04:43:48Z"
- },
- {
-  "id": "w261127b01",
-  "lane": "opinion",
-  "text": "Put an end date on every quote you send.\n\nA quote with no end date lets a customer accept your old price months later, after your own costs have gone up.",
-  "means": "Quotes should expire so a customer cannot hold you to an outdated price once your costs rise, so add a validity date today.",
-  "at": "2026-11-27T16:45:00Z"
- },
- {
   "id": "w261127b02",
   "lane": "opinion",
   "text": "Keep a new helper away from your customers for their first week and have them read every message you send instead.\n\nThey learn how you speak to customers before any customer hears how they speak.",
@@ -1564,5 +1479,93 @@
   "long": "Decide how late a customer can be before their appointment gets shortened.\n\nWrite it in plain words, such as anything after a quarter of an hour means a shorter treatment at the same price.\n\nPut that line in the booking confirmation and the reminder, so nobody sees it for the first time at the door.\n\nPeople plan their journey better once they know the time matters.\n\nAnd when someone is late, you point to the line they already read instead of letting one late start push back every booking after it.\n\nHow strict are you with people who arrive late?",
   "means": "A written lateness rule shared at booking keeps the diary on time and gives the owner something fair to point to.",
   "at": "2026-12-13T04:44:21Z"
+ },
+ {
+  "id": "w261213b01",
+  "lane": "pain",
+  "text": "The birthday cake has been ready since nine, and at closing time nobody has come to collect it.\n\nThe phone goes to voicemail, the cake will not keep, and the ingredients and last night's decorating are already paid for.\n\nWhat do you do with an order nobody comes to collect?",
+  "long": "The birthday cake has been sitting in its box on the counter since the shop opened.\n\nIt took most of last night to decorate, with the name piped on exactly as the order said.\n\nClosing time comes round, and nobody has walked in to pick it up.\n\nYou ring the number on the order form, and it goes straight to voicemail.\n\nA cake with someone else's name across the top is hard to sell to anyone else, and it will not last until next week.\n\nSo the ingredients and the hours are gone, paid for out of your own pocket.\n\nWhat do you do with an order nobody comes to collect?",
+  "means": "A made to order item left uncollected costs the owner the ingredients and the hours, with nobody to sell it to.",
+  "at": "2026-12-13T16:44:54Z"
+ },
+ {
+  "id": "w261213b02",
+  "lane": "pain",
+  "text": "The forecast said dry, and by mid morning the rain is dripping off the edge of the gazebo onto your stock.\n\nShoppers hurry past under umbrellas without stopping, and the pitch fee for the day was paid weeks ago.\n\nWhat do you do at the stall when the weather turns?",
+  "long": "You checked the forecast before loading the van, and it promised a dry day.\n\nBy mid morning the rain has started, and it is running off the corner of the gazebo onto the table.\n\nAnything made of paper or fabric has to go back in the boxes before it is ruined.\n\nThe few shoppers still about walk quickly with their heads down and do not stop to look.\n\nThe pitch fee was paid weeks ago, so the day costs the same whether you sell anything or not.\n\nWhat do you do at the stall when the weather turns?",
+  "means": "Market traders pay for a pitch in advance, so a wet day can mean damaged stock and almost no sales.",
+  "at": "2026-12-13T16:44:54Z"
+ },
+ {
+  "id": "w261213b03",
+  "lane": "pain",
+  "text": "You spent the busiest week of the year teaching a Saturday helper the till, and now they have messaged to say they are not coming back.\n\nThe weekend is fully booked, and there is no time left to teach someone new.\n\nHow do you train extra help in weeks with no time to spare?",
+  "long": "Taking on a Saturday helper for the busy season felt like the sensible thing to do.\n\nYou spent the first week showing them the till, the stockroom and how you like customers to be greeted.\n\nThen a message arrives on Friday night saying they will not be coming back.\n\nEvery slot this weekend is already booked, and nobody else knows where anything lives.\n\nStarting again with someone new means teaching it all over during the weeks you can least spare the time.\n\nHow do you train extra help in weeks with no time to spare?",
+  "means": "Training seasonal staff takes the owner's time in the busiest weeks, and losing them means starting over.",
+  "at": "2026-12-13T16:44:54Z"
+ },
+ {
+  "id": "w261213b04",
+  "lane": "pain",
+  "text": "The last week of the year goes on counting every jar on every shelf, and the total never matches what the till says you sold.\n\nBreakages, little extras for regulars and things that walked out all hide in that gap.\n\nWhen did your stock count last match the till?",
+  "long": "The shop is quiet between the holidays, so that is when the stock gets counted.\n\nYou go along every shelf with a clipboard, counting jars, cards and candles one by one.\n\nThen you hold the total up against what the till says went out of the door.\n\nThe two numbers never agree, and the difference is stock you paid for and never got money for.\n\nSome of it broke, some went to regulars as a little extra, and some may have left in a pocket, but nothing tells you which.\n\nWhen did your stock count last match the till?",
+  "means": "An end of year stock count often shows missing stock with no record of where it went.",
+  "at": "2026-12-13T16:44:54Z"
+ },
+ {
+  "id": "w261213b05",
+  "lane": "pain",
+  "text": "A parcel comes back marked not known at this address, and the buyer has stopped answering messages.\n\nYou already paid the postage once, and sending it again means paying twice on a sale that barely made anything.\n\nWhat do you do with a parcel that comes back undelivered?",
+  "long": "The parcel you posted last week turns up back at your door.\n\nThe sticker on the front says the address was not known, so it never reached the buyer.\n\nYou send a message asking them to check their address, and then another, and neither gets an answer.\n\nThe postage is already spent, and paying it again would wipe out most of what the sale was worth.\n\nRefunding them means the stock comes back to you, but the cost of posting it twice stays with you either way.\n\nWhat do you do with a parcel that comes back undelivered?",
+  "means": "A returned parcel with a silent buyer leaves the seller paying postage twice or refunding at a loss.",
+  "at": "2026-12-13T16:44:54Z"
+ },
+ {
+  "id": "w261213b06",
+  "lane": "fix",
+  "text": "Write the steps for opening up and cashing up on one sheet of paper, and pin it beside the till.\n\nAnyone covering the shop can read the sheet instead of ringing you, and you finally get a day off where the phone stays quiet.\n\nWhat do people ask you most when they cover the shop?",
+  "long": "Take a sheet of paper and write down exactly how you open the shop in the morning.\n\nUnderneath, write how you cash up when you close, step by step, in the order you really do it.\n\nAdd the little things you never think about, like where the spare till roll lives and which light switch is which.\n\nPin the sheet beside the till where anyone standing there can see it.\n\nThe next person who covers for you reads it instead of ringing you mid afternoon.\n\nWhat do people ask you most when they cover the shop?",
+  "means": "A written page of opening and closing steps by the till lets someone else run the shop without calling the owner.",
+  "at": "2026-12-13T16:44:54Z"
+ },
+ {
+  "id": "w261213b07",
+  "lane": "fix",
+  "text": "Book jobs in the same part of town on the same day, so each day of the week covers one area.\n\nYou spend less time sitting in traffic between customers, and the time you get back can fit in another job.\n\nHow much of your week goes on driving between jobs?",
+  "long": "Look at the postcodes of the customers you visit most often.\n\nSplit them into areas, and give each area its own days of the week.\n\nWhen someone new books, offer them the day you are already working near them.\n\nMost people are happy to fit in once they know you will be in their street anyway.\n\nThe drive between jobs gets shorter, so you finish earlier or have room for one more booking.\n\nHow much of your week goes on driving between jobs?",
+  "means": "Cleaners and trades who group bookings by area spend less time driving and can fit more paid work into a day.",
+  "at": "2026-12-13T16:44:54Z"
+ },
+ {
+  "id": "w261213b08",
+  "lane": "fix",
+  "text": "Move your best seller to the very first spot on your shop page, ahead of whatever you added last.\n\nA first time visitor then sees the thing other buyers already love, instead of something nobody has bought yet.\n\nWhich product would you put first?",
+  "long": "Open your shop page and look at what sits in the very first spot.\n\nOften it is simply the last thing you happened to upload, rather than the thing people buy most.\n\nFind the product that sells most, and pin it or drag it to the top.\n\nA new visitor then sees something with sales and reviews behind it before anything else.\n\nKeep the new items just below, where people who already know you will still find them.\n\nWhich product would you put first?",
+  "means": "Putting the proven product first means new visitors meet the item most likely to make them buy.",
+  "at": "2026-12-13T16:44:54Z"
+ },
+ {
+  "id": "w261213b09",
+  "lane": "fix",
+  "text": "Take a before and after photo of every job, once the customer is happy for you to share it.\n\nOn days with nothing new to post, you have a picture that shows exactly what you do, and it says more than a caption.\n\nWhich job this month would make the best before and after?",
+  "long": "Before you start a job, take one photo of how it looks when you arrive.\n\nWhen you finish, stand in the same spot and take a second one.\n\nAsk the customer if they mind you sharing them, and leave out anything that shows their address or their face.\n\nKeep the pairs in one album on your phone, so they are easy to find later.\n\nOn a quiet day for posting, pick a pair and say in one line what the job was.\n\nWhich job this month would make the best before and after?",
+  "means": "Photos taken at the start and end of each job give owners ready proof of their work to post on slow days.",
+  "at": "2026-12-13T16:44:54Z"
+ },
+ {
+  "id": "w261213b10",
+  "lane": "fix",
+  "text": "Answer every review, the good ones too, with a sentence that mentions what the person actually bought.\n\nPeople deciding whether to buy from you read the replies as well as the reviews, and a real answer shows them someone is behind the shop.\n\nWhich review are you proudest of?",
+  "long": "Go through your reviews and reply to each one, starting with the newest.\n\nThank the person by name and mention the thing they bought or the job you did for them.\n\nKeep it short and in your own words, the way you would talk to them at the counter.\n\nSomeone thinking about buying from you reads those replies to see who they would be dealing with.\n\nA shop that answers every review looks like a shop that will answer them too if something goes wrong.\n\nWhich review are you proudest of?",
+  "means": "Replying personally to every review shows future customers there is a real person who cares after the sale.",
+  "at": "2026-12-13T16:44:54Z"
+ },
+ {
+  "id": "w261213b11",
+  "lane": "fix",
+  "text": "Go through last month's bank statement with a highlighter and mark every payment that comes out each month.\n\nCancel the ones for apps you have not opened in weeks, because you can sign up again the day you actually need one.\n\nWhich monthly payment would you cancel first?",
+  "long": "Print last month's bank statement or open it on a big screen.\n\nHighlight every payment that goes out on the same date each month.\n\nNext to each one, write when you last opened that app or used that service.\n\nCancel anything you have not touched in weeks, even if it only costs a little.\n\nIf you need it again later, signing back up takes a few minutes, and you have saved the fee in the meantime.\n\nWhich monthly payment would you cancel first?",
+  "means": "Checking the bank statement for repeating payments finds forgotten app fees the owner can cancel straight away.",
+  "at": "2026-12-13T16:44:54Z"
  }
 ]
