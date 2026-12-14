@@ -1,12 +1,12 @@
 {
 "on": true,
 "pool": {
-"pain": 21,
+"pain": 20,
 "fix": 19
 },
-"pool_total": 40,
+"pool_total": 39,
 "booked": 14,
-"next": "2026-12-14T03:00:00Z",
+"next": "2026-12-14T07:00:00Z",
 "missed": [],
 "problems": [
 "news slot 2026-12-13T15:00:00Z went out without news (it was fix)"
@@ -270,7 +270,6 @@
 "https://x.com/GoogleAI/status/2131399907919426034"
 ],
 "recent": [
-"Stop giving discounts to win a first job.\n\nThe customer who ",
 "Only 5 of 190 public reviews of automation sellers praised t",
 "The sales call you keep moving to tomorrow is usually the on",
 "Doing a job the wrong way every week does not make you bette",
@@ -461,5 +460,5 @@
 "Answer every review, the good ones too, with a sentence that",
 "Go through last month's bank statement with a highlighter an"
 ],
-"at": "2026-12-14T01:24:37.456Z"
+"at": "2026-12-14T04:24:35.880Z"
 }
