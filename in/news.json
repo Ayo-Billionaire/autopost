@@ -1,5 +1,13 @@
 [
 {
+"url": "https://manus.im/blog/yuvraj-agarwala-digital-twin-company",
+"by": "Manus",
+"title": "He Built a Company With Manus and Sold It at 16",
+"at": "2026-12-14T09:14Z",
+"kind": "news",
+"text": "He Built a Company With Manus and Sold It at 16. Introducing Manus 2.0 Customer Stories \u00b7 Tuesday, December 08 He Built a Company With Manus and Sold It at 16 Yuvraj Agarwala sold his first company when he was 16, about two months after he started the project. He never meant to sell it\u2014he was building it for a company he planned to start someday, and the buyer turned out to be his boss. He had been trying to build things since he was 12. The first attempt came out of a bad year for his family. In 2020, his father\u2019s business in Guwahati, a smaller city in India\u2019s northeast, went bankrupt. Yuvraj wanted to understand how money moves, so he opened a brokerage account with $100 and started trading. It also gave him something to talk about with his dad, who was always working. By the time he left home at 14 for high school in Bangalore, he had grown the account to about $1,200. Many of his new classmates\u2019 parents had built billion-dollar companies, and Yuvraj wanted to learn how they did it. At 15, he and a friend started The Millionaires Podcast and booked those parents as their first guests. \ufeff Yuvraj in the studio for The Millionaires Podcast. The interviews turned into work. Guests invited him to their companies, and he ended up running marketing for several of them. Agencies had been charging those companies a lot for video production, so Yuvraj hired a team of students in Africa, where labor cost even less than in India, and undercut them. He also taught himself enough chemistry and mycology to try turning plastic waste into mushroom-based material through Mycogenesis, a venture incubated by StartupYou, but the numbers never worked. \u201cMost of my ventures failed,\u201d he said. The one that worked started with another podcast interview. His guest was the founder of Clancy, a c"
+},
+{
 "url": "https://openai.com/index/introducing-gpt-6-3-astra",
 "by": "OpenAI",
 "title": "Introducing GPT\u20116.3 Astra",
@@ -43,9 +51,9 @@
 "url": "https://github.com/n8n-io/n8n/releases/tag/v2",
 "by": "n8n",
 "title": "v2",
-"at": "2026-12-14T07:19:51Z",
+"at": "2026-12-14T08:23:20Z",
 "kind": "builder",
-"text": "n8n v2 published 2026-12-14. ## [2.50.10](https://github.com/n8n-io/n8n/compare/n8n@2.50.9...n8n@2.50.10) (2026-12-11) ### Bug Fixes * **core, editor:** Log OAuth2 provider error details and show failure ([#46979](https://github.com/n8n-io/n8n/issues/46979)) ([28f5ce4](https://github.com/n8n-io/n8n/commit/28f5ce43a28d4be5e1fdd9fbb01c0d5da8fb9dc5)) * **core, editor:** Remove the legacy expression fallback in the editor ([#47101](https://github.com/n8n-io/n8n/issues/47101)) ([4955848](https://github.com/n8n-io/n8n/commit/49558489b5e512057a37c64be89ace3104ec1970)) * **core:** Stop an awaited sub-workflow when its parent is stopped ([#47023](https://github.com/n8n-io/n8n/issues/47023)) ([91bab6e](https://github.com/n8n-io/n8n/commit/91bab6eaeaee480d9845b44633fdfe8de0d45ac4)) * **core:** Stop the sub-workflows of a waiting parent when it is stopped ([#47022](https://github.com/n8n-io/n8n/issues/47022)) ([d44073f](https://github.com/n8n-io/n8n/commit/d44073f84342a45673f83f636ae9a524ef498f17)) * **core:** Upgrade cron-parser to 5.10.7 and cap cron expression ([#47106](https://github.com/n8n-io/n8n/issues/47106)) ([2b973d6](https://github.com/n8n-io/n8n/commit/2b973d6a0d654384e1800bbdba0ee39de74936ac)) * **editor:** Keep native expression evaluation enabled when QuickJS ([#46847](https://github.com/n8n-io/n8n/issues/46847)) ([47d9d75](https://github.com/n8n-io/n8n/commit/47d9d75dd812cd3f1259f518c0058176a1571445)) * **Microsoft SQL Node:** Update mssql to 12.8.4 and tedious to 20.4.4 ([#47004](https://github.com/n8n-io/n8n/issues/47004)) ([1623dba](https://github.com/n8n-io/n8n/commit/1623dbaedecf30efd3dc976e8ed8586bc6c15953)) ### Features * **core, editor:** Show preview not available when no expression ([#4"
+"text": "n8n v2 published 2026-12-14. ## [2.50.11](https://github.com/n8n-io/n8n/compare/n8n@2.50.10...n8n@2.50.11) (2026-12-14) ### Bug Fixes * **core:** Always pass explicit HTTP and HTTPS agents in OAuth2 token ([#47207](https://github.com/n8n-io/n8n/issues/47207)) ([6338066](https://github.com/n8n-io/n8n/commit/6338066dd7eed22a0659bb13d6905d868b9ba388)) * **core:** Hide headers used by built-in authentication in resume output of the Wait node ([#47250](https://github.com/n8n-io/n8n/issues/47250)) ([92f233c](https://github.com/n8n-io/n8n/commit/92f233c086497373d3023a38e32eb85f6c8b4cd3)) * **editor:** Add vertical spacing above credential help banner ([#47221](https://github.com/n8n-io/n8n/issues/47221)) ([6d63647](https://github.com/n8n-io/n8n/commit/6d6364738c71043960e35319535355cf2342611a)) * **editor:** Prevent sign-in error notifications from stacking ([#47263](https://github.com/n8n-io/n8n/issues/47263)) ([d53e162](https://github.com/n8n-io/n8n/commit/d53e162f3e0c38091b1c4e1f15f60b544a8926d7)) ### Features * **core:** Hide headers used by built-in authentication in Form Trig\u2026 ([#47241](https://github.com/n8n-io/n8n/issues/47241)) ([830f4e9](https://github.com/n8n-io/n8n/commit/830f4e9481afb241c3c917405d0de9e88ed7611d)) * **core:** Hide headers used by built-in authentication in webhook node output ([#47211](https://github.com/n8n-io/n8n/issues/47211)) ([14730d1](https://github.com/n8n-io/n8n/commit/14730d1ceb31ce2997bd42a2a3cb1dcd7bbfc1ce)) <!-- This is an auto-generated description by cubic. --> <a href=\"https://cubic.dev/pr/n8n-io/n8n/pull/47437?utm_source=github\" target=\"_blank\" rel=\"noopener noreferrer\" data-no-image-dialog=\"true\"><picture><source media=\"(prefers-color-scheme: dark)\" srcset=\"https"
 },
 {
 "url": "https://github.com/openai/codex/releases/tag/rust-v0.177.3",
@@ -118,7 +126,7 @@
 "kind": "news",
 "radar": true,
 "viral": true,
-"text": "openai carried by the Instagram page openai (22147 likes): GPT-6.3 ASTRA\n\n3 cheers for 3x usage!\u00a0\n\nChatGPT Plus, Pro and Business users get 3\u00d7 more usage with GPT-6.3 Astra than GPT-6.2 Astra on the same plan.\n\nExplore your biggest ideas in areas like design, gaming, and entertainment to see where 6.3 Astra shines \u2728\n\nGPT-6.3 Astra is faster and a better collaborator\u2014it communicates clearly, uses your context effectively, and gets what you mean.\n\nAnd for the first time, Astra can perceive motion and sound directly. This allows it to understand how speech, audio, and action fit together, picking up on details that a transcript or still frames would miss "
+"text": "openai carried by the Instagram page openai (22453 likes): GPT-6.3 ASTRA\n\n3 cheers for 3x usage!\u00a0\n\nChatGPT Plus, Pro and Business users get 3\u00d7 more usage with GPT-6.3 Astra than GPT-6.2 Astra on the same plan.\n\nExplore your biggest ideas in areas like design, gaming, and entertainment to see where 6.3 Astra shines \u2728\n\nGPT-6.3 Astra is faster and a better collaborator\u2014it communicates clearly, uses your context effectively, and gets what you mean.\n\nAnd for the first time, Astra can perceive motion and sound directly. This allows it to understand how speech, audio, and action fit together, picking up on details that a transcript or still frames would miss "
 },
 {
 "url": "https://www.instagram.com/reel/Dg4yJsngN2l/",
@@ -128,6 +136,6 @@
 "kind": "news",
 "radar": true,
 "viral": true,
-"text": "evolving.ai carried by the Instagram page evolving.ai (51547 likes): This is wild. GPT-6.3 Astra recreated a viral optical illusion in which a dog is only visible when the image is moving.\n\nThe illusion uses thousands of colored shapes that move in a way that allows your brain to detect the outline of a dog. As soon as you pause the video, it blends into the surrounding pattern and seemingly disappears.\n\nTry it yourself. \ud83d\udc40\n\n\ud83c\udfa5: Elizaveta_ai on X "
+"text": "evolving.ai carried by the Instagram page evolving.ai (53277 likes): This is wild. GPT-6.3 Astra recreated a viral optical illusion in which a dog is only visible when the image is moving.\n\nThe illusion uses thousands of colored shapes that move in a way that allows your brain to detect the outline of a dog. As soon as you pause the video, it blends into the surrounding pattern and seemingly disappears.\n\nTry it yourself. \ud83d\udc40\n\n\ud83c\udfa5: Elizaveta_ai on X "
 }
 ]
