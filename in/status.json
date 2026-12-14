@@ -1,17 +1,17 @@
 {
 "on": true,
 "pool": {
-"pain": 24,
-"fix": 23
+"pain": 29,
+"fix": 29
 },
-"pool_total": 47,
-"booked": 14,
-"next": "2026-12-14T19:00:00Z",
+"pool_total": 58,
+"booked": 13,
+"next": "2026-12-14T23:00:00Z",
 "missed": [],
 "problems": [
 "X: Buffer connection renewal failed (400 invalid_grant). Reconnect Buffer: POST /buffer/connect",
-"news slot 2026-12-13T15:00:00Z went out without news (it was fix)",
-"news slot 2026-12-14T07:00:00Z went out without news (it was fix)"
+"news slot 2026-12-14T07:00:00Z went out without news (it was fix)",
+"news slot 2026-12-14T15:00:00Z went out without news (it was fix)"
 ],
 "rejected": [
 {
@@ -468,7 +468,18 @@
 "Work out your price for shops before any shop asks, and put ",
 "Buy something small from your own shop and look at the name ",
 "Ask for a few photos of the job before you quote, such as th",
-"Add a question to your booking form asking how you will get "
+"Add a question to your booking form asking how you will get ",
+"Someone buys the last candle on your website an hour after y",
+"The courier was meant to collect after lunch, and by closing",
+"A customer asks about an order on Instagram, follows up by e",
+"You gave a rough price over the phone, and the job turns out",
+"A dress comes back for a refund with the tags cut off and ma",
+"Show one fewer in stock on each online listing than you real",
+"On any made to order job, ask for the cost of the materials ",
+"Set an away message on your business messages saying when yo",
+"After a rough price over the phone, send a short text saying",
+"Write a short list of the extra jobs customers ask for on th",
+"Tuck a small card in each order explaining how to look after"
 ],
-"at": "2026-12-14T16:24:26.329Z"
+"at": "2026-12-14T19:24:33.520Z"
 }
