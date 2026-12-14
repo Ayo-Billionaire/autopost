@@ -2,10 +2,10 @@
 "on": true,
 "pool": {
 "pain": 29,
-"fix": 29
+"fix": 28
 },
-"pool_total": 58,
-"booked": 13,
+"pool_total": 57,
+"booked": 14,
 "next": "2026-12-14T23:00:00Z",
 "missed": [],
 "problems": [
@@ -272,7 +272,6 @@
 "https://x.com/GoogleAI/status/2131399907919426034"
 ],
 "recent": [
-"When an automation writes rows to Google Sheets, add the row",
 "Write down how a task is done only after someone else has do",
 "A booking automation is only proven when it has made a real ",
 "Make.com scenarios that use OpenAI reusable prompts stop run",
@@ -422,6 +421,7 @@
 "Put a coloured card on the shelf behind the last few of each",
 "Save a ready reply in your messages app for the question you",
 "Your lunch break goes on a post office queue that reaches th",
+"Pick one time each weekday to pack and post orders, and writ",
 "Your best seller sells out in the middle of December, and th",
 "You arrive to clean the kitchen you quoted for, and the cust",
 "The card reader loses its signal at the market just as the q",
@@ -431,7 +431,6 @@
 "Your supplier sends a new price list, and half your range no",
 "The phone rings while you are halfway through someone's colo",
 "A customer picks up two of your pieces at the stall and asks",
-"Pick one time each weekday to pack and post orders, and writ",
 "Save every quote you send as a template named after the job,",
 "Print a payment link as a code customers can scan, and tape ",
 "Update your opening hours for the holidays on your Google li",
@@ -481,5 +480,5 @@
 "Write a short list of the extra jobs customers ask for on th",
 "Tuck a small card in each order explaining how to look after"
 ],
-"at": "2026-12-14T19:24:33.520Z"
+"at": "2026-12-14T22:24:31.814Z"
 }

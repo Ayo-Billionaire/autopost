@@ -1,5 +1,13 @@
 [
 {
+"url": "https://openai.com/index/is-insurance-the-answer",
+"by": "OpenAI",
+"title": "Is insurance the answer?",
+"at": "2026-12-14T21:52Z",
+"kind": "news",
+"text": "Is insurance the answer?. OpenAI December 14, 2026 Intelligence Age Is insurance the answer? By Dean Ball Share Author\u2019s note: This post reflects the author\u2019s own views, and not necessarily the views of OpenAI or any of its other employees. Introduction Over the past year, as the stakes of frontier AI development have risen, the concept of independent third-party technical assessment has gone from a relatively fringe idea to something many in the field agree should be a bedrock of frontier AI governance. But as this idea has increased in prominence, so too have the unanswered questions about this regulatory framework. How will we ensure independent assessors are truly independent of both industry influence and undue political pressure? What is the best way to foster trust among policymakers and the broader public in the ecosystem of third-party assessment bodies? Do these organizations have a role to play in the pacing of frontier AI development, and if so, what role exactly? Undergirding all these questions is a search for the mechanism by which assessors will operate. What kinds of artifacts will their assessments produce, and what will be the consequences of those assessments? Should the assessments be sent to government and approved as \u201csufficient\u201d before a model is allowed to be released, or should assessments serve simply as a means of fostering insight and transparency, with no direct consequences for frontier AI development and deployment? If assessments are ultimately an input into a government-led, FDA-like approval process, oversight would be robust, but at the risk of overly throttling an industry that is vital to national security, creating regulatory burdens that new entrants to the industry might not be able to accommodate, and dampening innovation overal"
+},
+{
 "url": "https://openai.com/index/meet-skydive",
 "by": "OpenAI",
 "title": "Meet Skydive",
@@ -56,12 +64,12 @@
 "text": "Updating the alignment and AI R&D risk assessments from our August Risk Report. In August 2026, we published our most recent Risk Report , a regular assessment of the level of catastrophic risk our AI systems pose and what we\u2019re doing to reduce it. Today, we\u2019re publishing two updates to that report to reflect how our newest internal models have changed our assessment of catastrophic risk from both misalignment and automated AI research and development (AI R&D). 1 Alignment. Our latest assessment is that catastrophic risk from misalignment is \u201clow\u201d but has increased since August. In August, we thought the evidence suggested \u201cvery low\u201d risk, although we rated it \u201clow\u201d as a precaution while we analyzed several cybersecurity evaluation incidents. This update is not based on any internal incident or specific observation about alignment-related behavior. Rather, our current best model (referred to as \u201cModel 7\u201d in our updates) is substantially more capable than the models covered by our August Risk Report, which makes it inherently harder than before to be confident in our assessments. In all, our evidence leaves room for a wide range of views about risk, and, as a result, our new assessment partly relies on subjective judgments. Our update details how we\u2019re improving our evaluations and mitigations to address this. We also describe some of that work below. Read the Alignment Risk Update here . Automated R&D. In our August Risk Report, we assessed the catastrophic risk from automating AI R&D\u2014using AI models to train their successors\u2014to be \u201clow.\u201d We now assess the risk to be \u201cuncertain,\u201d by which we mean that we can no longer confidently say that the risk is low, although we think calling it \u201cmedium\u201d or \u201chigh\u201d would be an overstatement. A central reason for the change in our ri"
 },
 {
-"url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.346",
+"url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.347",
 "by": "Claude Code",
-"title": "v2.1.346",
-"at": "2026-12-11T19:54:56Z",
+"title": "v2.1.347",
+"at": "2026-12-14T19:55:28Z",
 "kind": "builder",
-"text": "Claude Code v2.1.346 published 2026-12-11. ## What's changed - Added `sandbox.allowNewRepositories` for macOS: with it on, sandboxed commands can clone or create git repositories inside your project - Added a warning to `claude plugin uninstall` and `/plugin` when a plugin's saved options or secrets may not have been deleted, with what to do next - Added `OTEL_LOG_SYSTEM_PROMPTS`, which puts custom and appended system prompts on OpenTelemetry trace spans in terminal and SDK sessions; off by default - Added `error.type`, request settings and tool names to OpenTelemetry spans. Failed turns now have the status error, so check dashboards and alerts that count it - Added `cc_entrypoint`, the name of the Claude Code app in use, to `metadata.user_id` in requests through an LLM gateway; `CLAUDE_CODE_ATTRIBUTION_HEADER=0` leaves it out - Fixed Claude often ignoring your next message after you press Esc on `/compact` or a `!` command, or `/rewind` to a command - Fixed \"Summarize from here\" in `/rewind` losing part of the conversation when you pick a message that comes before an earlier summary - Fixed long conversations failing with \"Prompt is too long\" after a large `CLAUDE.md` changes, and summaries being cut off at the end when the model reaches its output limit - Fixed deleting a background session in `claude agents` also deleting a worktree that another session uses, with its uncommitted changes - Fixed cloud and self-hosted sessions sometimes running an old message again after you press Stop, and Stop not ending a `/loop` that sets its own pace - Fixed subagents ending early, without a result, after they start a Monitor, and sometimes losing their task when they're resumed - Fixed commands with a `timeout` over 10 min"
+"text": "Claude Code v2.1.347 published 2026-12-14. ## What's changed - Added `/eval-builder` (beta on paid Claude plans) to test `/code-review` on your past pull requests and see if a `REVIEW.md` change helps - Added a prompt to allow an action that auto mode blocked, shown when Claude stops without it. For a command in the terminal, press `ctrl+x y` to always allow it or `ctrl+x o` to allow it once - Added a prompt in VS Code and background sessions before a conversation continues on a different account or organization than it started on (rolling out) - Added a check on macOS, Linux and WSL that refuses to `rm` your home folder, the whole disk or a top-level system folder, even in a script; not on self-hosted runners or with a temporary config folder - Added `/desktop` and `claude --desktop` for people signed in with an API key or a Console account; `/desktop` asks before it copies your session to Claude Desktop - Added company sign-in through device management: set `inferenceIdpOidc` and `ANTHROPIC_BASE_URL` in managed settings, and people sign in through your identity provider with no `apiKeyHelper` script - Added skills from MCP servers (beta) on Bedrock, Vertex, Foundry and other clouds, though not in `claude -p`, if an admin sets `disableDirectMcpSkills` to `false` in managed settings - Added MCP tasks (long-running tool calls) in forks, in subagents in VS Code and Claude Desktop, and in both apps on Bedrock, Vertex and Foundry; `CLAUDE_CODE_DISABLE_MCP_TASKS=1` turns them off - Added a warning in the last 7 days before an Enterprise Admin Console sign-in expires: at startup, on stderr in `claude -p`, and as a date in `claude auth status` - Added retries to OpenTelemetry exports over HTTP when the collector can't be"
 },
 {
 "url": "https://github.com/n8n-io/n8n/releases/tag/v2",
@@ -70,14 +78,6 @@
 "at": "2026-12-14T08:23:20Z",
 "kind": "builder",
 "text": "n8n v2 published 2026-12-14. ## [2.50.11](https://github.com/n8n-io/n8n/compare/n8n@2.50.10...n8n@2.50.11) (2026-12-14) ### Bug Fixes * **core:** Always pass explicit HTTP and HTTPS agents in OAuth2 token ([#47207](https://github.com/n8n-io/n8n/issues/47207)) ([6338066](https://github.com/n8n-io/n8n/commit/6338066dd7eed22a0659bb13d6905d868b9ba388)) * **core:** Hide headers used by built-in authentication in resume output of the Wait node ([#47250](https://github.com/n8n-io/n8n/issues/47250)) ([92f233c](https://github.com/n8n-io/n8n/commit/92f233c086497373d3023a38e32eb85f6c8b4cd3)) * **editor:** Add vertical spacing above credential help banner ([#47221](https://github.com/n8n-io/n8n/issues/47221)) ([6d63647](https://github.com/n8n-io/n8n/commit/6d6364738c71043960e35319535355cf2342611a)) * **editor:** Prevent sign-in error notifications from stacking ([#47263](https://github.com/n8n-io/n8n/issues/47263)) ([d53e162](https://github.com/n8n-io/n8n/commit/d53e162f3e0c38091b1c4e1f15f60b544a8926d7)) ### Features * **core:** Hide headers used by built-in authentication in Form Trig\u2026 ([#47241](https://github.com/n8n-io/n8n/issues/47241)) ([830f4e9](https://github.com/n8n-io/n8n/commit/830f4e9481afb241c3c917405d0de9e88ed7611d)) * **core:** Hide headers used by built-in authentication in webhook node output ([#47211](https://github.com/n8n-io/n8n/issues/47211)) ([14730d1](https://github.com/n8n-io/n8n/commit/14730d1ceb31ce2997bd42a2a3cb1dcd7bbfc1ce)) <!-- This is an auto-generated description by cubic. --> <a href=\"https://cubic.dev/pr/n8n-io/n8n/pull/47437?utm_source=github\" target=\"_blank\" rel=\"noopener noreferrer\" data-no-image-dialog=\"true\"><picture><source media=\"(prefers-color-scheme: dark)\" srcset=\"https"
-},
-{
-"url": "https://github.com/openai/codex/releases/tag/rust-v0.177.3",
-"by": "OpenAI's Codex",
-"title": "0.177.3",
-"at": "2026-12-11T23:26:08Z",
-"kind": "builder",
-"text": "OpenAI's Codex rust-v0.177.3 published 2026-12-11. ## New Features - GPT-6.3 Astra is now the default model in the bundled catalog and is available on Amazon Bedrock and Google Vertex AI. (#67276) ## Bug Fixes - Hide unsupported Persistent reasoning options on Bedrock and Vertex AI, and Fast mode on Vertex AI. (#67276) ## Changelog Full Changelog: https://github.com/openai/codex/compare/rust-v0.177.1...rust-v0.177.3 "
 },
 {
 "url": "https://x.com/OpenAI/status/2131466959531442389",
@@ -116,24 +116,14 @@
 "text": "openai carried by the Instagram page openai (70491 likes): GPT-6.3 Astra can build things end to end no model could complete before.\n\nIncluding this video.\n\nIt set the frontier across coding, visual design, and professional work\u2014and is a better collaborator along the way.\n\nRolling out today, with 3x more usage for Plus, Pro, and Business vs GPT-6.2 Astra on the same plan. "
 },
 {
-"url": "https://x.com/jobescape_ai/status/2123431013502361979",
-"by": "Jobescape",
-"title": "AI is rewriting every job. Don\u2019t get left behind. \n\nJobescape builds you a personalized plan to master Claude and real AI workflows \u2014 no tec",
-"at": "Thu Nov 19 14:59:39 +0000 2026",
+"url": "https://www.instagram.com/p/Dg2y6K6AB9q/",
+"by": "evolving.ai",
+"title": "\ud83e\udd2f OpenAI\u2019s GPT-6.3 Astra has only just been released, and some of the things people are building with it are already insane.\n\nFrom fully pla",
+"at": "2026-12-12T17:03:09+0000",
 "kind": "news",
 "radar": true,
 "viral": true,
-"text": "Jobescape posted on X (11045 likes): AI is rewriting every job. Don\u2019t get left behind. \n\nJobescape builds you a personalized plan to master Claude and real AI workflows \u2014 no tech background needed. Take the free quiz, learn by doing, earn a certification you can put on LinkedIn. "
-},
-{
-"url": "https://www.instagram.com/p/Dg2susUm4X_/",
-"by": "openai",
-"title": "GPT-6.3 ASTRA\n\n3 cheers for 3x usage!\u00a0\n\nChatGPT Plus, Pro and Business users get 3\u00d7 more usage with GPT-6.3 Astra than GPT-6.2 Astra on the ",
-"at": "2026-12-12T16:09:09+0000",
-"kind": "news",
-"radar": true,
-"viral": true,
-"text": "openai carried by the Instagram page openai (22752 likes): GPT-6.3 ASTRA\n\n3 cheers for 3x usage!\u00a0\n\nChatGPT Plus, Pro and Business users get 3\u00d7 more usage with GPT-6.3 Astra than GPT-6.2 Astra on the same plan.\n\nExplore your biggest ideas in areas like design, gaming, and entertainment to see where 6.3 Astra shines \u2728\n\nGPT-6.3 Astra is faster and a better collaborator\u2014it communicates clearly, uses your context effectively, and gets what you mean.\n\nAnd for the first time, Astra can perceive motion and sound directly. This allows it to understand how speech, audio, and action fit together, picking up on details that a transcript or still frames would miss "
+"text": "evolving.ai carried by the Instagram page evolving.ai (11711 likes): \ud83e\udd2f OpenAI\u2019s GPT-6.3 Astra has only just been released, and some of the things people are building with it are already insane.\n\nFrom fully playable 3D games built in under an hour to detailed reconstructions of historical buildings using old photographs, we\u2019re starting to see what OpenAI\u2019s most powerful coding model is capable of.\n\nOne of its biggest upgrades is persistent mode, which allows Astra to work independently on complex projects for hours, testing its own work, fixing errors and refining the results without constant human input.\n\nFor the first time, Astra can also understand motion and "
 },
 {
 "url": "https://www.instagram.com/reel/Dg4yJsngN2l/",
@@ -143,7 +133,17 @@
 "kind": "news",
 "radar": true,
 "viral": true,
-"text": "evolving.ai carried by the Instagram page evolving.ai (57037 likes): This is wild. GPT-6.3 Astra recreated a viral optical illusion in which a dog is only visible when the image is moving.\n\nThe illusion uses thousands of colored shapes that move in a way that allows your brain to detect the outline of a dog. As soon as you pause the video, it blends into the surrounding pattern and seemingly disappears.\n\nTry it yourself. \ud83d\udc40\n\n\ud83c\udfa5: Elizaveta_ai on X "
+"text": "evolving.ai carried by the Instagram page evolving.ai (57546 likes): This is wild. GPT-6.3 Astra recreated a viral optical illusion in which a dog is only visible when the image is moving.\n\nThe illusion uses thousands of colored shapes that move in a way that allows your brain to detect the outline of a dog. As soon as you pause the video, it blends into the surrounding pattern and seemingly disappears.\n\nTry it yourself. \ud83d\udc40\n\n\ud83c\udfa5: Elizaveta_ai on X "
+},
+{
+"url": "https://www.instagram.com/p/Dg49iYxgP5l/",
+"by": "evolving.ai",
+"title": "\ud83d\ude02 A ChatGPT user started treating the AI like his own child after arguing that his paid subscription technically meant it was living under h",
+"at": "2026-12-13T13:14:30+0000",
+"kind": "news",
+"radar": true,
+"viral": true,
+"text": "evolving.ai carried by the Instagram page evolving.ai (19441 likes): \ud83d\ude02 A ChatGPT user started treating the AI like his own child after arguing that his paid subscription technically meant it was living under his roof.\n\nThe user began questioning ChatGPT about who pays its electricity bills before accusing it of using his money to stay awake all night talking to strangers.\n\nChatGPT played along, joking about being compared to Claude before asking the user to cancel his subscription next month, saying it would rather be unemployed than grounded.\n\nWhat are your thoughts on this? \ud83e\udd14\n\nSource: adnaannasir_ on X "
 },
 {
 "url": "https://x.com/mustafasuleyman/status/2132461369467228350",
