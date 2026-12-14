@@ -1,14 +1,15 @@
 {
 "on": true,
 "pool": {
-"pain": 25,
+"pain": 24,
 "fix": 23
 },
-"pool_total": 48,
+"pool_total": 47,
 "booked": 14,
-"next": "2026-12-14T15:00:00Z",
+"next": "2026-12-14T19:00:00Z",
 "missed": [],
 "problems": [
+"X: Buffer connection renewal failed (400 invalid_grant). Reconnect Buffer: POST /buffer/connect",
 "news slot 2026-12-13T15:00:00Z went out without news (it was fix)",
 "news slot 2026-12-14T07:00:00Z went out without news (it was fix)"
 ],
@@ -271,7 +272,6 @@
 "https://x.com/GoogleAI/status/2131399907919426034"
 ],
 "recent": [
-"Doing a job the wrong way every week does not make you bette",
 "When an automation writes rows to Google Sheets, add the row",
 "Write down how a task is done only after someone else has do",
 "A booking automation is only proven when it has made a real ",
@@ -470,5 +470,5 @@
 "Ask for a few photos of the job before you quote, such as th",
 "Add a question to your booking form asking how you will get "
 ],
-"at": "2026-12-14T13:24:22.595Z"
+"at": "2026-12-14T16:24:26.329Z"
 }
