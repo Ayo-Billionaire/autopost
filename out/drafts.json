@@ -1,93 +1,5 @@
 [
  {
-  "id": "w261127b13",
-  "lane": "builder",
-  "seed": "N25112516",
-  "text": "Two queued GitHub Actions runs that both save their results can clash.\n\nThe second run starts from the commit it was queued at, without the first run's changes, so its save fails unless only one run goes at a time.",
-  "means": "Workflows that write back to a repository need to run one after another, otherwise a later queued run works from stale files and breaks.",
-  "at": "2026-11-27T16:45:00Z"
- },
- {
-  "id": "w261127b14",
-  "lane": "news",
-  "url": "https://help.make.com/openai-reusable-prompts-deprecation-salesforce-connection-security-changes-and-more-app-updates",
-  "text": "Make.com scenarios that use OpenAI reusable prompts stop running after the 30th of November 2026, because OpenAI is shutting that feature down.\n\nIn the Generate a response module, switch Prompt Type to Text prompt and paste in your prompt text.",
-  "means": "Anyone with an OpenAI step relying on saved prompts must move the wording into the module itself this week or that scenario halts.",
-  "at": "2026-11-27T16:45:00Z"
- },
- {
-  "id": "w261127b15",
-  "lane": "news",
-  "url": "https://help.make.com/introducing-the-make-plugin-for-claude",
-  "text": "Make.com now has a plugin for Claude, so you describe a regular job in plain words and it builds the scenario, links the apps and runs it.\n\nIt works on every Make.com plan, in Claude Chat, Cowork and Claude Code.",
-  "means": "Claude users can now create, schedule and monitor automations by simply describing them, with everything kept inside their existing automation account.",
-  "at": "2026-11-27T16:45:00Z"
- },
- {
-  "id": "w261127b16",
-  "lane": "buyers",
-  "seed": "R26112605",
-  "text": "Across 190 reviews that buyers left for automation builders, 5 praised the builder for explaining the work clearly, and 2 of those 5 knew little about technology.\n\nSo before you hire one, ask them to describe one part of your current setup in plain words.",
-  "means": "Clear explanation is rare and valued by buyers, so test a builder's ability to explain simply before agreeing to work together.",
-  "at": "2026-11-27T16:45:00Z"
- },
- {
-  "id": "w261128a01",
-  "lane": "lesson",
-  "seed": "L0846",
-  "text": "Open your backup and check the date of the newest copy, rather than trusting a note that says it is working.\n\nOne note like that was 5 days out of date, and a real check found 363 changed files and a whole folder that had never been backed up.",
-  "means": "A written reminder that backups run can go stale, so look at the latest saved copy and its date yourself before relying on it.",
-  "at": "2026-11-28T04:43:46Z"
- },
- {
-  "id": "w261128a02",
-  "lane": "lesson",
-  "seed": "L0050",
-  "text": "When you ban one bad habit in your AI assistant's instructions, watch for it swinging to the opposite fault.\n\nAn assistant told to stop asking interview questions turned quiet and passive, so try a few real conversations after every new rule you add.",
-  "means": "Removing one unwanted behaviour can push an assistant into a different problem, so test real chats each time you change its rules.",
-  "at": "2026-11-28T04:43:46Z"
- },
- {
-  "id": "w261128a03",
-  "lane": "lesson",
-  "seed": "L1055",
-  "text": "A change that lifts one score for your AI writing can quietly drop another.\n\nOne rewrite of the instructions raised an accuracy score from 0.76 to 0.91, but its win rate in side by side comparisons fell from 0.45 to 0.31, so it was not kept.",
-  "means": "Judge any improvement against all the measures you care about, because gains on one number can hide losses on a different one.",
-  "at": "2026-11-28T04:43:46Z"
- },
- {
-  "id": "w261128a04",
-  "lane": "lesson",
-  "seed": "L0728",
-  "text": "Telling an AI assistant never to ask and always to draft makes it guess what you meant and fix it later.\n\nThat is also why it changes its answer the moment you ask whether it is sure, so let it ask you a question or two before it writes.",
-  "means": "Allowing the assistant to clarify first gives steadier answers than forcing it to produce something straight away and correct itself afterwards.",
-  "at": "2026-11-28T04:43:46Z"
- },
- {
-  "id": "w261128a05",
-  "lane": "builder",
-  "seed": "L0753",
-  "text": "A voice agent that reads dates by spotting words inside the caller's sentence will book the wrong day.\n\nThe word next can match next week, and tomorrow can match day after tomorrow, so match the whole phrase and try the longest phrases first.",
-  "means": "Simple word spotting confuses similar date phrases, so a booking agent should compare complete phrases, longest first, to avoid wrong appointments.",
-  "at": "2026-11-28T04:43:46Z"
- },
- {
-  "id": "w261128a06",
-  "lane": "builder",
-  "seed": "N25112506",
-  "text": "A daily job that rereads its whole database to avoid duplicates will burn through an API that limits your calls.\n\nKeep its own list of records it has already seen and reread the full table once a week, which brought one job down to about 15 calls a run.",
-  "means": "Store what a scheduled job has handled so it skips repeats cheaply, and do the expensive full comparison only occasionally.",
-  "at": "2026-11-28T04:43:46Z"
- },
- {
-  "id": "w261128a07",
-  "lane": "builder",
-  "seed": "L1304",
-  "text": "Copying the example from a software company's own documentation word for word does not mean the call will work.\n\nOne example left a field empty that the same service then rejected as required, so send each call yourself before you build anything on top of it.",
-  "means": "Official sample requests can be wrong, so try every request by hand and confirm it succeeds before wiring it into a workflow.",
-  "at": "2026-11-28T04:43:46Z"
- },
- {
   "id": "w261128a08",
   "lane": "builder",
   "seed": "N25112518",
@@ -1571,5 +1483,93 @@
   "long": "Open your booking form and add one more question at the end.\n\nAsk how you will get in, whether someone will be home, and where the key will be if they are out.\n\nAdd a box for a second person you can ring if the customer does not answer.\n\nRead the answer the night before, so you know what to expect when you pull up.\n\nIf the key is missing, you can show the customer what they wrote instead of arguing about it.\n\nWhere do your customers usually leave a key for you?",
   "means": "One extra booking question about access means the owner knows how to get in and who to call before arriving.",
   "at": "2026-12-14T04:43:45Z"
+ },
+ {
+  "id": "w261214b01",
+  "lane": "pain",
+  "text": "Someone buys the last candle on your website an hour after you sold it over the counter.\n\nNow you have to tell a stranger the thing they just paid for is gone, and refund them before they leave a review.\n\nHow do you keep the shop shelf and the online stock in step?",
+  "long": "Someone buys the last candle on your website an hour after you sold it over the counter.\n\nThe website had no way of knowing about the shop sale, so it still showed one left.\n\nYou only find out when the order lands and you go to the shelf to pack it.\n\nNow you have to write to a stranger, explain that it has already gone and send the money back.\n\nYou offer something similar and hope they take it kindly rather than leaving a review about it.\n\nHow do you keep the shop shelf and the online stock in step?",
+  "means": "Selling the same stock in person and online means the last item can sell twice, leaving the owner to refund and apologise.",
+  "at": "2026-12-14T16:43:57Z"
+ },
+ {
+  "id": "w261214b02",
+  "lane": "pain",
+  "text": "The courier was meant to collect after lunch, and by closing time the parcels are still stacked by the door.\n\nEvery one was promised to leave today, and buyers will see the tracking stall before you can explain.\n\nWhat do you do when a collection does not turn up?",
+  "long": "The courier was meant to collect after lunch, and by closing time the parcels are still stacked by the door.\n\nYou rang the number on the booking and got a recorded message about high demand.\n\nEach of those parcels was promised to leave today, and some of them are presents with a date to make.\n\nThe buyers will see the tracking stuck on label created long before you get the chance to explain.\n\nNow you either load the car and queue at a drop off point yourself, or wait for tomorrow and hope.\n\nWhat do you do when a collection does not turn up?",
+  "means": "A missed courier pickup leaves orders sitting at the shop, and buyers notice the delay on their tracking before the owner can tell them.",
+  "at": "2026-12-14T16:43:57Z"
+ },
+ {
+  "id": "w261214b03",
+  "lane": "pain",
+  "text": "A customer asks about an order on Instagram, follows up by email and then texts to check you saw both.\n\nYou answer one, miss another, and spend a good while scrolling back through three apps to piece the order together.\n\nWhere do most of your customer messages end up?",
+  "long": "A customer asks about an order on Instagram in the morning.\n\nBy lunch they have sent the same question by email, and in the evening a text arrives asking if you saw the other two.\n\nYou answered the Instagram message, but the email had a change of colour in it that you never read.\n\nSo you sit scrolling back through three apps, trying to work out which version of the order is the real one.\n\nWhere do most of your customer messages end up?",
+  "means": "Customers write in on several apps at once, so the owner loses details and wastes time matching messages to the right order.",
+  "at": "2026-12-14T16:43:57Z"
+ },
+ {
+  "id": "w261214b04",
+  "lane": "pain",
+  "text": "You gave a rough price over the phone, and the job turns out twice the size they described.\n\nThey still remember the figure you said, so any higher price now sounds like you are trying it on.\n\nWhat do you say when a job is bigger than the customer made out?",
+  "long": "You gave a rough price over the phone, because the customer wanted an idea before they booked.\n\nOn the day, the job is twice the size they described, with an extra room they forgot to mention.\n\nThey still remember the figure you said, and they repeat it back to you at the door.\n\nAny higher price now sounds like you are trying it on, even though the work in front of you is plainly bigger.\n\nSo you either do the extra for the old price or have an awkward talk on their doorstep.\n\nWhat do you say when the job turns out bigger than the customer described?",
+  "means": "A quick price given before seeing the work becomes the price the customer expects, even when the real job is much larger.",
+  "at": "2026-12-14T16:43:57Z"
+ },
+ {
+  "id": "w261214b05",
+  "lane": "pain",
+  "text": "A dress comes back for a refund with the tags cut off and makeup on the collar.\n\nThe buyer says it did not fit, but you cannot sell it again as new.\n\nHow do you deal with a return that has clearly been worn?",
+  "long": "A dress comes back in the post for a full refund.\n\nThe tags have been cut off, there is makeup on the collar and it smells of someone else's perfume.\n\nThe note inside says it did not fit, and nothing more.\n\nYou cannot sell it again as new, but refusing the refund means an argument and maybe a bad review.\n\nHow do you deal with a return that has clearly been worn?",
+  "means": "Some returns arrive already used, and the owner must choose between losing the sale and a dispute with the buyer.",
+  "at": "2026-12-14T16:43:57Z"
+ },
+ {
+  "id": "w261214b06",
+  "lane": "fix",
+  "text": "Show one fewer in stock on each online listing than you really have on the shelf.\n\nThat spare covers a sale over the counter, so the website never sells something that has already gone out of the door.\n\nWhich of your products sell both in the shop and online?",
+  "long": "Go through the products you sell both in the shop and online.\n\nOn each online listing, set the stock to one fewer than you really have on the shelf.\n\nWhen the last one sells over the counter, the website already shows it as sold out, so nobody can pay for it.\n\nWhen the website sells out first, you still have that spare one on the shelf, so you can pack the order or sell it in person.\n\nYou stop writing apology emails and sending refunds for things that were never there.\n\nWhich of your products sell both in the shop and online?",
+  "means": "Holding back one item from the online count stops the website selling something that was just bought in person.",
+  "at": "2026-12-14T16:43:57Z"
+ },
+ {
+  "id": "w261214b07",
+  "lane": "fix",
+  "text": "On any made to order job, ask for the cost of the materials before you buy them.\n\nIf the customer changes their mind later, you are not left holding fabric cut to their size that nobody else wants.\n\nWhat do you ask for before you start a made to order piece?",
+  "long": "Before you buy anything for a made to order job, work out what the materials will cost you.\n\nAsk the customer to pay that amount first, and tell them it covers what you are buying for their piece.\n\nPeople who are serious pay it without a fuss, and it is easy to explain because it is their own order.\n\nIf they change their mind later, the fabric or the wood cut to their size is already paid for.\n\nYou then only lose your time, rather than your time and your own money.\n\nWhat do you ask for before you start a made to order piece?",
+  "means": "Taking payment for materials first means a cancelled custom order no longer leaves the owner paying for supplies nobody will buy.",
+  "at": "2026-12-14T16:43:57Z"
+ },
+ {
+  "id": "w261214b08",
+  "lane": "fix",
+  "text": "Set an away message on your business messages saying when you will reply, such as ten tomorrow morning.\n\nA buyer writing at midnight knows they have not been ignored, and you can put the phone down without guilt.\n\nWhen do you usually answer the messages that arrive overnight?",
+  "long": "Open the settings in the app your customers message you on and find the away message.\n\nWrite one plain line saying you have closed for the day and when you will reply, such as by ten tomorrow morning.\n\nAdd your delivery times or opening hours, because that is often what late messages ask about.\n\nA buyer writing at midnight gets an answer straight away and knows they have not been ignored.\n\nYou can put the phone down in the evening and reply properly in the morning.\n\nWhen do you usually answer the messages that arrive overnight?",
+  "means": "An automatic reply out of hours tells buyers when to expect an answer, so the owner can stop checking messages at night.",
+  "at": "2026-12-14T16:43:57Z"
+ },
+ {
+  "id": "w261214b09",
+  "lane": "fix",
+  "text": "After a rough price over the phone, send a short text saying what it covers and that the final price comes once you have seen the job.\n\nIf the job turns out bigger, you both have the same message to look at.\n\nHow do you give a price for work you have not seen yet?",
+  "long": "Whenever you give a rough price over the phone, send a short text straight after the call.\n\nSay what the price covers, such as the number of rooms or the size of the garden they described.\n\nAdd one line saying the final price is confirmed once you have seen the job.\n\nWhen you arrive and the job is bigger, you show them the text and explain the difference calmly.\n\nThe customer has had it in writing all along, so the new price feels fair rather than sudden.\n\nHow do you give a price for work you have not seen yet?",
+  "means": "Putting a phone estimate in writing, with what it includes, lets the owner change the price fairly when the real job is larger.",
+  "at": "2026-12-14T16:43:57Z"
+ },
+ {
+  "id": "w261214b10",
+  "lane": "fix",
+  "text": "Write a short list of the extra jobs customers ask for on the day, with a price next to each.\n\nWhen someone asks if you could just do the inside of the fridge, you show them the list, and the extra time is paid for.\n\nWhich extra do your customers ask for most often?",
+  "long": "Think back over the last few weeks and write down every extra job customers asked for once you had arrived.\n\nPut a price next to each one, based on how long it really takes you.\n\nKeep the list on your phone, and add it to your website or your booking confirmation too.\n\nWhen someone asks if you could just do the inside of the fridge, you show them the price and let them decide.\n\nSaying yes is easy now, because the extra time is paid for instead of given away.\n\nWhich extra do your customers ask for most often?",
+  "means": "A priced list of common add on jobs lets the owner say yes to extra work on the day and get paid for it.",
+  "at": "2026-12-14T16:43:57Z"
+ },
+ {
+  "id": "w261214b11",
+  "lane": "fix",
+  "text": "Tuck a small card in each order explaining how to look after what they bought, such as how to wash it.\n\nThe buyer gets more use from it, and you get fewer messages and returns about things washed too hot.\n\nWhat do buyers most often get wrong when caring for your products?",
+  "long": "Write down the care questions buyers ask you most, such as how hot to wash it or whether it can go in the sun.\n\nTurn the answers into a few plain lines on a small card that fits in every parcel.\n\nThe buyer has the instructions in their hand the moment they open the box.\n\nThe thing they bought lasts longer and looks the way it did in your photos, so they are happier with it.\n\nYou answer those questions once on the card instead of again in your messages, and fewer items come back damaged.\n\nWhat do buyers most often get wrong when looking after your products?",
+  "means": "Care instructions sent with every order help buyers keep products in good shape and cut down on questions and damaged returns.",
+  "at": "2026-12-14T16:43:57Z"
  }
 ]
