@@ -1,89 +1,5 @@
 [
  {
-  "id": "w261127b02",
-  "lane": "opinion",
-  "text": "Keep a new helper away from your customers for their first week and have them read every message you send instead.\n\nThey learn how you speak to customers before any customer hears how they speak.",
-  "means": "Let new staff study your real conversations before they talk to anyone, so their tone matches yours from their first customer onwards.",
-  "at": "2026-11-27T16:45:00Z"
- },
- {
-  "id": "w261127b03",
-  "lane": "opinion",
-  "text": "Do not buy an AI chatbot for your website until you have written answers to the questions customers ask you most.\n\nA chatbot with nothing written to work from will guess, and every guess goes out under your business name.",
-  "means": "Write your common answers down before paying for a website bot, because without them it improvises and you carry the blame.",
-  "at": "2026-11-27T16:45:00Z"
- },
- {
-  "id": "w261127b04",
-  "lane": "opinion",
-  "text": "Pay to automate a job away completely before you pay to make a job faster.\n\nA faster job still needs someone to remember to start it, but a job that runs by itself frees that person for good.",
-  "means": "When choosing what to spend automation money on first, pick the task that can disappear entirely rather than one that only speeds up.",
-  "at": "2026-11-27T16:45:00Z"
- },
- {
-  "id": "w261127b05",
-  "lane": "opinion",
-  "text": "Record a voice note after each sales call and let AI turn it into the written quote, rather than asking AI to write a quote from nothing.\n\nThe quote then matches what you and the customer actually agreed.",
-  "means": "Feed AI your own spoken summary of the call so the quote it drafts reflects the real conversation instead of generic guesses.",
-  "at": "2026-11-27T16:45:00Z"
- },
- {
-  "id": "w261127b06",
-  "lane": "lesson",
-  "seed": "L0054",
-  "text": "When you put an example sentence inside your instructions to an AI, it may copy that example into the finished text as if it were true.\n\nIt slipped into 4 of 58 letters as a false claim about the writer, so only use examples that would do no harm if copied.",
-  "means": "Sample lines in prompts can end up in real output as facts, so choose samples that are harmless if they appear word for word.",
-  "at": "2026-11-27T16:45:00Z"
- },
- {
-  "id": "w261127b07",
-  "lane": "lesson",
-  "seed": "L1012",
-  "text": "Have someone who knows the subject check AI written training material one claim at a time.\n\nA check of AI written lessons on sound mixing found 10 clear errors in about 120 claims that could be tested, including a volume target that left no room for peaks.",
-  "means": "Course or training content drafted by AI contains real mistakes, so an expert should verify each statement before customers learn from it.",
-  "at": "2026-11-27T16:45:00Z"
- },
- {
-  "id": "w261127b08",
-  "lane": "lesson",
-  "seed": "L0018",
-  "text": "Checking that the numbers in a report add up does not prove the report is right.\n\nOne audit checked 192 figures and 31 claims, but a false sentence got through because nobody read what the quoted standard actually covers.",
-  "means": "Correct sums can hide a wrong statement, so when a report relies on a rule or standard, read the part saying where it applies.",
-  "at": "2026-11-27T16:45:00Z"
- },
- {
-  "id": "w261127b09",
-  "lane": "lesson",
-  "seed": "L0551",
-  "text": "Give each AI helper only the instructions its one job needs.\n\nOne helper asked only to review a message found a general rule elsewhere in its instructions and followed that rule instead of doing the review.",
-  "means": "Extra rules distract an AI assistant from its task, so trim what you hand it down to what that single task requires.",
-  "at": "2026-11-27T16:45:00Z"
- },
- {
-  "id": "w261127b10",
-  "lane": "builder",
-  "seed": "L1147",
-  "text": "Shortening a voice agent's prompt by 25% will not make it answer noticeably faster.\n\nIn a controlled test the replies took about 2,890 milliseconds, and the long and short prompts differed by only 100, which is within normal variation.",
-  "means": "Prompt length barely affects voice agent speed, so cut prompts for easier upkeep and look elsewhere when callers hear delays.",
-  "at": "2026-11-27T16:45:00Z"
- },
- {
-  "id": "w261127b11",
-  "lane": "builder",
-  "seed": "N25112509",
-  "text": "On a phone menu, make the language key work however many times a caller presses it.\n\nOne switch worked for a single press but failed when a caller pressed the same key six times, because the rule only matched one or two presses.",
-  "means": "Callers press keys repeatedly when impatient, so menu logic should accept repeated presses of the same digit as one choice.",
-  "at": "2026-11-27T16:45:00Z"
- },
- {
-  "id": "w261127b12",
-  "lane": "builder",
-  "seed": "L0801",
-  "text": "Wait before you test a fresh deploy against a real booking system, because the old code can still answer for a while.\n\nA check sent straight after a Cloudflare wrangler deploy reached the old version and made a real appointment it should have refused.",
-  "means": "Right after releasing new code, the previous version may still handle requests, so confirm which version replies before touching live bookings.",
-  "at": "2026-11-27T16:45:00Z"
- },
- {
   "id": "w261127b13",
   "lane": "builder",
   "seed": "N25112516",
@@ -1567,5 +1483,93 @@
   "long": "Print last month's bank statement or open it on a big screen.\n\nHighlight every payment that goes out on the same date each month.\n\nNext to each one, write when you last opened that app or used that service.\n\nCancel anything you have not touched in weeks, even if it only costs a little.\n\nIf you need it again later, signing back up takes a few minutes, and you have saved the fee in the meantime.\n\nWhich monthly payment would you cancel first?",
   "means": "Checking the bank statement for repeating payments finds forgotten app fees the owner can cancel straight away.",
   "at": "2026-12-13T16:44:54Z"
+ },
+ {
+  "id": "w261214a01",
+  "lane": "pain",
+  "text": "A buyer's bank takes back the money for an order you posted weeks ago, and the buyer never messaged you first.\n\nNow you have to prove the parcel went out, while the bank holds the money and the stock is gone.\n\nWhat do you keep for each order in case a payment gets pulled back?",
+  "long": "An order went out weeks ago, and today the money for it has disappeared from your account.\n\nThe buyer went straight to their bank and asked for it back, without a word to you.\n\nThe bank holds the payment while you dig out the postage receipt and the tracking for that one parcel.\n\nThe thing you made or bought in is with the buyer, so you are down the stock and the money at the same time.\n\nWhat do you keep for each order in case a payment gets pulled back?",
+  "means": "When a buyer goes to their bank instead of the seller, the money is held and the owner has to prove the order was sent.",
+  "at": "2026-12-14T04:43:45Z"
+ },
+ {
+  "id": "w261214a02",
+  "lane": "pain",
+  "text": "You turn up to clean at eight, and the key is not under the pot where the customer said it would be.\n\nThey are at work and not picking up, so you sit in the van while the start of your next job gets closer.\n\nWhat do you do when you cannot get into a customer's house?",
+  "long": "You park outside the house a few minutes early, ready to start.\n\nThe customer said the key would be under the pot by the back door, and there is nothing there.\n\nYou ring them and send a message, but they are at work and the phone just rings out.\n\nEvery minute you wait comes off this job or pushes the next customer later.\n\nIn the end you either drive away unpaid or keep waiting and hope they call back.\n\nWhat do you do when you cannot get into a customer's house?",
+  "means": "A missing key at the door costs a cleaner the slot and pushes the rest of the day late, with nobody to ring.",
+  "at": "2026-12-14T04:43:45Z"
+ },
+ {
+  "id": "w261214a03",
+  "lane": "pain",
+  "text": "A shop you admire asks to stock your range, at a price that leaves almost nothing once materials are paid for.\n\nIt feels like the break you have been waiting for, but every order would be work for free.\n\nHow do you work out what to charge a shop that wants to sell your things?",
+  "long": "The email comes from a shop you have wanted to be in for ages.\n\nThey love your range and want to order, and then they say what they pay per item.\n\nYou take off the cost of materials and packaging, and there is almost nothing left for your time.\n\nIt still feels like the kind of chance you should not turn down.\n\nBut a bigger order at that price only means more hours at the kitchen table for the same small amount.\n\nHow do you work out what to charge a shop that wants to sell your things?",
+  "means": "A stockist's offer can look like a big chance while paying so little that every order costs the maker their time.",
+  "at": "2026-12-14T04:43:45Z"
+ },
+ {
+  "id": "w261214a04",
+  "lane": "pain",
+  "text": "Your shop's Instagram logs you out, and the code to get back in goes to an old phone number you no longer have.\n\nThe help page is a form nobody answers, and the shop goes silent in the busiest weeks of the year.\n\nWhat would you do if you lost your shop's account tomorrow?",
+  "long": "You open Instagram to post the new stock, and it asks you to log in again.\n\nIt sends a code to get you back in, but the code goes to an old phone number you no longer have.\n\nThe only help is a form, and after you fill it in, nothing comes back.\n\nMeanwhile your followers think the shop has gone quiet, right when people are buying presents.\n\nEvery photo, every message thread and every customer who found you there is stuck behind that login.\n\nWhat would you do if you lost your shop's account tomorrow?",
+  "means": "Being locked out of the shop's social account cuts the owner off from followers and messages exactly when sales matter most.",
+  "at": "2026-12-14T04:43:45Z"
+ },
+ {
+  "id": "w261214a05",
+  "lane": "pain",
+  "text": "Someone hands over a gift voucher for your shop, and you have no idea when it was sold or whether it was already spent.\n\nTurning them away feels wrong, so you honour it and hope it is the only one out there.\n\nWhat do you do when a voucher turns up that you have no record of?",
+  "long": "A customer comes to the counter and hands you a gift voucher for your shop.\n\nYou recognise the design, but you cannot remember selling it and there is no date on it.\n\nYou have no way of telling whether it was paid for, how much it was for, or whether it was used once already.\n\nSending them away would make you look like the bad guy in front of everyone in the queue.\n\nSo you give them the goods and quietly wonder how many more of those are sitting in drawers.\n\nWhat do you do when a voucher turns up that you have no record of?",
+  "means": "Without a record of vouchers sold, an owner cannot tell a real unused voucher from one already spent, so they just take the loss.",
+  "at": "2026-12-14T04:43:45Z"
+ },
+ {
+  "id": "w261214a06",
+  "lane": "fix",
+  "text": "Give every gift voucher you sell its own reference, and write it down with the amount and the date in one notebook.\n\nWhen one comes back, you look it up in seconds and cross it off, so nobody can spend the same voucher twice.\n\nWhere do you write down the vouchers you sell now?",
+  "long": "Before you sell the next gift voucher, write a short reference on it, such as your initials and the next number in a list.\n\nKeep one notebook or one sheet on your phone just for vouchers.\n\nEach line holds the reference, the amount, the date it was sold and a space for the date it was used.\n\nWhen someone brings a voucher in, you find the line, check it has not been crossed off, and cross it off.\n\nA voucher you cannot find on the list is now a question you can ask, rather than money you quietly lose.\n\nWhere do you write down the vouchers you sell now?",
+  "means": "A simple list of every voucher sold lets the owner check each one when it comes back and stop the same one being used twice.",
+  "at": "2026-12-14T04:43:45Z"
+ },
+ {
+  "id": "w261214a07",
+  "lane": "fix",
+  "text": "Check which phone number and email your shop's Instagram and Facebook send login codes to.\n\nIf either is out of date, change it today while you can still get in, because getting back in after a lockout is far harder.\n\nWho else could get into those accounts if you could not?",
+  "long": "Set aside ten minutes today while you are still logged in to your shop's accounts.\n\nIn the settings of Instagram and Facebook, find the phone number and email address they use to send you login codes.\n\nIf either one is an old number or an inbox you never open, put in the ones you use now.\n\nDo the same for your shop email and wherever you sell online, because one lost login can lock you out of the others.\n\nWrite down where each login lives and keep it somewhere safe that someone you trust can find.\n\nWho else could get into those accounts if you could not?",
+  "means": "Updating the phone number and email on the shop's accounts now means the owner can still get back in if they are logged out.",
+  "at": "2026-12-14T04:43:45Z"
+ },
+ {
+  "id": "w261214a08",
+  "lane": "fix",
+  "text": "Work out your price for shops before any shop asks, and put it on one page with the smallest order you will take.\n\nWhen a stockist gets in touch, you send that page rather than agreeing to a price that leaves you nothing.\n\nWhich products could you sell to a shop at a profit?",
+  "long": "Take each of your products and write down what it costs you to make, including packaging and your own time.\n\nAdd what you need to earn on it, and that is the lowest price a shop can pay you.\n\nPut those prices on one page, with the smallest order you will accept and how long an order takes to arrive.\n\nWhen a shop gets in touch, you reply with the page rather than working out a number while they wait.\n\nIf a product does not work at that price, leave it off the page and keep it for your own customers.\n\nWhich of your products could you sell to a shop and still make money?",
+  "means": "A price list for shops, written in advance, stops the owner agreeing to a stockist price that pays them nothing.",
+  "at": "2026-12-14T04:43:45Z"
+ },
+ {
+  "id": "w261214a09",
+  "lane": "fix",
+  "text": "Buy something small from your own shop and look at the name the payment shows on your statement.\n\nIf it looks nothing like your shop, put that name in your order emails, so buyers recognise the charge and leave their bank out of it.\n\nWhat name does your shop show on a statement?",
+  "long": "Place a small order in your own shop, using your own card.\n\nWhen it appears on your statement, look at the name written next to the payment.\n\nOften it is the name of the company that takes your payments, or a shortened business name a buyer would never connect with you.\n\nA buyer who sees a name they do not know may ask their bank to take the money back, without ever messaging you.\n\nAdd a line to your order confirmation saying the payment will show under that exact name.\n\nWhat name does your shop show on a statement?",
+  "means": "When buyers recognise the charge on their statement, fewer of them ask their bank to reverse a payment the owner earned.",
+  "at": "2026-12-14T04:43:45Z"
+ },
+ {
+  "id": "w261214a10",
+  "lane": "fix",
+  "text": "Ask for a few photos of the job before you quote, such as the overgrown garden or the wall that needs painting.\n\nYou can price most jobs from the pictures, and you only drive out to look at the ones that really need it.\n\nWhich of your jobs could you price from a photo?",
+  "long": "When an enquiry comes in, reply asking for a few photos of whatever needs doing.\n\nAsk for one from a distance and one close up, so you can see the size of the job and the state it is in.\n\nMost jobs you can price straight from the pictures, and the customer gets their quote the same day.\n\nYou keep the trips out for the jobs that are hard to judge from a phone screen.\n\nThe photos also stay in the message thread, so there is no argument later about what the quote covered.\n\nWhich of your jobs could you price from a photo?",
+  "means": "Asking for photos first lets the owner quote most jobs without travelling, saving whole afternoons of driving to look.",
+  "at": "2026-12-14T04:43:45Z"
+ },
+ {
+  "id": "w261214a11",
+  "lane": "fix",
+  "text": "Add a question to your booking form asking how you will get in on the day and who to ring if nobody is home.\n\nYou arrive knowing where the key is, and the answer is there in writing if the customer forgets what they arranged.\n\nWhere do your customers usually leave a key for you?",
+  "long": "Open your booking form and add one more question at the end.\n\nAsk how you will get in, whether someone will be home, and where the key will be if they are out.\n\nAdd a box for a second person you can ring if the customer does not answer.\n\nRead the answer the night before, so you know what to expect when you pull up.\n\nIf the key is missing, you can show the customer what they wrote instead of arguing about it.\n\nWhere do your customers usually leave a key for you?",
+  "means": "One extra booking question about access means the owner knows how to get in and who to call before arriving.",
+  "at": "2026-12-14T04:43:45Z"
  }
 ]
