@@ -1,12 +1,12 @@
 {
 "on": true,
 "pool": {
-"pain": 29,
+"pain": 28,
 "fix": 27
 },
-"pool_total": 56,
+"pool_total": 55,
 "booked": 14,
-"next": "2026-12-15T03:00:00Z",
+"next": "2026-12-15T07:00:00Z",
 "missed": [],
 "problems": [
 "X: Buffer connection renewal failed (400 invalid_grant). Reconnect Buffer: POST /buffer/connect",
@@ -272,7 +272,6 @@
 "https://x.com/GoogleAI/status/2131399907919426034"
 ],
 "recent": [
-"A booking automation is only proven when it has made a real ",
 "Make.com scenarios that use OpenAI reusable prompts stop run",
 "Getting ready to launch can quietly become the whole job.\n\nP",
 "In a long set of instructions for an AI assistant, an old ru",
@@ -479,5 +478,5 @@
 "Write a short list of the extra jobs customers ask for on th",
 "Tuck a small card in each order explaining how to look after"
 ],
-"at": "2026-12-15T01:24:48.598Z"
+"at": "2026-12-15T04:24:38.913Z"
 }
