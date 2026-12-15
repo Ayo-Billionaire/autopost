@@ -5,8 +5,8 @@
 "fix": 27
 },
 "pool_total": 55,
-"booked": 14,
-"next": "2026-12-15T07:00:00Z",
+"booked": 13,
+"next": "2026-12-15T11:00:00Z",
 "missed": [],
 "problems": [
 "X: Buffer connection renewal failed (400 invalid_grant). Reconnect Buffer: POST /buffer/connect",
@@ -478,5 +478,5 @@
 "Write a short list of the extra jobs customers ask for on th",
 "Tuck a small card in each order explaining how to look after"
 ],
-"at": "2026-12-15T04:24:38.913Z"
+"at": "2026-12-15T07:24:31.111Z"
 }
