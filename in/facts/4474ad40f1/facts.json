@@ -1,0 +1,36 @@
+{
+ "key": "4474ad40f1",
+ "url": "https://openai.com/index/dynamic-weird-machine-programming",
+ "by": "OpenAI",
+ "title": "Dynamic Weird Machine Programming",
+ "kind": "news",
+ "viral": false,
+ "at": "2026-12-15T19:24:37.847304+00:00",
+ "source": {
+  "type": "page",
+  "url": "https://openai.com/index/dynamic-weird-machine-programming",
+  "title": "Dynamic Weird Machine Programming | OpenAI",
+  "text": "OpenAI December 15, 2026 Research Security Dynamic Weird Machine Programming Driving a live heap corruption exploit with a reasoning model. By: Dave Aitel, Member of Technical Staff at OpenAI Share Summary Some vulnerabilities that security teams considered too difficult to exploit may now be reliably exploitable with AI. Defenders should revisit how they assess exploitability and prioritize fixes. We describe a new exploitation technique, dynamic weird machine programming , in which a model can dynamically customize its payload and exploit techniques for the current live target, for example, by taking different actions based on disclosed heap memory contents. In our tests against an NGINX HTTP/2 vulnerability, GPT‑6 Cyber achieved code execution in every trial under conditions where a conventional exploit consistently failed. Historically, writing a reliable exploit was often quite difficult and time intensive: you had to account for subtle differences in many versions of the vulnerable application or library, different configurations, the language runtime and operating system beneath it, proxies that may run in front, a changing heap layout based on traffic volume, and more. Going from the initial proof of concept to a reliable exploit might take weeks or months of expert human time, or may simply be impossible because modeling remote target state was too complex. With dynamic weird machine programming, we demonstrate that an attacker no longer has to create a single exploit that works for every configuration. A model-in-the-loop exploit can customize the payload as it assesses the runtime state of the target. This can fundamentally change the in-the-wild realistic exploitability of a given vulnerability, and thus how important it is to prioritize fixing it. We share this approach to inform defenders that some vulnerabilities may be more reliably exploited than previous approaches would indicate. We recommend that defenders incorporate AI-assisted testing into vulnerability triage and revise CVSS scores where the evidence indicates higher exploitability. Going forward, we are evaluating how we can best share this exploitability context to inform defenders. When we started building Aardvark nearly two years ago, we learned that finding bugs was often much easier than validating them. A defender needs to know whether a finding is real, what an attacker can do with it, and how urgently to act. Producing that evidence became the core of Aardvark, which evolved into Codex Security , now part of Daybreak . A useful rough rubric is: impact ≈ reliability of exploitation × number of vulnerable systems on the internet × importance of those systems . Measuring the first term increasingly means asking a capable model to exploit the bug, with an experienced researcher guiding it. We measure how reliably it succeeds, what side effects it causes, how much work it takes to write the exploit, and which targets it can handle. Understanding these features is a key aspect of properly prioritizing defensive efforts. That question became concrete when Ikotas Labs ⁠ (opens in a new window) , a Japanese security research firm, shared an NGINX HTTP/2 vulnerability they discovered using Codex, along with a working remote code execution exploit and proposed fixes. We wanted to understand which other deployments could be exploited outside their lab, how reliably, and what that meant for protecting our own systems. A vulnerability can remain present across years of software releases, while a reliable exploit works against only a handful of them. Every new build, operating system, or configuration can change the path from a bug to code execution. This is particularly true if the vulnerability is a heap overflow, which can be notoriously tricky to make reliably exploitable for remote code execution. As anyone who has tried to use their 100% reliable-in-the-lab exploit on a real-world busy server knows, the heap constantly changes as other clients make req",
+  "og_image": "page-og.png"
+ },
+ "reactions": [
+  {
+   "id": "2131828817266430239",
+   "url": "https://x.com/TheVixhal/status/2131828817266430239",
+   "name": "vixhaℓ",
+   "handle": "TheVixhal",
+   "verified": false,
+   "followers": 25033,
+   "text": "OpenAI’s internal model just proved that π + e is not a rational number.",
+   "date": "Sat Dec 12 19:09:32 +0000 2026",
+   "likes": 133,
+   "views": 11171,
+   "replies": 5,
+   "has_video": false,
+   "avatar": "r0-avatar.jpg",
+   "image": "r0-img.jpg"
+  }
+ ],
+ "quotes": [],
+ "query": "OpenAI Dynamic Weird since:2026-12-12 -filter:replies lang:en"
+}

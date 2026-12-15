@@ -1,17 +1,17 @@
 {
 "on": true,
 "pool": {
-"pain": 27,
-"fix": 25
+"fix": 26,
+"pain": 26
 },
 "pool_total": 52,
-"booked": 14,
-"next": "2026-12-15T19:00:00Z",
+"booked": 13,
+"next": "2026-12-15T23:00:00Z",
 "missed": [],
 "problems": [
 "X: Buffer connection renewal failed (400 invalid_grant). Reconnect Buffer: POST /buffer/connect",
-"news slot 2026-12-14T15:00:00Z went out without news (it was fix)",
-"news slot 2026-12-15T07:00:00Z went out without news (it was fix)"
+"news slot 2026-12-15T07:00:00Z went out without news (it was fix)",
+"news slot 2026-12-15T15:00:00Z went out without news (it was fix)"
 ],
 "rejected": [
 {
@@ -96,6 +96,12 @@
 },
 {
 "id": "w261212a12",
+"why": [
+"news carousel held or refused: slot given to a ready post"
+]
+},
+{
+"id": "w261215a01",
 "why": [
 "news carousel held or refused: slot given to a ready post"
 ]
@@ -269,11 +275,10 @@
 "https://github.com/openai/codex/releases/tag/rust-v0.177.0",
 "https://github.com/anthropics/claude-code/releases/tag/v2.1.345",
 "https://blog.google/products-and-platforms/products/search/search-live-visual-responses-gemini-4-live/",
-"https://x.com/GoogleAI/status/2131399907919426034"
+"https://x.com/GoogleAI/status/2131399907919426034",
+"https://x.com/claudeai/status/2132534213522149429"
 ],
 "recent": [
-"When an AI voice agent must open every call with the same wo",
-"Start with a boring automation, like sending the invoice the",
 "Make.com now has a plugin for Claude, so you describe a regu",
 "21 of 190 public reviews of automation sellers came from buy",
 "You will not win an argument with a customer about a bill, e",
@@ -422,7 +427,9 @@
 "Print a payment link as a code customers can scan, and tape ",
 "Update your opening hours for the holidays on your Google li",
 "You arrive to clean the kitchen you quoted for, and the cust",
+"Claude can now build a widget for your phone's home screen f",
 "The card reader loses its signal at the market just as the q",
+"Offer to book the next appointment while the customer is sti",
 "You have not had a proper day off in months, because nobody ",
 "By half past three in December the daylight has gone, and th",
 "A one star review appears on your page from someone you cann",
@@ -475,5 +482,5 @@
 "Write a short list of the extra jobs customers ask for on th",
 "Tuck a small card in each order explaining how to look after"
 ],
-"at": "2026-12-15T16:24:24.780Z"
+"at": "2026-12-15T19:24:37.115Z"
 }
