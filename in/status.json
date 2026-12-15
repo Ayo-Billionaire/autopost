@@ -2,11 +2,11 @@
 "on": true,
 "pool": {
 "pain": 28,
-"fix": 26
+"fix": 25
 },
-"pool_total": 54,
+"pool_total": 53,
 "booked": 14,
-"next": "2026-12-15T11:00:00Z",
+"next": "2026-12-15T15:00:00Z",
 "missed": [],
 "problems": [
 "X: Buffer connection renewal failed (400 invalid_grant). Reconnect Buffer: POST /buffer/connect",
@@ -272,7 +272,6 @@
 "https://x.com/GoogleAI/status/2131399907919426034"
 ],
 "recent": [
-"Getting ready to launch can quietly become the whole job.\n\nP",
 "In a long set of instructions for an AI assistant, an old ru",
 "When an AI voice agent must open every call with the same wo",
 "Start with a boring automation, like sending the invoice the",
@@ -422,6 +421,7 @@
 "Save every quote you send as a template named after the job,",
 "Your best seller sells out in the middle of December, and th",
 "Print a payment link as a code customers can scan, and tape ",
+"Update your opening hours for the holidays on your Google li",
 "You arrive to clean the kitchen you quoted for, and the cust",
 "The card reader loses its signal at the market just as the q",
 "You have not had a proper day off in months, because nobody ",
@@ -430,7 +430,6 @@
 "Your supplier sends a new price list, and half your range no",
 "The phone rings while you are halfway through someone's colo",
 "A customer picks up two of your pieces at the stall and asks",
-"Update your opening hours for the holidays on your Google li",
 "Put your payment terms on the quote, so the customer agrees ",
 "A personalised order goes out spelt exactly as the buyer typ",
 "You reach for another box at ten at night, and the shelf is ",
@@ -477,5 +476,5 @@
 "Write a short list of the extra jobs customers ask for on th",
 "Tuck a small card in each order explaining how to look after"
 ],
-"at": "2026-12-15T10:24:33.318Z"
+"at": "2026-12-15T13:24:33.539Z"
 }
