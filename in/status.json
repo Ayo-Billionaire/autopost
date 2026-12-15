@@ -1,12 +1,12 @@
 {
 "on": true,
 "pool": {
-"pain": 28,
+"pain": 27,
 "fix": 25
 },
-"pool_total": 53,
+"pool_total": 52,
 "booked": 14,
-"next": "2026-12-15T15:00:00Z",
+"next": "2026-12-15T19:00:00Z",
 "missed": [],
 "problems": [
 "X: Buffer connection renewal failed (400 invalid_grant). Reconnect Buffer: POST /buffer/connect",
@@ -272,7 +272,6 @@
 "https://x.com/GoogleAI/status/2131399907919426034"
 ],
 "recent": [
-"In a long set of instructions for an AI assistant, an old ru",
 "When an AI voice agent must open every call with the same wo",
 "Start with a boring automation, like sending the invoice the",
 "Make.com now has a plugin for Claude, so you describe a regu",
@@ -476,5 +475,5 @@
 "Write a short list of the extra jobs customers ask for on th",
 "Tuck a small card in each order explaining how to look after"
 ],
-"at": "2026-12-15T13:24:33.539Z"
+"at": "2026-12-15T16:24:24.780Z"
 }

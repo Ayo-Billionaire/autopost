@@ -1,0 +1,36 @@
+{
+ "key": "6276ecf027",
+ "url": "https://openai.com/index/enterprise-ai-in-2027",
+ "by": "OpenAI",
+ "title": "AI use is accelerating. So is the gap between companies.",
+ "kind": "news",
+ "viral": false,
+ "at": "2026-12-15T16:24:25.177005+00:00",
+ "source": {
+  "type": "page",
+  "url": "https://openai.com/index/enterprise-ai-in-2027",
+  "title": "AI use is accelerating. So is the gap between companies. | OpenAI",
+  "text": "OpenAI December 15, 2026 Company AI use is accelerating. So is the gap between companies. Frontier firms preview how enterprise AI will evolve in 2027. Share AI usage grew rapidly across enterprises in 2026, with typical firms 1 (those near the median) more than doubling their usage in the past year. Even with this growth, the gap between typical and frontier firms (those in the top 10%) widened from 4.9× in May to 8.1× in November. Frontier firms offer a glimpse into how AI is reshaping everyday work. For example, regular use of AI agents to navigate websites and operate software was 7x as common at frontier firms as at typical firms. At a typical firm, an engineer may ask AI to explain code or suggest a fix. At a frontier firm, an engineer might coordinate multiple agents to tackle work previously too resource-intensive to pursue. Engineers at Asana , a frontier firm that makes work management software, used up to four Codex agents in parallel to replace an outdated testing system that had made the company’s code harder to upgrade. Asana expected the switch to take roughly five years at its previous pace, but with Codex it finished the migration in about two weeks. For the first time, enterprise customers can now Sign in with ChatGPT ⁠ to see how their organization compares with frontier firms across several benchmarks. 2 In 2026, agents became mainstream across all industries and occupations By the end of November 2026, the share of tokens from agentic products (including ChatGPT Work, Codex, and Dots) doubled, accounting for 76% of enterprise output tokens, up from 38% in the past six months. A year earlier, that share was just 3%, all from Codex. Agentic adoption spread beyond the technology sector. In November 2026, agentic products generated more than half of output tokens in every industry we studied, ranging from 62% in finance and insurance to 82% in manufacturing. This broad adoption reflects that agents are a core part of work today. Across occupations, the share of output tokens from agentic products varied by 43 percentage points, roughly twice the range across industries. Workers in computing, mathematics and engineering relied heavily on agentic products, while nearly half of output tokens in business, administrative, and legal roles came from ChatGPT. Enterprises should ensure that every business function is equipped to use agents effectively. We use product type as a proxy for how people use AI. “Using agents” includes Codex, ChatGPT Work and Dots. “Asking or chatting” includes ChatGPT. We exclude other products, which accounted for 3.5% of measured output tokens in November 2026. Frontier firms offer a glimpse into the future of enterprise AI AI usage grew rapidly at both frontier and typical firms. However, the frontier gap widened by almost two-thirds in the past six months, a trend that holds across industries, geographies, and different firm sizes. By November 2026, frontier firms generated 8.1× as many output tokens per active user as typical firms, up from 4.9× in May. Compared to typical firms in September 2025, frontier firms today generate 20x as many output tokens per person, compared to just 2.5x at typical firms. Most organizations have room to expand the range and complexity of work they delegate to AI. Frontier firms are also redesigning how work gets done well beyond engineering. At a typical firm, a lawyer might ask AI to summarize a contract. At BNY , the legal team uses an AI agent to check contract terms against the bank’s policies and evolving regulatory requirements. Across more than 3,000 vendor agreements each year, BNY has reduced legal review time by 75%. Output tokens per active user at frontier and typical firms September 2025 to November 2026 (1× = typical firms in September 2025) Compare with Overall Frontier firms Typical firms September 2025 typical firm across all eligible firms = 1× 5× 10× 15× 20× (2.4×) (1×) 4.9× gap in May 8.1× gap Frontier firms (19.9×) Typical firms (2.5×",
+  "og_image": "page-og.png"
+ },
+ "reactions": [
+  {
+   "id": "2132505822244614595",
+   "url": "https://x.com/ScottyBeamIO/status/2132505822244614595",
+   "name": "SCOTTY BEAM",
+   "handle": "ScottyBeamIO",
+   "verified": true,
+   "followers": 78965,
+   "text": "GPT-6.3 Astra + Picsart MCP is a f*cking cheat code for AI video\n\nAstra sees motion and hears sound. Picsart gives it 250+ AI models. best AI video setup in the world right now.\n\ni wrote the full course on making money with it. save it and thank me later.",
+   "date": "Mon Dec 14 15:59:42 +0000 2026",
+   "likes": 86,
+   "views": 272466,
+   "replies": 20,
+   "has_video": false,
+   "avatar": "r0-avatar.jpg",
+   "image": null
+  }
+ ],
+ "quotes": [],
+ "query": "OpenAI use accelerating. since:2026-12-12 -filter:replies lang:en"
+}
