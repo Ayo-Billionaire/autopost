@@ -1,13 +1,5 @@
 [
  {
-  "id": "w261128a08",
-  "lane": "builder",
-  "seed": "N25112518",
-  "text": "A checker that reports nothing wrong may simply be skipping things.\n\nOne only matched folder names that began with exactly two digits, so it never looked at any folder from 100 upwards, and you should make yours print how many items it checked.",
-  "means": "A clean result means little unless you know how much was examined, so have every checking script report its count.",
-  "at": "2026-11-28T04:43:46Z"
- },
- {
   "id": "w261128a09",
   "lane": "buyers",
   "seed": "R26112603",
@@ -1571,5 +1563,14 @@
   "long": "Write down the care questions buyers ask you most, such as how hot to wash it or whether it can go in the sun.\n\nTurn the answers into a few plain lines on a small card that fits in every parcel.\n\nThe buyer has the instructions in their hand the moment they open the box.\n\nThe thing they bought lasts longer and looks the way it did in your photos, so they are happier with it.\n\nYou answer those questions once on the card instead of again in your messages, and fewer items come back damaged.\n\nWhat do buyers most often get wrong when looking after your products?",
   "means": "Care instructions sent with every order help buyers keep products in good shape and cut down on questions and damaged returns.",
   "at": "2026-12-14T16:43:57Z"
+ },
+ {
+  "id": "w261215a01",
+  "lane": "news",
+  "url": "https://x.com/claudeai/status/2132534213522149429",
+  "text": "Claude can now build a widget for your phone's home screen from a description of what you want to see, Claude posted on X.\n\nIt can pull from an app you connect and keep itself up to date, such as the notes for your next meeting.\n\nIt is an early beta on iPhone and Android for now.",
+  "long": "Claude posted on X that you can now make your own home screen widgets with it, the small panels that sit among the apps on your phone.\n\nYou describe in plain words what you want the panel to show, and Claude builds it for you.\n\nA widget can pull from an app you have connected to Claude, and it stays up to date on its own.\n\nClaude's own example was notes for your next meeting, so for an owner those details could sit on the first screen of the phone without opening anything.\n\nIt is a beta for now, on iOS and Android, and the post did not mention a price.",
+  "means": "Owners can ask Claude for a small phone screen panel that shows details from a connected app, like upcoming meeting notes, and refreshes by itself.",
+  "at": "2026-12-15T16:42:32Z"
  }
 ]
