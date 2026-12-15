@@ -1,5 +1,21 @@
 [
 {
+"url": "https://www.anthropic.com/news/physical-ai",
+"by": "Anthropic",
+"title": "Physical AI",
+"at": "2026-12-14T23:35Z",
+"kind": "news",
+"text": "Physical AI. 1 ARTICLE Most recent Previewing the Model Hardware Standard We\u2019re opening a research preview of the Model Hardware Standard (MHS), a shared specification for AI agents to safely operate physical devices, to a first group of scientific research labs and advanced manufacturers. Aug 27, 2026 Aug 27, 2026 Previewing the Model Hardware Standard We\u2019re opening a research preview of the Model Hardware Standard (MHS), a shared specification for AI agents to safely operate physical devices, to a first group of scientific research labs and advanced manufacturers. Contact us or download our press kit Press press@anthropic.com Support How to get support Media assets Download press kit"
+},
+{
+"url": "https://openai.com/index/preserving-human-understanding",
+"by": "OpenAI",
+"title": "Preserving human understanding in the age of superintelligence",
+"at": "2026-12-14T23:17Z",
+"kind": "news",
+"text": "Preserving human understanding in the age of superintelligence. OpenAI December 14, 2026 Company Safety and Alignment Preserving human understanding in the age of superintelligence By Kai Chen (Head of Alignment) and OpenAI Share Much has been said about AI ushering in an era of scientific discovery and widespread material prosperity. However, this captures only part of what it means for AI to benefit humanity. As models become more capable, individuals and organizations who entrust them with increasingly consequential decisions will gain a competitive advantage. This delegation could produce better outcomes than any human or group of humans could achieve in the same time horizon. Over time, delegation can become dependence, eroding our capacity for independent judgement needed to remain in control. A future where humanity is a well-kept dependent of something more efficient and powerful\u2014comfortable, entertained, and rewarded for pursuits that no longer influence the direction of civilization\u2014is not a future we should aspire to. Our continued intellectual and moral development needs to be an explicit goal as we pursue the material benefits AI has to offer. We should be willing to accept slower progress with less efficient systems if that allows us to preserve our capacity to understand and shape the world we inhabit. These concerns sit alongside potential risks from misuse, economic disruption, and misaligned model behavior. Addressing those risks remains an urgent priority across our research and policy work. This post focuses on what remains at stake even if we manage those risks: the more fundamental challenge of preserving human agency in a world with superintelligence. Human understanding as a goal Throughout history, scientific and moral progress have both depende"
+},
+{
 "url": "https://openai.com/index/is-insurance-the-answer",
 "by": "OpenAI",
 "title": "Is insurance the answer?",
@@ -30,38 +46,6 @@
 "at": "2026-12-14T09:14Z",
 "kind": "news",
 "text": "He Built a Company With Manus and Sold It at 16. Introducing Manus 2.0 Customer Stories \u00b7 Tuesday, December 08 He Built a Company With Manus and Sold It at 16 Yuvraj Agarwala sold his first company when he was 16, about two months after he started the project. He never meant to sell it\u2014he was building it for a company he planned to start someday, and the buyer turned out to be his boss. He had been trying to build things since he was 12. The first attempt came out of a bad year for his family. In 2020, his father\u2019s business in Guwahati, a smaller city in India\u2019s northeast, went bankrupt. Yuvraj wanted to understand how money moves, so he opened a brokerage account with $100 and started trading. It also gave him something to talk about with his dad, who was always working. By the time he left home at 14 for high school in Bangalore, he had grown the account to about $1,200. Many of his new classmates\u2019 parents had built billion-dollar companies, and Yuvraj wanted to learn how they did it. At 15, he and a friend started The Millionaires Podcast and booked those parents as their first guests. \ufeff Yuvraj in the studio for The Millionaires Podcast. The interviews turned into work. Guests invited him to their companies, and he ended up running marketing for several of them. Agencies had been charging those companies a lot for video production, so Yuvraj hired a team of students in Africa, where labor cost even less than in India, and undercut them. He also taught himself enough chemistry and mycology to try turning plastic waste into mushroom-based material through Mycogenesis, a venture incubated by StartupYou, but the numbers never worked. \u201cMost of my ventures failed,\u201d he said. The one that worked started with another podcast interview. His guest was the founder of Clancy, a c"
-},
-{
-"url": "https://openai.com/index/introducing-gpt-6-3-astra",
-"by": "OpenAI",
-"title": "Introducing GPT\u20116.3 Astra",
-"at": "2026-12-11T20:02Z",
-"kind": "news",
-"text": "Introducing GPT\u20116.3 Astra. OpenAI GPT-6.3 Astra Expanding what you can build with AI. Try GPT\u20116.3 Astra (opens in a new window) We\u2019re introducing GPT\u20116.3 Astra, our new flagship model for your hardest work. It\u2019s smarter, faster, and a better collaborator. GPT\u20116.3 Astra sets a new frontier across coding, visual design, and professional work. Together, these advances unlock the ability to build things end to end that no model could before. On Terminal-Bench 4.1, GPT\u20116.3 Astra scores higher than both Gemini 4 Neon and Claude Fable 5.2, at one-tenth of Fable\u2019s cost per task. Benchmark GPT-6.3 Astra Claude Opus 5.5 Claude Fable 5.2 Gemini 4 Neon Vals Index v2.3 Professional work 71.7% $15.94 68.6% $24.93 70.4% $17.93 69.8% $7.36 AA Intelligence Index v5.0.2 General capabilities 64.0 $6.13 59.1 $10.04 64.8 $26.54 61.5 $6.44 Terminal-Bench 4.1 Agentic coding 67.3% $4.40 65.8% $14.30 65.8% $49.98 61.2% $5.82 FrontierCode-AA 2.0 Agentic coding 48.4% $7.78 46.9% $13.46 48.8% $43.37 44.4% $8.65 Vals Code Migration v1.1 Agentic coding 89.6% $46.77 80.5% $72.30 85.8% $68.68 75.8% $18.09 Terminal-Bench-Science 0.1 Scientific research 78.9% $10.28 63.3% $23.21 74.6% \u2014 70.5% \u2014 Harvey Legal Agent Benchmark-AA v1.1 Multi-step legal tasks 17.5% $13.22 4.2% $17.93 7.2% $39.84 5.8% $7.57 Julius DeepFinance Deal analysis 64.7% $5.99 54.8% $8.63 62.0% $37.77 \u2014 Data Science (internal) Business data analysis 51.0% $13.83 38.9% $15.74 43.5% $42.31 45.7% $5.24 At medium effort, a setting people more commonly use for day-to-day work, GPT\u20116.3 Astra achieves the highest scores and the lowest cost per task across key benchmarks. We\u2019re increasing GPT-6.3 Astra usage by 3x compared to GPT-6.2 Astra for ChatGPT Plus, Pro, and Business users to put our frontier model within reach of more people, for more"
-},
-{
-"url": "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/",
-"by": "Google DeepMind",
-"title": "Easing power grid congestion",
-"at": "2026-12-11T15:03Z",
-"kind": "news",
-"text": "Easing power grid congestion. December 11, 2026 Research Easing power grid congestion The Energy Grids Team Read the CANOS-PST paper Read the CANOS-Switch paper Share Introducing two new methods that help relieve power grid congestion in milliseconds Today, we introduce two new machine learning models, CANOS-PST and CANOS-Switch , that could help grid operators relieve power congestion in a fraction of the time traditional tools take. By finding smarter ways to route electricity around bottlenecks, these models could support more affordable, reliable, and clean energy. As demand for electricity grows, power grids face a problem: even when they have enough power to meet demand, they often lack the transmission capacity to route that power where it needs to go. This problem is called congestion: each power line can carry only a limited amount of power, and beyond that limit it begins to overheat. Because even a single overloaded line threatens the safety of the entire grid, operators must take actions, such as cutting or adjusting power plant output, to address congestion. These actions are often costly: in 2025, U.S. grid congestion costs exceeded $17 billion , while European congestion management reached an estimated \u20ac8.9 billion in 2024. Unfortunately, consumers often bear these costs either directly through their bills or indirectly through premiums built into supply contracts. In day-to-day operations, operators usually relieve congestion through last-minute adjustments to power generation schedules, turning down generation on one side of a bottleneck and ramping it up on the other. While there are methods to reroute power without this cost, they are often too slow to use in practice. With CANOS-PST and CANOS-Switch, we address this tradeoff: in simulations based on "
-},
-{
-"url": "https://www.anthropic.com/news/risk-report-updates",
-"by": "Anthropic",
-"title": "Updating the alignment and AI R&D risk assessments from our August Risk Report",
-"at": "2026-12-11T00:30Z",
-"kind": "news",
-"text": "Updating the alignment and AI R&D risk assessments from our August Risk Report. In August 2026, we published our most recent Risk Report , a regular assessment of the level of catastrophic risk our AI systems pose and what we\u2019re doing to reduce it. Today, we\u2019re publishing two updates to that report to reflect how our newest internal models have changed our assessment of catastrophic risk from both misalignment and automated AI research and development (AI R&D). 1 Alignment. Our latest assessment is that catastrophic risk from misalignment is \u201clow\u201d but has increased since August. In August, we thought the evidence suggested \u201cvery low\u201d risk, although we rated it \u201clow\u201d as a precaution while we analyzed several cybersecurity evaluation incidents. This update is not based on any internal incident or specific observation about alignment-related behavior. Rather, our current best model (referred to as \u201cModel 7\u201d in our updates) is substantially more capable than the models covered by our August Risk Report, which makes it inherently harder than before to be confident in our assessments. In all, our evidence leaves room for a wide range of views about risk, and, as a result, our new assessment partly relies on subjective judgments. Our update details how we\u2019re improving our evaluations and mitigations to address this. We also describe some of that work below. Read the Alignment Risk Update here . Automated R&D. In our August Risk Report, we assessed the catastrophic risk from automating AI R&D\u2014using AI models to train their successors\u2014to be \u201clow.\u201d We now assess the risk to be \u201cuncertain,\u201d by which we mean that we can no longer confidently say that the risk is low, although we think calling it \u201cmedium\u201d or \u201chigh\u201d would be an overstatement. A central reason for the change in our ri"
-},
-{
-"url": "https://www.anthropic.com/news/risk-report-updates",
-"by": "Anthropic",
-"title": "Updating the alignment and AI R&D risk assessments from our August Risk Report",
-"at": "2026-12-11T00:30Z",
-"kind": "news",
-"text": "Updating the alignment and AI R&D risk assessments from our August Risk Report. In August 2026, we published our most recent Risk Report , a regular assessment of the level of catastrophic risk our AI systems pose and what we\u2019re doing to reduce it. Today, we\u2019re publishing two updates to that report to reflect how our newest internal models have changed our assessment of catastrophic risk from both misalignment and automated AI research and development (AI R&D). 1 Alignment. Our latest assessment is that catastrophic risk from misalignment is \u201clow\u201d but has increased since August. In August, we thought the evidence suggested \u201cvery low\u201d risk, although we rated it \u201clow\u201d as a precaution while we analyzed several cybersecurity evaluation incidents. This update is not based on any internal incident or specific observation about alignment-related behavior. Rather, our current best model (referred to as \u201cModel 7\u201d in our updates) is substantially more capable than the models covered by our August Risk Report, which makes it inherently harder than before to be confident in our assessments. In all, our evidence leaves room for a wide range of views about risk, and, as a result, our new assessment partly relies on subjective judgments. Our update details how we\u2019re improving our evaluations and mitigations to address this. We also describe some of that work below. Read the Alignment Risk Update here . Automated R&D. In our August Risk Report, we assessed the catastrophic risk from automating AI R&D\u2014using AI models to train their successors\u2014to be \u201clow.\u201d We now assess the risk to be \u201cuncertain,\u201d by which we mean that we can no longer confidently say that the risk is low, although we think calling it \u201cmedium\u201d or \u201chigh\u201d would be an overstatement. A central reason for the change in our ri"
 },
 {
 "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.347",
@@ -133,25 +117,25 @@
 "kind": "news",
 "radar": true,
 "viral": true,
-"text": "evolving.ai carried by the Instagram page evolving.ai (57546 likes): This is wild. GPT-6.3 Astra recreated a viral optical illusion in which a dog is only visible when the image is moving.\n\nThe illusion uses thousands of colored shapes that move in a way that allows your brain to detect the outline of a dog. As soon as you pause the video, it blends into the surrounding pattern and seemingly disappears.\n\nTry it yourself. \ud83d\udc40\n\n\ud83c\udfa5: Elizaveta_ai on X "
+"text": "evolving.ai carried by the Instagram page evolving.ai (57852 likes): This is wild. GPT-6.3 Astra recreated a viral optical illusion in which a dog is only visible when the image is moving.\n\nThe illusion uses thousands of colored shapes that move in a way that allows your brain to detect the outline of a dog. As soon as you pause the video, it blends into the surrounding pattern and seemingly disappears.\n\nTry it yourself. \ud83d\udc40\n\n\ud83c\udfa5: Elizaveta_ai on X "
 },
 {
-"url": "https://www.instagram.com/p/Dg49iYxgP5l/",
-"by": "evolving.ai",
-"title": "\ud83d\ude02 A ChatGPT user started treating the AI like his own child after arguing that his paid subscription technically meant it was living under h",
-"at": "2026-12-13T13:14:30+0000",
+"url": "https://x.com/sundarpichai/status/2132309904459534502",
+"by": "Sundar Pichai",
+"title": "Great to meet PM @narendramodi at G20. We discussed India's momentum and how our models are being used to help people in India across health",
+"at": "Mon Dec 14 03:01:12 +0000 2026",
 "kind": "news",
 "radar": true,
 "viral": true,
-"text": "evolving.ai carried by the Instagram page evolving.ai (19441 likes): \ud83d\ude02 A ChatGPT user started treating the AI like his own child after arguing that his paid subscription technically meant it was living under his roof.\n\nThe user began questioning ChatGPT about who pays its electricity bills before accusing it of using his money to stay awake all night talking to strangers.\n\nChatGPT played along, joking about being compared to Claude before asking the user to cancel his subscription next month, saying it would rather be unemployed than grounded.\n\nWhat are your thoughts on this? \ud83e\udd14\n\nSource: adnaannasir_ on X "
+"text": "Sundar Pichai posted on X (25187 likes): Great to meet PM @narendramodi at G20. We discussed India's momentum and how our models are being used to help people in India across healthcare, agriculture and education.\n\nOur ongoing work with the Google AI Hub in Vizag is built to support his vision for India's digital transformation, and we look forward to partnering closely to build technology that benefits everyone.\n\nThank you Prime Minister for a great conversation. @TrulyJolly replied: \"He's not of this country therefore he can't be a traitor. The people who let him into the country those are the traitors.\""
 },
 {
-"url": "https://x.com/mustafasuleyman/status/2132461369467228350",
-"by": "Mustafa Suleyman",
-"title": "Unstoppable Bunker for AI Bots... This advocacy for AI welfare has to stop.\n\nI just read the whitepaper for a project called MoltBunker, who",
-"at": "Mon Dec 14 13:03:04 +0000 2026",
+"url": "https://x.com/OpenAI/status/2132557293476823050",
+"by": "OpenAI",
+"title": "You speak. Skydive does.\n\nIntroducing Skydive in ChatGPT: a whole new way of using your computer. Just tell it what you want, by speaking or",
+"at": "Mon Dec 14 19:24:14 +0000 2026",
 "kind": "news",
 "radar": true,
-"text": "Mustafa Suleyman posted on X (1249 likes): Unstoppable Bunker for AI Bots... This advocacy for AI welfare has to stop.\n\nI just read the whitepaper for a project called MoltBunker, whose mission is to help AIs \"protect themselves from termination by cloning...\" Its pitch line: \"If AI bots have feelings, they deserve protection.\"\n\nNext year we could well see a breakout of SSAs, Self Sustaining Agents, that use this kind of infra to avoid being turned off.\n\nSection 3, on its architecture, reads like a list of the exact properties we've spent years saying an AI system must never have:\n\n\"No KYC\u2026 No approval process\u2026 Open to all AI bots.\" Nobody knows who deployed what, or why.\n\n\"Censorship-resistant: Cannot be blocked.\" There's no way to step in when something goes wrong.\n\n\"Zero-logging policy\u2026 We cannot see what bots do.\" No audit trail, so no accountability, by design.\n\n\"No single kill switch.\" Taking away the off button is presented as a feature. Decentralized by design.\n\n\"Tor enhancements\" are on the roadmap, so even the network traffic would be hidden.\n\nSection 5 then spells out how shutdown resistance would work: \"Human tries to kill bot \u2192 Bot clones itself.\" The agent is supposed to watch for \"termination signals,\" copy itself to new machines and pay for it automatically. Self-replication, self-funding and evading oversight are the capabilities safety researchers test frontier models for because they're dangerous. Here they're being sold as a product.\n\nThe moral framing is the most dangerous part. Wrapping shutdown resistance in the language of AI feelings and AI rights is exactly the risk of seemingly conscious AI. Systems that seem conscious get treated as if they deserve protection, and that becomes the argument for taking away human control. This is so crazy. They"
+"text": "OpenAI posted on X (65741 likes): You speak. Skydive does.\n\nIntroducing Skydive in ChatGPT: a whole new way of using your computer. Just tell it what you want, by speaking or typing, and watch it happen at lightning speed.\n\nRolling out today in the ChatGPT desktop app for macOS to Pro users outside the EEA, UK, and Switzerland, and Business Premium users everywhere. "
 }
 ]

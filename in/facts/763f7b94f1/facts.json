@@ -1,0 +1,36 @@
+{
+ "key": "763f7b94f1",
+ "url": "https://openai.com/index/preserving-human-understanding",
+ "by": "OpenAI",
+ "title": "Preserving human understanding in the age of superintelligence",
+ "kind": "news",
+ "viral": false,
+ "at": "2026-12-15T01:24:49.384698+00:00",
+ "source": {
+  "type": "page",
+  "url": "https://openai.com/index/preserving-human-understanding",
+  "title": "Preserving human understanding in the age of superintelligence | OpenAI",
+  "text": "OpenAI December 14, 2026 Company Safety and Alignment Preserving human understanding in the age of superintelligence By Kai Chen (Head of Alignment) and OpenAI Share Much has been said about AI ushering in an era of scientific discovery and widespread material prosperity. However, this captures only part of what it means for AI to benefit humanity. As models become more capable, individuals and organizations who entrust them with increasingly consequential decisions will gain a competitive advantage. This delegation could produce better outcomes than any human or group of humans could achieve in the same time horizon. Over time, delegation can become dependence, eroding our capacity for independent judgement needed to remain in control. A future where humanity is a well-kept dependent of something more efficient and powerful—comfortable, entertained, and rewarded for pursuits that no longer influence the direction of civilization—is not a future we should aspire to. Our continued intellectual and moral development needs to be an explicit goal as we pursue the material benefits AI has to offer. We should be willing to accept slower progress with less efficient systems if that allows us to preserve our capacity to understand and shape the world we inhabit. These concerns sit alongside potential risks from misuse, economic disruption, and misaligned model behavior. Addressing those risks remains an urgent priority across our research and policy work. This post focuses on what remains at stake even if we manage those risks: the more fundamental challenge of preserving human agency in a world with superintelligence. Human understanding as a goal Throughout history, scientific and moral progress have both depended on making sense of what was previously incomprehensible. If we continue to scale model capabilities without preserving our ability to understand and direct their work, we risk becoming stagnant beneficiaries of a progress we no longer participate in. This does not mean that full understanding must always precede application. Clinical trials can provide evidence that a treatment is effective without us knowing the precise mechanism of action. Engineers substantially improved the efficiency of steam engines decades before the foundations of thermodynamics were established. Depending on how we intend to use a result and the consequences of being wrong, verification can suffice. But even in such cases, we should continue to invest in understanding. Models should explain their outputs and help us develop useful abstractions for reasoning about how and why their solutions work. AI research, in particular, demands a higher standard of understanding to preserve meaningful human oversight. Our theoretical understanding of deep learning remains limited, and developing a more rigorous account of how these systems work is an important research goal. One might argue that preserving our ability to understand and direct progress limits what is possible with AI. We say two things to that: Human comprehension is not fixed. Models should be trained to help us develop the concepts and reasoning tools to expand our cognition. A comprehensible future can still be transformative. Many advances we can only currently dream of today are likely achievable within the limits of AI-augmented human understanding 1 . A solution can be substantially easier to understand than to discover. We would be surprised if curing cancer, reversing biological aging, achieving universal material abundance, or exploring the far reaches of the galaxy required ideas fundamentally beyond human comprehension. Current model capabilities Current human comprehension Expanding human comprehension Coding Proving mathematical theorems Choosing worthwhile research questions Good writing Cure for cancer New propulsion physics Reversing biological aging Reasoning about large agent population behavior Understanding why neural networks generalize Current human comprehension Expandin",
+  "og_image": "page-og.png"
+ },
+ "reactions": [
+  {
+   "id": "2132612939320553826",
+   "url": "https://x.com/OpenAI/status/2132612939320553826",
+   "name": "OpenAI",
+   "handle": "OpenAI",
+   "verified": true,
+   "followers": 5660092,
+   "text": "Preserving human understanding is essential to keeping people in control of technology. It’s also a goal in its own right.\n\nWe’re sharing our current thinking on the limits human understanding should place on AI capabilities. This includes the steps we’re taking to make models’ work easier to understand and evaluate, maintain human accountability, and keep research under human direction.\n\nImportant questions remain, including how to measure gaps in our understanding and when those gaps warrant slowing or pausing development. We welcome broader discussion as we work through them and will continue to share how our thinking evolves.",
+   "date": "Mon Dec 14 23:05:21 +0000 2026",
+   "likes": 2388,
+   "views": 276940,
+   "replies": 191,
+   "has_video": false,
+   "avatar": "r0-avatar.jpg",
+   "image": null
+  }
+ ],
+ "quotes": [],
+ "query": "OpenAI Preserving human since:2026-12-12 -filter:replies lang:en"
+}

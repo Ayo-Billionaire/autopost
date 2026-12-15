@@ -2,11 +2,11 @@
 "on": true,
 "pool": {
 "pain": 29,
-"fix": 28
+"fix": 27
 },
-"pool_total": 57,
+"pool_total": 56,
 "booked": 14,
-"next": "2026-12-14T23:00:00Z",
+"next": "2026-12-15T03:00:00Z",
 "missed": [],
 "problems": [
 "X: Buffer connection renewal failed (400 invalid_grant). Reconnect Buffer: POST /buffer/connect",
@@ -272,7 +272,6 @@
 "https://x.com/GoogleAI/status/2131399907919426034"
 ],
 "recent": [
-"Write down how a task is done only after someone else has do",
 "A booking automation is only proven when it has made a real ",
 "Make.com scenarios that use OpenAI reusable prompts stop run",
 "Getting ready to launch can quietly become the whole job.\n\nP",
@@ -422,6 +421,7 @@
 "Save a ready reply in your messages app for the question you",
 "Your lunch break goes on a post office queue that reaches th",
 "Pick one time each weekday to pack and post orders, and writ",
+"Save every quote you send as a template named after the job,",
 "Your best seller sells out in the middle of December, and th",
 "You arrive to clean the kitchen you quoted for, and the cust",
 "The card reader loses its signal at the market just as the q",
@@ -431,7 +431,6 @@
 "Your supplier sends a new price list, and half your range no",
 "The phone rings while you are halfway through someone's colo",
 "A customer picks up two of your pieces at the stall and asks",
-"Save every quote you send as a template named after the job,",
 "Print a payment link as a code customers can scan, and tape ",
 "Update your opening hours for the holidays on your Google li",
 "Put your payment terms on the quote, so the customer agrees ",
@@ -480,5 +479,5 @@
 "Write a short list of the extra jobs customers ask for on th",
 "Tuck a small card in each order explaining how to look after"
 ],
-"at": "2026-12-14T22:24:31.814Z"
+"at": "2026-12-15T01:24:48.598Z"
 }
