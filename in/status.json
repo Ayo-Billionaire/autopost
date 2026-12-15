@@ -2,16 +2,16 @@
 "on": true,
 "pool": {
 "pain": 28,
-"fix": 27
+"fix": 26
 },
-"pool_total": 55,
-"booked": 13,
+"pool_total": 54,
+"booked": 14,
 "next": "2026-12-15T11:00:00Z",
 "missed": [],
 "problems": [
 "X: Buffer connection renewal failed (400 invalid_grant). Reconnect Buffer: POST /buffer/connect",
-"news slot 2026-12-14T07:00:00Z went out without news (it was fix)",
-"news slot 2026-12-14T15:00:00Z went out without news (it was fix)"
+"news slot 2026-12-14T15:00:00Z went out without news (it was fix)",
+"news slot 2026-12-15T07:00:00Z went out without news (it was fix)"
 ],
 "rejected": [
 {
@@ -272,7 +272,6 @@
 "https://x.com/GoogleAI/status/2131399907919426034"
 ],
 "recent": [
-"Make.com scenarios that use OpenAI reusable prompts stop run",
 "Getting ready to launch can quietly become the whole job.\n\nP",
 "In a long set of instructions for an AI assistant, an old ru",
 "When an AI voice agent must open every call with the same wo",
@@ -422,6 +421,7 @@
 "Pick one time each weekday to pack and post orders, and writ",
 "Save every quote you send as a template named after the job,",
 "Your best seller sells out in the middle of December, and th",
+"Print a payment link as a code customers can scan, and tape ",
 "You arrive to clean the kitchen you quoted for, and the cust",
 "The card reader loses its signal at the market just as the q",
 "You have not had a proper day off in months, because nobody ",
@@ -430,7 +430,6 @@
 "Your supplier sends a new price list, and half your range no",
 "The phone rings while you are halfway through someone's colo",
 "A customer picks up two of your pieces at the stall and asks",
-"Print a payment link as a code customers can scan, and tape ",
 "Update your opening hours for the holidays on your Google li",
 "Put your payment terms on the quote, so the customer agrees ",
 "A personalised order goes out spelt exactly as the buyer typ",
@@ -478,5 +477,5 @@
 "Write a short list of the extra jobs customers ask for on th",
 "Tuck a small card in each order explaining how to look after"
 ],
-"at": "2026-12-15T07:24:31.111Z"
+"at": "2026-12-15T10:24:33.318Z"
 }

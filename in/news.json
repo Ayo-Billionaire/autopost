@@ -1,5 +1,21 @@
 [
 {
+"url": "https://www.anthropic.com/research/economic-index-data-release-december-2026",
+"by": "Anthropic",
+"title": "Anthropic Economic Index data release: December 2026",
+"at": "2026-12-15T10:05Z",
+"kind": "news",
+"text": "Anthropic Economic Index data release: December 2026. 01 What\u2019s changing We launched the Anthropic Economic Index in February 2025 to help us understand how AI is changing the economy. The Index tracks how people and businesses use Claude across occupations, industries, and geographies. We publish the underlying data so researchers and policymakers can build on our findings. Starting with this release, we\u2019ll publish Anthropic Economic Index data monthly. Improvements to the systems behind the Index now let us track usage changes in near-real time, so we can share fresher data more often. We\u2019ll continue to publish full Anthropic Economic Index reports periodically. This release covers data through October 2026, with standardized monthly datasets for Chat and Cowork, the first-party (1P) API, and Claude Code. For Chat, we provide monthly time series data going back to April 2024. Data for 1P API and Claude Code starts in April 2026. What\u2019s changing Data will be released monthly. We will publish monthly data about 45 days after the month ends. You can download the datasets and their documentation from Hugging Face or the Economic Index website , where you can also review how the data changes over time. Past data may be revised, and each revision will be documented. As we improve how we classify usage, we may update past data. Each new version will come with a changelog. A note on comparing new and past reports We rebuilt our data pipelines to support publishing data more frequently, as described in the appendix to our previous report . As a result, some metrics may differ from figures published in past reports. There are four main differences: Sampling: Past reports drew a sample from about one week. We now sample a fixed number of conversations each hour for each product "
+},
+{
+"url": "https://www.anthropic.com/research/economic-index-december-2026-report",
+"by": "Anthropic",
+"title": "Anthropic Economic Index report: Undercurrents",
+"at": "2026-12-15T10:05Z",
+"kind": "news",
+"text": "Anthropic Economic Index report: Undercurrents. 01 Key findings Russell Legate-Yang, Eva Lyubich, Ryan Heller, Maxim Massenkoff, Peter McCrory Key findings In this report, we take stock of key indicators of the economic impacts of AI. We find the following: Labor productivity is growing faster in AI-exposed industries. Since 2025, labor productivity growth has increased in US industries like IT and finance, where AI is used for a larger share of work tasks. In the quarter of industries most exposed to AI, annual labor productivity growth has sped up by 6 percentage points more than in other industries, although AI is likely not the only cause. AI has not visibly affected unemployment or wages. Differences in unemployment and pay between workers in more and less AI-exposed jobs have held steady since the end of the pandemic, despite heightened concern about job loss among workers in surveys. Claude users report that AI is increasingly valuable at work. Among workers we interviewed in both April and October, the share in more AI-exposed jobs who said that AI raises their productivity \u201ca lot\u201d or \u201cenormously\u201d rose from 73% to 84%. Across all jobs, workers report that AI could do 44% of their work tasks entirely on its own, up from 36% in April. Career plans are changing, and tasks within firms are shifting. Enrollment in computing majors at four-year US colleges has fallen almost 20% since 2024 after years of growth. On average, majors with more exposure to AI have seen weaker enrollment growth. In our interviews with customers , firms have described broader roles for workers who adopt AI. The economic effects of AI are already being felt: people and firms are reporting substantial changes in the nature of work. Yet, for now, these effects remain largely beneath the surface"
+},
+{
 "url": "https://www.anthropic.com/news/physical-ai",
 "by": "Anthropic",
 "title": "Physical AI",
@@ -59,9 +75,9 @@
 "url": "https://github.com/n8n-io/n8n/releases/tag/v2",
 "by": "n8n",
 "title": "v2",
-"at": "2026-12-14T08:23:20Z",
+"at": "2026-12-15T08:37:20Z",
 "kind": "builder",
-"text": "n8n v2 published 2026-12-14. ## [2.50.11](https://github.com/n8n-io/n8n/compare/n8n@2.50.10...n8n@2.50.11) (2026-12-14) ### Bug Fixes * **core:** Always pass explicit HTTP and HTTPS agents in OAuth2 token ([#47207](https://github.com/n8n-io/n8n/issues/47207)) ([6338066](https://github.com/n8n-io/n8n/commit/6338066dd7eed22a0659bb13d6905d868b9ba388)) * **core:** Hide headers used by built-in authentication in resume output of the Wait node ([#47250](https://github.com/n8n-io/n8n/issues/47250)) ([92f233c](https://github.com/n8n-io/n8n/commit/92f233c086497373d3023a38e32eb85f6c8b4cd3)) * **editor:** Add vertical spacing above credential help banner ([#47221](https://github.com/n8n-io/n8n/issues/47221)) ([6d63647](https://github.com/n8n-io/n8n/commit/6d6364738c71043960e35319535355cf2342611a)) * **editor:** Prevent sign-in error notifications from stacking ([#47263](https://github.com/n8n-io/n8n/issues/47263)) ([d53e162](https://github.com/n8n-io/n8n/commit/d53e162f3e0c38091b1c4e1f15f60b544a8926d7)) ### Features * **core:** Hide headers used by built-in authentication in Form Trig\u2026 ([#47241](https://github.com/n8n-io/n8n/issues/47241)) ([830f4e9](https://github.com/n8n-io/n8n/commit/830f4e9481afb241c3c917405d0de9e88ed7611d)) * **core:** Hide headers used by built-in authentication in webhook node output ([#47211](https://github.com/n8n-io/n8n/issues/47211)) ([14730d1](https://github.com/n8n-io/n8n/commit/14730d1ceb31ce2997bd42a2a3cb1dcd7bbfc1ce)) <!-- This is an auto-generated description by cubic. --> <a href=\"https://cubic.dev/pr/n8n-io/n8n/pull/47437?utm_source=github\" target=\"_blank\" rel=\"noopener noreferrer\" data-no-image-dialog=\"true\"><picture><source media=\"(prefers-color-scheme: dark)\" srcset=\"https"
+"text": "n8n v2 published 2026-12-15. ## [2.50.12](https://github.com/n8n-io/n8n/compare/n8n@2.50.11...n8n@2.50.12) (2026-12-15) ### Bug Fixes * **core:** Let the verified Brave Search package install again ([#47434](https://github.com/n8n-io/n8n/issues/47434)) ([66ef7ec](https://github.com/n8n-io/n8n/commit/66ef7ec3f1c19708c91eac4fd781d9f9bbba10b8)) * **core:** Reject HTTP 200 OAuth2 token responses containing error ([#47470](https://github.com/n8n-io/n8n/issues/47470)) ([a6127a7](https://github.com/n8n-io/n8n/commit/a6127a72e0a85da7cced76316a4642a5e38808e5)) * **core:** Show execution data to project viewers for project credentials ([#47455](https://github.com/n8n-io/n8n/issues/47455)) ([092a9ef](https://github.com/n8n-io/n8n/commit/092a9ef92ddbc7bd9f811ecd80a4dd0845e24c2d)) <!-- This is an auto-generated description by cubic. --> <a href=\"https://cubic.dev/pr/n8n-io/n8n/pull/47610?utm_source=github\" target=\"_blank\" rel=\"noopener noreferrer\" data-no-image-dialog=\"true\"><picture><source media=\"(prefers-color-scheme: dark)\" srcset=\"https://www.cubic.dev/buttons/review-in-cubic-dark.svg\"><source media=\"(prefers-color-scheme: light)\" srcset=\"https://www.cubic.dev/buttons/review-in-cubic-light.svg\"><img alt=\"View guided diff\" src=\"https://www.cubic.dev/buttons/review-in-cubic-light.svg\"></picture></a> <a href=\"https://www.cubic.dev/action/auto-fix/pr/n8n-io/n8n/47610?returnTo=https%3A%2F%2Fgithub.com%2Fn8n-io%2Fn8n%2Fpull%2F47610&source=description\" target=\"_blank\" rel=\"noopener noreferrer\" data-no-image-dialog=\"true\"><picture><source media=\"(prefers-color-scheme: dark)\" srcset=\"https://www.cubic.dev/buttons/turn-on-auto-fix-dark.svg\"><source media=\"(prefers-color-scheme: light)\" srcset=\"https://www.cubic.dev/bu"
 },
 {
 "url": "https://x.com/OpenAI/status/2131466959531442389",
@@ -71,6 +87,15 @@
 "kind": "news",
 "radar": true,
 "text": "OpenAI posted on X (80334 likes): GPT-6.3 Astra can build things end to end that no model could before.\n\nIncluding this video.\n\nIt sets the frontier across coding, visual design, and professional work\u2014and is a better collaborator along the way.\n\nRolling out today, with 3x more usage for Plus, Pro, and Business vs GPT-6.2 Astra on the same plan. "
+},
+{
+"url": "https://www.youtube.com/watch?v=i-dwTuumiPA",
+"by": "OpenAI",
+"title": "GPT-6.3 Astra made this entire video. GPT-6.3 Astra is all you need. It made this entire video.\n\nIt\u2019s a faster, better collaborator on the r",
+"at": "2026-12-11T19:26:15+00:00",
+"kind": "news",
+"radar": true,
+"text": "OpenAI posted on X (49029 likes): GPT-6.3 Astra made this entire video. GPT-6.3 Astra is all you need. It made this entire video.\n\nIt\u2019s a faster, better collaborator on the rest of your project, and advances the frontier on coding, visual design, and professional work. It picks up on the context you\u2019ve already shared, whether you\u2019re refining an animation or building a site where people will see it.\n\nGPT-6.3 Astra is rolling out today in ChatGPT Work and Codex. If you\u2019 "
 },
 {
 "url": "https://www.youtube.com/watch?v=DqJv5m-Tr6s",
@@ -98,7 +123,7 @@
 "kind": "news",
 "radar": true,
 "viral": true,
-"text": "evolving.ai carried by the Instagram page evolving.ai (58366 likes): This is wild. GPT-6.3 Astra recreated a viral optical illusion in which a dog is only visible when the image is moving.\n\nThe illusion uses thousands of colored shapes that move in a way that allows your brain to detect the outline of a dog. As soon as you pause the video, it blends into the surrounding pattern and seemingly disappears.\n\nTry it yourself. \ud83d\udc40\n\n\ud83c\udfa5: Elizaveta_ai on X "
+"text": "evolving.ai carried by the Instagram page evolving.ai (58556 likes): This is wild. GPT-6.3 Astra recreated a viral optical illusion in which a dog is only visible when the image is moving.\n\nThe illusion uses thousands of colored shapes that move in a way that allows your brain to detect the outline of a dog. As soon as you pause the video, it blends into the surrounding pattern and seemingly disappears.\n\nTry it yourself. \ud83d\udc40\n\n\ud83c\udfa5: Elizaveta_ai on X "
 },
 {
 "url": "https://x.com/sundarpichai/status/2132309904459534502",
@@ -111,13 +136,14 @@
 "text": "Sundar Pichai posted on X (25187 likes): Great to meet PM @narendramodi at G20. We discussed India's momentum and how our models are being used to help people in India across healthcare, agriculture and education.\n\nOur ongoing work with the Google AI Hub in Vizag is built to support his vision for India's digital transformation, and we look forward to partnering closely to build technology that benefits everyone.\n\nThank you Prime Minister for a great conversation. @TrulyJolly replied: \"He's not of this country therefore he can't be a traitor. The people who let him into the country those are the traitors.\""
 },
 {
-"url": "https://x.com/claudeai/status/2132534213522149429",
-"by": "Claude",
-"title": "Make your own Home Screen widgets with Claude.\n\nDescribe what you want to see, like notes for your next meeting or a pickleball scoreboard, ",
-"at": "Mon Dec 14 17:52:31 +0000 2026",
+"url": "https://www.instagram.com/p/Dg77R5rTTSA/",
+"by": "evolving.ai",
+"title": "\ud83d\udea8 South Korea is making AI a free public service for its entire population of 51 million people.\n\nStarting December 15, the government's \"AI",
+"at": "2026-12-14T16:52:33+0000",
 "kind": "news",
 "radar": true,
-"text": "Claude posted on X (73665 likes): Make your own Home Screen widgets with Claude.\n\nDescribe what you want to see, like notes for your next meeting or a pickleball scoreboard, and Claude builds it. Widgets can pull from an app you connect and stay up to date.\n\nNow in beta on iOS and Android. "
+"viral": true,
+"text": "evolving.ai carried by the Instagram page evolving.ai (11966 likes): \ud83d\udea8 South Korea is making AI a free public service for its entire population of 51 million people.\n\nStarting December 15, the government's \"AI for All\" initiative will give citizens access to AI agents with no usage limits. Developed by SK Telecom, KT and Kakao using domestic AI models, the agents can book train tickets, make restaurant reservations, obtain government documents and help citizens apply for welfare benefits.\n\nPeople can access the services through phone calls, text messages, websites, messaging apps and even their televisions.\n\nThe South Korean government has allocated $189 millio "
 },
 {
 "url": "https://x.com/OpenAI/status/2132557293476823050",
@@ -127,15 +153,5 @@
 "kind": "news",
 "radar": true,
 "text": "OpenAI posted on X (90307 likes): You speak. Skydive does.\n\nIntroducing Skydive in ChatGPT: a whole new way of using your computer. Just tell it what you want, by speaking or typing, and watch it happen at lightning speed.\n\nRolling out today in the ChatGPT desktop app for macOS to Pro users outside the EEA, UK, and Switzerland, and Business Premium users everywhere. "
-},
-{
-"url": "https://x.com/iliabatth/status/2131354058623742126",
-"by": "Ilia B",
-"title": "b2b saas founders doing $10-50k mrr with 0 salespeople: this one is for you.\n\ngive Explee your website link. it finds buyers, writes the ema",
-"at": "Fri Dec 11 11:43:00 +0000 2026",
-"kind": "news",
-"radar": true,
-"viral": true,
-"text": "Ilia B posted on X (2784 likes): b2b saas founders doing $10-50k mrr with 0 salespeople: this one is for you.\n\ngive Explee your website link. it finds buyers, writes the emails, and helps you book calls.\n\n$30 free \ud83d\udc47\n\nhttps://t.co/ZwnJ8HmU3l "
 }
 ]

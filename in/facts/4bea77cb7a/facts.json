@@ -1,0 +1,52 @@
+{
+ "key": "4bea77cb7a",
+ "url": "https://www.anthropic.com/research/economic-index-data-release-december-2026",
+ "by": "Anthropic",
+ "title": "Anthropic Economic Index data release: December 2026",
+ "kind": "news",
+ "viral": false,
+ "at": "2026-12-15T10:24:34.089464+00:00",
+ "source": {
+  "type": "page",
+  "url": "https://www.anthropic.com/research/economic-index-data-release-december-2026",
+  "title": "Anthropic Economic Index data release: December 2026 \\ Anthropic",
+  "text": "01 What’s changing We launched the Anthropic Economic Index in February 2025 to help us understand how AI is changing the economy. The Index tracks how people and businesses use Claude across occupations, industries, and geographies. We publish the underlying data so researchers and policymakers can build on our findings. Starting with this release, we’ll publish Anthropic Economic Index data monthly. Improvements to the systems behind the Index now let us track usage changes in near-real time, so we can share fresher data more often. We’ll continue to publish full Anthropic Economic Index reports periodically. This release covers data through October 2026, with standardized monthly datasets for Chat and Cowork, the first-party (1P) API, and Claude Code. For Chat, we provide monthly time series data going back to April 2024. Data for 1P API and Claude Code starts in April 2026. What’s changing Data will be released monthly. We will publish monthly data about 45 days after the month ends. You can download the datasets and their documentation from Hugging Face or the Economic Index website , where you can also review how the data changes over time. Past data may be revised, and each revision will be documented. As we improve how we classify usage, we may update past data. Each new version will come with a changelog. A note on comparing new and past reports We rebuilt our data pipelines to support publishing data more frequently, as described in the appendix to our previous report . As a result, some metrics may differ from figures published in past reports. There are four main differences: Sampling: Past reports drew a sample from about one week. We now sample a fixed number of conversations each hour for each product and aggregate them by month. Classification: Past reports each used the latest Claude Sonnet model available at the time of classification. This release uses Sonnet 4.6 to classify data from every month. We plan to move to newer models over time, with each change and its effects on the data documented in the changelog. The classifiers now see more of each transcript, including the start of the conversation. This is where the main user request is typically made, giving classifiers more context on the task’s intent. We now use newer versions of the O*NET database and the Standard Occupational Classification (SOC). The classifier follows O*NET’s own hierarchy, which lets us publish broader categories (generalized, intermediate, and detailed work activities) alongside individual tasks for economic analysis. Filtering: Over time, we’ve updated how we exclude traffic that may violate our usage policy . We now apply the same rules across the full history. Geography: We’re using a newer version of the location database to assign conversations to countries and subregions. With these changes, this release’s data should be treated as a fresh baseline rather than a continuation of earlier reports. To look at trends over time, it’s best to compare months within this series, rather than against figures from past reports. How has Claude usage changed over time? Four patterns stand out in the new data. Usage of Claude has spread to a broader range of tasks, as measured by conversation share . In October 2024, the most common 1% of tasks accounted for about 32% of conversations. Two years later, the most common 1% accounted for only 26%. Over the same period, the share accounted for by the most common 10% of tasks fell from 79% to 68%. Since October 2025, more than 200 tasks have gone from little or no measurable share of conversations to a steady one. These tasks include editing photos, maintaining client databases, and checking source documents against data for errors (Figure 1). Claude usage is spreading beyond the top 1% of tasks. Share of conversations in each group of tasks, from the top 1% of tasks to the bottom 90%, from October 2024 to October 2026. Claude is used for a growing share of a given occupation’s tasks . We meas",
+  "og_image": "page-og.jpg"
+ },
+ "reactions": [
+  {
+   "id": "2131763948357853305",
+   "url": "https://x.com/VistaLabs_Web3/status/2131763948357853305",
+   "name": "Vista Labs",
+   "handle": "VistaLabs_Web3",
+   "verified": true,
+   "followers": 74258,
+   "text": "One AI company enters the Nasdaq-100. Another leaves.\n\nNasdaq has announced its annual index reconstitution, effective December 21.\n\n🟢 Anthropic (\\(ANT) — Added   \n🔴 CoreWeave (\\)CRWV) — Removed\n\nTwo companies operating at different layers of the same AI ecosystem are moving in opposite directions.\n\nWhile index membership follows a rules-based methodology, the contrast highlights a broader debate across capital markets: where will the long-term economic value of AI ultimately accumulate?\n\nFor markets, the immediate implications are more tangible. Passive funds tracking the Nasdaq-100 will need to adjust their exposure, potentially concentrating trading activity around the December 18 closing auction.\n\nAt Vista Labs, we’re watching how these flows affect liquidity, execution costs and price discovery across the affected stocks.\n\nSource: https://t.co/JsYb41L23d\n\n#AI #Nasdaq100",
+   "date": "Sat Dec 12 14:51:46 +0000 2026",
+   "likes": 114,
+   "views": 9143,
+   "replies": 5,
+   "has_video": false,
+   "avatar": "r0-avatar.jpg",
+   "image": "r0-img.jpg"
+  },
+  {
+   "id": "2131847764216537372",
+   "url": "https://x.com/jjohana/status/2131847764216537372",
+   "name": "JJHN",
+   "handle": "jjohana",
+   "verified": true,
+   "followers": 18046,
+   "text": "Unconventional take: Anthropic is cooked, not OpenAI.\n\nThe market is underestimating three structural advantages that OpenAI is now combining: distribution, frontier intelligence and computational efficiency.\n\n1. Unrivalled distribution\n• 1.2 billion weekly active users.\n• Over 100 million paying users.\n• 2.5 million business customers.\n• $1 billion in annualized advertising revenue reached in less than 200 days.\nOpenAI's massive free user base, once portrayed as a financial liability, is becoming a monetizable asset and an extraordinary customer acquisition engine.\n\n2. A structural efficiency advantage\nWith GPT-6.3 Astra and Codex, OpenAI now offers arguably the most compelling combination of frontier intelligence, agentic capabilities, speed and cost.\n\nThe Artificial Analysis benchmarks reveal the magnitude of this advantage.\n\nAt High reasoning, compared with Astra:\n• Claude Fable 5.2: 4.7× the cost, 3.7× the time, 7× the tokens.\n• Claude Opus 5.5: 1.8× the cost, 2.2× the time, 4.3× the tokens.\n• Gemini 4 Neon: 1.9× the cost, 3× the time, 6.4× the tokens.\n\nAt maximum reasoning:\n• Fable: 4.3× the cost, 3.4× the time, 6.1× the tokens.\n• Opus: 1.6× the cost, 2× the time, 3.9× the tokens.\n• Neon: 1.05× the cost, 1.7× the time, 3.2× the tokens.\n\nAstra outperforms Opus and Neon on intelligence at both reasoning levels, while trailing Fable by just one point on the Intelligence Index.\nThis is not incremental progress. It is a structural economic advantage.\n\n3. Anthropic's strategic vulnerability\nAnthropic is heavily exposed to the enterprise market, generating 74% of its revenue from customers spending over $100,000 annually.\n\nThese customers are sophisticated, performance-sensitive and price-sensitive. They continuously reassess which model delivers the best results at the lowest cost.\n\nEnterprise loyalty is conditional. In a rapidly evolving market, today's technological leadership can become tomorrow's margin compression.\n\nOpenAI can leverage its consumer dominance to accelerate enterprise adoption. Anthropic cannot easily replicate OpenAI's consumer distribution.\n\nAnd in an industry fundamentally constrained by compute, the winning metric is not maximum intelligence at any cost.\n\nThe winner is intelligence per dollar, per second and per unit of compute.\n\nIntelligence is the product.\nEfficiency is the economic moat.\nDistribution is the growth multiplier.\n\nOpenAI increasingly has all three.",
+   "date": "Sat Dec 12 20:24:49 +0000 2026",
+   "likes": 93,
+   "views": 13699,
+   "replies": 13,
+   "has_video": false,
+   "avatar": "r1-avatar.jpg",
+   "image": "r1-img.jpg"
+  }
+ ],
+ "quotes": [],
+ "query": "Anthropic Economic Index since:2026-12-12 -filter:replies lang:en"
+}
