@@ -1,17 +1,17 @@
 {
 "on": true,
 "pool": {
-"fix": 31,
-"pain": 25
+"pain": 25,
+"fix": 30
 },
-"pool_total": 56,
-"booked": 13,
+"pool_total": 55,
+"booked": 14,
 "next": "2026-12-16T11:00:00Z",
 "missed": [],
 "problems": [
 "X: Buffer connection renewal failed (400 invalid_grant). Reconnect Buffer: POST /buffer/connect",
-"news slot 2026-12-15T07:00:00Z went out without news (it was fix)",
-"news slot 2026-12-15T15:00:00Z went out without news (it was fix)"
+"news slot 2026-12-15T15:00:00Z went out without news (it was fix)",
+"news slot 2026-12-16T07:00:00Z went out without news (it was pain)"
 ],
 "rejected": [
 {
@@ -280,7 +280,6 @@
 "https://openai.com/index/meet-skydive"
 ],
 "recent": [
-"n8n 2.49.6 makes the new expression engine give the same res",
 "Give customers one way to reach you and answer it well, rath",
 "Never let AI describe your business as the largest or the mo",
 "Answer your own phone for the first month of any new service",
@@ -487,5 +486,5 @@
 "Ask each supplier this week which day they close for the hol",
 "Attach a bright tag to every piece of clothing you post, and"
 ],
-"at": "2026-12-16T07:24:30.851Z"
+"at": "2026-12-16T10:24:26.637Z"
 }

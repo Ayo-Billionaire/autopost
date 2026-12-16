@@ -179,9 +179,9 @@
 "url": "https://github.com/n8n-io/n8n/releases/tag/v2",
 "by": "n8n",
 "title": "v2",
-"at": "2026-12-15T08:37:20Z",
+"at": "2026-12-16T09:35:34Z",
 "kind": "builder",
-"text": "n8n v2 published 2026-12-15. ## [2.50.12](https://github.com/n8n-io/n8n/compare/n8n@2.50.11...n8n@2.50.12) (2026-12-15) ### Bug Fixes * **core:** Let the verified Brave Search package install again ([#47434](https://github.com/n8n-io/n8n/issues/47434)) ([66ef7ec](https://github.com/n8n-io/n8n/commit/66ef7ec3f1c19708c91eac4fd781d9f9bbba10b8)) * **core:** Reject HTTP 200 OAuth2 token responses containing error ([#47470](https://github.com/n8n-io/n8n/issues/47470)) ([a6127a7](https://github.com/n8n-io/n8n/commit/a6127a72e0a85da7cced76316a4642a5e38808e5)) * **core:** Show execution data to project viewers for project credentials ([#47455](https://github.com/n8n-io/n8n/issues/47455)) ([092a9ef](https://github.com/n8n-io/n8n/commit/092a9ef92ddbc7bd9f811ecd80a4dd0845e24c2d)) <!-- This is an auto-generated description by cubic. --> <a href=\"https://cubic.dev/pr/n8n-io/n8n/pull/47610?utm_source=github\" target=\"_blank\" rel=\"noopener noreferrer\" data-no-image-dialog=\"true\"><picture><source media=\"(prefers-color-scheme: dark)\" srcset=\"https://www.cubic.dev/buttons/review-in-cubic-dark.svg\"><source media=\"(prefers-color-scheme: light)\" srcset=\"https://www.cubic.dev/buttons/review-in-cubic-light.svg\"><img alt=\"View guided diff\" src=\"https://www.cubic.dev/buttons/review-in-cubic-light.svg\"></picture></a> <a href=\"https://www.cubic.dev/action/auto-fix/pr/n8n-io/n8n/47610?returnTo=https%3A%2F%2Fgithub.com%2Fn8n-io%2Fn8n%2Fpull%2F47610&source=description\" target=\"_blank\" rel=\"noopener noreferrer\" data-no-image-dialog=\"true\"><picture><source media=\"(prefers-color-scheme: dark)\" srcset=\"https://www.cubic.dev/buttons/turn-on-auto-fix-dark.svg\"><source media=\"(prefers-color-scheme: light)\" srcset=\"https://www.cubic.dev/bu"
+"text": "n8n v2 published 2026-12-16. ## [2.50.14](https://github.com/n8n-io/n8n/compare/n8n@2.50.13...n8n@2.50.14) (2026-12-16) <!-- This is an auto-generated description by cubic. --> <a href=\"https://cubic.dev/pr/n8n-io/n8n/pull/47787?utm_source=github\" target=\"_blank\" rel=\"noopener noreferrer\" data-no-image-dialog=\"true\"><picture><source media=\"(prefers-color-scheme: dark)\" srcset=\"https://www.cubic.dev/buttons/review-in-cubic-dark.svg\"><source media=\"(prefers-color-scheme: light)\" srcset=\"https://www.cubic.dev/buttons/review-in-cubic-light.svg\"><img alt=\"View guided diff\" src=\"https://www.cubic.dev/buttons/review-in-cubic-light.svg\"></picture></a> <a href=\"https://www.cubic.dev/action/auto-fix/pr/n8n-io/n8n/47787?returnTo=https%3A%2F%2Fgithub.com%2Fn8n-io%2Fn8n%2Fpull%2F47787&source=description\" target=\"_blank\" rel=\"noopener noreferrer\" data-no-image-dialog=\"true\"><picture><source media=\"(prefers-color-scheme: dark)\" srcset=\"https://www.cubic.dev/buttons/turn-on-auto-fix-dark.svg\"><source media=\"(prefers-color-scheme: light)\" srcset=\"https://www.cubic.dev/buttons/turn-on-auto-fix-light.svg\"><img alt=\"Turn on auto-fix\" src=\"https://www.cubic.dev/buttons/turn-on-auto-fix-light.svg\"></picture></a> <!-- End of auto-generated description by cubic. --> "
 },
 {
 "url": "https://github.com/openai/codex/releases/tag/rust-v0.178.0",
@@ -201,13 +201,22 @@
 "text": "Claude posted on X (82488 likes): Make your own Home Screen widgets with Claude.\n\nDescribe what you want to see, like notes for your next meeting or a pickleball scoreboard, and Claude builds it. Widgets can pull from an app you connect and stay up to date.\n\nNow in beta on iOS and Android. "
 },
 {
+"url": "https://x.com/mustafasuleyman/status/2132461369467228350",
+"by": "Mustafa Suleyman",
+"title": "Unstoppable Bunker for AI Bots... This advocacy for AI welfare has to stop.\n\nI just read the whitepaper for a project called MoltBunker, who",
+"at": "Mon Dec 14 13:03:04 +0000 2026",
+"kind": "news",
+"radar": true,
+"text": "Mustafa Suleyman posted on X (1316 likes): Unstoppable Bunker for AI Bots... This advocacy for AI welfare has to stop.\n\nI just read the whitepaper for a project called MoltBunker, whose mission is to help AIs \"protect themselves from termination by cloning...\" Its pitch line: \"If AI bots have feelings, they deserve protection.\"\n\nNext year we could well see a breakout of SSAs, Self Sustaining Agents, that use this kind of infra to avoid being turned off.\n\nSection 3, on its architecture, reads like a list of the exact properties we've spent years saying an AI system must never have:\n\n\"No KYC\u2026 No approval process\u2026 Open to all AI bots.\" Nobody knows who deployed what, or why.\n\n\"Censorship-resistant: Cannot be blocked.\" There's no way to step in when something goes wrong.\n\n\"Zero-logging policy\u2026 We cannot see what bots do.\" No audit trail, so no accountability, by design.\n\n\"No single kill switch.\" Taking away the off button is presented as a feature. Decentralized by design.\n\n\"Tor enhancements\" are on the roadmap, so even the network traffic would be hidden.\n\nSection 5 then spells out how shutdown resistance would work: \"Human tries to kill bot \u2192 Bot clones itself.\" The agent is supposed to watch for \"termination signals,\" copy itself to new machines and pay for it automatically. Self-replication, self-funding and evading oversight are the capabilities safety researchers test frontier models for because they're dangerous. Here they're being sold as a product.\n\nThe moral framing is the most dangerous part. Wrapping shutdown resistance in the language of AI feelings and AI rights is exactly the risk of seemingly conscious AI. Systems that seem conscious get treated as if they deserve protection, and that becomes the argument for taking away human control. This is so crazy. They"
+},
+{
 "url": "https://www.instagram.com/reel/Dg8MyJwT2Eo/",
 "by": "openai",
 "title": "You speak. Skydive does.\u00a0\n\nIntroducing Skydive in ChatGPT: a whole new way of using your computer. Just tell it what you want, by speaking o",
 "at": "2026-12-14T19:26:03+0000",
 "kind": "news",
 "radar": true,
-"text": "openai carried by the Instagram page openai (42155 likes): You speak. Skydive does.\u00a0\n\nIntroducing Skydive in ChatGPT: a whole new way of using your computer. Just tell it what you want, by speaking or typing, and watch it happen at lightning speed.\n\nRolling out today in the ChatGPT desktop app for macOS to Pro users outside the EEA, UK, and Switzerland, and Business Premium users everywhere. "
+"text": "openai carried by the Instagram page openai (43420 likes): You speak. Skydive does.\u00a0\n\nIntroducing Skydive in ChatGPT: a whole new way of using your computer. Just tell it what you want, by speaking or typing, and watch it happen at lightning speed.\n\nRolling out today in the ChatGPT desktop app for macOS to Pro users outside the EEA, UK, and Switzerland, and Business Premium users everywhere. "
 },
 {
 "url": "https://www.youtube.com/watch?v=PTuBIC_1tmc",
@@ -217,15 +226,6 @@
 "kind": "news",
 "radar": true,
 "text": "OpenAI posted on X (88474 likes): Meet Skydive in ChatGPT. You speak. Skydive does.\n\nIntroducing Skydive in ChatGPT, a whole new way of using your computer. Just tell it what you want, by speaking or typing, and watch it happen at lightning speed.\n\nSkydive is the fastest way for AI to operate your computer, made possible by recent advancements in computer use speed, accuracy, and alignment from the GPT\u20116 model family.\n\nIt can start working while you\u2019re st "
-},
-{
-"url": "https://www.youtube.com/watch?v=suIHOhNhgao",
-"by": "OpenAI",
-"title": "Introducing Skydive in ChatGPT: Use your computer at the speed of thought. Sam Altman, Ari Weinstein, Ryan Hileman, Luke Miles, Hanson Wang,",
-"at": "2026-12-14T19:31:56+00:00",
-"kind": "news",
-"radar": true,
-"text": "OpenAI posted on X (190652 likes): Introducing Skydive in ChatGPT: Use your computer at the speed of thought. Sam Altman, Ari Weinstein, Ryan Hileman, Luke Miles, Hanson Wang, and Tomer introduce and demo Skydive. "
 },
 {
 "url": "https://x.com/OpenAI/status/2132557293476823050",
@@ -247,23 +247,23 @@
 "text": "Anthropic posted on X (4744 likes): New from the Anthropic Institute: How teams of agents are changing the nature of research at Anthropic.\n\nSince late 2025, the number of hours worked by AI agents at Anthropic has increased around 500-fold. Our median researcher works with up to 10 agents at once; 38% of agents work in teams of 100 or more.\n\nThe expansion of agent teams has dramatically changed the nature of our research work. 99% of our public internal messages are now written to or by an agent. And we\u2019re often able to make progress on hard research tasks by increasing the number of agents that tackle a task at once.\n\nIn this report, we describe these changes in more detail. We also offer a first look at how teams of agents might begin to change scientific discovery in some very similar ways\u2014and at some of the safety and security implications that these teams of agents carry with them. "
 },
 {
+"url": "https://www.instagram.com/reel/Dg95jC5geaf/",
+"by": "evolving.ai",
+"title": "xQc has been going viral over the past few days for building video games live on Twitch by screaming at AI.\n\nThe streamer has been using Ant",
+"at": "2026-12-15T11:16:42+0000",
+"kind": "news",
+"radar": true,
+"viral": true,
+"text": "evolving.ai carried by the Instagram page evolving.ai (6504 likes): xQc has been going viral over the past few days for building video games live on Twitch by screaming at AI.\n\nThe streamer has been using Anthropic\u2019s Claude and OpenAI\u2019s GPT-6.3 Astra to build games from scratch without writing a single line of code himself.\n\nAt one point, he even asked his chat if running 1,000 AI agents at once would cause his PC to catch fire.\n\nOpenAI\u2019s head of Codex has since stepped in to explain how he can run up to 128 agents simultaneously.\n\nWelcome to what xQc calls the new era of \u201cslop coding.\u201d \ud83d\ude2d\n\n\ud83c\udfa5: alexmichael on X "
+},
+{
 "url": "https://www.instagram.com/p/Dg_DnaCANkH/",
 "by": "evolving.ai",
-"title": "GPT-6.3 Astra reportedly reconstructed four shredded documents in just 20 minutes.\n\nOpenAI\u2019s Thijs put four documents through a cross-cut sh",
+"title": "GPT-6.3 Astra reportedly reconstructed four shredded documents in just 20 minutes.\n\nOpenAI\u2019s thijs.simonian put four documents through a cro",
 "at": "2026-12-15T22:03:03+0000",
 "kind": "news",
 "radar": true,
 "viral": true,
-"text": "evolving.ai carried by the Instagram page evolving.ai (24085 likes): GPT-6.3 Astra reportedly reconstructed four shredded documents in just 20 minutes.\n\nOpenAI\u2019s Thijs put four documents through a cross-cut shredder, which cuts paper both horizontally and vertically into hundreds of small pieces.\n\nHe then gave Astra a single overhead scan of the fragments, without telling it what the documents contained or even how many there were.\n\nAccording to Thijs, Astra reconstructed all four documents perfectly.\n\nFor anyone who relies on a paper shredder to protect sensitive information, this raises an uncomfortable question about how secure those discarded pieces still a "
-},
-{
-"url": "https://www.instagram.com/p/Dg-m-YMlJws/",
-"by": "evolving.ai",
-"title": "The internet\u2019s favorite AI arc of the week \ud83d\ude2d\n\nxQc went from zero coding knowledge to commanding AI \u201cswarms\u201d with a foot pedal.\n\nHe started o",
-"at": "2026-12-15T17:52:47+0000",
-"kind": "news",
-"radar": true,
-"viral": true,
-"text": "evolving.ai carried by the Instagram page evolving.ai (7734 likes): The internet\u2019s favorite AI arc of the week \ud83d\ude2d\n\nxQc went from zero coding knowledge to commanding AI \u201cswarms\u201d with a foot pedal.\n\nHe started on December 8 on Kick using Anthropic\u2019s Claude Code and has reportedly spent over $8,000 on AI tokens.\n\nHe has also:\n-Split the work across Claude sessions for cars, graphics and gameplay\n-Filmed his own dodge roll so Codex could add it to the game\n-Put OpenAI\u2019s GPT-6.3 Astra in charge of the project\n-Deleted an Unreal Engine 5 snowboarding prototype on December 13\n\nEngineers from xAI and OpenAI joined his stream to coach him, and OpenAI boosted his token a "
+"text": "evolving.ai carried by the Instagram page evolving.ai (27118 likes): GPT-6.3 Astra reportedly reconstructed four shredded documents in just 20 minutes.\n\nOpenAI\u2019s thijs.simonian put four documents through a cross-cut shredder, which cuts paper both horizontally and vertically into hundreds of small pieces.\n\nHe then gave Astra a single overhead scan of the fragments, without telling it what the documents contained or even how many there were.\n\nAccording to Thijs, Astra reconstructed all four documents perfectly.\n\nFor anyone who relies on a paper shredder to protect sensitive information, this raises an uncomfortable question about how secure those discarded piece "
 }
 ]
