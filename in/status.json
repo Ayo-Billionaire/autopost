@@ -2,11 +2,11 @@
 "on": true,
 "pool": {
 "pain": 25,
-"fix": 30
+"fix": 29
 },
-"pool_total": 55,
+"pool_total": 54,
 "booked": 14,
-"next": "2026-12-16T11:00:00Z",
+"next": "2026-12-16T15:00:00Z",
 "missed": [],
 "problems": [
 "X: Buffer connection renewal failed (400 invalid_grant). Reconnect Buffer: POST /buffer/connect",
@@ -280,7 +280,6 @@
 "https://openai.com/index/meet-skydive"
 ],
 "recent": [
-"Give customers one way to reach you and answer it well, rath",
 "Never let AI describe your business as the largest or the mo",
 "Answer your own phone for the first month of any new service",
 "There will never be a quiet month to raise your prices.\n\nTel",
@@ -430,6 +429,7 @@
 "You have not had a proper day off in months, because nobody ",
 "OpenAI has launched Skydive, so you can tell your Mac what t",
 "Put a coloured card on the shelf behind the last few of each",
+"Before you start a personalised order, send the buyer the ex",
 "By half past three in December the daylight has gone, and th",
 "A one star review appears on your page from someone you cann",
 "Your supplier sends a new price list, and half your range no",
@@ -440,7 +440,6 @@
 "December takings look healthy, and then the tax bill arrives",
 "Your first customer of the day turns up twenty minutes late,",
 "You sit down to post something for the shop, and most of an ",
-"Before you start a personalised order, send the buyer the ex",
 "Send each customer a short reminder the afternoon before the",
 "Open a second bank account and move a share of every payment",
 "Say on your shop page that presents bought this month can co",
@@ -486,5 +485,5 @@
 "Ask each supplier this week which day they close for the hol",
 "Attach a bright tag to every piece of clothing you post, and"
 ],
-"at": "2026-12-16T10:24:26.637Z"
+"at": "2026-12-16T13:24:45.810Z"
 }
