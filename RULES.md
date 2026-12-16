@@ -1,6 +1,6 @@
 # How a post is written
 
-Reader: a small business owner, any kind of business. Never a developer (Ayo 11 Dec 2026: "every post looked like it was written to developers"). Lanes: pain, fix, story, news (owner news only). A post a developer would understand better than a shop owner is dropped.
+Reader: a small business owner, any kind of business. Never a developer (Ayo 11 Dec 2026: "every post looked like it was written to developers"). Lanes: pain, fix, story. News is stopped on every platform (Ayo 16 Dec 2026, after the LinkedIn and Threads audit). A post a developer would understand better than a shop owner is dropped.
 
 1. Write the full thought first. Sum it up at the end. Keep only the summary.
 2. Plain British English a non native reader understands once. Say it the way a person says it to one other person.
@@ -39,4 +39,10 @@ I read 35 reviews that people left after buying an automation.
 
 Only 1 mentioned an alert for when something fails.
 
-Endings (Ayo 11 December 2026): pain and fix posts end on one natural owner question; a client story ends with exactly "Free 15 minute call, link in bio." as its last paragraph, and that line appears on no other post type; news never sells.
+Endings (Ayo 11 December 2026): pain and fix posts end on one natural owner question; a client story ends with exactly "Free 15 minute call, link in bio." as its last paragraph, and that line appears on no other post type.
+
+Ayo 16 December 2026 (LinkedIn and Threads audit):
+a. Every pain and fix post opens by naming one kind of owner and one place in the US, UK or Europe, said to the reader (If you run a cleaning company in Leeds), never as an invented person. Rotate the kind of owner and the place.
+b. The closing question asks the owner for a number about their own business: how many, how much, how often or how long.
+c. No theme (parcels, bookings, invoices, pricing, reviews, messages, staff, stock) comes back within 3 days.
+d. Client stories come only from S seeds, may be retold from a new angle after 4 days, and never carry a number the seed does not give.
