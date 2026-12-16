@@ -1,5 +1,29 @@
 [
 {
+"url": "https://www.anthropic.com/news/model-hardware-standard-arm",
+"by": "Anthropic",
+"title": "Advancing the Model Hardware Standard with Arm",
+"at": "2026-12-16T16:01Z",
+"kind": "news",
+"text": "Advancing the Model Hardware Standard with Arm. 01 Making physical devices accessible to AI agents For the past year, Anthropic and HHMI Janelia Research Campus have been working with the compute platform company Arm to bring the Model Hardware Standard (MHS) to a wider range of equipment, from sensors to robots. MHS is a specification that allows AI agents to safely operate physical devices. As a leading co-developer of MHS, Arm has also helped build the standard\u2019s networking features and is working with its hardware and cloud partners as they adopt MHS. Making physical devices accessible to AI agents MHS, currently in research preview, lets agents control different devices from a single interface, with safety limits set for each device. Companies across the life sciences, advanced manufacturing, robotics, aerospace, and more use it to let AI agents connect to and operate their equipment. Arm has helped take MHS from single devices to large fleets, so authorized agents can find and operate many devices across a network. On a factory floor, for instance, an agent can coordinate robots and cameras from different manufacturers. Arm\u2019s work also extends to devices with limited memory and power. For example, MHS can run on the chip inside a temperature sensor so an agent can take readings without needing a separate computer to relay them. Expanding the types of devices agents can operate Over the past several months, Anthropic and Arm have been working with hardware vendors and cloud providers to integrate MHS into their products. Here are a few examples: Chips: Infineon is making its chips compatible with MHS, and NXP Semiconductors is exploring how to build the standard into the AI software it provides to device makers. Robots: Universal Robots, a maker of collaborative ro"
+},
+{
+"url": "https://www.anthropic.com/news/model-hardware-standard-arm",
+"by": "Anthropic",
+"title": "Advancing the Model Hardware Standard with Arm",
+"at": "2026-12-16T15:55Z",
+"kind": "news",
+"text": "Advancing the Model Hardware Standard with Arm. 01 Making physical devices accessible to AI agents For the past year, Anthropic and HHMI Janelia Research Campus have been working with the compute platform company Arm to bring the Model Hardware Standard (MHS) to a wider range of equipment, from sensors to robots. MHS is a specification that allows AI agents to safely operate physical devices. As a leading co-developer of MHS, Arm has also helped build the standard\u2019s networking features and is working with its hardware and cloud partners as they adopt MHS. Making physical devices accessible to AI agents MHS, currently in research preview, lets agents control different devices from a single interface, with safety limits set for each device. Companies across the life sciences, advanced manufacturing, robotics, aerospace, and more use it to let AI agents connect to and operate their equipment. Arm has helped take MHS from single devices to large fleets, so authorized agents can find and operate many devices across a network. On a factory floor, for instance, an agent can coordinate robots and cameras from different manufacturers. Arm\u2019s work also extends to devices with limited memory and power. For example, MHS can run on the chip inside a temperature sensor so an agent can take readings without needing a separate computer to relay them. Expanding the types of devices agents can operate Over the past several months, Anthropic and Arm have been working with hardware vendors and cloud providers to integrate MHS into their products. Here are a few examples: Chips: Infineon is making its chips compatible with MHS, and NXP Semiconductors is exploring how to build the standard into the AI software it provides to device makers. Robots: Universal Robots, a maker of collaborative ro"
+},
+{
+"url": "https://elevenlabs.io/blog/eleven-dubbing-v2-5",
+"by": "ElevenLabs",
+"title": "Eleven Dubbing V2.5: Natural Sounding Dubs In 90+ Languages.",
+"at": "2026-12-16T15:02Z",
+"kind": "news",
+"text": "Eleven Dubbing V2.5: Natural Sounding Dubs In 90+ Languages.. strong]:tw-font-normal tw-text-gray-600\"> Introducing Eleven v4 Meet Eleven v4, our most emotive model yet. Discover Skip to content Log in Sign up Contact sales Log in Learn more 1 \u00d7 Auto Today, ElevenLabs is launching Eleven Dubbing v2.5, a model that keeps the emotion and performance of the original speaker, so dubbed voices sound natural and true to the source. It's also, as far as we know, the first dubbing model that can sing. Whether it's a brand ad, a film, or a training video, Dubbing v2.5 keeps the speaker recognizable across more than 90 languages. At launch, Vimeo, monday.com, and eToro are using Dubbing v2.5 to bring their video content to new languages and markets while preserving the original performance. State-of-the-art dubbing, at scale Eleven Dubbing v2.5 is our most accurate dubbing model. It improves on Eleven Dubbing v2, our previous state-of-the-art model, on the measures that matter most when you dub at scale. In our internal evaluations, we found: Word error rate falls by 60%. Dubbed audio follows the translated script more closely. Undubbed segments fall by 64%. This leaves fewer gaps where speech stays in the source language. Duplicated voiceover falls by 96%. Source accent leakage falls by 51%. Dubs also sit better in the mix, with sharper loudness and timing that stays aligned with the original audio, and voices that sound more like the original speaker. For enterprise teams localizing at scale, fewer errors and gaps mean less to catch in review. For marketing teams, narration, songs, dramatic delivery, and disclaimers each keep their original performance. For developers, the full mix goes in and comes out through the Dubbing API . From dialogue to music, one model can dub it all "
+},
+{
 "url": "https://deepmind.google/blog/gemini-decision-2-a-frontier-decision-model/",
 "by": "Google DeepMind",
 "title": "Gemini Decision 2: A frontier decision model",
@@ -216,7 +240,7 @@
 "at": "2026-12-14T19:26:03+0000",
 "kind": "news",
 "radar": true,
-"text": "openai carried by the Instagram page openai (44705 likes): You speak. Skydive does.\u00a0\n\nIntroducing Skydive in ChatGPT: a whole new way of using your computer. Just tell it what you want, by speaking or typing, and watch it happen at lightning speed.\n\nRolling out today in the ChatGPT desktop app for macOS to Pro users outside the EEA, UK, and Switzerland, and Business Premium users everywhere. "
+"text": "openai carried by the Instagram page openai (46264 likes): You speak. Skydive does.\u00a0\n\nIntroducing Skydive in ChatGPT: a whole new way of using your computer. Just tell it what you want, by speaking or typing, and watch it happen at lightning speed.\n\nRolling out today in the ChatGPT desktop app for macOS to Pro users outside the EEA, UK, and Switzerland, and Business Premium users everywhere. "
 },
 {
 "url": "https://www.youtube.com/watch?v=PTuBIC_1tmc",
@@ -254,7 +278,7 @@
 "kind": "news",
 "radar": true,
 "viral": true,
-"text": "evolving.ai carried by the Instagram page evolving.ai (6739 likes): xQc has been going viral over the past few days for building video games live on Twitch by screaming at AI.\n\nThe streamer has been using Anthropic\u2019s Claude and OpenAI\u2019s GPT-6.3 Astra to build games from scratch without writing a single line of code himself.\n\nAt one point, he even asked his chat if running 1,000 AI agents at once would cause his PC to catch fire.\n\nOpenAI\u2019s head of Codex has since stepped in to explain how he can run up to 128 agents simultaneously.\n\nWelcome to what xQc calls the new era of \u201cslop coding.\u201d \ud83d\ude2d\n\n\ud83c\udfa5: alexmichael on X "
+"text": "evolving.ai carried by the Instagram page evolving.ai (6948 likes): xQc has been going viral over the past few days for building video games live on Twitch by screaming at AI.\n\nThe streamer has been using Anthropic\u2019s Claude and OpenAI\u2019s GPT-6.3 Astra to build games from scratch without writing a single line of code himself.\n\nAt one point, he even asked his chat if running 1,000 AI agents at once would cause his PC to catch fire.\n\nOpenAI\u2019s head of Codex has since stepped in to explain how he can run up to 128 agents simultaneously.\n\nWelcome to what xQc calls the new era of \u201cslop coding.\u201d \ud83d\ude2d\n\n\ud83c\udfa5: alexmichael on X "
 },
 {
 "url": "https://www.instagram.com/p/Dg_DnaCANkH/",
@@ -264,6 +288,6 @@
 "kind": "news",
 "radar": true,
 "viral": true,
-"text": "evolving.ai carried by the Instagram page evolving.ai (28989 likes): GPT-6.3 Astra reportedly reconstructed four shredded documents in just 20 minutes.\n\nOpenAI\u2019s thijs.simonian put four documents through a cross-cut shredder, which cuts paper both horizontally and vertically into hundreds of small pieces.\n\nHe then gave Astra a single overhead scan of the fragments, without telling it what the documents contained or even how many there were.\n\nAccording to Thijs, Astra reconstructed all four documents perfectly.\n\nFor anyone who relies on a paper shredder to protect sensitive information, this raises an uncomfortable question about how secure those discarded piece "
+"text": "evolving.ai carried by the Instagram page evolving.ai (30138 likes): GPT-6.3 Astra reportedly reconstructed four shredded documents in just 20 minutes.\n\nOpenAI\u2019s thijs.simonian put four documents through a cross-cut shredder, which cuts paper both horizontally and vertically into hundreds of small pieces.\n\nHe then gave Astra a single overhead scan of the fragments, without telling it what the documents contained or even how many there were.\n\nAccording to Thijs, Astra reconstructed all four documents perfectly.\n\nFor anyone who relies on a paper shredder to protect sensitive information, this raises an uncomfortable question about how secure those discarded piece "
 }
 ]

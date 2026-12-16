@@ -1,0 +1,68 @@
+{
+ "key": "a3e56ad4ab",
+ "url": "https://elevenlabs.io/blog/eleven-dubbing-v2-5",
+ "by": "ElevenLabs",
+ "title": "Eleven Dubbing V2.5: Natural Sounding Dubs In 90+ Languages.",
+ "kind": "news",
+ "viral": false,
+ "at": "2026-12-16T16:24:29.792004+00:00",
+ "source": {
+  "type": "page",
+  "url": "https://elevenlabs.io/blog/eleven-dubbing-v2-5",
+  "title": "Eleven Dubbing V2.5: Natural Sounding Dubs In 90+ Languages.",
+  "text": "strong]:tw-font-normal tw-text-gray-600\"> Introducing Eleven v4 Meet Eleven v4, our most emotive model yet. Discover Skip to content Log in Sign up Contact sales Log in Learn more 1 × Auto Today, ElevenLabs is launching Eleven Dubbing v2.5, a model that keeps the emotion and performance of the original speaker, so dubbed voices sound natural and true to the source. It's also, as far as we know, the first dubbing model that can sing. Whether it's a brand ad, a film, or a training video, Dubbing v2.5 keeps the speaker recognizable across more than 90 languages. At launch, Vimeo, monday.com, and eToro are using Dubbing v2.5 to bring their video content to new languages and markets while preserving the original performance. State-of-the-art dubbing, at scale Eleven Dubbing v2.5 is our most accurate dubbing model. It improves on Eleven Dubbing v2, our previous state-of-the-art model, on the measures that matter most when you dub at scale. In our internal evaluations, we found: Word error rate falls by 60%. Dubbed audio follows the translated script more closely. Undubbed segments fall by 64%. This leaves fewer gaps where speech stays in the source language. Duplicated voiceover falls by 96%. Source accent leakage falls by 51%. Dubs also sit better in the mix, with sharper loudness and timing that stays aligned with the original audio, and voices that sound more like the original speaker. For enterprise teams localizing at scale, fewer errors and gaps mean less to catch in review. For marketing teams, narration, songs, dramatic delivery, and disclaimers each keep their original performance. For developers, the full mix goes in and comes out through the Dubbing API . From dialogue to music, one model can dub it all Music has always been one of the hardest parts of dubbing. Songs carry melody, rhythm, and emotion that spoken-word models weren't built to handle. Music-led segments were often handled separately or left in the original language. Eleven Dubbing v2.5 handles music directly. Pass in a full-mix audio or video file, and the model returns a full mix with localized vocals , with no stem separation or vocal isolation required. It preserves delivery across any genre including pop, hip hop, rock, country and R&B, and it keeps rhythm and pitch so dubbed vocals stay aligned with the music. The instrumental and other tracks remain unchanged, so music videos, films and branded content can be dubbed in one workflow. \"Dubbing v2.5 stays perfectly in tune during songs,\" said Alessandro Pedrani, AI lead at Vimeo. Dubbed voices follow the target language Dubbed into Spanish, a speaker no longer sounds like someone reading a second language. Accent leakage from the source is reduced, so the result sounds more like a native Spanish speaker. The voice is still unmistakably the original person, but the accent, pronunciation, and rhythm now belong to Spanish. \"Even when the source video has a strong accent, dubbing with voice cloning doesn't carry it over into the target languages,\" said Pedrani. Vimeo, monday.com, and eToro launch with Dubbing v2.5 Vimeo, monday.com and eToro are launch partners for Dubbing v2.5. These brands and platforms have been using the model to bring their video content to audiences in new languages and markets while preserving the original performance. Vimeo, eToro, and monday.com gave our research team feedback while we were designing the model, covering what enterprises need from dubbed content and where earlier results fell short. They also shared dubbing results across videos, films, ads, podcasts, and more, and helped shape how we evaluate quality across content types. \"Speed and authenticity are everything when markets move. With Dubbing v2.5, we can reach every language we need, with the voice, the accent and even the soundtrack holding up,” said Shay Chikotay, head of creative and content at eToro. “Now eToro's creative team can bring our global content to more audiences, faster.\" “ElevenLabs Dubbing is one of ",
+  "og_image": "page-og.webp"
+ },
+ "reactions": [
+  {
+   "id": "2132868153466384695",
+   "url": "https://x.com/ElevenLabs/status/2132868153466384695",
+   "name": "ElevenLabs",
+   "handle": "ElevenLabs",
+   "verified": true,
+   "followers": 218286,
+   "text": "Eleven Dubbing v2.5 is here: Our most accurate state-of-the-art dubbing model yet, and the world's first that can sing.\n\nDub full videos into 90+ languages while keeping the speaker's voice, emotion, and delivery intact.",
+   "date": "Tue Dec 15 15:59:29 +0000 2026",
+   "likes": 711,
+   "views": 123510,
+   "replies": 48,
+   "has_video": true,
+   "avatar": null,
+   "image": "r0-img.jpg"
+  },
+  {
+   "id": "2132875843642798507",
+   "url": "https://x.com/ImozemhePeniel/status/2132875843642798507",
+   "name": "motion | penny 💜",
+   "handle": "ImozemhePeniel",
+   "verified": true,
+   "followers": 5235,
+   "text": "I put Eleven Dubbing v2.5 to the test on @ElevenCreative with an English rap track, and hearing it in Spanish and French while retaining the original rhythm, cadence, and energy was genuinely impressive.\n\nDubbing that can actually sing is wild.",
+   "date": "Tue Dec 15 16:30:02 +0000 2026",
+   "likes": 183,
+   "views": 83026,
+   "replies": 34,
+   "has_video": true,
+   "avatar": "r1-avatar.jpg",
+   "image": "r1-img.jpg"
+  },
+  {
+   "id": "2132023185549799647",
+   "url": "https://x.com/vicki_ranking/status/2132023185549799647",
+   "name": "Vicky",
+   "handle": "vicki_ranking",
+   "verified": true,
+   "followers": 5556,
+   "text": "FREE UNCENSORED VOICE CLONING + DUBBING 😳🤯\n\neleven labs is actually cooked\n\nhttps://t.co/FA2G93BLWY\n\nsave this in rn 👀",
+   "date": "Sun Dec 13 08:01:53 +0000 2026",
+   "likes": 71,
+   "views": 4381,
+   "replies": 37,
+   "has_video": false,
+   "avatar": "r2-avatar.jpg",
+   "image": null
+  }
+ ],
+ "quotes": [],
+ "query": "ElevenLabs Eleven Dubbing since:2026-12-13 -filter:replies lang:en"
+}
