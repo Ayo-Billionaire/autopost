@@ -1,10 +1,11 @@
 {
 "on": true,
 "pool": {
-"fix": 4,
-"pain": 7
+"fix": 6,
+"pain": 7,
+"story": 2
 },
-"pool_total": 11,
+"pool_total": 15,
 "booked": 14,
 "next": "2026-12-16T23:00:00Z",
 "missed": [],
@@ -278,11 +279,6 @@
 "https://openai.com/index/meet-skydive"
 ],
 "recent": [
-"Nobody has to give you permission to charge for the help peo",
-"Telling Claude Opus to avoid a generic look only swaps one d",
-"Quote a fixed price for the job rather than an hourly rate, ",
-"Do not pay for an automation of a job your team still does i",
-"Answer an angry customer with a phone call rather than a lon",
 "If a customer needs several meetings before they buy, turn u",
 "A blank box in an AI writing template does not stay blank, b",
 "Claude Code can now follow your own rules when it reviews yo",
@@ -428,6 +424,13 @@
 "Barbers in Leeds, keep the wax and shampoo you use on client",
 "Personal trainers in San Diego, photograph and measure each ",
 "If you run a physio clinic in Texas, the last patient leaves",
+"Plumbers in Edinburgh, put a sticker with your name and numb",
+"Dog groomers in Copenhagen, write each dog's cut on its reco",
+"If you run a physio clinic in Texas, the last patient leaves",
+"If you run a physio clinic in Texas, the last patient leaves",
+"If you run a physio clinic in Texas, the last patient leaves",
+"Before you start a personalised order, send the buyer the ex",
+"Put your payment terms on the quote, so the customer agrees ",
 "Offer to book the next appointment while the customer is sti",
 "Update your opening hours for the holidays on your Google li",
 "Cleaning companies in Glasgow dread the message saying a scr",
@@ -438,7 +441,9 @@
 "Print a payment link as a code customers can scan, and tape ",
 "If you are a photographer in Amsterdam, every wedding ends w",
 "Handmade sellers in Austin know the feeling of finding your ",
-"Salon owners in Miami know the client with a photo of icy pl"
+"Salon owners in Miami know the client with a photo of icy pl",
+"My client runs a signage company with a Shopify store, and s",
+"My client takes on new clients every month, and each setup n"
 ],
-"at": "2026-12-16T19:24:45.190Z"
+"at": "2026-12-16T22:24:31.516Z"
 }
