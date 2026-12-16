@@ -1,60 +1,5 @@
 [
  {
-  "id": "w261128b07",
-  "lane": "motivation",
-  "text": "You will never feel ready to chase an unpaid invoice, so send the reminder before you think about it for too long.\n\nKeep it short and say the amount and the date it was due.",
-  "means": "Waiting to feel comfortable about chasing money only delays payment, so send a brief, factual reminder straight away.",
-  "at": "2026-11-28T16:44:33Z"
- },
- {
-  "id": "w261128b08",
-  "lane": "lesson",
-  "seed": "L0039",
-  "text": "Searching a scanned contract for a word and finding nothing proves nothing, because a scan can be a picture of the text rather than text.\n\nTry a word you can see on the first page, and if that also finds nothing, the search had no text to look through.",
-  "means": "An empty search result on a scanned file may mean the file holds images only, so test with a word you know is there.",
-  "at": "2026-11-28T16:44:33Z"
- },
- {
-  "id": "w261128b09",
-  "lane": "lesson",
-  "seed": "L1511",
-  "text": "Before you spend money on a business idea, ask AI to attack it as well as to plan it.\n\nGive separate chats opposite jobs, such as defending the idea and looking for something cheaper, and when they all say it will not fix your problem, believe them.",
-  "means": "Get AI to argue against your plan, not only for it, and treat agreement between opposing views as a real warning.",
-  "at": "2026-11-28T16:44:33Z"
- },
- {
-  "id": "w261128b10",
-  "lane": "lesson",
-  "seed": "L0370",
-  "text": "When AI reads a pricing page for you and reports the same limit on every plan, check the page yourself.\n\nIdentical numbers on cheap and expensive plans are the sign it got them wrong, and the real limits may sit in the help pages instead.",
-  "means": "If an AI summary shows every plan with matching limits, it has probably misread them, so confirm on the company's own documents.",
-  "at": "2026-11-28T16:44:33Z"
- },
- {
-  "id": "w261128b11",
-  "lane": "lesson",
-  "seed": "L0648",
-  "text": "A figure you cannot find in your own download of the data is not proof that somebody made it up.\n\nYour download may only cover part of the account, so check what it includes before you tell anyone their figure is wrong.",
-  "means": "Missing numbers in your export can be a gap in what you can see, so confirm its coverage before accusing anyone of errors.",
-  "at": "2026-11-28T16:44:33Z"
- },
- {
-  "id": "w261128b12",
-  "lane": "builder",
-  "seed": "L0694",
-  "text": "Check the size of a push to your GitHub backup before you send it, because a folder you forgot to exclude can be swept in.\n\nOne backup grew from 322 MB to 1.2 GB when a copy of somebody else's project was included by mistake.",
-  "means": "Look at how big a backup change is before uploading, since an unnoticed extra folder can bloat the repository badly.",
-  "at": "2026-11-28T16:44:33Z"
- },
- {
-  "id": "w261128b13",
-  "lane": "builder",
-  "seed": "L0639",
-  "text": "Time each step of a slow AI tool before you swap in a faster model.\n\nIn one app the slow part was building a profile, and starting it the moment text was pasted cut each draft from about 18 seconds to about 12 with the same model.",
-  "means": "Measure where the delay really is before paying for a quicker model, because preparing work early can save more time.",
-  "at": "2026-11-28T16:44:33Z"
- },
- {
   "id": "w261128b14",
   "lane": "builder",
   "seed": "L1321",
@@ -1579,5 +1524,63 @@
   "long": "Attach a bright tag to every piece of clothing you post, fixed so it cannot come off without being cut.\n\nSay in the listing, and on a card in the parcel, that returns are accepted only with that tag still attached.\n\nBuyers can still try things on at home and send back whatever does not fit.\n\nBut anyone planning to wear it to one party and return it knows before they order that it will not work.\n\nWhen a piece comes back with the tag cut off, you point to the line they read before buying, and the conversation is short.\n\nWhat does your returns policy say about worn clothes?",
   "means": "A tag that must stay on lets honest buyers try clothes at home while stopping people who wear an item once and return it.",
   "at": "2026-12-16T04:44:35Z"
+ },
+ {
+  "id": "w261216b01",
+  "lane": "pain",
+  "text": "Cafe owners in Dublin will know the end of a slow day, when a tray of this morning's scones goes into the bin.\n\nThey were baked before seven with ingredients already paid for, and tomorrow you will guess again how many to make.\n\nHow much food did your cafe throw away last week?",
+  "long": "For a cafe in Dublin, a quiet afternoon ends with the scones you baked at dawn going straight into the bin.\n\nEverything that went into them is already paid for, and none of it comes back.\n\nThe next morning you guess again, and a sunny day or a wet one can turn the right amount into far too many or nowhere near enough.\n\nWhat was left over rarely gets written down, so each guess starts from a feeling instead of from last week.\n\nHow much food did your cafe throw away last week?",
+  "means": "Unsold food at closing is money already spent, and without a record of leftovers the next day's baking stays a guess.",
+  "at": "2026-12-16T16:46:43Z"
+ },
+ {
+  "id": "w261216b02",
+  "lane": "pain",
+  "text": "If you run a physio clinic in Texas, the last patient leaves and the day's notes are still waiting to be written up.\n\nSo the laptop comes out after dinner, and you try to recall what the knee patient said about the stairs.\n\nHow long do your notes take you each evening?",
+  "long": "If you run a physio clinic in Texas, your working day does not end when the last patient walks out.\n\nThe notes from every appointment are still there, and they wait for you until after dinner.\n\nBy then the small details have started to blur, like which exercise hurt and which one felt easy.\n\nAnd the next time that patient comes in, those notes are the first thing you read before you say hello.\n\nHow long do your notes take you each evening?",
+  "means": "Clinic owners lose their evenings writing up the day's appointments, and the details they need most fade by the time they sit down.",
+  "at": "2026-12-16T16:46:43Z"
+ },
+ {
+  "id": "w261216b03",
+  "lane": "pain",
+  "text": "Wedding photographers in Colorado know the couple who got their gallery months ago and still have not picked the album photos.\n\nNothing can go to print until they choose, so a summer wedding is still open on your desk.\n\nHow many albums are still waiting on a couple's choice?",
+  "long": "For wedding photographers in Colorado, some of the summer's weddings are still not finished, because the couples have not chosen their album photos.\n\nThe gallery went out months ago, and nothing can go to the printer until they pick.\n\nEvery reminder you send starts to feel like nagging two people who are busy with their new life together.\n\nMeanwhile next season's bookings are coming in, and the old albums sit in the same pile as the new galleries.\n\nHow many albums are still waiting on a couple's choice?",
+  "means": "Photographers often have finished weddings stuck open because couples never choose their album photos, so old work keeps sitting on the desk.",
+  "at": "2026-12-16T16:46:43Z"
+ },
+ {
+  "id": "w261216b04",
+  "lane": "pain",
+  "text": "Cleaning companies in Glasgow dread the message saying a scratch on the dining table was not there before the cleaner came.\n\nYour cleaner says it was already there, and the customer says it was not.\n\nHow often has a customer blamed your team for damage this year?",
+  "long": "For a cleaning company in Glasgow, the worst message of the week is a customer saying the dining table has a scratch that was not there before your cleaner arrived.\n\nYour cleaner is sure it was already there, and the customer is just as sure it was not.\n\nNobody took a photo when the cleaner walked in, so all you have to go on is two memories.\n\nPaying for it feels like admitting fault, and refusing can lose you a customer you have looked after for years.\n\nHow often has a customer blamed your team for damage this year?",
+  "means": "A damage complaint with no proof either way leaves the cleaning business owner stuck choosing between their cleaner and their customer.",
+  "at": "2026-12-16T16:46:43Z"
+ },
+ {
+  "id": "w261216b05",
+  "lane": "pain",
+  "text": "Plumbers in Birmingham know what a dead van on a Monday morning does to the whole week.\n\nYour tools and the parts for every job are stuck inside it at the garage, and each waiting customer has to be rung and moved.\n\nHow many working days did you lose to the van last year?",
+  "long": "Plumbers in Birmingham will know what happens to the week when the van refuses to start on a Monday morning.\n\nThe tools are inside it, and so are the parts you bought for the jobs that were meant to happen today.\n\nSo the morning goes on ringing customers to say sorry and find them a day you do not really have.\n\nThe garage cannot tell you when it will be ready, and every day it sits there is a day of work you never get back.\n\nHow many working days did you lose to the van last year?",
+  "means": "For a tradesperson the van holds the whole business, so one breakdown means lost days of work and a morning of apologising to customers.",
+  "at": "2026-12-16T16:46:43Z"
+ },
+ {
+  "id": "w261216b06",
+  "lane": "story",
+  "seed": "S01",
+  "text": "My client runs a property business, and each request that arrives by email now gets matched to the listings by itself.\n\nI fixed their email automation on Make.com in July, and they hired me again in October because the fix held.\n\nFree 15 minute call, link in bio.",
+  "long": "My client runs a property business, and their listings, nearly 2,000 of them, all sit in one spreadsheet.\n\nRequests from people looking for a property come in by email, each with its own beds, baths, budget, pets and location.\n\nNow each request is read the moment it lands, and those details are pulled out without anyone typing them.\n\nThen it is checked against the whole spreadsheet and matched by itself, all built on Make.com, the automation platform.\n\nI fixed their email automation in July, and in October they hired me again to repair the matching, because the first fix held.\n\nIf your enquiries arrive by email and someone copies the details into a sheet before anything else happens, that copying is the first job to hand over.\n\nFree 15 minute call, link in bio.",
+  "means": "A property business no longer types out email requests, because each one is read and matched to listings automatically, and the owner came back for more work.",
+  "at": "2026-12-16T16:46:43Z"
+ },
+ {
+  "id": "w261216b07",
+  "lane": "story",
+  "seed": "S02",
+  "text": "My client runs an interior design business where everyone on the team sends in a report every Friday.\n\nSince August 2025, Make.com has filed each one in Google Drive and sent it on, so nobody gathers them by hand.\n\nFree 15 minute call, link in bio.",
+  "long": "My client runs an interior design business, and every Friday each member of the team sends in a weekly report.\n\nLeft alone, that is a pile of reports someone has to gather up and file by hand at the end of every week.\n\nNow each Friday report is checked as it comes in and filed into Google Drive.\n\nThen it goes on to the rest of the team by itself, all built on Make.com, the automation platform.\n\nIt has been running every Friday since August 2025.\n\nIf your team sends you the same kind of update every week, the gathering and filing is the part nobody needs to do by hand.\n\nFree 15 minute call, link in bio.",
+  "means": "Weekly team reports at a design business are now checked, stored and shared automatically every Friday, so no one spends time collecting them.",
+  "at": "2026-12-16T16:46:43Z"
  }
 ]
