@@ -2692,5 +2692,30 @@
   "song": "Tony Dark Eyes - Do Ma Thing",
   "reel_fb": "w261212a05-reel-fb.mp4",
   "fb_music": "pulse"
+ },
+ {
+  "id": "w261216a01",
+  "ok": true,
+  "news": true,
+  "spec": "844edfbb2ad37e773ee3d72f5d4b079fefb33be7",
+  "slides": 5,
+  "images": [
+   "w261216a01-1.jpg",
+   "w261216a01-2.jpg",
+   "w261216a01-3.jpg",
+   "w261216a01-4.jpg",
+   "w261216a01-5.jpg"
+  ],
+  "why": [],
+  "cover": "news.py",
+  "text": "OpenAI has launched Skydive, so you can tell your Mac what to do by speaking or typing and watch it happen in your apps.\n\nIt sits in the ChatGPT desktop app, and you can step in and steer it while it works.\n\nIn the UK it is only on the Business Premium plan for now, OpenAI says.",
+  "at": 1797399927,
+  "reel": "w261216a01-reel.mp4",
+  "reel_sheet": "w261216a01-reel-sheet.jpg",
+  "reel_s": 18.5,
+  "audio_id": "607917953812167",
+  "song": "Dhruv Goel - The Simple Life",
+  "reel_fb": "w261216a01-reel-fb.mp4",
+  "fb_music": "pulse"
  }
 ]
