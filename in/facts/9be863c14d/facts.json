@@ -1,0 +1,35 @@
+{
+ "key": "9be863c14d",
+ "url": "https://x.com/AnthropicAI/status/2132907661876142081",
+ "by": "Anthropic",
+ "title": "New from the Anthropic Institute: How teams of agents are changing the nature of research at Anthropic.\n\nSince late 2025, the number of hour",
+ "kind": "news",
+ "viral": true,
+ "at": "2026-12-16T07:24:31.547795+00:00",
+ "source": {
+  "type": "x",
+  "id": "2132907661876142081",
+  "url": "https://x.com/AnthropicAI/status/2132907661876142081",
+  "name": "Anthropic",
+  "handle": "AnthropicAI",
+  "verified": true,
+  "followers": 2112542,
+  "text": "New from the Anthropic Institute: How teams of agents are changing the nature of research at Anthropic.\n\nSince late 2025, the number of hours worked by AI agents at Anthropic has increased around 500-fold. Our median researcher works with up to 10 agents at once; 38% of agents work in teams of 100 or more.\n\nThe expansion of agent teams has dramatically changed the nature of our research work. 99% of our public internal messages are now written to or by an agent. And we’re often able to make progress on hard research tasks by increasing the number of agents that tackle a task at once.\n\nIn this report, we describe these changes in more detail. We also offer a first look at how teams of agents might begin to change scientific discovery in some very similar ways—and at some of the safety and security implications that these teams of agents carry with them.",
+  "date": "Tue Dec 15 18:36:28 +0000 2026",
+  "likes": 4745,
+  "views": 1011108,
+  "replies": 405,
+  "has_video": false,
+  "avatar": "src-avatar.jpg",
+  "image": null
+ },
+ "reactions": [],
+ "quotes": [],
+ "linked": {
+  "url": "https://www.anthropic.com/institute/scaling-agents",
+  "title": "Evidence from scaling agents at Anthropic \\ Anthropic",
+  "text": "Published Dec 15, 2026 Team The Anthropic Institute 01 Agents at work at Anthropic Claude is doing more and more of the work at Anthropic. It is accelerating our AI research and development (R&D), as we’ve written about before , as well as our product development, early forays into scientific research, and much else. In each of these domains, we’re working with agent teams : many instances of Claude that carry out tasks largely by coordinating among themselves. In this post, we describe in more detail how important these teams are at Anthropic, and what it’s like to work with them. In particular, we find that scaling up agent teams offers a predictable way of improving AI capabilities, which we measure with a “team scaling factor.” We also see early evidence that these teams could have promising implications for scientific research and discovery much more widely. In more detail, we find that: Agents now substantially outnumber employees at Anthropic. By October 2026, our most-used internal agent platform had about 43,000 agents running at any one time, compared with about 5,300 employees. About three-quarters of agents now work in teams of 10 or more. A growing share of agent work is long-running and open-ended. From March to October, work that would take a person a workweek or more grew from 4% to about 70% of agents’ output. Work with no clear specification also grew, from 5% to 41% of sessions in which agents successfully collaborated with people. The main benefit of larger agent teams is that they allow researchers to complete tasks more quickly. We can use a “team scaling factor” to measure how much faster a larger agent team reaches a given level of performance than a smaller team does. Across many tests modeled on AI R&D, engineering, math, and science tasks, we find that larger teams reach that level many times faster for only a little more computing power. With enough time, however, smaller teams can eventually match the performance of larger ones. Early tests suggest that larger agent teams can also speed up work in sciences beyond AI. In a test modeled on early drug development research with our life sciences partners, a team of 100 agents matched the predicted antibody design quality of a team of 10 in about half the time. Agents at work at Anthropic Agents do much of the work at Anthropic. We previously reported that agents author over 90% of the changes merged (accepted) into our main codebase, and that the code merged per contributor per day in the second quarter of 2026 was about eight times the average before 2025. We use large agent teams for a very wide range of work, including setting a team of 1,000 agents on the task of formalizing a mathematical proof of Fermat’s Last Theorem in 30 hours. It’s perhaps easiest to see the effect of agent teams in our AI R&D work. In August, Claude led 26% of our AI R&D , up from under 1% in February. As one measure of our research progress, we can look at the quality of our models, as reflected in the Anthropic Epoch Capabilities Index (AECI), which combines many benchmarks into a composite score. On the AECI, Claude has improved more than twice as quickly since late 2025 as in the years before. This coincides with a 500-fold increase in the hours of agent work, but with only an on-trend increase in employee headcount. As we describe below, agents have become essential to our work. Employees and agent hours, relative to fall 2025 Agent hours Agent hours in teams of 10 or more Employees Capability score (AECI) 2.2× above trend Released models Internal models Figure 1: Employee count and agent hours through fall 2026, relative to fall 2025 (first), and Anthropic Epoch Capabilities Index (AECI) scores for 21 Claude models, 2024 to 2026 (second; hollow dots are internal models). The dashed line counts only the hours of agents in teams of 10 or more, from May, relative to all agent hours in October 2025. The employee trend is fitted to the counts on September 30, 2025, and Sept",
+  "og_image": "page-og.jpg"
+ },
+ "query": "Anthropic Institute teams since:2026-12-13 -filter:replies lang:en"
+}
