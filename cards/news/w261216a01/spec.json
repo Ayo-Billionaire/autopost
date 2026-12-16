@@ -1,0 +1,56 @@
+{
+ "id": "w261216a01",
+ "format": "drop",
+ "send_test": "wait, you can just talk to your Mac now?",
+ "sources": {
+  "announcement": "https://openai.com/index/meet-skydive",
+  "avstorm_post": "https://x.com/avstorm/status/2132552542735274419"
+ },
+ "attempt": 1,
+ "slides": [
+  {
+   "type": "cover",
+   "image": "page-og.png",
+   "fit": "contain",
+   "badges": [],
+   "headline": "OpenAI's new Skydive lets you tell your Mac what to do.",
+   "accent": ["tell your Mac"],
+   "size": 88
+  },
+  {
+   "type": "receipt",
+   "line": "Here's who can use it today.",
+   "accent": ["use it today"],
+   "url": "https://openai.com/index/meet-skydive",
+   "target": "We’re rolling out Skydive today in the ChatGPT desktop app for macOS to all Pro users outside of the European Economic Area, United Kingdom, and Switzerland, and all Business Premium users globally.",
+   "site": "openai.com"
+  },
+  {
+   "type": "receipt",
+   "line": "And you can stop it at any moment.",
+   "accent": ["stop it"],
+   "url": "https://openai.com/index/meet-skydive",
+   "target": "You can stop and exit Skydive immediately at any time by clicking the on-screen stop button, hitting the escape key twice, or using the same keyboard shortcut for starting a session.",
+   "site": "openai.com"
+  },
+  {
+   "type": "tweet",
+   "line": "People were already sharing the launch video that day.",
+   "accent": ["launch video"],
+   "tweet": {
+    "name": "Andreas Storm",
+    "handle": "avstorm",
+    "avatar": "r0-avatar.jpg",
+    "verified": false,
+    "text": "OpenAI has introduced Skydive",
+    "date": "7:05 PM · Dec 14, 2026",
+    "likes": 175,
+    "views": 6298,
+    "image": "r0-img.jpg"
+   }
+  },
+  {
+   "type": "follow"
+  }
+ ]
+}
