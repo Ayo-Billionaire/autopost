@@ -3,6 +3,12 @@ export const LANES = ["motivation", "lesson", "builder", "opinion", "news", "ses
 // Ayo 2026-12-11 ("every post looked like it was written to developers"): posts are for small business owners. pain = one owner pain in
 // their words, fix = one simple thing they can do today, story = a real client story from an S seed. No developer topics in any lane.
 const OWNER_ONLY = ["pain", "fix"];
+// Ayo 2026-12-16 (LinkedIn + Threads audit): every pain and fix post opens on one kind of owner and a place in the US, UK or Europe,
+// so an owner there sees it is for them, and ends on a how many / how much / how often / how long question about their own business.
+export const OWNER_RX = /\b(?:bakery|bakeries|bakers?|cake makers?|caf[eé]s?|coffee shops?|restaurants?|takeaways?|caterers?|food trucks?|salons?|hairdressers?|barbers?|barber shops?|nail techs?|beauticians?|spas?|cleaning (?:business|businesses|company|companies|firms?)|cleaners|window cleaners|plumbers?|electricians?|builders?|roofers?|joiners?|carpenters?|decorators?|painters?|landscapers?|gardeners?|tradespeople|trades businesses|handymen|handyman|florists?|handmade sellers?|makers?|candle makers?|jewellers?|crafters?|online shops?|shop owners?|boutiques?|market traders?|stallholders?|sellers?|clinics?|dentists?|physios?|physiotherapists?|therapists?|counsellors?|vets?|coaches|consultants?|tutors?|photographers?|wedding planners?|letting agents?|estate agents?|landlords?|property managers?|gyms?|personal trainers?|fitness studios?|yoga studios?|dog groomers?|pet groomers?|mechanics?|garages?|accountants?|bookkeepers?|removal firms?|movers|childminders?|nurser(?:y|ies)|driving instructors?)\b/i;
+export const PLACE_RX = /\b(?:UK|US|USA|America|American|Britain|British|England|Scotland|Wales|Ireland|London|Manchester|Birmingham|Leeds|Liverpool|Bristol|Glasgow|Edinburgh|Cardiff|Belfast|Sheffield|Newcastle|Nottingham|Leicester|Brighton|Dublin|Texas|Florida|California|New York|New Jersey|Ohio|Georgia|Arizona|Colorado|Illinois|Chicago|Atlanta|Houston|Dallas|Austin|Miami|Denver|Phoenix|Seattle|Boston|Los Angeles|San Diego|Nashville|Charlotte|Europe|Germany|Berlin|Munich|France|Paris|Netherlands|Amsterdam|Rotterdam|Belgium|Brussels|Spain|Madrid|Barcelona|Portugal|Lisbon|Italy|Milan|Rome|Sweden|Stockholm|Denmark|Copenhagen|Norway|Oslo|Finland|Austria|Vienna|Switzerland|Zurich|Poland|Warsaw)\b/;
+export const ownerOpening = (t) => { const first = String(t || "").split("\n\n")[0]; return OWNER_RX.test(first) && PLACE_RX.test(first); };
+export const COST_Q = /\b(?:how (?:many|much|often|long)|what (?:does|did|do) (?:it|that|this) cost)\b/i;
 const DEV = /\b(?:APIs?|SDKs?|CLIs?|Claude Code|Codex|MCP|GitHub|repos?|repositor(?:y|ies)|deploy\w*|test scripts?|automated tests?|unit tests?|databases?|webhooks?|LLMs?|JSON|endpoints?|coding|coders?|developers?|devs|source code|codebase|code base|open source|release notes|changelog|version \d|v\d+(?:\.\d+)+|\d+\.\d+\.\d+|AI agents?|agent teammates?|AI models?|model release|benchmarks?|context window|prompt caching|Remote Control|Python|JavaScript|SQL|command line|pull request|bug fix\w*|log files?|scheduled jobs?)\b/i;
 const BANNED = "leverage utilize delve foster streamline robust seamless comprehensive dynamic innovative scalable landscape ecosystem paradigm tapestry realm groundbreaking transformative pivotal crucial meticulous unlock empower harness elevate revolutionize navigate underscore".split(" ");
 const FILLER = /\b(game changer|at the end of the day|needless to say|in today's|move the needle|circle back|that being said|it's important to note|let that sink in|hot take|unpopular opinion|read that again|here's the thing)\b/i;
@@ -65,6 +71,11 @@ export function check(p, { history = [], seedText = null, batch = [], priv = [] 
   for (let i = 0; i + 2 < all.length; i++) if (all.slice(i, i + 3).every((s) => s.split(/\s+/).length <= 5)) bad.push("three short sentences in a row");
   if (all.some((s) => s.split(/\s+/).length > 34)) bad.push("sentence over 34 words");
   const last = all[all.length - 1] || "";
+  if (p.lane === "news") bad.push("news is stopped (Ayo 16 December 2026): write pain, fix or story");
+  if (OWNER_ONLY.includes(p.lane)) {
+    if (!ownerOpening(t)) bad.push("first paragraph must name one kind of owner and a place in the US, UK or Europe (Ayo 16 December 2026)");
+    if (!/\?["')]?$/.test(last) || !COST_Q.test(last)) bad.push("end on a how many, how much, how often or how long question (Ayo 16 December 2026)");
+  }
   // Ayo 2026-12-11: a question a person would naturally ask may end a post; the Ask: line ban stays
   if (p.lane === "motivation" || p.lane === "opinion" || OWNER_ONLY.includes(p.lane)) {
     const claim = t.match(/\b(?:I|we|my|our)\b[^.]{0,40}\b(?:built|saw|found|told|asked|lost|earned|made|had|was|were|worked|tested|checked|learned|learnt|watched|spoke|met|paid|charged|hired|fired|started|quit|closed|won|signed|read|wrote|spent|said|did|went|got)\b/);
@@ -89,7 +100,7 @@ export // Ayo 2026-12-11: same story at each slot on all five, short on X and Th
 // The long version passes every rule of the short one except the X length and the 4 paragraph cap.
 function checkLong(p, { seedText = null, priv = [] } = {}) {
   if (typeof p.long !== "string" || !p.long.trim()) return ["no long version"];
-  const r = check({ ...p, text: p.long }, { seedText, priv }).filter((w) => !/^too long for X|^more than 4 paragraphs/.test(w));
+  const r = check({ ...p, text: p.long }, { seedText, priv }).filter((w) => !/^too long for X|^more than 4 paragraphs|^first paragraph must name/.test(w));
   if (p.long.split("\n\n").length > 8) r.push("long version over 8 paragraphs");
   if (p.long.length < p.text.length * 1.3) r.push("long version is not longer than the short one");
   return r;
