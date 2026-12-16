@@ -1,55 +1,5 @@
 [
  {
-  "id": "w261128a09",
-  "lane": "buyers",
-  "seed": "R26112603",
-  "text": "In 13 of 190 public reviews of automation builders, the buyer said the builder went beyond the order.\n\nThat meant help outside the agreed work or more hours than were billed, so when you compare builders, look for moments like these in what their buyers wrote.",
-  "means": "Buyers notice extra effort beyond the agreed job, so look for signs of it in reviews when picking someone to build for you.",
-  "at": "2026-11-28T04:43:46Z"
- },
- {
-  "id": "w261128b01",
-  "lane": "motivation",
-  "text": "When a helper makes a mistake with a customer, ask them what happened before you say what you think.\n\nYou learn the real cause, and they keep telling you the truth the next time something goes wrong.",
-  "means": "Hear the full story from staff before reacting to an error, so you fix the actual cause and people stay honest with you.",
-  "at": "2026-11-28T16:44:33Z"
- },
- {
-  "id": "w261128b02",
-  "lane": "motivation",
-  "text": "Not knowing how to write a sales email is a gap you can close with practice, not a reason to wait for a partner who can.\n\nWrite one every day this week and send the best one to a real customer.",
-  "means": "Selling is learnable, so stop waiting for someone else to do it and practise writing offers until one is good enough to send.",
-  "at": "2026-11-28T16:44:33Z"
- },
- {
-  "id": "w261128b03",
-  "lane": "motivation",
-  "text": "Without referrals, finding customers one message at a time feels slow, but slow still fills a diary.\n\nSend a few personal messages each morning and let the referrals grow out of the people who say yes.",
-  "means": "When the easy route to customers is not open yet, take the slow route daily instead of waiting for word of mouth.",
-  "at": "2026-11-28T16:44:33Z"
- },
- {
-  "id": "w261128b04",
-  "lane": "motivation",
-  "text": "A slow week is the worst week to stop following up, because the messages you send now are what fill your diary next month.",
-  "means": "Quiet periods tempt you to ease off, but outreach done during them is exactly what prevents the next quiet period.",
-  "at": "2026-11-28T16:44:33Z"
- },
- {
-  "id": "w261128b05",
-  "lane": "motivation",
-  "text": "Let a customer who leaves for a cheaper rival go politely and thank them for the work.\n\nA kind goodbye makes it easy for them to come back when the cheaper option lets them down.",
-  "means": "Losing a customer on price is not the end, so part on good terms and leave the door open for their return.",
-  "at": "2026-11-28T16:44:33Z"
- },
- {
-  "id": "w261128b06",
-  "lane": "motivation",
-  "text": "Write your next quote as though you expect a yes, with a start date and the first step already in it.\n\nA quote that sounds like an apology invites the customer to bargain.",
-  "means": "Confident quotes that assume the job is going ahead get fewer haggles than nervous ones, so include dates and next steps.",
-  "at": "2026-11-28T16:44:33Z"
- },
- {
   "id": "w261128b07",
   "lane": "motivation",
   "text": "You will never feel ready to chase an unpaid invoice, so send the reminder before you think about it for too long.\n\nKeep it short and say the amount and the date it was due.",
@@ -1572,5 +1522,62 @@
   "long": "Claude posted on X that you can now make your own home screen widgets with it, the small panels that sit among the apps on your phone.\n\nYou describe in plain words what you want the panel to show, and Claude builds it for you.\n\nA widget can pull from an app you have connected to Claude, and it stays up to date on its own.\n\nClaude's own example was notes for your next meeting, so for an owner those details could sit on the first screen of the phone without opening anything.\n\nIt is a beta for now, on iOS and Android, and the post did not mention a price.",
   "means": "Owners can ask Claude for a small phone screen panel that shows details from a connected app, like upcoming meeting notes, and refreshes by itself.",
   "at": "2026-12-15T16:42:32Z"
+ },
+ {
+  "id": "w261216a01",
+  "lane": "news",
+  "url": "https://openai.com/index/meet-skydive",
+  "text": "OpenAI has launched Skydive, so you can tell your Mac what to do by speaking or typing and watch it happen in your apps.\n\nIt sits in the ChatGPT desktop app, and you can step in and steer it while it works.\n\nIn the UK it is only on the Business Premium plan for now, OpenAI says.",
+  "long": "OpenAI has launched Skydive, a new way to use your computer by telling it what you want in plain words.\n\nYou speak or type the job, and Skydive clicks, types and moves through the apps on your screen while you watch.\n\nYou can give it feedback as it goes, or stop it and send it in a different direction.\n\nOpenAI says it works more than ten times faster than the way ChatGPT could already work on your screen.\n\nIt lives in the ChatGPT desktop app for Mac, behind a new icon in the bottom left corner beside your profile.\n\nIt is rolling out to Pro users outside the UK, Switzerland and the European Economic Area, and to Business Premium users everywhere.\n\nOpenAI says Windows, and Pro users in those places, will get it soon, and the page gives no price.",
+  "means": "On a Mac with the right ChatGPT plan, an owner can say a task out loud and watch ChatGPT carry it out across their apps.",
+  "at": "2026-12-16T04:44:35Z"
+ },
+ {
+  "id": "w261216a02",
+  "lane": "fix",
+  "text": "Record a voicemail greeting that says when you will ring back and where people can book without you.\n\nCallers in a hurry book themselves instead of ringing the next business on their list, and the rest know a call is coming.\n\nHow do people book with you when you cannot pick up?",
+  "long": "Record a new voicemail greeting today, because the one your phone came with tells a caller nothing.\n\nSay that you are with a customer, then say when you will ring back and where they can book without waiting for you.\n\nKeep it short, so people hear the booking part before they hang up.\n\nA caller in a hurry then books straight away instead of ringing whoever is next on their list.\n\nEveryone else knows a call is coming, so they are far less likely to try another business while they wait.\n\nHow do people book with you when you cannot pick up?",
+  "means": "A missed call does not have to become a lost customer if your recorded message points people to booking on their own.",
+  "at": "2026-12-16T04:44:35Z"
+ },
+ {
+  "id": "w261216a03",
+  "lane": "fix",
+  "text": "Pick one morning a week to photograph all your new stock by the brightest window you have.\n\nThe colours come out true, and every new piece goes on sale that same day instead of waiting for a sunny afternoon.\n\nWhen do you usually get your product photos done?",
+  "long": "Pick one morning a week to photograph every new piece of stock, by the brightest window you have.\n\nDaylight from a window shows colours much closer to how they look in your hand, which a kitchen bulb at night does not.\n\nSet up once with a plain sheet behind and a white card opposite the window to bounce the light back, then shoot the whole lot in one go.\n\nEvery new piece can go on sale the same day, rather than sitting in a box until you find a bright afternoon.\n\nBuyers also get fewer surprises when the parcel arrives, because the colour on the screen matches the colour in the box.\n\nWhen do you usually get your product photos done?",
+  "means": "Batch your product photos into a single daylight session each week so listings go live quickly and look like the real thing.",
+  "at": "2026-12-16T04:44:35Z"
+ },
+ {
+  "id": "w261216a04",
+  "lane": "fix",
+  "text": "Keep a notebook by the till for every breakage and every little extra you give away, written on the day.\n\nWhen you count the shelves at the end of the year, most of the gap with the till is already explained.\n\nWhat leaves your shelves without going through the till?",
+  "long": "Keep a cheap notebook by the till, just for stock that leaves the shop without being sold.\n\nWrite in it every breakage and every little extra you give a regular, on the day it happens.\n\nIt takes a few seconds each time, and nobody has to remember anything weeks later.\n\nWhen you count the shelves at the end of the year, most of the gap with the till is already explained.\n\nYou also see in black and white what those small extras cost you, so you can decide whether they are worth it.\n\nWhat leaves your shelves without ever going through the till?",
+  "means": "Noting unsold stock as it goes makes the yearly stock count add up and shows the real cost of freebies and damage.",
+  "at": "2026-12-16T04:44:35Z"
+ },
+ {
+  "id": "w261216a05",
+  "lane": "fix",
+  "text": "Write a price for two on the sign at your stall, right beside the price for one.\n\nWhen someone holding two pieces asks what you can do, the answer is already there, and it is a deal you chose while you were calm.\n\nWhat do you offer people who buy more than one?",
+  "long": "Write a price for two on the sign at your stall, right beside the price for one.\n\nWork it out at home, where you can check it still leaves you a fair amount on each piece.\n\nWhen someone holding two pieces asks what you can do on the price, you point at the sign.\n\nThe answer is a deal you settled on calmly, rather than a number you make up with their money in front of you.\n\nSome people who came for one will pick up a second once they see the saving written down.\n\nWhat do you offer people who buy more than one?",
+  "means": "Decide your discount for buying more before market day, so haggling at the stall gets a ready answer that still pays you.",
+  "at": "2026-12-16T04:44:35Z"
+ },
+ {
+  "id": "w261216a06",
+  "lane": "fix",
+  "text": "Ask each supplier this week which day they close for the holidays and which day they open again.\n\nThen you can order enough to last until they are back, instead of finding out from an automatic reply when the shelf is bare.\n\nWhich supplier would you miss most over the break?",
+  "long": "Ask each of your suppliers this week which day they close for the holidays and which day they open again.\n\nWrite the dates on the calendar you look at every day, next to what each supplier sends you.\n\nThen work out how much of each item you sell in that gap, and place the order before they shut.\n\nYou stop finding out from an automatic reply when the shelf is already bare and buyers are asking.\n\nIt also shows you which supplier you depend on most, which is worth knowing before anything goes wrong.\n\nWhich supplier would leave you shortest if they shut without warning?",
+  "means": "Find out supplier closing and reopening dates now and order ahead, so you are not left without stock over the break.",
+  "at": "2026-12-16T04:44:35Z"
+ },
+ {
+  "id": "w261216a07",
+  "lane": "fix",
+  "text": "Attach a bright tag to every piece of clothing you post, and say returns are only accepted with it still on.\n\nBuyers can still try things on at home, but anyone hoping to wear it once and send it back knows it will not work.\n\nWhat does your returns policy say about worn clothes?",
+  "long": "Attach a bright tag to every piece of clothing you post, fixed so it cannot come off without being cut.\n\nSay in the listing, and on a card in the parcel, that returns are accepted only with that tag still attached.\n\nBuyers can still try things on at home and send back whatever does not fit.\n\nBut anyone planning to wear it to one party and return it knows before they order that it will not work.\n\nWhen a piece comes back with the tag cut off, you point to the line they read before buying, and the conversation is short.\n\nWhat does your returns policy say about worn clothes?",
+  "means": "A tag that must stay on lets honest buyers try clothes at home while stopping people who wear an item once and return it.",
+  "at": "2026-12-16T04:44:35Z"
  }
 ]
