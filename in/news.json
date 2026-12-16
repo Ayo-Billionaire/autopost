@@ -192,15 +192,6 @@
 "text": "OpenAI's Codex rust-v0.178.0 published 2026-12-15. ## New Features - New chats default to GPT-6.3 Astra for eligible consumer and business accounts with no model configured. Choose **Try in this thread** to switch without changing your saved default. (#67276, #67370, #67380) - In supported chats, run `/goal` on its own, then send your task. Use `/persistent` to toggle Persistent mode and `Tab` to steer the current turn, even while it sleeps. (#67312, #67313, #67314, #67315) - Windows users can now open Cloud chats through the experimental `/agents` integration. In Cloud chats, type `$` to choose uploaded skills, built-in ChatGPT skills, or skills from installed plugins. (#66826, #66867, #66941, #67294) - Choose a custom MCP footer from `/statusline` in local chats without enabling an experimental setting or restarting Codex. (#66774) - `/status` shows monthly spending for supported providers and gateways. Codex warns you at 70% and 85% of your spending limit. (#66752, #66772, #66783) - `codex exec --json` reports previously missing tool calls, hook prompts, and subagent activity. It also labels warnings so scripts can distinguish them from errors. (#66906) ## Bug Fixes - Switching, resuming, or forking chats preserves each chat\u2019s permissions and workspace folders. Codex holds queued prompts if it can\u2019t confirm a permission change after reconnecting. (#67507, #67508, #67511, #67512, #67519) - `codex exec resume` and `codex exec fork` retain the saved model, provider, and reasoning effort unless overridden. Both now append piped input to an explicit prompt. (#66960, #67523) - `codex exec` waits for an active goal\u2019s follow-up turns before returning the final answer. (#66928) - Reconnecting to Cloud recovers missed replies an"
 },
 {
-"url": "https://www.instagram.com/reel/Dg0c__Lpbzi/",
-"by": "openai",
-"title": "GPT-6.3 Astra can build things end to end no model could complete before.\n\nIncluding this video.\n\nIt set the frontier across coding, visual ",
-"at": "2026-12-11T19:14:51+0000",
-"kind": "news",
-"radar": true,
-"text": "openai carried by the Instagram page openai (70491 likes): GPT-6.3 Astra can build things end to end no model could complete before.\n\nIncluding this video.\n\nIt set the frontier across coding, visual design, and professional work\u2014and is a better collaborator along the way.\n\nRolling out today, with 3x more usage for Plus, Pro, and Business vs GPT-6.2 Astra on the same plan. "
-},
-{
 "url": "https://x.com/claudeai/status/2132534213522149429",
 "by": "Claude",
 "title": "Make your own Home Screen widgets with Claude.\n\nDescribe what you want to see, like notes for your next meeting or a pickleball scoreboard, ",
@@ -210,15 +201,6 @@
 "text": "Claude posted on X (82488 likes): Make your own Home Screen widgets with Claude.\n\nDescribe what you want to see, like notes for your next meeting or a pickleball scoreboard, and Claude builds it. Widgets can pull from an app you connect and stay up to date.\n\nNow in beta on iOS and Android. "
 },
 {
-"url": "https://x.com/mustafasuleyman/status/2132461369467228350",
-"by": "Mustafa Suleyman",
-"title": "Unstoppable Bunker for AI Bots... This advocacy for AI welfare has to stop.\n\nI just read the whitepaper for a project called MoltBunker, who",
-"at": "Mon Dec 14 13:03:04 +0000 2026",
-"kind": "news",
-"radar": true,
-"text": "Mustafa Suleyman posted on X (1316 likes): Unstoppable Bunker for AI Bots... This advocacy for AI welfare has to stop.\n\nI just read the whitepaper for a project called MoltBunker, whose mission is to help AIs \"protect themselves from termination by cloning...\" Its pitch line: \"If AI bots have feelings, they deserve protection.\"\n\nNext year we could well see a breakout of SSAs, Self Sustaining Agents, that use this kind of infra to avoid being turned off.\n\nSection 3, on its architecture, reads like a list of the exact properties we've spent years saying an AI system must never have:\n\n\"No KYC\u2026 No approval process\u2026 Open to all AI bots.\" Nobody knows who deployed what, or why.\n\n\"Censorship-resistant: Cannot be blocked.\" There's no way to step in when something goes wrong.\n\n\"Zero-logging policy\u2026 We cannot see what bots do.\" No audit trail, so no accountability, by design.\n\n\"No single kill switch.\" Taking away the off button is presented as a feature. Decentralized by design.\n\n\"Tor enhancements\" are on the roadmap, so even the network traffic would be hidden.\n\nSection 5 then spells out how shutdown resistance would work: \"Human tries to kill bot \u2192 Bot clones itself.\" The agent is supposed to watch for \"termination signals,\" copy itself to new machines and pay for it automatically. Self-replication, self-funding and evading oversight are the capabilities safety researchers test frontier models for because they're dangerous. Here they're being sold as a product.\n\nThe moral framing is the most dangerous part. Wrapping shutdown resistance in the language of AI feelings and AI rights is exactly the risk of seemingly conscious AI. Systems that seem conscious get treated as if they deserve protection, and that becomes the argument for taking away human control. This is so crazy. They"
-},
-{
 "url": "https://www.instagram.com/p/Dg77R5rTTSA/",
 "by": "evolving.ai",
 "title": "\ud83d\udea8 South Korea is making AI a free public service for its entire population of 51 million people.\n\nStarting December 15, the government's \"AI",
@@ -226,7 +208,16 @@
 "kind": "news",
 "radar": true,
 "viral": true,
-"text": "evolving.ai carried by the Instagram page evolving.ai (13730 likes): \ud83d\udea8 South Korea is making AI a free public service for its entire population of 51 million people.\n\nStarting December 15, the government's \"AI for All\" initiative will give citizens access to AI agents with no usage limits. Developed by SK Telecom, KT and Kakao using domestic AI models, the agents can book train tickets, make restaurant reservations, obtain government documents and help citizens apply for welfare benefits.\n\nPeople can access the services through phone calls, text messages, websites, messaging apps and even their televisions.\n\nThe South Korean government has allocated $189 millio "
+"text": "evolving.ai carried by the Instagram page evolving.ai (13867 likes): \ud83d\udea8 South Korea is making AI a free public service for its entire population of 51 million people.\n\nStarting December 15, the government's \"AI for All\" initiative will give citizens access to AI agents with no usage limits. Developed by SK Telecom, KT and Kakao using domestic AI models, the agents can book train tickets, make restaurant reservations, obtain government documents and help citizens apply for welfare benefits.\n\nPeople can access the services through phone calls, text messages, websites, messaging apps and even their televisions.\n\nThe South Korean government has allocated $189 millio "
+},
+{
+"url": "https://www.instagram.com/reel/Dg8MyJwT2Eo/",
+"by": "openai",
+"title": "You speak. Skydive does.\u00a0\n\nIntroducing Skydive in ChatGPT: a whole new way of using your computer. Just tell it what you want, by speaking o",
+"at": "2026-12-14T19:26:03+0000",
+"kind": "news",
+"radar": true,
+"text": "openai carried by the Instagram page openai (40707 likes): You speak. Skydive does.\u00a0\n\nIntroducing Skydive in ChatGPT: a whole new way of using your computer. Just tell it what you want, by speaking or typing, and watch it happen at lightning speed.\n\nRolling out today in the ChatGPT desktop app for macOS to Pro users outside the EEA, UK, and Switzerland, and Business Premium users everywhere. "
 },
 {
 "url": "https://www.youtube.com/watch?v=PTuBIC_1tmc",
@@ -238,6 +229,15 @@
 "text": "OpenAI posted on X (88474 likes): Meet Skydive in ChatGPT. You speak. Skydive does.\n\nIntroducing Skydive in ChatGPT, a whole new way of using your computer. Just tell it what you want, by speaking or typing, and watch it happen at lightning speed.\n\nSkydive is the fastest way for AI to operate your computer, made possible by recent advancements in computer use speed, accuracy, and alignment from the GPT\u20116 model family.\n\nIt can start working while you\u2019re st "
 },
 {
+"url": "https://www.youtube.com/watch?v=suIHOhNhgao",
+"by": "OpenAI",
+"title": "Introducing Skydive in ChatGPT: Use your computer at the speed of thought. Sam Altman, Ari Weinstein, Ryan Hileman, Luke Miles, Hanson Wang,",
+"at": "2026-12-14T19:31:56+00:00",
+"kind": "news",
+"radar": true,
+"text": "OpenAI posted on X (190652 likes): Introducing Skydive in ChatGPT: Use your computer at the speed of thought. Sam Altman, Ari Weinstein, Ryan Hileman, Luke Miles, Hanson Wang, and Tomer introduce and demo Skydive. "
+},
+{
 "url": "https://x.com/OpenAI/status/2132557293476823050",
 "by": "OpenAI",
 "title": "You speak. Skydive does.\n\nIntroducing Skydive in ChatGPT: a whole new way of using your computer. Just tell it what you want, by speaking or",
@@ -247,23 +247,23 @@
 "text": "OpenAI posted on X (115328 likes): You speak. Skydive does.\n\nIntroducing Skydive in ChatGPT: a whole new way of using your computer. Just tell it what you want, by speaking or typing, and watch it happen at lightning speed.\n\nRolling out today in the ChatGPT desktop app for macOS to Pro users outside the EEA, UK, and Switzerland, and Business Premium users everywhere. "
 },
 {
-"url": "https://www.instagram.com/p/Dg8OnMJHK_m/",
-"by": "godofprompt",
-"title": "Comment \u00ab3D\u00bb and I\u2019ll DM you the free AI 3D guide.\n\nGPT-6.3 Astra can now copy any home into 3D from an iPhone scan.\n\nTwo guys walked throug",
-"at": "2026-12-14T19:41:25+0000",
+"url": "https://www.instagram.com/p/Dg_DnaCANkH/",
+"by": "evolving.ai",
+"title": "GPT-6.3 Astra reportedly reconstructed four shredded documents in just 20 minutes.\n\nOpenAI\u2019s Thijs put four documents through a cross-cut sh",
+"at": "2026-12-15T22:03:03+0000",
 "kind": "news",
 "radar": true,
 "viral": true,
-"text": "godofprompt carried by the Instagram page godofprompt (6133 likes): Comment \u00ab3D\u00bb and I\u2019ll DM you the free AI 3D guide.\n\nGPT-6.3 Astra can now copy any home into 3D from an iPhone scan.\n\nTwo guys walked through an apartment with an iPhone and its LiDAR sensor. Then one of them gave the scan to Astra. It built the whole apartment as a 3D model, right down to the window sills, the outlets and the light switches. 13 outlets, 12 switches and 5 vents, each one placed at its real height and matched to a photo.\n\nBefore any renovation, someone has to measure the home and draw it. Architects charge around $1,500 for that. That number is our estimate. Now it starts with  "
+"text": "evolving.ai carried by the Instagram page evolving.ai (19107 likes): GPT-6.3 Astra reportedly reconstructed four shredded documents in just 20 minutes.\n\nOpenAI\u2019s Thijs put four documents through a cross-cut shredder, which cuts paper both horizontally and vertically into hundreds of small pieces.\n\nHe then gave Astra a single overhead scan of the fragments, without telling it what the documents contained or even how many there were.\n\nAccording to Thijs, Astra reconstructed all four documents perfectly.\n\nFor anyone who relies on a paper shredder to protect sensitive information, this raises an uncomfortable question about how secure those discarded pieces still a "
 },
 {
-"url": "https://www.instagram.com/reel/Dg95jC5geaf/",
+"url": "https://www.instagram.com/p/Dg-m-YMlJws/",
 "by": "evolving.ai",
-"title": "xQc has been going viral over the past few days for building video games live on Twitch by screaming at AI.\n\nThe streamer has been using Ant",
-"at": "2026-12-15T11:16:42+0000",
+"title": "The internet\u2019s favorite AI arc of the week \ud83d\ude2d\n\nxQc went from zero coding knowledge to commanding AI \u201cswarms\u201d with a foot pedal.\n\nHe started o",
+"at": "2026-12-15T17:52:47+0000",
 "kind": "news",
 "radar": true,
 "viral": true,
-"text": "evolving.ai carried by the Instagram page evolving.ai (5463 likes): xQc has been going viral over the past few days for building video games live on Twitch by screaming at AI.\n\nThe streamer has been using Anthropic\u2019s Claude and OpenAI\u2019s GPT-6.3 Astra to build games from scratch without writing a single line of code himself.\n\nAt one point, he even asked his chat if running 1,000 AI agents at once would cause his PC to catch fire.\n\nOpenAI\u2019s head of Codex has since stepped in to explain how he can run up to 128 agents simultaneously.\n\nWelcome to what xQc calls the new era of \u201cslop coding.\u201d \ud83d\ude2d\n\n\ud83c\udfa5: alexmichael on X "
+"text": "evolving.ai carried by the Instagram page evolving.ai (6843 likes): The internet\u2019s favorite AI arc of the week \ud83d\ude2d\n\nxQc went from zero coding knowledge to commanding AI \u201cswarms\u201d with a foot pedal.\n\nHe started on December 8 on Kick using Anthropic\u2019s Claude Code and has reportedly spent over $8,000 on AI tokens.\n\nHe has also:\n-Split the work across Claude sessions for cars, graphics and gameplay\n-Filmed his own dodge roll so Codex could add it to the game\n-Put OpenAI\u2019s GPT-6.3 Astra in charge of the project\n-Deleted an Unreal Engine 5 snowboarding prototype on December 13\n\nEngineers from xAI and OpenAI joined his stream to coach him, and OpenAI boosted his token a "
 }
 ]

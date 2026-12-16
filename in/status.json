@@ -1,12 +1,12 @@
 {
 "on": true,
 "pool": {
-"pain": 26,
+"pain": 25,
 "fix": 24
 },
-"pool_total": 50,
+"pool_total": 49,
 "booked": 14,
-"next": "2026-12-16T03:00:00Z",
+"next": "2026-12-16T07:00:00Z",
 "missed": [],
 "problems": [
 "X: Buffer connection renewal failed (400 invalid_grant). Reconnect Buffer: POST /buffer/connect",
@@ -279,7 +279,6 @@
 "https://x.com/claudeai/status/2132534213522149429"
 ],
 "recent": [
-"You will not win an argument with a customer about a bill, e",
 "Chase an old quote every morning before you do anything else",
 "n8n 2.49.6 makes the new expression engine give the same res",
 "Give customers one way to reach you and answer it well, rath",
@@ -480,5 +479,5 @@
 "Write a short list of the extra jobs customers ask for on th",
 "Tuck a small card in each order explaining how to look after"
 ],
-"at": "2026-12-16T01:24:37.013Z"
+"at": "2026-12-16T04:24:24.778Z"
 }
