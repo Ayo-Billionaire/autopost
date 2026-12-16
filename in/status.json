@@ -1,12 +1,14 @@
 {
 "on": true,
-"pool": {},
-"pool_total": 0,
+"pool": {
+"fix": 4,
+"pain": 7
+},
+"pool_total": 11,
 "booked": 14,
-"next": "2026-12-16T19:00:00Z",
+"next": "2026-12-16T23:00:00Z",
 "missed": [],
 "problems": [
-"only 14 posts in hand, under 3 days",
 "X: Buffer connection renewal failed (400 invalid_grant). Reconnect Buffer: POST /buffer/connect"
 ],
 "rejected": [
@@ -276,18 +278,6 @@
 "https://openai.com/index/meet-skydive"
 ],
 "recent": [
-"There will never be a quiet month to raise your prices.\n\nTel",
-"When an n8n step is only an HTTP call to an image or AI mode",
-"Make.com now has a plugin for Claude, so you describe a regu",
-"Never let AI describe your business as the largest or the mo",
-"Choose one AI assistant for your whole business and learn it",
-"Of 11 public reviews that gave an automation seller 4 or low",
-"You will not win an argument with a customer about a bill, e",
-"n8n 2.49.6 makes the new expression engine give the same res",
-"Put your working hours in the first email you send any new c",
-"When you ask an AI to redo a draft, give it every correction",
-"Hand a new helper a whole job from start to finish, not just",
-"Across 190 reviews that buyers left for automation builders,",
 "Nobody has to give you permission to charge for the help peo",
 "Telling Claude Opus to avoid a generic look only swaps one d",
 "Quote a fixed price for the job rather than an hourly rate, ",
@@ -425,7 +415,30 @@
 "Wedding photographers in Colorado know the couple who got th",
 "Cleaning companies in Glasgow dread the message saying a scr",
 "You have not had a proper day off in months, because nobody ",
-"Put your payment terms on the quote, so the customer agrees "
+"Put your payment terms on the quote, so the customer agrees ",
+"My client runs a property business, and each request that ar",
+"Plumbers in Birmingham know what a dead van on a Monday morn",
+"Electricians in Manchester know the job that stops twenty mi",
+"My client runs an interior design business where everyone on",
+"Cleaning companies in Glasgow dread the message saying a scr",
+"If you run a physio clinic in Texas, the last patient leaves",
+"Bakery owners in Chicago know the customer who asks if the c",
+"Estate agents in Bristol, ring every seller on the same afte",
+"Coaches in Atlanta, end each session by agreeing one thing y",
+"Barbers in Leeds, keep the wax and shampoo you use on client",
+"Personal trainers in San Diego, photograph and measure each ",
+"If you run a physio clinic in Texas, the last patient leaves",
+"Offer to book the next appointment while the customer is sti",
+"Update your opening hours for the holidays on your Google li",
+"Cleaning companies in Glasgow dread the message saying a scr",
+"By half past three in December the daylight has gone, and th",
+"Put a coloured card on the shelf behind the last few of each",
+"You have not had a proper day off in months, because nobody ",
+"You arrive to clean the kitchen you quoted for, and the cust",
+"Print a payment link as a code customers can scan, and tape ",
+"If you are a photographer in Amsterdam, every wedding ends w",
+"Handmade sellers in Austin know the feeling of finding your ",
+"Salon owners in Miami know the client with a photo of icy pl"
 ],
-"at": "2026-12-16T16:57:49.904Z"
+"at": "2026-12-16T19:24:45.190Z"
 }

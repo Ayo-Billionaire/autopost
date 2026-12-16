@@ -192,12 +192,12 @@
 "text": "He Built a Company With Manus and Sold It at 16. Introducing Manus 2.0 Customer Stories \u00b7 Tuesday, December 08 He Built a Company With Manus and Sold It at 16 Yuvraj Agarwala sold his first company when he was 16, about two months after he started the project. He never meant to sell it\u2014he was building it for a company he planned to start someday, and the buyer turned out to be his boss. He had been trying to build things since he was 12. The first attempt came out of a bad year for his family. In 2020, his father\u2019s business in Guwahati, a smaller city in India\u2019s northeast, went bankrupt. Yuvraj wanted to understand how money moves, so he opened a brokerage account with $100 and started trading. It also gave him something to talk about with his dad, who was always working. By the time he left home at 14 for high school in Bangalore, he had grown the account to about $1,200. Many of his new classmates\u2019 parents had built billion-dollar companies, and Yuvraj wanted to learn how they did it. At 15, he and a friend started The Millionaires Podcast and booked those parents as their first guests. \ufeff Yuvraj in the studio for The Millionaires Podcast. The interviews turned into work. Guests invited him to their companies, and he ended up running marketing for several of them. Agencies had been charging those companies a lot for video production, so Yuvraj hired a team of students in Africa, where labor cost even less than in India, and undercut them. He also taught himself enough chemistry and mycology to try turning plastic waste into mushroom-based material through Mycogenesis, a venture incubated by StartupYou, but the numbers never worked. \u201cMost of my ventures failed,\u201d he said. The one that worked started with another podcast interview. His guest was the founder of Clancy, a c"
 },
 {
-"url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.348",
+"url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.349",
 "by": "Claude Code",
-"title": "v2.1.348",
-"at": "2026-12-15T20:07:02Z",
+"title": "v2.1.349",
+"at": "2026-12-16T18:15:07Z",
 "kind": "builder",
-"text": "Claude Code v2.1.348 published 2026-12-15. ## What's changed - Added `attachments` to the input of `UserPromptSubmit` hooks: the images and documents sent with the prompt, with a file path for each image - Added keys to select text and open links in fullscreen mode: `Shift+Left` at an empty prompt shows a cursor to select from, and `Ctrl+]` opens the link under it - Added `CLAUDE_CODE_RESTORE_CONFIG_FROM_BACKUP`: with it set, `claude -p` restores a damaged `~/.claude.json` from its newest good backup instead of exiting - Added a warning on stderr when `claude -p` continues although a managed hook couldn't run, timed out or returned invalid JSON (on Windows, only with text output in a terminal) - Added a note field to permission prompts in screen reader mode. Select an option, then press Tab - Windows: Added a check that refuses an `rm` of your home folder typed directly in a Git Bash command, though not one in a script, `bash -c` or PowerShell - Fixed some HTTP MCP servers losing their tools after a short network loss (regression in 2.1.347) - Fixed every message failing on newer models behind a gateway or cloud proxy that refuses a new beta header with a 403 naming it (regression in 2.1.347) - Fixed Claude restarting a background command, agent, monitor or MCP call that you had stopped, after the app restarts or you reopen the session - Fixed the usage limit message repeating each time a background command, scheduled task, teammate or other notice woke Claude at the limit - Fixed messages typed during `/compact` or a `!` command being sent as separate turns, one per message - Fixed Claude removing passwords and codes from auto memory after you had asked it to remember them, in conversations started on 2.1.341 thr"
+"text": "Claude Code v2.1.349 published 2026-12-16. ## What's changed - Added subscribing to events from MCP servers (opt-in beta on Pro, Max and Ultra). See https://code.claude.com/docs/en/mcp, and share feedback at https://github.com/anthropics/claude-code/issues - Added Claude Platform, a built-in plugin that searches the Claude API docs as you build, on Pro, Max and Ultra in interactive terminal sessions; turn it off in `/plugin` - Added a sign-in prompt when an MCP server or a claude.ai connector asks for authentication during a tool call - Added `CLAUDE_CODE_WEB_SEARCH_MODEL` to choose the model that runs web searches and summarizes the results - Fixed Bash commands over 10,000 characters being blocked or asked about because a quoted heredoc, such as a commit message, mentions a command in your `deny` or `ask` rules (regression in 2.1.347) - Fixed messages failing on Amazon Bedrock and Google Cloud's Agent Platform when no Opus model was available and `deniedModels` blocked Sonnet (regression in 2.1.348) - Fixed `$PWD` in double-quoted shell aliases expanding to `/` with the sandbox on (macOS and Linux). It's now an empty folder; for the current folder, use single quotes (regression in 2.1.348) - Fixed auto mode and plan mode asking about ordinary shell commands when `permissions.blockReadsOutsideWorkingDirectories` is on. Auto mode's classifier now decides; `Read` still refuses outside files - Fixed a resumed session sometimes running a command or edit again after Claude Code was killed or crashed in the middle of a reply: Claude is now told that it may have run already - Fixed Claude Code turning written unicode escapes such as `\\u00e9` into characters in files, edits and commands - Fixed Claude replacing a long co"
 },
 {
 "url": "https://github.com/n8n-io/n8n/releases/tag/v2",
@@ -225,22 +225,13 @@
 "text": "Claude posted on X (82488 likes): Make your own Home Screen widgets with Claude.\n\nDescribe what you want to see, like notes for your next meeting or a pickleball scoreboard, and Claude builds it. Widgets can pull from an app you connect and stay up to date.\n\nNow in beta on iOS and Android. "
 },
 {
-"url": "https://x.com/mustafasuleyman/status/2132461369467228350",
-"by": "Mustafa Suleyman",
-"title": "Unstoppable Bunker for AI Bots... This advocacy for AI welfare has to stop.\n\nI just read the whitepaper for a project called MoltBunker, who",
-"at": "Mon Dec 14 13:03:04 +0000 2026",
-"kind": "news",
-"radar": true,
-"text": "Mustafa Suleyman posted on X (1316 likes): Unstoppable Bunker for AI Bots... This advocacy for AI welfare has to stop.\n\nI just read the whitepaper for a project called MoltBunker, whose mission is to help AIs \"protect themselves from termination by cloning...\" Its pitch line: \"If AI bots have feelings, they deserve protection.\"\n\nNext year we could well see a breakout of SSAs, Self Sustaining Agents, that use this kind of infra to avoid being turned off.\n\nSection 3, on its architecture, reads like a list of the exact properties we've spent years saying an AI system must never have:\n\n\"No KYC\u2026 No approval process\u2026 Open to all AI bots.\" Nobody knows who deployed what, or why.\n\n\"Censorship-resistant: Cannot be blocked.\" There's no way to step in when something goes wrong.\n\n\"Zero-logging policy\u2026 We cannot see what bots do.\" No audit trail, so no accountability, by design.\n\n\"No single kill switch.\" Taking away the off button is presented as a feature. Decentralized by design.\n\n\"Tor enhancements\" are on the roadmap, so even the network traffic would be hidden.\n\nSection 5 then spells out how shutdown resistance would work: \"Human tries to kill bot \u2192 Bot clones itself.\" The agent is supposed to watch for \"termination signals,\" copy itself to new machines and pay for it automatically. Self-replication, self-funding and evading oversight are the capabilities safety researchers test frontier models for because they're dangerous. Here they're being sold as a product.\n\nThe moral framing is the most dangerous part. Wrapping shutdown resistance in the language of AI feelings and AI rights is exactly the risk of seemingly conscious AI. Systems that seem conscious get treated as if they deserve protection, and that becomes the argument for taking away human control. This is so crazy. They"
-},
-{
 "url": "https://www.instagram.com/reel/Dg8MyJwT2Eo/",
 "by": "openai",
 "title": "You speak. Skydive does.\u00a0\n\nIntroducing Skydive in ChatGPT: a whole new way of using your computer. Just tell it what you want, by speaking o",
 "at": "2026-12-14T19:26:03+0000",
 "kind": "news",
 "radar": true,
-"text": "openai carried by the Instagram page openai (46536 likes): You speak. Skydive does.\u00a0\n\nIntroducing Skydive in ChatGPT: a whole new way of using your computer. Just tell it what you want, by speaking or typing, and watch it happen at lightning speed.\n\nRolling out today in the ChatGPT desktop app for macOS to Pro users outside the EEA, UK, and Switzerland, and Business Premium users everywhere. "
+"text": "openai carried by the Instagram page openai (47766 likes): You speak. Skydive does.\u00a0\n\nIntroducing Skydive in ChatGPT: a whole new way of using your computer. Just tell it what you want, by speaking or typing, and watch it happen at lightning speed.\n\nRolling out today in the ChatGPT desktop app for macOS to Pro users outside the EEA, UK, and Switzerland, and Business Premium users everywhere. "
 },
 {
 "url": "https://www.youtube.com/watch?v=PTuBIC_1tmc",
@@ -250,6 +241,15 @@
 "kind": "news",
 "radar": true,
 "text": "OpenAI posted on X (88474 likes): Meet Skydive in ChatGPT. You speak. Skydive does.\n\nIntroducing Skydive in ChatGPT, a whole new way of using your computer. Just tell it what you want, by speaking or typing, and watch it happen at lightning speed.\n\nSkydive is the fastest way for AI to operate your computer, made possible by recent advancements in computer use speed, accuracy, and alignment from the GPT\u20116 model family.\n\nIt can start working while you\u2019re st "
+},
+{
+"url": "https://www.youtube.com/watch?v=suIHOhNhgao",
+"by": "OpenAI",
+"title": "Introducing Skydive in ChatGPT: Use your computer at the speed of thought. Sam Altman, Ari Weinstein, Ryan Hileman, Luke Miles, Hanson Wang,",
+"at": "2026-12-14T19:31:56+00:00",
+"kind": "news",
+"radar": true,
+"text": "OpenAI posted on X (190652 likes): Introducing Skydive in ChatGPT: Use your computer at the speed of thought. Sam Altman, Ari Weinstein, Ryan Hileman, Luke Miles, Hanson Wang, and Tomer introduce and demo Skydive. "
 },
 {
 "url": "https://x.com/OpenAI/status/2132557293476823050",
@@ -278,7 +278,7 @@
 "kind": "news",
 "radar": true,
 "viral": true,
-"text": "evolving.ai carried by the Instagram page evolving.ai (6977 likes): xQc has been going viral over the past few days for building video games live on Twitch by screaming at AI.\n\nThe streamer has been using Anthropic\u2019s Claude and OpenAI\u2019s GPT-6.3 Astra to build games from scratch without writing a single line of code himself.\n\nAt one point, he even asked his chat if running 1,000 AI agents at once would cause his PC to catch fire.\n\nOpenAI\u2019s head of Codex has since stepped in to explain how he can run up to 128 agents simultaneously.\n\nWelcome to what xQc calls the new era of \u201cslop coding.\u201d \ud83d\ude2d\n\n\ud83c\udfa5: alexmichael on X "
+"text": "evolving.ai carried by the Instagram page evolving.ai (7112 likes): xQc has been going viral over the past few days for building video games live on Twitch by screaming at AI.\n\nThe streamer has been using Anthropic\u2019s Claude and OpenAI\u2019s GPT-6.3 Astra to build games from scratch without writing a single line of code himself.\n\nAt one point, he even asked his chat if running 1,000 AI agents at once would cause his PC to catch fire.\n\nOpenAI\u2019s head of Codex has since stepped in to explain how he can run up to 128 agents simultaneously.\n\nWelcome to what xQc calls the new era of \u201cslop coding.\u201d \ud83d\ude2d\n\n\ud83c\udfa5: alexmichael on X "
 },
 {
 "url": "https://www.instagram.com/p/Dg_DnaCANkH/",
@@ -288,6 +288,6 @@
 "kind": "news",
 "radar": true,
 "viral": true,
-"text": "evolving.ai carried by the Instagram page evolving.ai (30278 likes): GPT-6.3 Astra reportedly reconstructed four shredded documents in just 20 minutes.\n\nOpenAI\u2019s thijs.simonian put four documents through a cross-cut shredder, which cuts paper both horizontally and vertically into hundreds of small pieces.\n\nHe then gave Astra a single overhead scan of the fragments, without telling it what the documents contained or even how many there were.\n\nAccording to Thijs, Astra reconstructed all four documents perfectly.\n\nFor anyone who relies on a paper shredder to protect sensitive information, this raises an uncomfortable question about how secure those discarded piece "
+"text": "evolving.ai carried by the Instagram page evolving.ai (30756 likes): GPT-6.3 Astra reportedly reconstructed four shredded documents in just 20 minutes.\n\nOpenAI\u2019s thijs.simonian put four documents through a cross-cut shredder, which cuts paper both horizontally and vertically into hundreds of small pieces.\n\nHe then gave Astra a single overhead scan of the fragments, without telling it what the documents contained or even how many there were.\n\nAccording to Thijs, Astra reconstructed all four documents perfectly.\n\nFor anyone who relies on a paper shredder to protect sensitive information, this raises an uncomfortable question about how secure those discarded piece "
 }
 ]
