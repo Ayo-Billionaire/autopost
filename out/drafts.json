@@ -1,100 +1,5 @@
 [
  {
-  "id": "w261128b14",
-  "lane": "builder",
-  "seed": "L1321",
-  "text": "If your web page keeps its desktop grid on a phone, look for a CSS grid column style written inline on the element.\n\nAn inline style beats every screen size class you set, at every width, and the browser gives no warning.",
-  "means": "A layout that never adapts to small screens is often caused by a hardcoded inline column rule overriding responsive classes.",
-  "at": "2026-11-28T16:44:33Z"
- },
- {
-  "id": "w261128b15",
-  "lane": "builder",
-  "seed": "L1148",
-  "text": "Choose the model for a voice agent by its slowest replies, not its typical ones, because the slow reply is the silence a caller hears.\n\nOne model matched the winner on a typical reply, but once in ten tries it went quiet for far longer than the winner ever did.",
-  "means": "Compare voice models on their worst delays, since occasional long pauses lose callers even when average speed looks fine.",
-  "at": "2026-11-28T16:44:33Z"
- },
- {
-  "id": "w261128b16",
-  "lane": "buyers",
-  "seed": "R26112606",
-  "text": "In 3 of 190 public reviews of automation sellers, the buyer said the job was finished or the problem fixed in under 24 hours.\n\nOne was a problem the buyer had been stuck on for weeks, so ask for a quote before you lose another week fighting a broken automation yourself.",
-  "means": "A problem that eats weeks of your own time may take an expert a day, so get outside help priced early.",
-  "at": "2026-11-28T16:44:33Z"
- },
- {
-  "id": "w261129a01",
-  "lane": "opinion",
-  "text": "Hire someone who has done the job in a business your size, not someone from a famous large company.\n\nA big company gave them a team and a budget, and your business will give them neither.",
-  "means": "Pick staff who know how a small operation works, because big company experience often depends on support you cannot offer.",
-  "at": "2026-11-29T16:44:46Z"
- },
- {
-  "id": "w261129a02",
-  "lane": "opinion",
-  "text": "Set a minimum charge for small jobs, because a quick fix still costs you the journey and the paperwork.\n\nCustomers accept a clear minimum far more easily than you can afford to lose money on tiny jobs.",
-  "means": "Tiny jobs carry fixed costs, so publish a lowest price you will work for and stop doing them at a loss.",
-  "at": "2026-11-29T16:44:46Z"
- },
- {
-  "id": "w261129a03",
-  "lane": "opinion",
-  "text": "Keep your customers' personal and payment details out of free AI chat apps.\n\nRemove those details before you paste anything in, because you cannot easily see where that text is kept.",
-  "means": "Strip names, addresses and card information from anything you give a free chatbot, since you do not control where it ends up.",
-  "at": "2026-11-29T16:44:46Z"
- },
- {
-  "id": "w261129a04",
-  "lane": "opinion",
-  "text": "Write what is not included into every quote you send.\n\nCustomers fill any gap in a quote with what they hoped for, and that gap becomes an argument when the invoice arrives.",
-  "means": "List the exclusions in your quotes so expectations match the price, which prevents disputes over the final bill.",
-  "at": "2026-11-29T16:44:46Z"
- },
- {
-  "id": "w261129a05",
-  "lane": "opinion",
-  "text": "When you are fully booked every week, raise your price before you advertise for more customers.\n\nA full diary means people value the work more than you charge for it, and a higher price earns more from the same hours.",
-  "means": "Constant full bookings signal your rate is too low, so increase it first instead of chasing extra demand.",
-  "at": "2026-11-29T16:44:46Z"
- },
- {
-  "id": "w261129a06",
-  "lane": "opinion",
-  "text": "Hand over the small decisions along with any task you give a helper.\n\nOtherwise they will message you about every choice, and you will still be doing the job, only more slowly.",
-  "means": "Delegating work without the authority to decide keeps you as the bottleneck, so let helpers make routine calls themselves.",
-  "at": "2026-11-29T16:44:46Z"
- },
- {
-  "id": "w261129a07",
-  "lane": "opinion",
-  "text": "Hire help when extra work has filled your evenings for months, not after one busy week.\n\nA busy week passes, but a wage has to be paid every week after it.",
-  "means": "Take on staff only once the extra workload has lasted, because a short rush does not cover an ongoing salary.",
-  "at": "2026-11-29T16:44:46Z"
- },
- {
-  "id": "w261129a08",
-  "lane": "opinion",
-  "text": "Never start a job on a spoken yes.\n\nSend a one page summary of the work and the price, and begin only when the customer has agreed to it in writing.",
-  "means": "Get written agreement on scope and cost before any work begins, so nobody can later remember the deal differently.",
-  "at": "2026-11-29T16:44:46Z"
- },
- {
-  "id": "w261129a09",
-  "lane": "opinion",
-  "text": "An AI receptionist should pass the call to a person the moment a caller asks for one.\n\nA caller who has to argue with a machine to reach you will remember that longer than anything it got right.",
-  "means": "Set your phone bot to transfer to a human on request, because blocking people costs more goodwill than automation saves.",
-  "at": "2026-11-29T16:44:46Z"
- },
- {
-  "id": "w261129a10",
-  "lane": "lesson",
-  "seed": "L0680",
-  "text": "A filter that throws nothing away is not doing its job.\n\nCheck how many items your filter removed, because one kept all 175 job posts it was given and counted website design jobs as automation work.",
-  "means": "After setting up any filter, look at what it rejected, since one that rejects nothing is probably matching too loosely.",
-  "at": "2026-11-29T16:44:46Z"
- },
- {
   "id": "w261129a11",
   "lane": "lesson",
   "seed": "L0890",
@@ -1582,5 +1487,111 @@
   "long": "My client runs an interior design business, and every Friday each member of the team sends in a weekly report.\n\nLeft alone, that is a pile of reports someone has to gather up and file by hand at the end of every week.\n\nNow each Friday report is checked as it comes in and filed into Google Drive.\n\nThen it goes on to the rest of the team by itself, all built on Make.com, the automation platform.\n\nIt has been running every Friday since August 2025.\n\nIf your team sends you the same kind of update every week, the gathering and filing is the part nobody needs to do by hand.\n\nFree 15 minute call, link in bio.",
   "means": "Weekly team reports at a design business are now checked, stored and shared automatically every Friday, so no one spends time collecting them.",
   "at": "2026-12-16T16:46:43Z"
+ },
+ {
+  "id": "w261216c01",
+  "lane": "pain",
+  "text": "Electricians in Manchester know the job that stops twenty minutes in, because the one fitting you need is not in the van.\n\nSo it is back to the wholesaler, with the customer's kitchen half wired.\n\nHow many trips to the wholesaler did you make last week?",
+  "long": "Electricians in Manchester know the job that stops twenty minutes in, because the one fitting you need is not in the van.\n\nYou were sure there was a spare in the box behind the seat, but it went on another job and nobody put one back.\n\nSo you tell the customer you will be back shortly and drive across town to the wholesaler.\n\nThe queue at the trade counter is longer than the drive, and the morning you planned for two jobs now fits one.\n\nThe customer is polite about it, but they watched you leave with their kitchen half wired, and that is what they remember.\n\nHow many trips to the wholesaler did you make last week?",
+  "means": "A missing part in the van costs a morning and some of the customer's trust, and owners should notice how often it happens.",
+  "at": "2026-12-16T17:03:37Z"
+ },
+ {
+  "id": "w261216c02",
+  "lane": "pain",
+  "text": "Bakery owners in Chicago know the customer who asks if the carrot cake has nuts in it.\n\nThe recipe has none, but it shared a board with the walnut loaf, and the queue waits while you work out the honest answer.\n\nHow often do people ask you about allergens in a day?",
+  "long": "Bakery owners in Chicago know the customer at the counter who asks if the carrot cake has any nuts in it.\n\nThe recipe has none, so the quick answer is no.\n\nBut it was cut on the same board as the walnut loaf this morning, and the flour on the shelf behind you shares a scoop with the almond flour.\n\nSo you stop, go through it in your head and give the long answer, while the queue behind them shuffles and checks the time.\n\nThen the next person asks about gluten, and you work it all out again from the start.\n\nHow often does someone ask you about allergens in a single day?",
+  "means": "Questions about nuts and gluten slow the counter down because the true answer depends on the whole kitchen, not just the recipe.",
+  "at": "2026-12-16T17:03:37Z"
+ },
+ {
+  "id": "w261216c03",
+  "lane": "pain",
+  "text": "If you are a photographer in Amsterdam, every wedding ends with the whole day on two small memory cards in your bag.\n\nUntil they are copied somewhere else, one lost bag means telling a couple their photos are gone.\n\nHow long do your wedding photos sit in only one place?",
+  "long": "If you are a photographer in Amsterdam, every wedding ends with the whole day stored on two small memory cards in your camera bag.\n\nYou are tired, the drive home is late, and the bag goes on the back seat or by the front door until morning.\n\nSometimes the copying waits until the next free evening, because there is another shoot the day after.\n\nAll that time, one lost bag or one card that will not open means ringing a couple to tell them their wedding photos are gone.\n\nNothing you can offer them afterwards makes up for that call.\n\nHow long after a wedding do your photos sit in only one place?",
+  "means": "Wedding photos often sit on the cards alone for a day or more, and that gap is the real risk to the business.",
+  "at": "2026-12-16T17:03:37Z"
+ },
+ {
+  "id": "w261216c04",
+  "lane": "pain",
+  "text": "Handmade sellers in Austin know the feeling of finding your own design in someone else's shop at half your price.\n\nBuyers who never saw yours will think theirs came first.\n\nHow many copies of your designs have you found for sale this year?",
+  "long": "Handmade sellers in Austin know what it is like to scroll past your own design in someone else's shop, at about half your price.\n\nYou spent weeks getting that piece right, from the first sketch to the version people now buy.\n\nThey copied the shape and the colours, down to the way you light your photos on the table by the window.\n\nBuyers who never saw yours will think theirs came first, and some of them will ask why yours costs more.\n\nReporting it takes an evening of forms and screenshots, and by the time anyone answers there is another copy up.\n\nHow many copies of your designs have you found for sale this year?",
+  "means": "Copied designs sold cheaper take sales and make the original maker look overpriced, and chasing them eats evenings.",
+  "at": "2026-12-16T17:03:37Z"
+ },
+ {
+  "id": "w261216c05",
+  "lane": "pain",
+  "text": "Salon owners in Miami know the client with a photo of icy platinum blonde, on hair dyed black last month.\n\nGetting there safely takes several visits, but they booked one and want to leave looking like the photo.\n\nHow often do clients ask for a colour their hair cannot reach yet?",
+  "long": "Salon owners in Miami know the client who holds up a photo of icy platinum blonde and mentions they dyed their hair black last month.\n\nThe photo was taken in perfect light, on hair that has probably never seen a box dye.\n\nYou know it will take several visits to get there without breaking their hair, and you have to say so before you mix anything.\n\nThey booked one appointment, so they hear that as you saying no, and some of them book with someone who will promise it today.\n\nThe ones who stay with you leave lighter and happier, but not looking like the photo yet, and you spend the evening hoping they understood why.\n\nHow often do clients ask for a colour their hair cannot reach yet?",
+  "means": "Clients arrive expecting a photo result in one sitting, and the stylist has to manage that gap before the colour even starts.",
+  "at": "2026-12-16T17:03:37Z"
+ },
+ {
+  "id": "w261216c06",
+  "lane": "fix",
+  "text": "Estate agents in Bristol, ring every seller on the same afternoon each week, even when there is no news.\n\nSellers who know your Friday call is coming stop ringing you every other day for an update.\n\nHow many calls a week do you take from sellers asking for news?",
+  "long": "Estate agents in Bristol, ring every seller on the same afternoon each week, even when there is no news on their sale.\n\nTell each of them at the start that Friday afternoon is when they will hear from you.\n\nKeep the call short and say what happened that week, what you are waiting for and who you are waiting on.\n\nWhen nothing moved, say that too, because hearing nothing from you is what makes a seller pick up the phone.\n\nWithin a few weeks the calls asking for news thin out, and your mornings go back to viewings and valuations.\n\nHow many calls a week do you take from sellers asking for news?",
+  "means": "A fixed weekly call to each seller, even with nothing new, stops them chasing the agent with calls all week.",
+  "at": "2026-12-16T17:03:37Z"
+ },
+ {
+  "id": "w261216c07",
+  "lane": "fix",
+  "text": "Coaches in Atlanta, end each session by agreeing one thing your client will do before you next speak, and text it to them.\n\nHalfway to the next session, send it back with a short check in, so they turn up having done it.\n\nHow many clients did what they agreed last session?",
+  "long": "Coaches in Atlanta, end every session by asking your client to say the one thing they will do before you next speak.\n\nKeep it to one thing, in their own words, small enough to finish before the next session.\n\nText it to them straight after the call, so it sits in their messages and not only in your notes.\n\nHalfway to the next session, send that same text back with a short check in asking how it is going.\n\nClients then turn up having done the work, and the session goes on the next step instead of the same conversation again.\n\nHow many of your clients did what they agreed at their last session?",
+  "means": "Getting the client to name one task, then reminding them midweek, means sessions build on real progress instead of repeating.",
+  "at": "2026-12-16T17:03:37Z"
+ },
+ {
+  "id": "w261216c08",
+  "lane": "fix",
+  "text": "Barbers in Leeds, keep the wax and shampoo you use on clients on a shelf by the till, with prices on.\n\nWhen someone asks what you put in their hair, they buy it there and then instead of buying it somewhere else later.\n\nHow much did the shop take from product sales last month?",
+  "long": "Barbers in Leeds, keep the wax and shampoo you use on clients on a shelf by the till, with the price on the front.\n\nUse the same products in the chair that you sell, so what they see in the mirror is what is on the shelf.\n\nWhen someone asks what you put in their hair, hand them the tub and let them feel it.\n\nThey can buy it there and then while they still like the cut, instead of searching for it later and buying it somewhere else.\n\nThat shelf earns money while you work, and the client goes home able to style it the way you did.\n\nHow much did the shop take from product sales last month?",
+  "means": "Selling the exact products used in the chair, right at the till, turns a client's question into a sale on the spot.",
+  "at": "2026-12-16T17:03:37Z"
+ },
+ {
+  "id": "w261216c09",
+  "lane": "fix",
+  "text": "Personal trainers in San Diego, photograph and measure each new client in the first session, then again every month.\n\nSide by side on your phone, they see the change the mirror hides, and that keeps them booking.\n\nHow many clients quit before their third month?",
+  "long": "Personal trainers in San Diego, take a photo and a few measurements in each new client's first session.\n\nKeep it simple, with the same spot in the room and the same tape measure every time.\n\nRepeat it at the end of every month and put the photos side by side on your phone.\n\nMost people cannot see their own change in the mirror, because they look at themselves every day.\n\nSeeing the first photo next to the latest one shows them the work is paying off, and that keeps them booking.\n\nHow many clients stopped training with you before their third month?",
+  "means": "Monthly photos and measurements show clients progress they cannot see themselves, which keeps them training instead of quitting early.",
+  "at": "2026-12-16T17:03:37Z"
+ },
+ {
+  "id": "w261216c10",
+  "lane": "fix",
+  "text": "Plumbers in Edinburgh, put a sticker with your name and number on every boiler you fit or service.\n\nWhen it stops on a cold morning next year, they ring the number on the sticker instead of searching online.\n\nHow many of last winter's callouts were repeat customers?",
+  "long": "Plumbers in Edinburgh, put a sticker with your business name and number on the side of every boiler you fit or service.\n\nPut it where the customer looks first, next to the pressure gauge or on the front of the case.\n\nWrite the date of the visit on it too, so they can see when it was last looked at.\n\nWhen it stops on a cold morning a year later, the customer rings the number in front of them instead of searching online for someone new.\n\nThat is work you already earned once, coming back to you without paying for an advert.\n\nHow many of last winter's callouts came from customers you had worked for before?",
+  "means": "A sticker on the boiler puts the plumber's number in front of the customer at the exact moment they need help again.",
+  "at": "2026-12-16T17:03:37Z"
+ },
+ {
+  "id": "w261216c11",
+  "lane": "fix",
+  "text": "Dog groomers in Copenhagen, write each dog's cut on its record the day you do it, with the blade used and what the owner asked for.\n\nThe next groom then matches, whoever on the team does it.\n\nHow often does an owner say the cut is not like last time?",
+  "long": "Dog groomers in Copenhagen, write down each dog's cut on its record the day you do it.\n\nNote the blade you used, how short you went on the legs and face, and anything the owner asked for at drop off.\n\nAdd a photo of the finished dog from the front and the side.\n\nNext visit, whoever picks up the clippers reads the record first, so the dog goes home looking the way its owner expects.\n\nIt also settles the question when an owner says it was shorter last time, because the answer is written down.\n\nHow often does an owner tell you the cut is not like last time?",
+  "means": "Recording each dog's cut means every groom matches the last one, whoever does it, and settles arguments about length.",
+  "at": "2026-12-16T17:03:37Z"
+ },
+ {
+  "id": "w261216c12",
+  "lane": "story",
+  "seed": "S03",
+  "text": "My client runs a signage company with a Shopify store, and since April 2025 its blog has gone out without anyone writing each post.\n\nEach post is a row in their Google Sheets plan, and Make.com has AI write it and publish it.\n\nFree 15 minute call, link in bio.",
+  "long": "My client runs a signage company that sells through a Shopify store.\n\nThey plan their blog posts in a planning sheet in Google Sheets.\n\nEach row in that sheet is one blog post, waiting to be written.\n\nNow Make.com picks up each row, has AI write the post from it and publishes it to their Shopify store.\n\nNobody on the team writes or uploads each post by hand, and the blog keeps going out.\n\nIt has been running since April 2025.\n\nFree 15 minute call, link in bio.",
+  "means": "A sign maker plans blog topics in a sheet, and an automation writes and publishes each one to their online shop.",
+  "at": "2026-12-16T17:03:37Z"
+ },
+ {
+  "id": "w261216c13",
+  "lane": "story",
+  "seed": "S04",
+  "text": "My client takes on new clients every month, and each setup now starts with the onboarding form.\n\nSince March 2026, Make.com has matched them to their record and set up their Google Drive folder, Notion page and Slack channels.\n\nFree 15 minute call, link in bio.",
+  "long": "My client runs a business that takes on new clients every month.\n\nEvery new client needs the same things set up for them.\n\nNow it starts when the new client fills in the onboarding form.\n\nMake.com matches them to the right record, then sets up a Google Drive folder and a Notion page for them.\n\nIt also creates their Slack channels, so nobody on the team sets any of it up by hand.\n\nIt has been running since March 2026.\n\nFree 15 minute call, link in bio.",
+  "means": "When a new client fills in a form, their folder, notes page and chat channels get set up automatically.",
+  "at": "2026-12-16T17:03:37Z"
  }
 ]
