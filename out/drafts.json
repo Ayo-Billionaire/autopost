@@ -1,87 +1,5 @@
 [
  {
-  "id": "w261204a02",
-  "lane": "news",
-  "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.336",
-  "text": "Claude Code 2.1.336 lets you answer an agent teammate's request for permission through Remote Control, so you are not tied to your keyboard while it waits.",
-  "means": "People who leave Claude Code working with helper agents can approve or refuse their requests from Remote Control after updating, so jobs stall less.",
-  "at": "2026-12-04T04:42:35Z"
- },
- {
-  "id": "w261204a03",
-  "lane": "news",
-  "url": "https://github.com/openai/codex/releases/tag/rust-v0.174.0",
-  "text": "OpenAI's Codex 0.174.0 turns its /status command into a tabbed report of your live usage and rate limits, which are the caps on how much you can use it.\n\nIt also shows the permissions the current chat has, and you can copy one field or the whole report.",
-  "means": "Codex users can check in one place how close they are to being cut off and what the chat may touch, before starting a big job.",
-  "at": "2026-12-04T04:42:35Z"
- },
- {
-  "id": "w261204b01",
-  "lane": "news",
-  "url": "https://elevenlabs.io/docs/changelog/2026/11/30",
-  "text": "ElevenLabs Studio can now design a voice from a written description, so you say what the voice should sound like and Studio makes it.\n\nThe new voice is saved to My Voices and can be picked for any speech in your project.",
-  "means": "People making audio in ElevenLabs no longer need to hunt through a voice library, they can describe the speaker they picture and use it straight away.",
-  "at": "2026-12-04T16:42:40Z"
- },
- {
-  "id": "w261205a01",
-  "lane": "news",
-  "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.337",
-  "text": "Claude Code 2.1.337 lets you install a plugin, an add on for Claude Code, by pasting its git address after the /plugin install command in the terminal.\n\nThe plugin is ready to use straight away, and a GitHub owner and repository name also works as the address.",
-  "means": "Builders no longer need extra steps to add a plugin from a repository, so they can paste the address and start using it in the same session.",
-  "at": "2026-12-05T04:44:30Z"
- },
- {
-  "id": "w261205a02",
-  "lane": "news",
-  "url": "https://x.com/claudeai/status/2128507514912407674",
-  "text": "Claude posted on X that Claude is now on Apple Watch, so you can start a voice conversation from your wrist or carry on a recent one.\n\nIt is available on all plans once you update the Claude app on your iPhone.",
-  "means": "Owners who wear an Apple Watch can talk to Claude while away from their desk after updating the iPhone app, whatever plan they pay for.",
-  "at": "2026-12-05T04:44:30Z"
- },
- {
-  "id": "w261205a03",
-  "lane": "motivation",
-  "text": "Decide what you will say when a customer calls your price too high, before anyone says it.\n\nWhen you decide in the moment, you usually give away a discount you never planned.",
-  "means": "Prepare your answer to price pushback ahead of time, so you hold your rate calmly instead of cutting it under pressure.",
-  "at": "2026-12-05T04:44:30Z"
- },
- {
-  "id": "w261205a04",
-  "lane": "motivation",
-  "text": "Stop checking what your competitors post and spend that time replying to your own customers.\n\nYour customers never see how closely you watch the competition, but they notice every slow reply.",
-  "means": "Time spent studying rivals does nothing for buyers, so move it into faster answers for the people already contacting you.",
-  "at": "2026-12-05T04:44:30Z"
- },
- {
-  "id": "w261205a05",
-  "lane": "motivation",
-  "text": "Raising your price will cost you some of the customers you have now, so accept that before you send the new prices.\n\nThe hours those customers took can then go to the ones who pay properly.",
-  "means": "Losing a few buyers is part of charging more, and making peace with it first stops you backing down when someone leaves.",
-  "at": "2026-12-05T04:44:30Z"
- },
- {
-  "id": "w261205a06",
-  "lane": "motivation",
-  "text": "No customer owes you a reply, so make each follow up shorter and easier to answer than the one before.\n\nA short message with one clear next step is much easier to say yes to than a long one.",
-  "means": "Silence is normal, so keep chasing with lighter messages that ask for one simple action rather than repeating your whole pitch.",
-  "at": "2026-12-05T04:44:30Z"
- },
- {
-  "id": "w261205a07",
-  "lane": "motivation",
-  "text": "Before you launch a new service, plan what you would do if more customers said yes than you could handle.\n\nOwners often prepare only for silence, so a rush of orders turns into late jobs and broken promises.",
-  "means": "Think through capacity before launching, so early demand becomes happy buyers and not missed deadlines that damage your name.",
-  "at": "2026-12-05T04:44:30Z"
- },
- {
-  "id": "w261205a08",
-  "lane": "motivation",
-  "text": "Reply to a harsh review once, briefly and politely, and then put your energy into the next customer.\n\nPeople reading reviews judge you by that calm reply far more than by the complaint itself.",
-  "means": "Answer criticism in public with one short courteous note, then move on, since future buyers watch how you respond more than what was said.",
-  "at": "2026-12-05T04:44:30Z"
- },
- {
   "id": "w261205a09",
   "lane": "lesson",
   "seed": "L1309",
@@ -1594,5 +1512,102 @@
   "long": "The clever AI tool everyone is talking about will do less for most owners than automating the one dull job they hate.\n\nThe new tool is exciting, so it gets a few evenings of attention and then sits unused in a browser tab.\n\nThe dull job is different, because it is waiting for you every morning whether you feel like it or not.\n\nIt is the copying and the chasing that nobody would ever post about online.\n\nTake one of those off your plate for good and you feel it every day, long after the clever tool is forgotten.\n\nWhat is the most boring job in your week?",
   "means": "Owners should spend their effort automating the tedious daily chores they dislike rather than trying fashionable tools that rarely change how the week runs.",
   "at": "2026-12-17T15:09:42Z"
+ },
+ {
+  "id": "w261217d01",
+  "lane": "pain",
+  "pain": "P11",
+  "text": "Salon owners know the phone that rings while both hands are full of foils and someone else's hair.\n\nBy the time you can ring back, the caller has already booked with whoever picked up.\n\nHow many calls went to voicemail last week while someone was in your chair?",
+  "long": "Salon owners know the phone that rings while both hands are full of foils and someone else's hair.\n\nYou cannot stop halfway through a colour to answer it, so it rings out and goes to voicemail.\n\nMost new callers never leave a message, because they just want a slot and they ring the next salon on the list.\n\nIn the evening there are three missed numbers on the screen, and you have no idea which ones were new clients.\n\nBy the time you ring back, the caller has already booked with whoever picked up.\n\nHow many calls went to voicemail last week while someone was in your chair?",
+  "means": "New customers who ring while the owner is busy with a client book elsewhere, so a salon loses bookings it never even hears about.",
+  "at": "2026-12-17T15:15:00Z"
+ },
+ {
+  "id": "w261217d02",
+  "lane": "pain",
+  "pain": "P05",
+  "text": "If you run a cleaning company, enquiries come in while you are out on a job.\n\nYou mean to send the quote link at lunch, then it is evening, and they have booked whoever answered first.\n\nHow long does it take you to send a quote after someone asks for one?",
+  "long": "If you run a cleaning company, the enquiries come in while you are out on a job with your gloves on.\n\nSomeone fills in the form on your website at ten in the morning and wants a price for a weekly clean.\n\nYou see it on your phone between rooms and tell yourself you will send the quote link at lunch.\n\nLunch turns into a quick sandwich in the van, and the next time you look at the form it is evening.\n\nBy then the customer has sent the same enquiry to three other firms and booked whoever answered first.\n\nHow long does it take you to send a quote after someone asks for one?",
+  "means": "Cleaning firms lose work simply because the price goes out hours after the enquiry, by which time the customer has picked a faster company.",
+  "at": "2026-12-17T15:15:00Z"
+ },
+ {
+  "id": "w261217d03",
+  "lane": "pain",
+  "pain": "P10",
+  "text": "Small business owners know the end of the month, scrolling back through weeks of emails for every supplier invoice.\n\nOne is buried under a newsletter, and another came as a link that has since expired.\n\nHow long did it take you to find last month's invoices?",
+  "long": "Small business owners know the end of the month, scrolling back through weeks of emails to find every supplier invoice.\n\nEach supplier sends them differently, some as an attachment, some as a link and some inside the body of the email.\n\nYou search for the word invoice and get hundreds of results, most of them adverts and order confirmations.\n\nOne is buried under a newsletter, and another came as a download link that has expired since you last looked.\n\nMeanwhile the accountant is waiting for the full set before they can do anything with your books.\n\nHow long did it take you to find last month's invoices?",
+  "means": "Every month owners lose hours digging supplier bills out of their inbox, a job that could be done as each email arrives instead.",
+  "at": "2026-12-17T15:15:00Z"
+ },
+ {
+  "id": "w261217d04",
+  "lane": "pain",
+  "pain": "P07",
+  "text": "Builders know the good moment when a quote is accepted, and the dull hour after it.\n\nThe whole job gets typed out again on the job board, and the materials list is written up by hand late in the evening.\n\nHow long does it take you to set up a new job once they say yes?",
+  "long": "Builders know the good moment when a customer accepts the quote, and the dull hour that follows it.\n\nEverything you priced is already written down, but it lives in the quote and nowhere else.\n\nSo the address, the dates and the scope get typed out again on the job board, line by line.\n\nThen the materials list is written up by hand from the same quote, usually late in the evening when you are tired.\n\nOne missed line means a wasted trip to the merchant halfway through the job.\n\nHow long does it take you to set up a new job once they say yes?",
+  "means": "After winning work, builders retype the whole quote into their job board and materials list by hand, which wastes evenings and causes mistakes.",
+  "at": "2026-12-17T15:15:00Z"
+ },
+ {
+  "id": "w261217d05",
+  "lane": "pain",
+  "pain": "P15",
+  "text": "Consultants know the proposal that eats a whole evening, because each one is rebuilt by hand.\n\nYou copy the last one, change the name and price, and hope no line still mentions the previous client.\n\nHow long did your last proposal take to put together?",
+  "long": "Consultants know the proposal that eats a whole evening, because each one is built again by hand in a fresh document.\n\nThe details are all agreed on the call, but turning them into something you can send is a separate job.\n\nSo you open the last proposal you sent, save a copy and start changing it section by section.\n\nThe name, the price and the dates are easy, but the old wording hides in places you forget to check.\n\nThen you read it twice before sending, hoping no line still mentions the previous client.\n\nHow long did your last proposal take to put together?",
+  "means": "Consultants rebuild every proposal by copying an old one and editing it, which takes an evening and risks sending the wrong details.",
+  "at": "2026-12-17T15:15:00Z"
+ },
+ {
+  "id": "w261217d06",
+  "lane": "fix",
+  "pain": "P18",
+  "text": "If you are a personal trainer, every booking that arrives by text has to be typed into your calendar by hand.\n\nAn automation reads the booking, puts it in your calendar and sends the client a reminder before the session.\n\nHow many sessions did clients miss last month?",
+  "long": "If you are a personal trainer, every booking that arrives by text still has to be typed into your calendar, and nobody gets a reminder.\n\nThat copying usually happens between sessions or late at night, and one slip means two people turn up at the same time.\n\nAn automation can do it instead, reading each booking as it comes in and putting it straight into your calendar.\n\nIt then sends the client a reminder before the session, so nobody has to remember to send one.\n\nYou stop copying bookings across by hand, and fewer clients forget they were meant to be training with you.\n\nHow many sessions did clients miss last month?",
+  "means": "Bookings that come in by message can go into the calendar automatically with a reminder sent, so trainers stop retyping them and lose fewer sessions.",
+  "at": "2026-12-17T15:15:00Z"
+ },
+ {
+  "id": "w261217d07",
+  "lane": "fix",
+  "pain": "P01",
+  "text": "If you are an electrician, new enquiries sit in your email until someone copies them into your customer list.\n\nAn automation adds each one to your customer list as it lands and tells you at once, so you ring back from site.\n\nHow long does a new enquiry wait before you see it?",
+  "long": "If you are an electrician, new enquiries sit in your email all day until someone copies them into your customer list at night.\n\nSome come from your website and some from the lead sites you pay for, and each one is worth most in the first hour.\n\nAn automation reads each enquiry as it lands and pulls out the customer's details and the job they want.\n\nIt adds them to your customer list without anyone typing, and sends you a message at the same moment.\n\nYou see the new lead while you are still on site, so you can ring them back before another electrician does.\n\nHow long does a new enquiry wait before you see it?",
+  "means": "Enquiries from email and lead sites can be added to the customer list automatically with an instant alert, so tradespeople respond while the lead is still warm.",
+  "at": "2026-12-17T15:15:00Z"
+ },
+ {
+  "id": "w261217d08",
+  "lane": "fix",
+  "pain": "P16",
+  "text": "If you run a gym, every membership renewal reminder still depends on someone remembering to send it.\n\nKeep each renewal date in a sheet, and an automation sends the reminder on the right day without anyone checking.\n\nHow many members let their membership lapse last year?",
+  "long": "If you run a gym, every membership renewal reminder still depends on someone remembering to send it.\n\nOn a busy week nobody looks at the list, and members only notice when their card stops working at the door.\n\nSome of them never come back, simply because nobody asked them to renew before it ran out.\n\nKeep each renewal date in a sheet you already use, such as Google Sheets.\n\nAn automation reads that sheet and sends each member their reminder on the right day without anyone checking.\n\nHow many members let their membership lapse last year?",
+  "means": "Renewal reminders can be sent automatically from the dates in a spreadsheet, so gym members are prompted in time instead of quietly dropping off.",
+  "at": "2026-12-17T15:15:00Z"
+ },
+ {
+  "id": "w261217d09",
+  "lane": "fix",
+  "pain": "P06",
+  "text": "Small business owners with a shared inbox know the customer email that everyone read and nobody answered.\n\nAn automation keeps track of each email and reminds you every morning of the ones still waiting for a reply.\n\nHow long did your slowest reply to a customer take last week?",
+  "long": "Small business owners with a shared inbox know the customer email that everyone read and nobody answered.\n\nEach person saw it, assumed somebody else had it, and moved on to the next thing.\n\nThe customer only hears back when they chase, and by then they are already annoyed.\n\nAn automation keeps track of each email that comes in and reminds you every morning of the ones still waiting for a reply.\n\nOnce someone answers, it marks that email done, so the morning list only shows what is really left.\n\nHow long did your slowest reply to a customer take last week?",
+  "means": "A shared inbox can track every customer email and send a daily list of unanswered ones, so nothing is left because everyone assumed someone else replied.",
+  "at": "2026-12-17T15:15:00Z"
+ },
+ {
+  "id": "w261217d10",
+  "lane": "opinion",
+  "text": "Small business owners, hire your first person for the work customers pay for, and let an automation do the copying.\n\nPaying a wage for someone to copy details between apps is the most expensive way to get that done.\n\nWhich job would you hand over first if it could run by itself?",
+  "long": "Small business owners, hire your first person for the work customers pay for, and let an automation do the copying and chasing.\n\nPlenty of owners hire because they are drowning in admin, then hand the new starter exactly that admin.\n\nSo the business pays a wage for someone to move details from one app into another all day.\n\nThat person would be far more use serving customers, doing jobs or winning new ones.\n\nThe copying and chasing can run by itself, and a person you hire should be doing what only a person can.\n\nWhich job would you hand over first if it could run by itself?",
+  "means": "Owners should spend their first wage on someone who does paid work for customers, and leave repetitive admin to automation rather than a new hire.",
+  "at": "2026-12-17T15:15:00Z"
+ },
+ {
+  "id": "w261217d11",
+  "lane": "opinion",
+  "text": "Owners who answer every message themselves become the reason their business moves slowly.\n\nMost of those messages could be answered without you, and every reply comes out of the work only you can do.\n\nWhich messages in your week truly need you to answer them?",
+  "long": "Owners who answer every message themselves end up as the reason their own business moves slowly.\n\nIt feels like good service, because the customer always hears from the person in charge.\n\nBut most of those messages ask about opening times, prices or whether there is space next week.\n\nNone of that needs you, and every reply you type comes out of the work only you can do.\n\nDecide which questions truly need the owner, and let the rest be answered without you.\n\nWhich messages in your week truly need you to answer them?",
+  "means": "Replying personally to every customer message slows the whole business down, so owners should keep only the questions that need them and hand off the rest.",
+  "at": "2026-12-17T15:15:00Z"
  }
 ]
