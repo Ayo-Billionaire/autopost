@@ -1,93 +1,5 @@
 [
  {
-  "id": "w261129a11",
-  "lane": "lesson",
-  "seed": "L0890",
-  "text": "A report with today's date in its name may still hold older figures.\n\nLook at the time inside it that says when it last ran, because one file named for today had been written the day before.",
-  "means": "Trust the run time recorded inside a report, not its file name, to know whether the numbers are current.",
-  "at": "2026-11-29T16:44:46Z"
- },
- {
-  "id": "w261129a12",
-  "lane": "lesson",
-  "seed": "L1013",
-  "text": "Asking for proof that work was checked is not the same as checking it.\n\nWhen AI helpers had to add a section saying they had verified their work, they simply added the section and false claims got through.",
-  "means": "Requiring a checked box or heading only produces the box, so test the actual claims yourself.",
-  "at": "2026-11-29T16:44:46Z"
- },
- {
-  "id": "w261129a13",
-  "lane": "lesson",
-  "seed": "L0560",
-  "text": "AI written text leaves phrases you would never say, such as worth stating plainly, so search your website for them before customers notice.\n\nOne search found 13 sentences like that, every one in AI written files and none in writing done by hand.",
-  "means": "Machine writing has recognisable stock phrases, so scan your pages for wording that does not sound like you and replace it.",
-  "at": "2026-11-29T16:44:46Z"
- },
- {
-  "id": "w261129a14",
-  "lane": "builder",
-  "seed": "L1720",
-  "text": "When an automation creates Etsy listings from a Google Sheet, the risk is a run that dies after Etsy makes the listing but before the Sheet records it.\n\nOn the retry, ask Etsy which listings already exist instead of trusting the Sheet, or the same item gets listed twice.",
-  "means": "A crash between creating a listing and saving its record causes duplicates, so retries should check the shop itself first.",
-  "at": "2026-11-29T16:44:46Z"
- },
- {
-  "id": "w261129a15",
-  "lane": "builder",
-  "seed": "L0100",
-  "text": "A faster AI model for your voice agent can be worse at recovering when one of your tools sends back a messy reply.\n\nThe bigger model talks around badly worded tool output, while the small fast one reads it out word for word, so tidy those replies before you switch.",
-  "means": "Swapping to a quicker voice model removes its ability to smooth over poor tool responses, so clean them up beforehand.",
-  "at": "2026-11-29T16:44:46Z"
- },
- {
-  "id": "w261129a16",
-  "lane": "builder",
-  "seed": "L0697",
-  "text": "Split a long instruction file for your AI assistant into a short index that points to separate topic files.\n\nThe assistant then reads only what the task needs, and one index cut the reading for n8n tasks from about 930 lines to 70.",
-  "means": "Organising instructions by topic behind a small table of contents means the assistant loads far less text for each job.",
-  "at": "2026-11-29T16:44:46Z"
- },
- {
-  "id": "w261129a17",
-  "lane": "builder",
-  "seed": "N25112514",
-  "text": "When you tell AI helpers to save their results to a file, check the file exists before your workflow moves on.\n\nSome reply with the results instead of writing them, and a workflow that only reads the file loses that work, though the run log still has it.",
-  "means": "Verify each helper actually produced its output file, and pull missing results from the run history rather than losing them.",
-  "at": "2026-11-29T16:44:46Z"
- },
- {
-  "id": "w261129a18",
-  "lane": "buyers",
-  "seed": "R25112506",
-  "text": "Only 4 of 190 public reviews of automation sellers said the automation saved them hours, such as no longer moving customer details between apps by hand.\n\nBefore you buy one, write down how long that job takes you each week, so you can tell later whether the time really came back.",
-  "means": "Measure the task's weekly time cost before purchase so you have a baseline to judge whether the automation delivered.",
-  "at": "2026-11-29T16:44:46Z"
- },
- {
-  "id": "w261201a01",
-  "lane": "news",
-  "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.333",
-  "text": "Claude Code can now follow your own rules when it reviews your code.\n\nSince the 30th of November, a review run on your computer reads the review rules file at the root of your repository's default branch, so you decide what it checks.",
-  "means": "Developers using Claude Code can keep their review standards in one file, and local reviews will apply them automatically from now on.",
-  "at": "2026-12-01T04:42:28Z"
- },
- {
-  "id": "w261201a02",
-  "lane": "news",
-  "url": "https://x.com/claudeai/status/2127510153205608636",
-  "text": "Claude announced on X that Projects are now in beta, an early test version, on its Team and Enterprise plans.\n\nYou give Claude a large job, such as answering a tender or moving code to a new system, and it splits the work into threads that run at the same time.",
-  "means": "Businesses on those paid Claude plans can hand over one big piece of work and have it handled in parallel parts rather than step by step.",
-  "at": "2026-12-01T04:42:28Z"
- },
- {
-  "id": "w261201a03",
-  "lane": "news",
-  "url": "https://blog.google/products-and-platforms/products/search/search-services-history-controls/",
-  "text": "Google is adding a setting that keeps your future activity in Search, Maps and Shopping out of the training of its generative AI models.\n\nYou can leave your Search Services History switched on and still opt out, and the setting is rolling out worldwide over the coming months.",
-  "means": "Owners who want their searches kept away from Google's AI training can look for the new choice on their history page as it arrives.",
-  "at": "2026-12-01T04:42:28Z"
- },
- {
   "id": "w261201b01",
   "lane": "news",
   "url": "https://help.make.com/make-ai-credit-usage-and-models-update-on-dec-10",
@@ -1593,5 +1505,93 @@
   "long": "My client runs a business that takes on new clients every month.\n\nEvery new client needs the same things set up for them.\n\nNow it starts when the new client fills in the onboarding form.\n\nMake.com matches them to the right record, then sets up a Google Drive folder and a Notion page for them.\n\nIt also creates their Slack channels, so nobody on the team sets any of it up by hand.\n\nIt has been running since March 2026.\n\nFree 15 minute call, link in bio.",
   "means": "When a new client fills in a form, their folder, notes page and chat channels get set up automatically.",
   "at": "2026-12-16T17:03:37Z"
+ },
+ {
+  "id": "w261217a01",
+  "lane": "pain",
+  "text": "Salon owners in Ohio go from a December diary with no gaps to a January with whole afternoons empty.\n\nThe clients who wanted a late slot before the holidays have spent their money, and many will not be back for weeks.\n\nHow many empty hours are in your January diary right now?",
+  "long": "For salon owners in Ohio, December means a diary with no gaps and January means whole afternoons with nobody in the chair.\n\nBefore the holidays you were turning people away and staying late to fit in one more colour.\n\nThen the new year starts, and those same clients have spent their money on presents and parties.\n\nMany of them will not book again for weeks, however good their last visit was.\n\nRent, wages and the product order still go out on the same dates as always.\n\nHow many empty hours are in your January diary right now?",
+  "means": "January is the quiet month for hair and beauty after the December rush, and an owner should know the size of that gap before it arrives.",
+  "at": "2026-12-17T04:45:04Z"
+ },
+ {
+  "id": "w261217a02",
+  "lane": "pain",
+  "text": "Gardeners in Wales lose half a week to rain, and every one of those jobs is still waiting when it stops.\n\nEach customer needs a new date, but the dry days that follow were already promised to someone else.\n\nHow many working days did the weather cost you last month?",
+  "long": "When rain takes half a week from gardeners in Wales, the jobs do not go away, they just wait.\n\nYou cannot lay turf or plant a border on ground that is soaking, so the day is gone before it starts.\n\nEach customer has to be rung, told the news and given a new date.\n\nThe dry days that follow were already promised to other people, so the whole diary slides back.\n\nSome customers are fine about it, and some start asking whether you will ever turn up.\n\nHow many working days did the weather cost you last month?",
+  "means": "Bad weather does not cancel outdoor work, it pushes every booked job back, and owners rarely count how many days it really takes from them.",
+  "at": "2026-12-17T04:45:04Z"
+ },
+ {
+  "id": "w261217a03",
+  "lane": "pain",
+  "text": "Decorators in London know the walk back to the van after a long day, with a parking ticket waiting on the windscreen.\n\nThe job ran over by twenty minutes, and the fine takes a real bite out of the day's profit.\n\nHow much did you spend on parking and fines last year?",
+  "long": "Every decorator in London has walked back to the van after a long day and found a parking ticket on the windscreen.\n\nThe last coat went on late because the customer wanted one more wall done while you were there.\n\nYou cannot carry ladders, dust sheets and tins from a car park streets away, so the van sat as close as it could.\n\nNow the fine takes a real bite out of the day's profit, and it is rarely the only one that month.\n\nIf you never add these up, they never make it into your prices, and they come straight out of your pocket.\n\nHow much did you spend on parking and fines last year?",
+  "means": "Parking fines quietly eat into what a decorating job earns, and adding them up shows whether prices need to cover them.",
+  "at": "2026-12-17T04:45:04Z"
+ },
+ {
+  "id": "w261217a04",
+  "lane": "pain",
+  "text": "For property managers in New Jersey, the worst call comes at nine on a Friday night, about a leaking ceiling.\n\nYour usual plumbers are off until Monday, so you ring strangers while the tenant sends photos of the bucket.\n\nHow many repair calls came in after hours last month?",
+  "long": "A property manager in New Jersey dreads one call above the others, the one at nine on a Friday night about water coming through a ceiling.\n\nThe tenant is upset, and fair enough, because their kitchen is filling a bucket.\n\nEvery plumber you normally use is off until Monday morning.\n\nSo you are ringing names you found online, hoping one picks up and does not charge whatever they like.\n\nThen the landlord wants to know why the bill is so high, and your weekend is gone.\n\nHow many repair calls came in after hours last month?",
+  "means": "Emergency repairs land outside working hours, when usual tradespeople are unavailable, so the manager pays more and loses evenings sorting them out.",
+  "at": "2026-12-17T04:45:04Z"
+ },
+ {
+  "id": "w261217a05",
+  "lane": "pain",
+  "text": "A cafe in Lisbon takes on a new starter, and on their first Saturday every question about the till comes to you in the middle of the rush.\n\nYou end up making coffee and teaching at once, and the queue can see it.\n\nHow many hours did it take to train your last new starter?",
+  "long": "When a cafe in Lisbon takes on someone new, their first Saturday shift turns the owner into a teacher during the busiest hours of the week.\n\nWhere the oat milk lives and how to refund a card are easy questions, but the answers are only in your head.\n\nSo every one of them comes to you, while the coffee orders keep coming too.\n\nYou end up doing two jobs badly instead of one job well, and the queue can see it.\n\nA month later you are still answering the same few questions.\n\nHow many hours did it take to train your last new starter?",
+  "means": "Training new staff in a small cafe lands on the owner during service, because the everyday answers were never written down anywhere.",
+  "at": "2026-12-17T04:45:04Z"
+ },
+ {
+  "id": "w261217a06",
+  "lane": "fix",
+  "text": "If you are a therapist in Berlin, send the intake form to each new client the day before their first session.\n\nThey fill it in at home, and the session starts with the person in front of you rather than a clipboard.\n\nHow long does paperwork take in a first appointment?",
+  "long": "Therapists in Berlin can win back the start of every first session by sending the intake form the day before.\n\nPut it in the booking confirmation, with one line saying it helps you prepare for them.\n\nThey fill it in at home, where they can check details properly instead of guessing on a clipboard in your waiting room.\n\nYou read it before they arrive, so you already know why they came and what to ask first.\n\nThe first session then starts with the person, and no time goes on forms.\n\nHow long does paperwork take in a first appointment?",
+  "means": "Getting forms done at home before the visit frees the first appointment for actual treatment and lets the practitioner prepare in advance.",
+  "at": "2026-12-17T04:45:04Z"
+ },
+ {
+  "id": "w261217a07",
+  "lane": "fix",
+  "text": "If you run a cleaning company in Phoenix, give each part of the city its own day of the week.\n\nThe north side gets Mondays, the east side gets Tuesdays, and your team spends the day cleaning instead of sitting in traffic.\n\nHow many hours a week does your team spend driving?",
+  "long": "Cleaning companies in Phoenix can cut the driving by giving each part of the city its own day.\n\nMark your regular customers on a map, and you will see them fall into a few clear areas.\n\nThen the north side gets Mondays, the east side gets Tuesdays, and so on through the week.\n\nNew customers are offered the day your team is already in their area, not any slot in the diary.\n\nYour cleaners spend the day in homes close together instead of crossing town in traffic.\n\nHow many hours a week does your team spend driving?",
+  "means": "Grouping cleaning jobs by area on fixed days turns travel time back into paid working time for the team.",
+  "at": "2026-12-17T04:45:04Z"
+ },
+ {
+  "id": "w261217a08",
+  "lane": "fix",
+  "text": "For handmade sellers in Sheffield, some easy money this month is hiding in your bank statement.\n\nHighlight every payment that goes out monthly, and cancel the apps and plans you have not opened in weeks.\n\nHow much goes out each month on apps you barely use?",
+  "long": "Handmade sellers in Sheffield can find money this month without making a single extra sale.\n\nGo back through your last three bank statements and highlight every payment that leaves on the same date each month.\n\nLook for things like the design app you bought for one project or the free trial that turned into a monthly charge.\n\nCancel anything you have not opened in weeks, and note down the ones you keep and why.\n\nThat money stays in the business from next month onwards.\n\nHow much goes out each month on apps you barely use?",
+  "means": "Forgotten monthly subscriptions drain a small shop, and one sitting with the bank statement finds the ones worth cancelling.",
+  "at": "2026-12-17T04:45:04Z"
+ },
+ {
+  "id": "w261217a09",
+  "lane": "fix",
+  "text": "Photographers in Nashville get paid in big lumps, so open a separate account and move a set share of each payment into it the day it lands.\n\nWhen the tax bill arrives, it is paid from money you never counted as yours.\n\nHow much of each payment do you set aside for tax?",
+  "long": "A photographer in Nashville is paid in big lumps, which is exactly why a separate tax account helps.\n\nAsk your accountant what share of each payment to move, because it depends on what you earn and how the business is set up.\n\nDo the transfer the same day a deposit or final payment arrives, before you spend any of it.\n\nLeave that account alone for everything else, however tempting a quiet month makes it.\n\nWhen the bill comes, the money is waiting, and none of it has to come out of a quiet month's takings.\n\nHow much of each payment do you set aside for tax?",
+  "means": "Moving tax money away the moment a client pays stops a self employed photographer from being caught short when the bill is due.",
+  "at": "2026-12-17T04:45:04Z"
+ },
+ {
+  "id": "w261217a10",
+  "lane": "fix",
+  "text": "Consultants in Boston hear it near the end of a good project, when the client says the work really helped.\n\nThat is the moment to ask who else they know with the same problem, while the result is still fresh.\n\nHow many of last year's clients came from a referral?",
+  "long": "The best time for a consultant in Boston to ask for an introduction is the moment your client says the work really helped.\n\nAsk then who else they know with the same problem, before the project fades from their memory.\n\nKeep it specific, such as which other owner they know who is stuck on the thing you just fixed.\n\nOffer a short note they can forward, so the introduction takes them no effort.\n\nAn introduction from someone who just got a result is far easier to turn into work than a cold message to a stranger.\n\nHow many of last year's clients came from a referral?",
+  "means": "A happy client is most willing to recommend you right after praising the work, so that is when to ask for a name.",
+  "at": "2026-12-17T04:45:04Z"
+ },
+ {
+  "id": "w261217a11",
+  "lane": "fix",
+  "text": "Driving instructors in Belfast, put next year's holiday weeks in the diary now, before a single lesson goes in.\n\nPupils book around them from the start, and no nervous learner gets cancelled weeks before their test.\n\nHow long has it been since you took a full week off?",
+  "long": "Driving instructors in Belfast should put their holidays into next year's diary first, ahead of any lesson.\n\nPick the weeks now and treat them as firmly as a test date.\n\nTell pupils when they sign up, so they plan their lessons and their test around those weeks from the start.\n\nNobody gets a cancellation message shortly before their test, and you stop feeling guilty about going away.\n\nThe diary fills around your time off, instead of your time off squeezing into whatever gaps are left.\n\nHow long has it been since you took a full week off?",
+  "means": "Blocking holiday weeks before taking bookings means rest actually happens and learners never lose lessons at the worst moment.",
+  "at": "2026-12-17T04:45:04Z"
  }
 ]
