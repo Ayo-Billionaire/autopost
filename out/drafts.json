@@ -1,37 +1,5 @@
 [
  {
-  "id": "w261205a09",
-  "lane": "lesson",
-  "seed": "L1309",
-  "text": "A big lead database can be mostly one country, so ask how many contacts fit your own market before you pay for it.\n\nOne held 19,928 valid contacts, but 14,855 were in the US and only 203 fit a European target customer.",
-  "means": "Bought contact lists may hardly cover your region, so request a count for your area before spending money on one.",
-  "at": "2026-12-05T04:44:30Z"
- },
- {
-  "id": "w261205a10",
-  "lane": "lesson",
-  "seed": "N26120302",
-  "text": "A low stock alert that counts items you cannot sell will stay quiet until nothing is left.\n\nCount only stock that can still go out, because one alert included items that had already failed review and only fired once the queue was truly empty.",
-  "means": "Make sure warnings about running low ignore unusable items, otherwise you hear about shortages only when it is already too late.",
-  "at": "2026-12-05T04:44:30Z"
- },
- {
-  "id": "w261205a11",
-  "lane": "lesson",
-  "seed": "N26113017",
-  "text": "A setup screen may ask you to log in to your whole domain account just to prove you own your website address.\n\nAdding the one verification record by hand does the same job, and that company never gets access to the rest of your domain settings.",
-  "means": "Prove domain ownership yourself with a single record instead of handing a service your full login and every setting behind it.",
-  "at": "2026-12-05T04:44:30Z"
- },
- {
-  "id": "w261205a12",
-  "lane": "lesson",
-  "seed": "L0960",
-  "text": "Before you pick a colour for your brand, look at the colours your competitors already use.\n\nOf 14 CRM tools, which are software for keeping customer records, 10 used blue, while none of 26 products used teal as its main colour.",
-  "means": "Checking what rivals look like shows which colours are crowded and which are free, so your brand can be told apart at a glance.",
-  "at": "2026-12-05T04:44:30Z"
- },
- {
   "id": "w261205a13",
   "lane": "builder",
   "seed": "N26113013",
@@ -1609,5 +1577,39 @@
   "long": "Owners who answer every message themselves end up as the reason their own business moves slowly.\n\nIt feels like good service, because the customer always hears from the person in charge.\n\nBut most of those messages ask about opening times, prices or whether there is space next week.\n\nNone of that needs you, and every reply you type comes out of the work only you can do.\n\nDecide which questions truly need the owner, and let the rest be answered without you.\n\nWhich messages in your week truly need you to answer them?",
   "means": "Replying personally to every customer message slows the whole business down, so owners should keep only the questions that need them and hand off the rest.",
   "at": "2026-12-17T15:15:00Z"
+ },
+ {
+  "id": "w261217e01",
+  "lane": "pain",
+  "pain": "P08",
+  "text": "Most consultants have an invoice stuck because the new client is not yet in the accounting software.\n\nTheir details are already in your contact form, but copying them across by hand keeps slipping to Friday.\n\nHow long does finished work wait before the invoice goes out?",
+  "long": "Most consultants have an invoice waiting right now that cannot go out until the new client is set up in the accounting software.\n\nThe client filled in your contact form weeks ago, so their name and billing address are already written down in your inbox.\n\nThe accounting software knows nothing about them, and it will not let you raise an invoice for a customer it has never heard of.\n\nSo someone opens the form and the software side by side and copies each detail across by hand.\n\nIt is a small job, which is exactly why it gets pushed to the end of the week, and the money arrives later along with it.\n\nHow long does finished work wait before the invoice goes out?",
+  "means": "Retyping a new client's details from the website form into the accounting app is a dull step that quietly delays every first invoice.",
+  "at": "2026-12-17T16:43:50Z"
+ },
+ {
+  "id": "w261217e02",
+  "lane": "fix",
+  "pain": "P09",
+  "text": "Roofers start each new job by copying the last takeoff sheet and estimate and editing them line by line.\n\nAn automation builds the job folder, with a fresh takeoff sheet and estimate inside, as soon as you add the customer.\n\nHow long does that setup take per customer?",
+  "long": "Roofers know the paperwork that comes with every new customer, before a single tile has been priced.\n\nYou make a folder for the job and copy the takeoff sheet from the last roof, clearing out the old measurements as you go.\n\nThen the estimate gets the same treatment, and an old address left in by mistake is easy to miss.\n\nAn automation can do that setup for you, starting the moment you add the customer to your records.\n\nIt creates the folder and puts a fresh takeoff sheet and estimate inside, both made from your own templates and both with the customer's name and address already filled in.\n\nYou open the folder and start measuring, instead of starting with copying and clearing out somebody else's job.\n\nHow long does that setup take per customer?",
+  "means": "When a new customer goes into the records, their job folder, measurement sheet and price template can appear ready made, so roofers skip the copying.",
+  "at": "2026-12-17T16:43:50Z"
+ },
+ {
+  "id": "w261217e03",
+  "lane": "opinion",
+  "text": "Small business owners should only trust an automation that tells them when it stops working.\n\nOne that fails quietly is worse than doing the job by hand, because then at least you notice.\n\nWhich job would you only find out had stopped when a customer complained?",
+  "long": "Small business owners should only trust an automation that tells them the moment it stops working.\n\nPlenty of owners have been burned by a tool that quietly stopped one day while everyone assumed it was still running.\n\nThe reminders stopped going out or the enquiries stopped arriving, and nobody noticed until a customer complained.\n\nA job done by hand at least shows you when it has been missed, and a silent automation takes even that away.\n\nSo before anything goes live, ask who gets told when it fails and how quickly they hear.\n\nWhich job would you only find out had stopped when a customer complained?",
+  "means": "Any automated job worth having must send someone a warning when it breaks, otherwise problems stay hidden until customers notice them first.",
+  "at": "2026-12-17T16:43:50Z"
+ },
+ {
+  "id": "w261217e04",
+  "lane": "opinion",
+  "text": "Small business owners, your customer details belong in one place, not spread across your phone and inbox.\n\nUntil they are, nothing goes out on time without you, because only you know where each number is.\n\nHow many places would you check to find one customer's phone number?",
+  "long": "Small business owners, your customer details belong in one place, not spread across your phone and your inbox.\n\nRight now the number might be in your texts, the address in an old email, the price you quoted in a notebook and the last visit in your head.\n\nThat works while you remember everything, and it stops working the day you are ill or away.\n\nIt also means nothing can be sent on time without you, because no reminder or invoice can reach someone it cannot find.\n\nGetting everyone into one list, even a plain spreadsheet, is the first job worth doing before anything else is automated.\n\nHow many places would you check to find one customer's phone number?",
+  "means": "Keeping every customer's details in a single list is the groundwork that lets reminders and invoices go out without the owner digging for them.",
+  "at": "2026-12-17T16:43:50Z"
  }
 ]
