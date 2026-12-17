@@ -24,18 +24,6 @@
   "style": "colour"
  },
  {
-  "id": "first-m3",
-  "lane": "motivation",
-  "ok": true,
-  "why": [],
-  "size": 80,
-  "font": true,
-  "photo": 432,
-  "margin": 178,
-  "text": "Ten half built ideas earn you nothing, but one small finished offer can be sold tomorrow morning.\n\nPick the one closest to done and finish it this week.",
-  "at": 1795693330
- },
- {
   "id": "w261125b07",
   "lane": "motivation",
   "ok": true,
@@ -2953,5 +2941,43 @@
   "song": "Beni Haze - Lifetime",
   "reel_fb": "w261216c12-reel-fb.mp4",
   "fb_music": "pulse"
+ },
+ {
+  "id": "w261217b10",
+  "lane": "opinion",
+  "ok": true,
+  "why": [],
+  "size": 66,
+  "font": true,
+  "photo": 432,
+  "margin": 112,
+  "text": "Small business owners, before you pay for one more app, finish setting up the ones you already pay for.\n\nThe job you want gone is often a setting nobody switched on, in software you have had for years.\n\nHow many apps is your business paying for each month?",
+  "at": 1797507748,
+  "reel": "w261217b10-reel.mp4",
+  "reel_sheet": "w261217b10-reel-sheet.jpg",
+  "reel_s": 7.0,
+  "audio_id": "1018160750329642",
+  "song": "Last Jerónimo - Fresh Dance Club (Instrumental)",
+  "reel_fb": "w261217b10-reel-fb.mp4",
+  "fb_music": "pulse"
+ },
+ {
+  "id": "w261217b11",
+  "lane": "opinion",
+  "ok": true,
+  "why": [],
+  "size": 66,
+  "font": true,
+  "photo": 432,
+  "margin": 151,
+  "text": "If your business goes quiet in January, use it to fix whatever drove you mad in December.\n\nIn the busy weeks nobody has time to change anything, and by spring you will have forgotten how bad it got.\n\nSo write the list now and work through it when the phone goes quiet.",
+  "at": 1797507748,
+  "reel": "w261217b11-reel.mp4",
+  "reel_sheet": "w261217b11-reel-sheet.jpg",
+  "reel_s": 7.0,
+  "audio_id": "974432747187721",
+  "song": "Giulio Cercato - Road Warriors",
+  "reel_fb": "w261217b11-reel-fb.mp4",
+  "fb_music": "bright"
  }
 ]
