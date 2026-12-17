@@ -1,0 +1,36 @@
+{
+ "key": "68b223ca4c",
+ "url": "https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/",
+ "by": "Google AI",
+ "title": "Introducing EmbeddingGemma for Biomedicine",
+ "kind": "news",
+ "viral": false,
+ "at": "2026-12-17T19:24:34.433426+00:00",
+ "source": {
+  "type": "page",
+  "url": "https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/",
+  "title": "Introducing EmbeddingGemma for Biomedicine",
+  "text": "Introducing EmbeddingGemma for Biomedicine Dec 17, 2026 | x.com Facebook LinkedIn Mail Copy link EmbeddingGemma for Biomedicine is our open embedding model for health AI developers and researchers. It unifies medical images, clinical text, and single-cell data to power private, offline search, classification, and agentic applications. Pranav Palleti Research Product Manager, Google DeepMind Shanfeng Zhang Engineering Manager, Google DeepMind Share x.com Facebook LinkedIn Mail Copy link Today, we're releasing EmbeddingGemma for Biomedicine, an open, lightweight multimodal embedding model specialized for health AI developers. It brings the compact, on-device multimodal architecture of EmbeddingGemma 2 to biomedicine, mapping medical images, clinical text, and single-cell gene expression profiles into a shared embedding space to help developers build private, local search, classification, clustering, and agentic applications across their data. Paired with open models like MedGemma 2 , it also enables on-premises retrieval-augmented generation (RAG) and agentic RAG workflows, grounding downstream reasoning in local multimodal data without sensitive records leaving an organization's environment. Connecting different kinds of medical data Healthcare generates vast amounts of multimodal data. It ranges from whole-organ imaging like chest X-rays and mammograms down to microscopic pathology slides and single-cell gene expression profiles, along with corresponding clinical notes, laboratory data, and imaging reports. General-purpose embedding models are trained mostly on web text and everyday photos, so they often don't capture important aspects of medical imaging or clinical notes, including medical terminology and clinical abbreviations. At the same time, strict privacy requirements mean sensitive patient data often needs to stay inside a hospital firewall or on a local device, creating a need for private, on-premises alternatives alongside cloud-hosted models. EmbeddingGemma for Biomedicine was trained on a wide variety of modalities to support downstream tasks including search, retrieval, classification, clustering, and RAG. A lightweight model to adapt for every clinical environment We designed EmbeddingGemma for Biomedicine so developers can connect across these private data stores, with the model running on local workstations, hospital servers, or completely offline, as well as in the cloud. Built on the Gemma 4 architecture, it maps medical images, clinical text, and single-cell profiles into a shared embedding space, so developers can keep patient data inside their own infrastructure while running search and retrieval. Modular by design: Load only the encoders your workload needs: 270 million parameters for text only, or 440 million for text and images, all projecting into the same 768-dimensional space. Both come packaged in a 740-million-parameter unified checkpoint that retains EmbeddingGemma 2's 300-million-parameter audio encoder for tooling compatibility. Long context window: An 8,192-token context window is large enough to embed a complete radiology report, a multi-resource FHIR patient summary, a full clinical guideline section, or a four-view screening mammogram in a single pass, preserving native aspect ratios across variable resolutions. Built for local and private deployments: With roughly 550 MB of model weight memory for text only and 880 MB for text and images, and compressed on-device versions starting under 200 MB via LiteRT-LM , the model is compact enough to embed, index, and search inside a hospital network, workstation, or smartphone without sending patient data to external servers. Capturing useful clinical and biomedical information Across radiology, dermatology, ophthalmology, histopathology, clinical notes, and transcriptomics, EmbeddingGemma for Biomedicine outperforms baselines on 32 of 33 primary biomedical benchmarks in the model card, surpassing MedSigLIP (nearly twice its active image-and-text siz",
+  "og_image": "page-og.png"
+ },
+ "reactions": [
+  {
+   "id": "2133608203900662013",
+   "url": "https://x.com/googlegemma/status/2133608203900662013",
+   "name": "Google Gemma",
+   "handle": "googlegemma",
+   "verified": true,
+   "followers": 117738,
+   "text": "Introducing EmbeddingGemma for Biomedicine, an open, lightweight multimodal embedding model built on Gemma 4.\n\nIt maps medical images, clinical text, and single-cell data into one shared space 🧬. Developers can build private search, classification, and clustering, or add retrieval to biomedical AI agents without sensitive records leaving a hospital or device.",
+   "date": "Thu Dec 17 17:00:10 +0000 2026",
+   "likes": 466,
+   "views": 15358,
+   "replies": 14,
+   "has_video": true,
+   "avatar": "r0-avatar.png",
+   "image": "r0-img.jpg"
+  }
+ ],
+ "quotes": [],
+ "query": "Google Introducing EmbeddingGemma since:2026-12-14 -filter:replies lang:en"
+}

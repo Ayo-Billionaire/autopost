@@ -1,14 +1,14 @@
 {
 "on": true,
 "pool": {
-"fix": 4,
-"pain": 3,
 "story": 1,
-"opinion": 4
+"opinion": 6,
+"pain": 1,
+"fix": 1
 },
-"pool_total": 12,
-"booked": 14,
-"next": "2026-12-17T19:00:00Z",
+"pool_total": 9,
+"booked": 13,
+"next": "2026-12-17T23:00:00Z",
 "missed": [],
 "problems": [],
 "rejected": [
@@ -428,18 +428,15 @@
 "If you are an electrician, new enquiries sit in your email u",
 "If you run a gym, every membership renewal reminder still de",
 "Small business owners with a shared inbox know the customer ",
-"Plumbers in Edinburgh, put a sticker with your name and numb",
-"If you are a therapist in Berlin, send the intake form to ea",
-"Dog groomers in Copenhagen, write each dog's cut on its reco",
-"Personal trainers in San Diego, photograph and measure each ",
-"Cleaning companies in Glasgow dread the message saying a scr",
-"Bakery owners in Chicago know the customer who asks if the c",
-"Electricians in Manchester know the job that stops twenty mi",
 "My client takes on new clients every month, and each setup n",
 "Small business owners, the admin you still do yourself is th",
 "Most owners would gain more by automating the dull job they ",
 "Small business owners, hire your first person for the work c",
-"Owners who answer every message themselves become the reason"
+"Owners who answer every message themselves become the reason",
+"Most consultants have an invoice stuck because the new clien",
+"Roofers start each new job by copying the last takeoff sheet",
+"Small business owners should only trust an automation that t",
+"Small business owners, your customer details belong in one p"
 ],
-"at": "2026-12-17T16:24:47.286Z"
+"at": "2026-12-17T19:24:33.972Z"
 }

@@ -1,5 +1,21 @@
 [
 {
+"url": "https://blog.google/products-and-platforms/products/search/google-finance-ios-app/",
+"by": "Google AI",
+"title": "Try the new Google Finance app on iOS for real-time market data and instant insights.",
+"at": "2026-12-17T17:09Z",
+"kind": "news",
+"text": "Try the new Google Finance app on iOS for real-time market data and instant insights.. Try the new Google Finance app on iOS for real-time market data and instant insights. Barine Tee Principal Engineer, Search Dec 17, 2026 Today, the Google Finance app is launching globally on iOS, following its Android debut earlier this year. With the new app, it\u2019s easier than ever to stay informed on the go. You can: Follow the markets with real-time data: Stay on top of breaking news and custom watchlists. Dive deeper through interactive charts and key moments that explain why a stock moved. Track and understand your investments: Create or modify portfolios and view your holdings in one place \u2014 synced automatically across the mobile app and the web. See a clear breakdown of your asset allocation, concentration risks, and daily moves. Get instant insights: Ask anything about the financial world and get an AI-powered response, with links to relevant info on the web. Unpack market trends, compare stocks, and get context on your portfolio. Download Google Finance on the App Store or Google Play today. Posted in: Related stories Google DeepMind Introducing EmbeddingGemma for Biomedicine By Pranav Palleti & Shanfeng Zhang AI What artists taught us about creative tools in 2026 By Mira Lane & Amit Sood Gemini models Advancing frontier cyber defense with Gemini Titanium By Raluca Ada Popa Google Labs A more helpful creative agent in Google Flow By Anika Ahluwalia"
+},
+{
+"url": "https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/",
+"by": "Google AI",
+"title": "Introducing EmbeddingGemma for Biomedicine",
+"at": "2026-12-17T17:09Z",
+"kind": "news",
+"text": "Introducing EmbeddingGemma for Biomedicine. Introducing EmbeddingGemma for Biomedicine Dec 17, 2026 | x.com Facebook LinkedIn Mail Copy link EmbeddingGemma for Biomedicine is our open embedding model for health AI developers and researchers. It unifies medical images, clinical text, and single-cell data to power private, offline search, classification, and agentic applications. Pranav Palleti Research Product Manager, Google DeepMind Shanfeng Zhang Engineering Manager, Google DeepMind Share x.com Facebook LinkedIn Mail Copy link Today, we're releasing EmbeddingGemma for Biomedicine, an open, lightweight multimodal embedding model specialized for health AI developers. It brings the compact, on-device multimodal architecture of EmbeddingGemma 2 to biomedicine, mapping medical images, clinical text, and single-cell gene expression profiles into a shared embedding space to help developers build private, local search, classification, clustering, and agentic applications across their data. Paired with open models like MedGemma 2 , it also enables on-premises retrieval-augmented generation (RAG) and agentic RAG workflows, grounding downstream reasoning in local multimodal data without sensitive records leaving an organization's environment. Connecting different kinds of medical data Healthcare generates vast amounts of multimodal data. It ranges from whole-organ imaging like chest X-rays and mammograms down to microscopic pathology slides and single-cell gene expression profiles, along with corresponding clinical notes, laboratory data, and imaging reports. General-purpose embedding models are trained mostly on web text and everyday photos, so they often don't capture important aspects of medical imaging or clinical notes, including medical terminology and clinical abbreviatio"
+},
+{
 "url": "https://blog.google/innovation-and-ai/technology/ai/ai-creativity-artists-lessons-2026/",
 "by": "Google AI",
 "title": "What artists taught us about creative tools in 2026",
@@ -208,12 +224,12 @@
 "text": "He Built a Company With Manus and Sold It at 16. Introducing Manus 2.0 Customer Stories \u00b7 Tuesday, December 08 He Built a Company With Manus and Sold It at 16 Yuvraj Agarwala sold his first company when he was 16, about two months after he started the project. He never meant to sell it\u2014he was building it for a company he planned to start someday, and the buyer turned out to be his boss. He had been trying to build things since he was 12. The first attempt came out of a bad year for his family. In 2020, his father\u2019s business in Guwahati, a smaller city in India\u2019s northeast, went bankrupt. Yuvraj wanted to understand how money moves, so he opened a brokerage account with $100 and started trading. It also gave him something to talk about with his dad, who was always working. By the time he left home at 14 for high school in Bangalore, he had grown the account to about $1,200. Many of his new classmates\u2019 parents had built billion-dollar companies, and Yuvraj wanted to learn how they did it. At 15, he and a friend started The Millionaires Podcast and booked those parents as their first guests. \ufeff Yuvraj in the studio for The Millionaires Podcast. The interviews turned into work. Guests invited him to their companies, and he ended up running marketing for several of them. Agencies had been charging those companies a lot for video production, so Yuvraj hired a team of students in Africa, where labor cost even less than in India, and undercut them. He also taught himself enough chemistry and mycology to try turning plastic waste into mushroom-based material through Mycogenesis, a venture incubated by StartupYou, but the numbers never worked. \u201cMost of my ventures failed,\u201d he said. The one that worked started with another podcast interview. His guest was the founder of Clancy, a c"
 },
 {
-"url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.349",
+"url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.352",
 "by": "Claude Code",
-"title": "v2.1.349",
-"at": "2026-12-16T18:15:07Z",
+"title": "v2.1.352",
+"at": "2026-12-17T18:35:15Z",
 "kind": "builder",
-"text": "Claude Code v2.1.349 published 2026-12-16. ## What's changed - Added subscribing to events from MCP servers (opt-in beta on Pro, Max and Ultra). See https://code.claude.com/docs/en/mcp, and share feedback at https://github.com/anthropics/claude-code/issues - Added Claude Platform, a built-in plugin that searches the Claude API docs as you build, on Pro, Max and Ultra in interactive terminal sessions; turn it off in `/plugin` - Added a sign-in prompt when an MCP server or a claude.ai connector asks for authentication during a tool call - Added `CLAUDE_CODE_WEB_SEARCH_MODEL` to choose the model that runs web searches and summarizes the results - Fixed Bash commands over 10,000 characters being blocked or asked about because a quoted heredoc, such as a commit message, mentions a command in your `deny` or `ask` rules (regression in 2.1.347) - Fixed messages failing on Amazon Bedrock and Google Cloud's Agent Platform when no Opus model was available and `deniedModels` blocked Sonnet (regression in 2.1.348) - Fixed `$PWD` in double-quoted shell aliases expanding to `/` with the sandbox on (macOS and Linux). It's now an empty folder; for the current folder, use single quotes (regression in 2.1.348) - Fixed auto mode and plan mode asking about ordinary shell commands when `permissions.blockReadsOutsideWorkingDirectories` is on. Auto mode's classifier now decides; `Read` still refuses outside files - Fixed a resumed session sometimes running a command or edit again after Claude Code was killed or crashed in the middle of a reply: Claude is now told that it may have run already - Fixed Claude Code turning written unicode escapes such as `\\u00e9` into characters in files, edits and commands - Fixed Claude replacing a long co"
+"text": "Claude Code v2.1.352 published 2026-12-17. ## What's changed - Added `/code-review --stack` to review a branch and those it is stacked on in one run, with findings grouped by branch. With `--comment`, each finding goes to its own branch's pull request - Added support in settings files for deny and ask rules on one parameter of an MCP tool, such as `mcp__github__create_pull_request(repo:acme*)` - Added `pluginRedirects` managed setting: organizations can move users from a plugin to a vetted copy in a marketplace they manage, keeping its enabled state and non-secret options - Added tabs to `/diff` for your session's repositories, such as one added with `/add-dir`, and `/diff` support for sessions started in a folder that holds several repositories - Added `sandbox.network.allowLocalPorts` to let sandboxed commands on macOS connect to specific localhost ports - Added fast mode (`/fast`) on Claude Models on Google Cloud (Anthropic managed), except in Claude Desktop, for Opus 5.5 and the newest Fable; it falls back to standard speed if refused - Added `OTEL_LOG_TOOL_NAMES` to log MCP, skill and plugin names, without tool inputs, in OpenTelemetry's tool, `skill_activated` and `plugin_loaded` events - Added Rust to the `/claude-api` skill: in Rust projects, Claude now uses the Anthropic SDK for Rust instead of suggesting cURL - Added a warning at startup when `CLAUDE_CONFIG_DIR` starts with `~`: it isn't expanded, so each project gets its own config folder - Added warnings to `/doctor` and `claude doctor` when macOS's file-watching service uses too much memory or your shell is slow to start even without its startup files - Fixed Claude in Chrome replacing a page you were filling in more often than before when you asked f"
 },
 {
 "url": "https://github.com/n8n-io/n8n/releases/tag/v2",
@@ -277,16 +293,6 @@
 "text": "OpenAI posted on X (115328 likes): You speak. Skydive does.\n\nIntroducing Skydive in ChatGPT: a whole new way of using your computer. Just tell it what you want, by speaking or typing, and watch it happen at lightning speed.\n\nRolling out today in the ChatGPT desktop app for macOS to Pro users outside the EEA, UK, and Switzerland, and Business Premium users everywhere. "
 },
 {
-"url": "https://x.com/AnthropicAI/status/2132907661876142081",
-"by": "Anthropic",
-"title": "New from the Anthropic Institute: How teams of agents are changing the nature of research at Anthropic.\n\nSince late 2025, the number of hour",
-"at": "Tue Dec 15 18:36:28 +0000 2026",
-"kind": "news",
-"radar": true,
-"viral": true,
-"text": "Anthropic posted on X (5293 likes): New from the Anthropic Institute: How teams of agents are changing the nature of research at Anthropic.\n\nSince late 2025, the number of hours worked by AI agents at Anthropic has increased around 500-fold. Our median researcher works with up to 10 agents at once; 38% of agents work in teams of 100 or more.\n\nThe expansion of agent teams has dramatically changed the nature of our research work. 99% of our public internal messages are now written to or by an agent. And we\u2019re often able to make progress on hard research tasks by increasing the number of agents that tackle a task at once.\n\nIn this report, we describe these changes in more detail. We also offer a first look at how teams of agents might begin to change scientific discovery in some very similar ways\u2014and at some of the safety and security implications that these teams of agents carry with them. "
-},
-{
 "url": "https://www.instagram.com/p/Dg_DnaCANkH/",
 "by": "evolving.ai",
 "title": "GPT-6.3 Astra reportedly reconstructed four shredded documents in just 20 minutes.\n\nOpenAI\u2019s thijs.simonian put four documents through a cro",
@@ -294,7 +300,7 @@
 "kind": "news",
 "radar": true,
 "viral": true,
-"text": "evolving.ai carried by the Instagram page evolving.ai (31745 likes): GPT-6.3 Astra reportedly reconstructed four shredded documents in just 20 minutes.\n\nOpenAI\u2019s thijs.simonian put four documents through a cross-cut shredder, which cuts paper both horizontally and vertically into hundreds of small pieces.\n\nHe then gave Astra a single overhead scan of the fragments, without telling it what the documents contained or even how many there were.\n\nAccording to Thijs, Astra reconstructed all four documents perfectly.\n\nFor anyone who relies on a paper shredder to protect sensitive information, this raises an uncomfortable question about how secure those discarded piece "
+"text": "evolving.ai carried by the Instagram page evolving.ai (31777 likes): GPT-6.3 Astra reportedly reconstructed four shredded documents in just 20 minutes.\n\nOpenAI\u2019s thijs.simonian put four documents through a cross-cut shredder, which cuts paper both horizontally and vertically into hundreds of small pieces.\n\nHe then gave Astra a single overhead scan of the fragments, without telling it what the documents contained or even how many there were.\n\nAccording to Thijs, Astra reconstructed all four documents perfectly.\n\nFor anyone who relies on a paper shredder to protect sensitive information, this raises an uncomfortable question about how secure those discarded piece "
 },
 {
 "url": "https://www.instagram.com/p/DhCu9LJACm6/",
@@ -304,6 +310,16 @@
 "kind": "news",
 "radar": true,
 "viral": true,
-"text": "evolving.ai carried by the Instagram page evolving.ai (40056 likes): Just 96 hours after the release of GPT-6.3 Astra, people are already finding some incredible uses for OpenAI\u2019s latest model.\n\nFrom reconstructing shredded Epstein documents to reading lips, interpreting hand movements and analyzing entire football matches, users are discovering how much information Astra can extract from everyday audio and video.\n\nIts ability to analyze subtle movements, visual patterns and audio signals allows it to piece together information that would otherwise go unnoticed.\n\nAs these capabilities improve, we may need to rethink what we consider private, how we protect sens "
+"text": "evolving.ai carried by the Instagram page evolving.ai (46619 likes): Just 96 hours after the release of GPT-6.3 Astra, people are already finding some incredible uses for OpenAI\u2019s latest model.\n\nFrom reconstructing shredded Epstein documents to reading lips, interpreting hand movements and analyzing entire football matches, users are discovering how much information Astra can extract from everyday audio and video.\n\nIts ability to analyze subtle movements, visual patterns and audio signals allows it to piece together information that would otherwise go unnoticed.\n\nAs these capabilities improve, we may need to rethink what we consider private, how we protect sens "
+},
+{
+"url": "https://www.instagram.com/p/DhDnJtDgOaR/",
+"by": "evolving.ai",
+"title": "\ud83d\udc40\ud83d\udd10 OpenAI\u2019s GPT-6.3 Astra is forcing us to rethink what information we expose every time we appear on camera.\n\nSince its release six days ag",
+"at": "2026-12-17T16:30:32+0000",
+"kind": "news",
+"radar": true,
+"viral": true,
+"text": "evolving.ai carried by the Instagram page evolving.ai (24296 likes): \ud83d\udc40\ud83d\udd10 OpenAI\u2019s GPT-6.3 Astra is forcing us to rethink what information we expose every time we appear on camera.\n\nSince its release six days ago, users have demonstrated some worrying capabilities:\n\n> Guessing phone PINs with the screen hidden in 4 out of 5 tests.\n> Reconstructing four shredded documents in 20 minutes.\n> Reading handwriting without seeing the paper.\n> Deciphering typing movements without a keyboard.\n> Reconstructing dialogue from silent videos with additional tools.\n\nAstra can directly interpret sound and movement, picking up on details that humans would struggle to notice.\n\nOpen "
 }
 ]
