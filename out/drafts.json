@@ -1,29 +1,5 @@
 [
  {
-  "id": "w261203a03",
-  "lane": "news",
-  "url": "https://elevenlabs.io/docs/changelog/2026/12/2",
-  "text": "ElevenLabs Enterprise workspaces can now ask its API for their spend and billed usage, broken down day by day.\n\nElevenLabs says this new usage endpoint is more accurate and Enterprise workspaces must use it, so a workspace moving to Enterprise can switch early.",
-  "means": "Builders tracking ElevenLabs costs for a business should move their reports to the new daily usage data now, especially before an Enterprise upgrade.",
-  "at": "2026-12-03T04:42:15Z"
- },
- {
-  "id": "w261203b01",
-  "lane": "news",
-  "url": "https://x.com/MatthewBerman/status/2128306630001594812",
-  "text": "The makers of Scarlet, a free AI video editor, posted on X that it can now turn your long videos into vertical shorts and clips automatically.\n\nIt runs on the Claude, ChatGPT or Gemini plan you already pay for.",
-  "means": "Owners who record long videos can try cutting them into short social clips without buying another video app, using the AI plan they already have.",
-  "at": "2026-12-03T16:42:30Z"
- },
- {
-  "id": "w261204a01",
-  "lane": "news",
-  "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/",
-  "text": "Google's Gemini API now lets an AI agent take new rules or new tools in the middle of a conversation, in preview through its Interactions API.\n\nBefore, changing them made the model read the whole chat again, which added cost and delay.",
-  "means": "Builders running long Gemini agents can change instructions partway through a job without paying for the model to reread everything said so far.",
-  "at": "2026-12-04T04:42:35Z"
- },
- {
   "id": "w261204a02",
   "lane": "news",
   "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.336",
@@ -1593,5 +1569,30 @@
   "long": "For a lot of small business owners, January is the quietest month, and it is tempting to spend it waiting for the phone to ring.\n\nThat quiet is the only time all year when you can change how the business runs without letting a customer down.\n\nIn December you notice every job that takes too long and every question you answer for the hundredth time.\n\nBy spring the rush feels far away, and those problems no longer seem worth the effort of fixing.\n\nSo write them down now, while they still annoy you, and spend the quiet weeks working through the list.",
   "means": "A slow start to the year is the moment to sort out the problems the busy season exposed, before memory of them fades.",
   "at": "2026-12-17T05:18:19Z"
+ },
+ {
+  "id": "w261217c01",
+  "lane": "fix",
+  "pain": "P13",
+  "text": "If you run an online shop, people fill a basket every day and leave without paying.\n\nAn automation sends each of them a short message with their basket a few hours later, so nobody has to chase them by hand.\n\nHow many baskets were left behind in your shop last week?",
+  "long": "If you run an online shop, some of the people who visit today will fill a basket and then leave without paying.\n\nSome changed their mind, but plenty were only pulled away by the school run or a phone call.\n\nNobody follows them up, because you have no time to check who left what and write to each one by hand.\n\nAn automation does that part for you, sending each shopper a short message a few hours later with the items still in their basket.\n\nThe buyer only has to tap through and pay, and you never have to open your laptop.\n\nHow many baskets were left behind in your shop last week?",
+  "means": "Shoppers who walk away from a full basket get an automatic reminder showing their items, so the owner wins back interrupted orders without chasing anyone.",
+  "at": "2026-12-17T15:09:42Z"
+ },
+ {
+  "id": "w261217c02",
+  "lane": "opinion",
+  "text": "Small business owners, the admin you still do yourself is the most expensive work in the business.\n\nIt feels free because nobody bills you for it, but it eats the evenings you could spend on paid work.\n\nWhich job do you keep only because handing it over feels like a hassle?",
+  "long": "Most small business owners still do their own admin, and most of them think of it as the cheap option.\n\nIt feels free because nobody ever sends you a bill for the evenings you spend on it.\n\nThose evenings come out of the same week as the work your customers actually pay you for, and out of the rest you badly need.\n\nAn hour spent copying details from one app into another is an hour you are not spending on the thing you are good at.\n\nPlenty of that work can be handed to a person or set up to run by itself, and very little of it needs doing your exact way.\n\nWhich job do you keep only because handing it over feels like a hassle?",
+  "means": "Owners treat doing their own paperwork as saving money, when it quietly eats the hours they could spend earning or resting, so pass it on.",
+  "at": "2026-12-17T15:09:42Z"
+ },
+ {
+  "id": "w261217c03",
+  "lane": "opinion",
+  "text": "Most owners would gain more by automating the dull job they hate than from the clever AI tool everyone is talking about.\n\nThe clever tool gets a fortnight of attention, but the dull job comes back every day until something else does it.\n\nWhat is the most boring job in your week?",
+  "long": "The clever AI tool everyone is talking about will do less for most owners than automating the one dull job they hate.\n\nThe new tool is exciting, so it gets a few evenings of attention and then sits unused in a browser tab.\n\nThe dull job is different, because it is waiting for you every morning whether you feel like it or not.\n\nIt is the copying and the chasing that nobody would ever post about online.\n\nTake one of those off your plate for good and you feel it every day, long after the clever tool is forgotten.\n\nWhat is the most boring job in your week?",
+  "means": "Owners should spend their effort automating the tedious daily chores they dislike rather than trying fashionable tools that rarely change how the week runs.",
+  "at": "2026-12-17T15:09:42Z"
  }
 ]
