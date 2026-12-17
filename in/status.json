@@ -1,13 +1,13 @@
 {
 "on": true,
 "pool": {
-"fix": 6,
-"pain": 5,
+"pain": 12,
+"fix": 11,
 "story": 2
 },
-"pool_total": 13,
-"booked": 14,
-"next": "2026-12-17T07:00:00Z",
+"pool_total": 25,
+"booked": 13,
+"next": "2026-12-17T11:00:00Z",
 "missed": [],
 "problems": [
 "X: Buffer connection renewal failed (400 invalid_grant). Reconnect Buffer: POST /buffer/connect"
@@ -279,9 +279,6 @@
 "https://openai.com/index/meet-skydive"
 ],
 "recent": [
-"Make.com will charge 10 credits for every search its AI Web ",
-"Google Antigravity, the Google app for coding with AI agents",
-"An expired GitHub token can be worse than no token, because ",
 "Hand a new helper a whole job from start to finish, not just",
 "Once someone corrects a generated document by hand, running ",
 "OpenAI's Codex 0.173.0 lets your own check stop a tool befor",
@@ -429,6 +426,10 @@
 "If you run a physio clinic in Texas, the last patient leaves",
 "If you run a physio clinic in Texas, the last patient leaves",
 "If you are a photographer in Amsterdam, every wedding ends w",
+"If you are a photographer in Amsterdam, every wedding ends w",
+"If you run a physio clinic in Texas, the last patient leaves",
+"If you are a therapist in Berlin, send the intake form to ea",
+"If you are a photographer in Amsterdam, every wedding ends w",
 "Before you start a personalised order, send the buyer the ex",
 "Put your payment terms on the quote, so the customer agrees ",
 "Offer to book the next appointment while the customer is sti",
@@ -441,7 +442,18 @@
 "Handmade sellers in Austin know the feeling of finding your ",
 "Salon owners in Miami know the client with a photo of icy pl",
 "My client runs a signage company with a Shopify store, and s",
-"My client takes on new clients every month, and each setup n"
+"My client takes on new clients every month, and each setup n",
+"Salon owners in Ohio go from a December diary with no gaps t",
+"Gardeners in Wales lose half a week to rain, and every one o",
+"Decorators in London know the walk back to the van after a l",
+"For property managers in New Jersey, the worst call comes at",
+"A cafe in Lisbon takes on a new starter, and on their first ",
+"If you run a cleaning company in Phoenix, give each part of ",
+"For handmade sellers in Sheffield, some easy money this mont",
+"Photographers in Nashville get paid in big lumps, so open a ",
+"Consultants in Boston hear it near the end of a good project",
+"Driving instructors in Belfast, put next year's holiday week",
+"Builders in Houston know the job that was finished three wee"
 ],
-"at": "2026-12-17T04:24:42.231Z"
+"at": "2026-12-17T07:24:35.862Z"
 }
