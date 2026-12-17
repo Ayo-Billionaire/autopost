@@ -2,12 +2,12 @@
 "on": true,
 "pool": {
 "fix": 6,
-"pain": 6,
+"pain": 5,
 "story": 2
 },
-"pool_total": 14,
+"pool_total": 13,
 "booked": 14,
-"next": "2026-12-17T03:00:00Z",
+"next": "2026-12-17T07:00:00Z",
 "missed": [],
 "problems": [
 "X: Buffer connection renewal failed (400 invalid_grant). Reconnect Buffer: POST /buffer/connect"
@@ -279,10 +279,6 @@
 "https://openai.com/index/meet-skydive"
 ],
 "recent": [
-"Google is adding a setting that keeps your future activity i",
-"Hand a new helper a whole job from start to finish, not just",
-"In 13 of 190 public reviews of automation builders, the buye",
-"Before you finish work today, write down the name of the fir",
 "Make.com will charge 10 credits for every search its AI Web ",
 "Google Antigravity, the Google app for coding with AI agents",
 "An expired GitHub token can be worse than no token, because ",
@@ -429,6 +425,10 @@
 "If you run a physio clinic in Texas, the last patient leaves",
 "Cleaning companies in Glasgow dread the message saying a scr",
 "If you run a physio clinic in Texas, the last patient leaves",
+"If you run a physio clinic in Texas, the last patient leaves",
+"If you run a physio clinic in Texas, the last patient leaves",
+"If you run a physio clinic in Texas, the last patient leaves",
+"If you are a photographer in Amsterdam, every wedding ends w",
 "Before you start a personalised order, send the buyer the ex",
 "Put your payment terms on the quote, so the customer agrees ",
 "Offer to book the next appointment while the customer is sti",
@@ -438,11 +438,10 @@
 "You have not had a proper day off in months, because nobody ",
 "You arrive to clean the kitchen you quoted for, and the cust",
 "Print a payment link as a code customers can scan, and tape ",
-"If you are a photographer in Amsterdam, every wedding ends w",
 "Handmade sellers in Austin know the feeling of finding your ",
 "Salon owners in Miami know the client with a photo of icy pl",
 "My client runs a signage company with a Shopify store, and s",
 "My client takes on new clients every month, and each setup n"
 ],
-"at": "2026-12-17T01:24:34.511Z"
+"at": "2026-12-17T04:24:42.231Z"
 }
