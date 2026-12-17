@@ -1,17 +1,15 @@
 {
 "on": true,
 "pool": {
-"pain": 12,
-"fix": 11,
-"story": 2
+"pain": 17,
+"fix": 16,
+"story": 1
 },
-"pool_total": 25,
-"booked": 13,
+"pool_total": 34,
+"booked": 14,
 "next": "2026-12-17T11:00:00Z",
 "missed": [],
-"problems": [
-"X: Buffer connection renewal failed (400 invalid_grant). Reconnect Buffer: POST /buffer/connect"
-],
+"problems": [],
 "rejected": [
 {
 "id": "planted-pol",
@@ -279,9 +277,6 @@
 "https://openai.com/index/meet-skydive"
 ],
 "recent": [
-"Hand a new helper a whole job from start to finish, not just",
-"Once someone corrects a generated document by hand, running ",
-"OpenAI's Codex 0.173.0 lets your own check stop a tool befor",
 "Claude Code 2.1.334 adds a search box to the /model menu onc",
 "In 3 of 190 public reviews of automation sellers, the buyer ",
 "Spend time with owners whose businesses are a size bigger th",
@@ -429,6 +424,11 @@
 "If you are a photographer in Amsterdam, every wedding ends w",
 "If you run a physio clinic in Texas, the last patient leaves",
 "If you are a therapist in Berlin, send the intake form to ea",
+"My client runs a signage company with a Shopify store, and s",
+"Small business owners, before you pay for one more app, fini",
+"If your business goes quiet in January, use it to fix whatev",
+"If you run a physio clinic in Texas, the last patient leaves",
+"Plumbers in Edinburgh, put a sticker with your name and numb",
 "If you are a photographer in Amsterdam, every wedding ends w",
 "Before you start a personalised order, send the buyer the ex",
 "Put your payment terms on the quote, so the customer agrees ",
@@ -441,7 +441,6 @@
 "Print a payment link as a code customers can scan, and tape ",
 "Handmade sellers in Austin know the feeling of finding your ",
 "Salon owners in Miami know the client with a photo of icy pl",
-"My client runs a signage company with a Shopify store, and s",
 "My client takes on new clients every month, and each setup n",
 "Salon owners in Ohio go from a December diary with no gaps t",
 "Gardeners in Wales lose half a week to rain, and every one o",
@@ -453,7 +452,15 @@
 "Photographers in Nashville get paid in big lumps, so open a ",
 "Consultants in Boston hear it near the end of a good project",
 "Driving instructors in Belfast, put next year's holiday week",
-"Builders in Houston know the job that was finished three wee"
+"Builders in Houston know the job that was finished three wee",
+"Letting agents in Liverpool type a new tenant's details into",
+"If you run a cleaning company in Seattle, a year of receipts",
+"A bakery in Vienna changes its cakes with the seasons, but t",
+"Consultants in Charlotte know the client who agreed everythi",
+"Mobile beauticians in Nottingham, note the car's mileage at ",
+"Gym owners in Stockholm, tape a small card to each machine w",
+"Electricians in Cardiff, keep a folder on your phone for eac",
+"Clinic owners in Denver, put every renewal date for the year"
 ],
-"at": "2026-12-17T07:24:35.862Z"
+"at": "2026-12-17T10:24:29.718Z"
 }
