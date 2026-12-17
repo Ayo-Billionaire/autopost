@@ -1,41 +1,5 @@
 [
  {
-  "id": "first-m1",
-  "lane": "motivation",
-  "ok": true,
-  "why": [],
-  "size": 80,
-  "font": true,
-  "photo": 432,
-  "margin": 224,
-  "text": "You do not have to feel like following up.\n\nOpen the message, type two lines and send it, because the customer cannot tell what mood you were in.",
-  "at": 1795670905
- },
- {
-  "id": "first-m2",
-  "lane": "motivation",
-  "ok": true,
-  "why": [],
-  "size": 80,
-  "font": true,
-  "photo": 432,
-  "margin": 271,
-  "text": "Your customers will never see the week you almost closed the business.\n\nThey only see whether you picked up the phone.",
-  "at": 1795670905
- },
- {
-  "id": "first-o2",
-  "lane": "opinion",
-  "ok": true,
-  "why": [],
-  "size": 80,
-  "font": true,
-  "photo": 432,
-  "margin": 271,
-  "text": "Tell your client the bad news in the same hour you find it.\n\nThey can plan around a problem, but they cannot plan around silence.",
-  "at": 1795670905
- },
- {
   "id": "w261125a04",
   "lane": "motivation",
   "ok": true,
@@ -3028,5 +2992,24 @@
   "song": "Giulio Cercato - Happy Days",
   "reel_fb": "w261216c02-reel-fb.mp4",
   "fb_music": "bright"
+ },
+ {
+  "id": "w261216c03",
+  "lane": "pain",
+  "ok": true,
+  "why": [],
+  "size": 66,
+  "font": true,
+  "photo": 432,
+  "margin": 112,
+  "text": "If you are a photographer in Amsterdam, every wedding ends with the whole day on two small memory cards in your bag.\n\nUntil they are copied somewhere else, one lost bag means telling a couple their photos are gone.\n\nHow long do your wedding photos sit in only one place?",
+  "at": 1797486169,
+  "reel": "w261216c03-reel.mp4",
+  "reel_sheet": "w261216c03-reel-sheet.jpg",
+  "reel_s": 7.0,
+  "audio_id": "823145229909724",
+  "song": "Neha Karode - Maya Maya (Instrumental)",
+  "reel_fb": "w261216c03-reel-fb.mp4",
+  "fb_music": "pulse"
  }
 ]
