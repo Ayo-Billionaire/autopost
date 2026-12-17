@@ -1,93 +1,5 @@
 [
  {
-  "id": "w261201b01",
-  "lane": "news",
-  "url": "https://help.make.com/make-ai-credit-usage-and-models-update-on-dec-10",
-  "text": "Make.com will charge 10 credits for every search its AI Web Search module runs, from the 10th of December.\n\nText gets cheaper at the same time, so long research runs cost less, but a quick lookup of one detail can cost up to 10 credits more.",
-  "means": "Anyone using that Make.com module for small one line lookups should expect bigger bills soon, while heavy research jobs will get cheaper.",
-  "at": "2026-12-01T16:42:20Z"
- },
- {
-  "id": "w261201b02",
-  "lane": "news",
-  "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-antigravity-varun-mohan/",
-  "text": "Google Antigravity, the Google app for coding with AI agents, now has new features called Orchestrator, /swarm and Remote Agents.\n\nThey let several Gemini 4 models share one long coding job, from planning to testing, in the desktop app, the command line and code editor add ons.",
-  "means": "People who build software with AI can now hand a bigger piece of work to a team of Google models inside one app instead of guiding each step.",
-  "at": "2026-12-01T16:42:20Z"
- },
- {
-  "id": "w261202a01",
-  "lane": "news",
-  "url": "https://github.com/openai/codex/releases/tag/rust-v0.173.0",
-  "text": "OpenAI's Codex 0.173.0 lets your own check stop a tool before it runs.\n\nA hook is a small script Codex runs before each tool, and if you set its onFailure to block, a failed PreToolUse check means the tool does not run at all.",
-  "means": "Builders using Codex can now make a failed safety script a hard stop, so a risky command never runs instead of just being flagged.",
-  "at": "2026-12-02T04:42:16Z"
- },
- {
-  "id": "w261202a02",
-  "lane": "news",
-  "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.334",
-  "text": "Claude Code 2.1.334 adds a search box to the /model menu once the list holds more than 25 models.\n\nIt matches both model names and model IDs, so you can type to find the model you want instead of scrolling.",
-  "means": "People with long model lists in Claude Code can pick the right one faster by typing part of its name after updating.",
-  "at": "2026-12-02T04:42:16Z"
- },
- {
-  "id": "w261202a03",
-  "lane": "news",
-  "url": "https://x.com/zapier/status/2127830721934889095",
-  "text": "Zapier posted on X that you can now describe the automation you want and an AI agent builds the Zap, which is Zapier's name for one automation.\n\nZapier says these Zaps fix themselves when they break and can mix AI steps with ordinary steps.",
-  "means": "Owners on Zapier can try asking for an automation in plain words instead of building it step by step, then check what the agent made.",
-  "at": "2026-12-02T04:42:16Z"
- },
- {
-  "id": "w261202a04",
-  "lane": "news",
-  "url": "https://x.com/NotionHQ/status/2127810930700386391",
-  "text": "Notion posted on X that Notion Notetaker is here, built into Notion, to capture the ideas, decisions and next steps from your team's meetings.\n\nNotion says the more you use it, the better its long term memory gets for you, your team and your AI agents.",
-  "means": "Teams already working in Notion can keep meeting notes and agreed actions in the same place without paying for a separate note taking app.",
-  "at": "2026-12-02T04:42:16Z"
- },
- {
-  "id": "w261202a05",
-  "lane": "news",
-  "url": "https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity/",
-  "text": "Google Antigravity, Google's AI workbench for scientists, has a new Dataset Curator in its Scientific Literature plugin.\n\nIt pulls measurements and written findings out of research PDFs, charts and supplementary spreadsheets and gathers them in one place.",
-  "means": "Researchers who gather numbers from many papers can let this Google feature do the collecting, then spend their time checking and using the results.",
-  "at": "2026-12-02T04:42:16Z"
- },
- {
-  "id": "w261202b01",
-  "lane": "news",
-  "url": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt",
-  "text": "ChatGPT Plus now includes dots worldwide, which are OpenAI's assistants that take on ongoing jobs for you.\n\nAt work, a dot can track what you promised each prospect, flag deals that go quiet and draft the follow ups for you.",
-  "means": "Owners already paying for ChatGPT Plus can hand a dot the job of watching their sales leads and reminding them who still needs a reply.",
-  "at": "2026-12-02T16:50:00Z"
- },
- {
-  "id": "w261202b02",
-  "lane": "news",
-  "url": "https://elevenlabs.io/docs/changelog/2026/12/1",
-  "text": "ElevenLabs has removed GPT Image 1.5 because OpenAI retired it, and saved flows that used it now run on GPT Image 2.5 Sunburst.\n\nSet quality and aspect ratio yourself, because the new model defaults to high and 16:9 instead of medium and 1:1.",
-  "means": "Anyone making pictures in ElevenLabs should check their flows today, or new images may come out wider and at a different quality setting than before.",
-  "at": "2026-12-02T16:50:00Z"
- },
- {
-  "id": "w261203a01",
-  "lane": "news",
-  "url": "https://deepmind.google/blog/introducing-gemini-4-live-and-gemini-4-live-translate/",
-  "text": "Google has released Gemini 4 Live for fast spoken conversations and Gemini 4 Live Translate for live speech translation across more than 70 languages.\n\nYou can try both today in the Gemini app, Google Translate and Google AI Studio.",
-  "means": "Owners who serve customers in other languages can test live spoken translation now in apps they already have, before paying for an interpreter or a separate service.",
-  "at": "2026-12-03T04:42:15Z"
- },
- {
-  "id": "w261203a02",
-  "lane": "news",
-  "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.335",
-  "text": "Claude Code 2.1.335 lets you click a file path in a reply and see that file open beside the chat, at the line it names.\n\nIt works in fullscreen outside VS Code, inside a git repository, when your window is at least 110 columns wide.",
-  "means": "People building with Claude Code can check the exact code it talks about without leaving the conversation, once they update and widen the window.",
-  "at": "2026-12-03T04:42:15Z"
- },
- {
   "id": "w261203a03",
   "lane": "news",
   "url": "https://elevenlabs.io/docs/changelog/2026/12/2",
@@ -1593,5 +1505,93 @@
   "long": "Driving instructors in Belfast should put their holidays into next year's diary first, ahead of any lesson.\n\nPick the weeks now and treat them as firmly as a test date.\n\nTell pupils when they sign up, so they plan their lessons and their test around those weeks from the start.\n\nNobody gets a cancellation message shortly before their test, and you stop feeling guilty about going away.\n\nThe diary fills around your time off, instead of your time off squeezing into whatever gaps are left.\n\nHow long has it been since you took a full week off?",
   "means": "Blocking holiday weeks before taking bookings means rest actually happens and learners never lose lessons at the worst moment.",
   "at": "2026-12-17T04:45:04Z"
+ },
+ {
+  "id": "w261217b01",
+  "lane": "pain",
+  "text": "Builders in Houston know the job that was finished three weeks ago and still has not been paid for.\n\nThe customer said Friday, then next week, and the materials for that job are still sitting on your card.\n\nHow many of your invoices are past their due date right now?",
+  "long": "For builders in Houston, the hardest money to collect is for work that is already done.\n\nOn the day the customer was happy, looked round the new extension and said the money would be with you by Friday.\n\nFriday passed, then it became next week, and now your messages show as read with no reply.\n\nThe timber and fixings went on your credit card, and that bill arrives whether the customer pays you or not.\n\nEach reminder feels more awkward than the one before, so the next one gets put off and the gap gets longer.\n\nHow many of your invoices are past their due date right now?",
+  "means": "A finished job that stays unpaid leaves the builder covering the cost of materials while chasing a customer who has gone quiet.",
+  "at": "2026-12-17T05:18:19Z"
+ },
+ {
+  "id": "w261217b02",
+  "lane": "pain",
+  "text": "Letting agents in Liverpool type a new tenant's details into one system, then type them all again into the next.\n\nBy the third copy someone has a digit wrong, and nobody finds out until a call goes to a stranger.\n\nHow many times does your office type out one new tenant's details?",
+  "long": "For letting agents in Liverpool, every new tenancy means the same details keyed in again and again.\n\nThe tenant's name, phone number and move in date go into the property software first.\n\nThen they go into the spreadsheet the office actually works from, and once more into the tenancy paperwork.\n\nSomewhere along the way a number gets swapped or a surname gets spelt two different ways.\n\nNobody notices until the rent reminder goes to the wrong phone, or a contractor rings a stranger about a repair.\n\nHow many times does your office type out one new tenant's details?",
+  "means": "Copying the same tenant details into several places by hand wastes office time and plants small mistakes that surface later.",
+  "at": "2026-12-17T05:18:19Z"
+ },
+ {
+  "id": "w261217b03",
+  "lane": "pain",
+  "text": "If you run a cleaning company in Seattle, a year of receipts is stuffed in the van door and a kitchen drawer.\n\nNow the accountant wants them sorted, and some are so faded you can barely read the total.\n\nHow many hours will it take you to sort out this year's receipts?",
+  "long": "Cleaning companies in Seattle buy sprays, cloths, bin bags and fuel almost every week.\n\nEach receipt gets pushed into the van door or dropped in a drawer at home, with the plan to sort it later.\n\nLater arrives when your accountant asks for the year's paperwork.\n\nBy then the shop receipts have faded in the sun, and some of the online orders only exist somewhere in your inbox.\n\nSo a weekend you meant to spend with your family goes on a kitchen table covered in curled paper.\n\nHow many hours will it take you to sort out this year's receipts?",
+  "means": "Receipts kept loose all year turn into a lost weekend of sorting faded paper when the accountant finally asks for them.",
+  "at": "2026-12-17T05:18:19Z"
+ },
+ {
+  "id": "w261217b04",
+  "lane": "pain",
+  "text": "A bakery in Vienna changes its cakes with the seasons, but the website still shows the ones from summer.\n\nCustomers come in asking for the plum cake you stopped making months ago, and some leave with nothing.\n\nHow long has it been since anyone changed your website?",
+  "long": "If you run a bakery in Vienna, the counter changes with every season while your website stays exactly as it was.\n\nThe photos online still show the summer plum cake and the opening hours you kept back in August.\n\nPeople look you up on their phone, see that cake and come in especially to buy it.\n\nYou explain it finished weeks ago, and some of them walk out without choosing anything else.\n\nUpdating the site keeps slipping down the list, because there is always another tray waiting to come out of the oven.\n\nHow long has it been since anyone changed your website?",
+  "means": "An out of date website sends customers in for things the bakery no longer sells, and some of them leave disappointed.",
+  "at": "2026-12-17T05:18:19Z"
+ },
+ {
+  "id": "w261217b05",
+  "lane": "pain",
+  "text": "Consultants in Charlotte know the client who agreed everything on a call and never sent the signed agreement back.\n\nYou start anyway to stay friendly, and now the work is half done with nothing in writing.\n\nHow many of your clients are working without a signed agreement?",
+  "long": "For consultants in Charlotte, a great first call can end with the client saying yes to everything.\n\nYou send the agreement that same afternoon, and it sits unopened in their inbox.\n\nThey are keen to get going, so you start the work rather than look difficult over paperwork.\n\nWeeks later the project has grown, the client remembers the price differently, and there is nothing signed to point to.\n\nChasing a signature at that stage feels like an accusation, so it never gets chased and you carry the risk alone.\n\nHow many of your clients are working without a signed agreement?",
+  "means": "Starting work before the agreement is signed leaves a consultant with no written terms when the scope or the price gets disputed.",
+  "at": "2026-12-17T05:18:19Z"
+ },
+ {
+  "id": "w261217b06",
+  "lane": "fix",
+  "text": "Mobile beauticians in Nottingham, note the car's mileage at the start and end of every home visit.\n\nKeep it in one note on your phone, and by the end of the year you have a record of every work journey, not a guess.\n\nHow many miles did you drive for work last month?",
+  "long": "If you are a mobile beautician in Nottingham, your car is part of the business, and its miles are easy to lose track of.\n\nBefore you pull away for an appointment, look at the dashboard and type the mileage into a note on your phone.\n\nAdd the client's name beside it, then add the new reading when you get back home.\n\nIt takes a few seconds at each end of the journey.\n\nWhen your accountant asks how much driving the business did, you hand over a full list instead of a figure made up on the spot.\n\nHow many miles did you drive for work last month?",
+  "means": "Writing down the car's mileage before and after each client visit gives a mobile beautician a real record of business driving for the year.",
+  "at": "2026-12-17T05:18:19Z"
+ },
+ {
+  "id": "w261217b07",
+  "lane": "fix",
+  "text": "Gym owners in Stockholm, tape a small card to each machine with the date it was last checked.\n\nLook over one machine every morning before opening, so a frayed cable gets fixed before a member finds it.\n\nHow many machines were out of order at your gym last month?",
+  "long": "For gym owners in Stockholm, the worst way to find a broken machine is while a member is using it.\n\nTape a small card to the side of every machine, with space to write a date and your initials.\n\nEach morning before the doors open, pick the machine with the oldest date and give it a proper look.\n\nCheck the cables for fraying and the bolts for anything loose, then write today's date on the card.\n\nOver a few weeks every machine gets seen, and no member is left holding a handle when a cable gives way.\n\nHow many machines were out of order at your gym last month?",
+  "means": "A dated card on every machine and one check each morning means worn parts get spotted by staff rather than by members mid workout.",
+  "at": "2026-12-17T05:18:19Z"
+ },
+ {
+  "id": "w261217b08",
+  "lane": "fix",
+  "text": "Electricians in Cardiff, keep a folder on your phone for each customer and save every photo from their job in it.\n\nWhen they ring next year asking what was done, the answer is there while they are still on the line.\n\nHow long did you spend scrolling for old job photos last week?",
+  "long": "If you are an electrician in Cardiff, your camera roll fills up with fuse boards and cable runs from every job you do.\n\nNone of them carry a name, so finding one later means scrolling for ages.\n\nCreate a folder for each customer, named with their surname and street, and move the photos in before you drive away.\n\nPut the certificate for the job in the same folder on the day you finish.\n\nWhen a customer rings a year later about a socket that stopped working, you can see exactly what you did while you are still talking to them.\n\nHow long did you spend scrolling for old job photos last week?",
+  "means": "Sorting job photos and certificates into one phone folder per customer lets an electrician answer questions about old work straight away.",
+  "at": "2026-12-17T05:18:19Z"
+ },
+ {
+  "id": "w261217b09",
+  "lane": "fix",
+  "text": "Clinic owners in Denver, put every renewal date for the year into your phone calendar, with a reminder a month before each one.\n\nInsurance and servicing stop arriving as a surprise, and you have time to compare prices before you sign.\n\nHow many renewals caught you out this year?",
+  "long": "For clinic owners in Denver, renewals have a habit of landing in the busiest week.\n\nSit down with last year's paperwork and find every date something has to be renewed, from insurance to the servicing on your equipment.\n\nPut each one in your phone calendar, and set a reminder for a month before it is due.\n\nWhen the reminder goes off, you have weeks to compare prices and check what has changed in the cover.\n\nNothing ends up paid in a hurry, or missed because the letter went to an old address.\n\nHow many renewals caught you out this year?",
+  "means": "Keeping every renewal date in a calendar with early reminders gives a clinic time to shop around instead of paying in a rush.",
+  "at": "2026-12-17T05:18:19Z"
+ },
+ {
+  "id": "w261217b10",
+  "lane": "opinion",
+  "text": "Small business owners, before you pay for one more app, finish setting up the ones you already pay for.\n\nThe job you want gone is often a setting nobody switched on, in software you have had for years.\n\nHow many apps is your business paying for each month?",
+  "long": "Small business owners keep buying new apps when the ones they already pay for were never set up properly.\n\nThe booking system, the accounts package, the email tool and the website builder all came with settings that would take work off your plate.\n\nNobody had time to go through them on the day you signed up, so they still run the way they came out of the box.\n\nA new app means another monthly payment and another setup nobody finishes.\n\nSpend one afternoon going through the settings of what you already have before you sign up for anything new.\n\nHow many apps is your business paying for each month?",
+  "means": "Most owners would get more from properly configuring software they already pay for than from adding yet another subscription.",
+  "at": "2026-12-17T05:18:19Z"
+ },
+ {
+  "id": "w261217b11",
+  "lane": "opinion",
+  "text": "If your business goes quiet in January, use it to fix whatever drove you mad in December.\n\nIn the busy weeks nobody has time to change anything, and by spring you will have forgotten how bad it got.\n\nSo write the list now and work through it when the phone goes quiet.",
+  "long": "For a lot of small business owners, January is the quietest month, and it is tempting to spend it waiting for the phone to ring.\n\nThat quiet is the only time all year when you can change how the business runs without letting a customer down.\n\nIn December you notice every job that takes too long and every question you answer for the hundredth time.\n\nBy spring the rush feels far away, and those problems no longer seem worth the effort of fixing.\n\nSo write them down now, while they still annoy you, and spend the quiet weeks working through the list.",
+  "means": "A slow start to the year is the moment to sort out the problems the busy season exposed, before memory of them fades.",
+  "at": "2026-12-17T05:18:19Z"
  }
 ]
