@@ -2,12 +2,12 @@
 "on": true,
 "pool": {
 "fix": 6,
-"pain": 7,
+"pain": 6,
 "story": 2
 },
-"pool_total": 15,
+"pool_total": 14,
 "booked": 14,
-"next": "2026-12-16T23:00:00Z",
+"next": "2026-12-17T03:00:00Z",
 "missed": [],
 "problems": [
 "X: Buffer connection renewal failed (400 invalid_grant). Reconnect Buffer: POST /buffer/connect"
@@ -279,10 +279,6 @@
 "https://openai.com/index/meet-skydive"
 ],
 "recent": [
-"If a customer needs several meetings before they buy, turn u",
-"A blank box in an AI writing template does not stay blank, b",
-"Claude Code can now follow your own rules when it reviews yo",
-"Claude announced on X that Projects are now in beta, an earl",
 "Google is adding a setting that keeps your future activity i",
 "Hand a new helper a whole job from start to finish, not just",
 "In 13 of 190 public reviews of automation builders, the buye",
@@ -429,11 +425,14 @@
 "If you run a physio clinic in Texas, the last patient leaves",
 "If you run a physio clinic in Texas, the last patient leaves",
 "If you run a physio clinic in Texas, the last patient leaves",
+"If you run a physio clinic in Texas, the last patient leaves",
+"If you run a physio clinic in Texas, the last patient leaves",
+"Cleaning companies in Glasgow dread the message saying a scr",
+"If you run a physio clinic in Texas, the last patient leaves",
 "Before you start a personalised order, send the buyer the ex",
 "Put your payment terms on the quote, so the customer agrees ",
 "Offer to book the next appointment while the customer is sti",
 "Update your opening hours for the holidays on your Google li",
-"Cleaning companies in Glasgow dread the message saying a scr",
 "By half past three in December the daylight has gone, and th",
 "Put a coloured card on the shelf behind the last few of each",
 "You have not had a proper day off in months, because nobody ",
@@ -445,5 +444,5 @@
 "My client runs a signage company with a Shopify store, and s",
 "My client takes on new clients every month, and each setup n"
 ],
-"at": "2026-12-16T22:24:31.516Z"
+"at": "2026-12-17T01:24:34.511Z"
 }
