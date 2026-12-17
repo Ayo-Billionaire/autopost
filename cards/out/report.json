@@ -24,18 +24,6 @@
   "style": "colour"
  },
  {
-  "id": "w261125b09",
-  "lane": "opinion",
-  "ok": true,
-  "why": [],
-  "size": 80,
-  "font": true,
-  "photo": 432,
-  "margin": 178,
-  "text": "Hire your first helper for the job you do worst, not the job you hate most.\n\nThe job you hate still gets done in the end, but the job you do badly is quietly costing you customers.",
-  "at": 1795725735
- },
- {
   "id": "w261125a02",
   "lane": "motivation",
   "ok": true,
@@ -3144,6 +3132,25 @@
   "audio_id": "1852688158814799",
   "song": "Company Money - Hypnotized (Instrumental)",
   "reel_fb": "w261217d05-reel-fb.mp4",
+  "fb_music": "pulse"
+ },
+ {
+  "id": "w261217e02",
+  "lane": "fix",
+  "ok": true,
+  "why": [],
+  "size": 66,
+  "font": true,
+  "photo": 432,
+  "margin": 151,
+  "text": "Roofers start each new job by copying the last takeoff sheet and estimate and editing them line by line.\n\nAn automation builds the job folder, with a fresh takeoff sheet and estimate inside, as soon as you add the customer.\n\nHow long does that setup take per customer?",
+  "at": 1797540154,
+  "reel": "w261217e02-reel.mp4",
+  "reel_sheet": "w261217e02-reel-sheet.jpg",
+  "reel_s": 7.0,
+  "audio_id": "592271352837708",
+  "song": "Giulio Cercato - Beautiful",
+  "reel_fb": "w261217e02-reel-fb.mp4",
   "fb_music": "pulse"
  }
 ]
