@@ -1,6 +1,6 @@
 # How a post is written
 
-Reader: a small business owner, any kind of business. Never a developer (Ayo 11 Dec 2026: "every post looked like it was written to developers"). Lanes: pain, fix, story. News is stopped on every platform (Ayo 16 Dec 2026, after the LinkedIn and Threads audit). A post a developer would understand better than a shop owner is dropped.
+Reader: a small business owner, any kind of business. Never a developer (Ayo 11 Dec 2026: "every post looked like it was written to developers"). Lanes: pain, fix, opinion, story (opinion added 17 Dec 2026: one strong view said to small business owners in its first paragraph, no number, no event, no client). News is stopped on every platform (Ayo 16 Dec 2026, after the LinkedIn and Threads audit). A post a developer would understand better than a shop owner is dropped.
 
 1. Write the full thought first. Sum it up at the end. Keep only the summary.
 2. Plain British English a non native reader understands once. Say it the way a person says it to one other person.

@@ -57,7 +57,7 @@ export function check(p, { history = [], seedText = null, batch = [], priv = [] 
   // Ayo 2026-12-03 ("leave make.com news out of every news. make.com is now becoming an outdated tool"): no news post about Make.com
   if (p.lane === "news" && /\bmake\.com\b|\bMake(?:'s)?\s+(?:scenario|Grid|AI Agents|AI Web Search|Academy|Help Center|plugin)/i.test(t)) bad.push("Make.com news: Ayo said leave Make.com out of every news");
   if (DEV.test(t)) bad.push(`developer topic, write for a small business owner: ${t.match(DEV)[0]}`);
-  if (OWNER_ONLY.includes(p.lane) && /\b(?:told|asked|messaged|emailed|showed|sent) me\b|\bmy client/i.test(t)) bad.push("invented event or client in a pain or fix post");
+  if ((OWNER_ONLY.includes(p.lane) || p.lane === "opinion") && /\b(?:told|asked|messaged|emailed|showed|sent) me\b|\bmy client/i.test(t)) bad.push("invented event or client in a pain, fix or opinion post");
   if (p.lane === "story" && !/^S/.test(String(p.seed || ""))) bad.push("story needs a real client story seed (S id)");
   for (const [rx, why] of RULES) { const m = t.match(rx); if (m) bad.push(`${why}: ${m[0].trim()}`); }
   for (const w of BANNED) if (new RegExp(`\\b${w}\\w*`, "i").test(t)) bad.push(`AI word: ${w}`);
@@ -76,6 +76,8 @@ export function check(p, { history = [], seedText = null, batch = [], priv = [] 
     if (!ownerOpening(t)) bad.push("first paragraph must name one kind of owner and a place in the US, UK or Europe (Ayo 16 December 2026)");
     if (!/\?["')]?$/.test(last) || !COST_Q.test(last)) bad.push("end on a how many, how much, how often or how long question (Ayo 16 December 2026)");
   }
+  // Ayo 2026-12-17 ("start the opinion post now"): one strong view a small business owner would agree or argue with, said to owners
+  if (p.lane === "opinion" && !(OWNER_RX.test(t.split("\n\n")[0]) || /\b(?:owners?|small business(?:es)?|your (?:business|shop|team|customers?|clients?))\b/i.test(t.split("\n\n")[0]))) bad.push("opinion must speak to small business owners in its first paragraph (Ayo 17 December 2026)");
   // Ayo 2026-12-11: a question a person would naturally ask may end a post; the Ask: line ban stays
   if (p.lane === "motivation" || p.lane === "opinion" || OWNER_ONLY.includes(p.lane)) {
     const claim = t.match(/\b(?:I|we|my|our)\b[^.]{0,40}\b(?:built|saw|found|told|asked|lost|earned|made|had|was|were|worked|tested|checked|learned|learnt|watched|spoke|met|paid|charged|hired|fired|started|quit|closed|won|signed|read|wrote|spent|said|did|went|got)\b/);
