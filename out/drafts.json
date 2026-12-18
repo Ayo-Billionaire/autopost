@@ -1,61 +1,5 @@
 [
  {
-  "id": "w261205a13",
-  "lane": "builder",
-  "seed": "N26113013",
-  "text": "Test a web scraper from the place it will really run, because a site can block cloud servers that your laptop gets past.\n\nOne free scraper worked 4 times out of 4 from a laptop and 0 times out of 8 from cloud servers.",
-  "means": "A scraper that works at home may fail once hosted, since sites refuse data centre traffic, so trial it on the real server first.",
-  "at": "2026-12-05T04:44:30Z"
- },
- {
-  "id": "w261205a14",
-  "lane": "builder",
-  "seed": "N26113020",
-  "text": "When you write the prompt for an AI agent that runs on a schedule, list the tools it must never use.\n\nIn one test, an agent left to run alone sent a phone notification all by itself.",
-  "means": "Unattended agents will use any tool available, so spell out the forbidden ones in their instructions before letting them run.",
-  "at": "2026-12-05T04:44:30Z"
- },
- {
-  "id": "w261205a15",
-  "lane": "builder",
-  "seed": "N26113011",
-  "text": "Create every new scheduled AI job switched off.\n\nRun it once by hand, read its log and what it produced, and only then turn on the schedule.",
-  "means": "Prove a new automated job works with one supervised run before letting it fire on its own timetable.",
-  "at": "2026-12-05T04:44:30Z"
- },
- {
-  "id": "w261205a16",
-  "lane": "builder",
-  "seed": "N26113006",
-  "text": "Before you run a deploy script, which pushes your changes live, read everything else that script changes.\n\nOne run meant to change an alarm limit also reset the schedule, and a monitoring job quietly dropped from twice an hour to once a day.",
-  "means": "Scripts often touch more than the setting you care about, so check all their effects before running them to avoid silent damage.",
-  "at": "2026-12-05T04:44:30Z"
- },
- {
-  "id": "w261205a17",
-  "lane": "buyers",
-  "seed": "R26113001",
-  "text": "Out of 243 public reviews of automation sellers, 6 scored 3 or lower out of 5, and 3 of those 6 said the work took far longer than expected.\n\nOne buyer waited 3 months for a job meant to take one, so agree a delivery date in writing before you pay.",
-  "means": "Delays drive many unhappy reviews, so get a firm written deadline from any automation seller before money changes hands.",
-  "at": "2026-12-05T04:44:30Z"
- },
- {
-  "id": "w261207a01",
-  "lane": "news",
-  "url": "https://x.com/claudeai/status/2128554320027066723",
-  "text": "Personal Finance in Claude, still an early beta version, has now reached every user on the Pro, Max and Ultra paid plans in the US, Claude posted on X.\n\nSo if you pay for Claude in the US, you can try it today without waiting for a gradual release.",
-  "means": "American subscribers on the three paid Claude plans all have access to the money feature now and can open it whenever they like.",
-  "at": "2026-12-07T04:42:24Z"
- },
- {
-  "id": "w261207a02",
-  "lane": "news",
-  "url": "https://x.com/GoogleAI/status/2128874428620505359",
-  "text": "Google AI posted on X that Gemini 4 Neon is now rolling out in Google Search worldwide for people who pay for Google AI Pro or Ultra.\n\nIt is arriving gradually, so if you pay for either plan, keep checking Search until it reaches your account.",
-  "means": "Paying Google AI subscribers in any country will soon find the newer Gemini model inside Search, though some will get it later than others.",
-  "at": "2026-12-07T04:42:24Z"
- },
- {
   "id": "w261207a03",
   "lane": "news",
   "url": "https://x.com/OfficialLoganK/status/2128985771411673205",
@@ -1611,5 +1555,66 @@
   "long": "Small business owners, your customer details belong in one place, not spread across your phone and your inbox.\n\nRight now the number might be in your texts, the address in an old email, the price you quoted in a notebook and the last visit in your head.\n\nThat works while you remember everything, and it stops working the day you are ill or away.\n\nIt also means nothing can be sent on time without you, because no reminder or invoice can reach someone it cannot find.\n\nGetting everyone into one list, even a plain spreadsheet, is the first job worth doing before anything else is automated.\n\nHow many places would you check to find one customer's phone number?",
   "means": "Keeping every customer's details in a single list is the groundwork that lets reminders and invoices go out without the owner digging for them.",
   "at": "2026-12-17T16:43:50Z"
+ },
+ {
+  "id": "w261218a01",
+  "lane": "pain",
+  "pain": "P12",
+  "text": "Shop owners know the WhatsApp message that comes in late at night, asking what time you open tomorrow.\n\nYou answered that this morning and again after lunch, but each person still waits for your reply.\n\nHow many WhatsApp messages a week repeat a question you have answered?",
+  "long": "Shop owners know the WhatsApp message that arrives just as the day is finally over, asking what time you open tomorrow.\n\nThe same question came in this morning, and again after lunch, and you typed the answer out by hand each time.\n\nThen come the others, like whether you deliver or whether something is back in stock.\n\nNone of it is hard, but every single reply has to come from you, usually after a full day on your feet.\n\nAnd while you are typing the same answers, the customer with a new question waits behind them.\n\nHow many WhatsApp messages a week ask you something you have already answered?",
+  "means": "The same few customer questions arrive on WhatsApp all day and night, and the owner types every answer personally, so the evenings go on replies.",
+  "at": "2026-12-18T04:44:03Z"
+ },
+ {
+  "id": "w261218a02",
+  "lane": "pain",
+  "pain": "P03",
+  "text": "Small business owners with a team spend Friday afternoon chasing everyone for their weekly report.\n\nSome arrive by email and some in the team chat, and each still has to be saved in the right folder by hand.\n\nHow long did it take you to gather last week's reports?",
+  "long": "Small business owners with a team know how the end of Friday disappears into chasing weekly reports.\n\nSome come in by email and others land in the team chat after a second reminder.\n\nThen each one has to be saved into the right folder by hand, so you can find it again next month.\n\nIt is the end of the week, and a job that should take minutes keeps you at your desk.\n\nHow long did it take you to gather last week's reports?",
+  "means": "Collecting reports from staff each week and filing them by hand eats the last hours of Friday, and it is the same dull job every week.",
+  "at": "2026-12-18T04:44:03Z"
+ },
+ {
+  "id": "w261218a03",
+  "lane": "pain",
+  "pain": "P04",
+  "text": "Letting agents know the morning inbox full of people wanting a place in their budget that takes their dog.\n\nEach one means scrolling your listings by eye, and by the time you reply, another agent has shown them round.\n\nHow long does it take you to answer one request?",
+  "long": "Letting agents know the inbox first thing, full of people asking for somewhere that suits their budget and allows their dog.\n\nEvery request wants something slightly different, and the only way to match it is to scroll through your listings by eye.\n\nBy the time you reply with the places that fit, the same person has often heard from another agent first.\n\nAnd new requests keep landing while you are still working through the pile.\n\nHow long does it take you to match one request to your listings?",
+  "means": "Agents read every rental request and compare it against their properties themselves, which is slow, so tenants often go to a quicker agent.",
+  "at": "2026-12-18T04:44:03Z"
+ },
+ {
+  "id": "w261218a04",
+  "lane": "fix",
+  "pain": "P02",
+  "text": "Accountants lose the first hour with each new client to setting up folders by hand.\n\nOnce the client signs your form, an automation creates their Google Drive folder, chat channel and project page in the same minute.\n\nHow long does it take you to set up one new client?",
+  "long": "Accountants lose the first hour with each new client to setting things up, before any real work can start.\n\nIt is the same clicks every time, making the shared folder and opening the channel and building the project page.\n\nWith an automation, the moment the client signs your onboarding form, all of that is created for them in the same minute.\n\nYour team opens a Google Drive folder that is already there and gets straight to the work.\n\nNothing depends on anyone remembering the setup steps any more.\n\nHow long does it take you to set up one new client?",
+  "means": "When a new client signs up, their folders and workspace can be made for you straight away, so the team starts work instead of doing setup.",
+  "at": "2026-12-18T04:44:03Z"
+ },
+ {
+  "id": "w261218a05",
+  "lane": "fix",
+  "pain": "P14",
+  "text": "Online shops with a blog know it goes quiet the first busy week, and the next post never gets written.\n\nPlan your topics in a Google Sheet, and an automation writes each post from its row and publishes it to your shop.\n\nHow long has it been since your last blog post?",
+  "long": "Online shops with a blog know how it stops the first week things get busy, and nobody ever picks it up again.\n\nThe way round it is to plan your topics ahead in a Google Sheet, with one row for each post.\n\nAn automation then writes each post from its row and puts it live on your shop, one after another.\n\nThe blog keeps going out through your busiest weeks, without you sitting down at night to write.\n\nAll you do is add a new topic to the sheet whenever one comes to mind.\n\nHow long has it been since your last blog post?",
+  "means": "A list of blog topics in a spreadsheet can be turned into finished posts on the website for you, so the blog never stalls.",
+  "at": "2026-12-18T04:44:03Z"
+ },
+ {
+  "id": "w261218a06",
+  "lane": "opinion",
+  "text": "Small business owners do not need more leads until every enquiry they already get is answered the same day.\n\nPaying for adverts while yesterday's enquiries sit unanswered just sends more people to whoever replies first.",
+  "long": "Small business owners do not need more leads until every enquiry they already get is answered the same day.\n\nSomeone asking you for a price is usually asking other businesses as well.\n\nWhoever gets back to them first tends to win the job, even when they are not the cheapest.\n\nSo spending on adverts while yesterday's enquiries wait in your inbox only hands extra people to someone faster.\n\nSort out the reply first, and then spend on getting more leads.",
+  "means": "Before spending money on finding new customers, make sure the people already asking get a quick answer, because slow replies lose them.",
+  "at": "2026-12-18T04:44:03Z"
+ },
+ {
+  "id": "w261218a07",
+  "lane": "opinion",
+  "text": "Owners should write down how a job is done before they hand it to anyone, whether that is a new hire or an automation.\n\nWhile the steps only live in your head, whoever takes the job over will guess, and you will end up checking everything they do.",
+  "long": "Owners should write down how a job is done before they hand it to anyone, whether that is a new hire or an automation.\n\nWhile the steps live only in your head, nobody else can do the job the way you would.\n\nA new person fills the gaps with guesses, and an automation does exactly what it is told and nothing more.\n\nEither way you end up checking every result yourself, which is the very work you wanted off your plate.\n\nWriting the steps down takes one quiet afternoon, and it is the part most owners skip.",
+  "means": "Put the steps of a task on paper first, because handing over a job that only exists in memory leaves the owner checking all of it.",
+  "at": "2026-12-18T04:44:03Z"
  }
 ]
