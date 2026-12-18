@@ -1,0 +1,68 @@
+{
+ "key": "3aeade938f",
+ "url": "https://openai.com/index/introducing-gpt-live-1-2",
+ "by": "OpenAI",
+ "title": "Introducing GPT-Live-1.2 with full-duplex video",
+ "kind": "news",
+ "viral": false,
+ "at": "2026-12-18T16:25:19.003196+00:00",
+ "source": {
+  "type": "page",
+  "url": "https://openai.com/index/introducing-gpt-live-1-2",
+  "title": "Introducing GPT-Live-1.2 with full-duplex video | OpenAI",
+  "text": "OpenAI December 18, 2026 Release Product Introducing GPT‑Live‑1.2 with full-duplex video A new voice model that can listen, speak, and see—all at the same time Share We’re introducing GPT‑Live‑1.2, our smartest and most natural-sounding voice model yet, with native support for full-duplex video. With GPT‑Live‑1.2, ChatGPT can listen, speak, and see all at once with the same natural back-and-forth you’re used to with earlier GPT‑Live models. Live video is particularly useful for things like step-by-step guidance, proactive feedback, and translating written text. For example, you can point your camera at furniture you’re assembling and get live updates during each step of the process, or translate street signage while traveling abroad. You’re always in control of what ChatGPT sees – the camera is only active when you turn on live video to ask questions about the world around you. You can also share your phone screen with ChatGPT and talk through what’s currently visible, like a car insurance form you’re filling out or finding your way around a new app. GPT‑Live‑1.2 is now the default voice model for Plus, Pro, Business, and Enterprise users in ChatGPT, and includes live video and screen sharing on iOS and Android. It also powers voice in Codex and calls with your dot. GPT‑Live‑1.2 Quip is the default voice model for Free and Go users in ChatGPT. It brings better intelligence than GPT‑Live‑1.1 alongside improved audio perception and instruction following to our most accessible plans. We’re also launching 15 new voices in English (UK, India, Australia, Ireland), Egyptian Arabic, Mandarin Chinese, Spanish (Spain), and Turkish, bringing a total of 41 unique voices across 11 languages to ChatGPT. Developers can now use GPT‑Live‑1.2 in the OpenAI API, including full-duplex video capabilities. We’re also launching 10 new voices in the API across Turkish, Mandarin, Spanish, Korean, Egyptian Arabic, and Indian English—bringing the total number of API voices you can choose to 40. Native full-duplex video GPT‑Live‑1 introduced a full-duplex audio architecture, allowing the model to listen and speak at the same time. GPT‑Live‑1.2 extends this architecture to live video — enabling the model to listen, speak, and see all at once. During voice conversations in ChatGPT, the model continuously processes speech and video frames from your camera or shared phone screen. At the same time, it determines when to speak or when to delegate more complex reasoning tasks to our frontier models. This lets the model do things like troubleshoot hardware issues, translate written text, or give visual feedback, all in real time. Improved intelligence and naturalness GPT‑Live‑1.2 is much better at reasoning through what you’ve said and following your instructions, including things like how detailed responses should be and when and how it should chime in. Conversations also feel more natural and expressive, with more authentic and consistent accents across a wide range of languages. Even in noisy environments, it can distinguish between speakers, keep track of who said what, and recognize when it’s being addressed. Evaluations GPT‑Live‑1.2 scored higher than or tied every other model we evaluated on 4 out of 5 video benchmarks. GPT‑Live‑1.2 also scored higher than every other model on 4 out of 5 voice benchmarks. All scores in both tables are percentages. A dash means we don’t report a comparable score. Show ChatGPT what you see Live video in ChatGPT enables use cases that weren’t possible with voice alone. ChatGPT can now see the world around you and proactively respond to what it sees in real-time, making it particularly useful for answering questions, solving problems with step-by-step guidance, learning with proactive feedback, and translating written text. Answer questions about the world around you ChatGPT can help you follow your curiosity and answer questions about your surroundings. You can point it at a plant you want to identify, a city landmark you wa",
+  "og_image": "page-og.png"
+ },
+ "reactions": [
+  {
+   "id": "2133960979360985268",
+   "url": "https://x.com/OpenAI/status/2133960979360985268",
+   "name": "OpenAI",
+   "handle": "OpenAI",
+   "verified": true,
+   "followers": 5701043,
+   "text": "A voice model that can listen, speak, and see—all at the same time. GPT-Live-1.2 brings:\n\n- Live video to talk about what you’re seeing\n\n- Better reasoning and instruction following\n\n- Screen sharing to show what’s happening on your phone\n\n- 15 new voices in ChatGPT and more natural accents across languages",
+   "date": "Fri Dec 18 16:21:59 +0000 2026",
+   "likes": 691,
+   "views": 35875,
+   "replies": 78,
+   "has_video": true,
+   "avatar": "r0-avatar.jpg",
+   "image": "r0-img.jpg"
+  },
+  {
+   "id": "2133957989027529042",
+   "url": "https://x.com/testingcatalog/status/2133957989027529042",
+   "name": "🚨 AI News | TestingCatalog",
+   "handle": "testingcatalog",
+   "verified": true,
+   "followers": 89997,
+   "text": "OPENAI 🔥: A new gpt-live-1.2 model is now available on the APIs and OpenAI Platform. \n\nWill we get new features for the GPT Live voice mode?",
+   "date": "Fri Dec 18 16:10:06 +0000 2026",
+   "likes": 100,
+   "views": 4441,
+   "replies": 5,
+   "has_video": false,
+   "avatar": "r1-avatar.jpg",
+   "image": "r1-img.jpg"
+  },
+  {
+   "id": "2133961310098583746",
+   "url": "https://x.com/OpenAIDevs/status/2133961310098583746",
+   "name": "OpenAI Developers",
+   "handle": "OpenAIDevs",
+   "verified": true,
+   "followers": 499870,
+   "text": "GPT-Live-1.2 is here.\n\nThe model now supports live video input, so you can build voice agents with the API that see, listen, and speak at the same time.\n\nAlso now powering voice in ChatGPT and Codex.",
+   "date": "Fri Dec 18 16:23:18 +0000 2026",
+   "likes": 76,
+   "views": 3968,
+   "replies": 7,
+   "has_video": true,
+   "avatar": "r2-avatar.jpg",
+   "image": "r2-img.jpg"
+  }
+ ],
+ "quotes": [],
+ "query": "OpenAI Introducing GPT-Live-1.2 since:2026-12-15 -filter:replies lang:en"
+}
