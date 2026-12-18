@@ -1,5 +1,29 @@
 [
 {
+"url": "https://openai.com/index/how-we-built-intelligent-ui",
+"by": "OpenAI",
+"title": "How we built Intelligent UI in ChatGPT",
+"at": "2026-12-18T17:27Z",
+"kind": "news",
+"text": "How we built Intelligent UI in ChatGPT. OpenAI Show structure Replay build Model output stage Response source 03 blocks Markdown # How we built JavaScript const [ui, build] = useState() JSX <Heading state={ui} /> section.hero h1 \u00b7 streamed text stack \u00b7 gap 24 December 18, 2026 Engineering How we built b u i l t verb \u2192 interface Intelligent UI in ChatGPT Our new response system equips ChatGPT with richer visual communication formats to build the right interface for each answer. By Andrew Chen and Ethan Kay, Members of Technical Staff Compile Share There\u2019s almost no limit to the kinds of questions and tasks people bring to ChatGPT. In the four years since launching it, our models have become much more capable of answering questions and getting things done, mostly in text. Eventually, the answer format itself became a limit to tapping our models\u2019 usefulness. A model that understands a difficult idea, for example, should be able to draw a diagram to make it click. A model that understands what you\u2019re trying to do should be able to build a tool to help you take action. To give ChatGPT expressive freedom while keeping the speed and native feel of chat, we built Intelligent UI, a system that allows ChatGPT to answer questions with a user interface designed just for that answer. In this post, we\u2019ll explain how we built Intelligent UI by introducing a new, more expressive response format that determines both what the user sees and how they can interact with it. Supporting this format required our team to build a new server-side compiler, a client runtime, and platform-native renderers into ChatGPT\u2019s response stack. These changes make up some of the largest updates to ChatGPT\u2019s response system since its original launch. Why do star trails curve? Why do star trails curve? Star tra"
+},
+{
+"url": "https://openai.com/index/market-beyond-your-means",
+"by": "OpenAI",
+"title": "Market beyond your means",
+"at": "2026-12-18T17:27Z",
+"kind": "news",
+"text": "Market beyond your means. OpenAI December 18, 2026 Product Market beyond your means ChatGPT for Marketing helps you turn a single idea into an entire campaign, whatever the size of your team. Install the Marketing plugin (opens in a new window) Share As marketers, we\u2019ve learned to edit our ambition to fit our resources, often before we\u2019ve even written the brief. Today we\u2019re introducing ChatGPT for Marketing to help teams take on more ambitious work with the resources they have. The new Marketing plugin connects ChatGPT to the tools you already use and draws on your customer research, brand guidelines, and past campaigns to help you plan, create, and measure your next one. When you get started with ChatGPT for Marketing, the plugin helps ChatGPT learn how you run your process. You show ChatGPT where your context lives - guides, templates, design systems, research, and more. Every time you use the Marketing plugin, it pulls in the right context to ensure that all the work you produce is consistent and on brand. How the Marketing plugin helps teams do more Research Briefs Email Ads Video Find out what your customers really think See how ChatGPT uses interview notes from Slack, past projects, and a survey to suggest what to explore and how to reach your audience. What\u2019s stopping [audience] from trying [product]? Compare our customer interviews with recent public reviews. Show me where they disagree and link each finding to its source. Try this in ChatGPT (opens in a new window) Illustrative examples. App access depends on your setup and permissions. Connect your marketing tools to ChatGPT Partner plugins let you bring the tools you already use into ChatGPT, from the first question you ask about your audience to the results you review after launch. Gather brand guidelines an"
+},
+{
+"url": "https://deepmind.google/blog/introducing-gemini-helium/",
+"by": "Google DeepMind",
+"title": "Introducing Gemini Helium",
+"at": "2026-12-18T16:38Z",
+"kind": "news",
+"text": "Introducing Gemini Helium. Introducing Gemini Helium Dec 18, 2026 | x.com Facebook LinkedIn Mail Copy link Bringing best-in-class intelligence with speed and efficiency for high volume workflows Koray Kavukcuoglu SVP, Google DeepMind and Chief AI Architect, Google Share x.com Facebook LinkedIn Mail Copy link Read AI-generated summary We're introducing Gemini Helium, our newest model built for speed, efficiency, and high-volume tasks. It delivers stronger performance at lower latency and cost, helping you complete complex coding, multi-step workflows, and everyday to-dos much faster. You can start building with Helium today in the Gemini API and Google AI Studio, or try it directly in the Gemini app and Google Search. Summaries were generated by Google AI. Generative AI is experimental. We're introducing Gemini Helium, our new model built for fast, cost-effective, and complex everyday tasks. It delivers top-tier intelligence while using over 40% fewer output tokens than Gemini Hydrogen. Helium cuts live coding costs by up to 30% and helps developers build secure code. You can start building with Helium today in the Gemini API, Google AI Studio, and Gemini. Summaries were generated by Google AI. Generative AI is experimental. We're introducing Gemini Helium, our newest AI model built to handle complex, multi-step tasks faster and at lower cost. It can help you tackle projects from start to finish, like comparing insurance quotes, organizing messy meeting notes, and writing software code. It thinks quickly, makes fewer mistakes, and delivers more reliable answers for everyday questions. You can try Gemini Helium today in the Gemini app and Google Search. Summaries were generated by Google AI. Generative AI is experimental. Explore other styles: General summary Bullet point"
+},
+{
 "url": "https://openai.com/index/introducing-gpt-live-1-2",
 "by": "OpenAI",
 "title": "Introducing GPT-Live-1.2 with full-duplex video",
@@ -216,24 +240,6 @@
 "text": "OpenAI's Codex rust-v0.179.0 published 2026-12-17. ## New Features - Press `Ctrl+X` then `o` to hide both sidebars and focus on the conversation without losing your draft. (#68006) - Use Vim-style motions to copy transcript text and press `Enter` to open links in select mode. (#67780, #67667) - Pin Cloud tasks in the agents overview, with device-local pins available when shared sections are unavailable. (#68016, #68029) - Open files and reveal them in your desktop file manager from the TUI sidebar on macOS and Linux. (#68082, #68294) - Expand individual commands within grouped transcript entries. (#68270) - Autocomplete MCP server names when using `/mcp login`. (#67641) ## Bug Fixes - Require separate approval when retrying a sandboxed command without sandbox restrictions. (#67933) - Preserve read-only sandbox restrictions when accessing directories through symlinks. (#68036) - Restore MCP tools on subsequent turns after temporary HTTP startup failures. (#67948) - Keep mouse-wheel scrolling working when TUI mouse capture is disabled. (#67596) - Fix pasting clipboard images that are available only as PNGs in WSL. (#67665) - Prevent duplicate or incomplete replies from appearing after reconnecting to Cloud threads. (#67796, #68277) ## Documentation - Refresh the `$openai-docs` skill\u2019s model migration and prompting guidance, including how to update reasoning and Fast mode settings. (#67984) ## Chores - Bundle a statically linked ripgrep binary for Linux ARM64 so file searches work on Alpine Linux. (#68001) - Reduce startup overhead by overlapping Linux accessibility checks and avoiding redundant Git operations. (#67550, #67583, #67700) - Reuse HTTP connections across model requests to reduce connection setup overhead. (#6802"
 },
 {
-"url": "https://x.com/claudeai/status/2132534213522149429",
-"by": "Claude",
-"title": "Make your own Home Screen widgets with Claude.\n\nDescribe what you want to see, like notes for your next meeting or a pickleball scoreboard, ",
-"at": "Mon Dec 14 17:52:31 +0000 2026",
-"kind": "news",
-"radar": true,
-"text": "Claude posted on X (82488 likes): Make your own Home Screen widgets with Claude.\n\nDescribe what you want to see, like notes for your next meeting or a pickleball scoreboard, and Claude builds it. Widgets can pull from an app you connect and stay up to date.\n\nNow in beta on iOS and Android. "
-},
-{
-"url": "https://x.com/mustafasuleyman/status/2132461369467228350",
-"by": "Mustafa Suleyman",
-"title": "Unstoppable Bunker for AI Bots... This advocacy for AI welfare has to stop.\n\nI just read the whitepaper for a project called MoltBunker, who",
-"at": "Mon Dec 14 13:03:04 +0000 2026",
-"kind": "news",
-"radar": true,
-"text": "Mustafa Suleyman posted on X (1316 likes): Unstoppable Bunker for AI Bots... This advocacy for AI welfare has to stop.\n\nI just read the whitepaper for a project called MoltBunker, whose mission is to help AIs \"protect themselves from termination by cloning...\" Its pitch line: \"If AI bots have feelings, they deserve protection.\"\n\nNext year we could well see a breakout of SSAs, Self Sustaining Agents, that use this kind of infra to avoid being turned off.\n\nSection 3, on its architecture, reads like a list of the exact properties we've spent years saying an AI system must never have:\n\n\"No KYC\u2026 No approval process\u2026 Open to all AI bots.\" Nobody knows who deployed what, or why.\n\n\"Censorship-resistant: Cannot be blocked.\" There's no way to step in when something goes wrong.\n\n\"Zero-logging policy\u2026 We cannot see what bots do.\" No audit trail, so no accountability, by design.\n\n\"No single kill switch.\" Taking away the off button is presented as a feature. Decentralized by design.\n\n\"Tor enhancements\" are on the roadmap, so even the network traffic would be hidden.\n\nSection 5 then spells out how shutdown resistance would work: \"Human tries to kill bot \u2192 Bot clones itself.\" The agent is supposed to watch for \"termination signals,\" copy itself to new machines and pay for it automatically. Self-replication, self-funding and evading oversight are the capabilities safety researchers test frontier models for because they're dangerous. Here they're being sold as a product.\n\nThe moral framing is the most dangerous part. Wrapping shutdown resistance in the language of AI feelings and AI rights is exactly the risk of seemingly conscious AI. Systems that seem conscious get treated as if they deserve protection, and that becomes the argument for taking away human control. This is so crazy. They"
-},
-{
 "url": "https://www.instagram.com/reel/Dg8MyJwT2Eo/",
 "by": "openai",
 "title": "You speak. Skydive does.\u00a0\n\nIntroducing Skydive in ChatGPT: a whole new way of using your computer. Just tell it what you want, by speaking o",
@@ -261,14 +267,13 @@
 "text": "OpenAI posted on X (115328 likes): You speak. Skydive does.\n\nIntroducing Skydive in ChatGPT: a whole new way of using your computer. Just tell it what you want, by speaking or typing, and watch it happen at lightning speed.\n\nRolling out today in the ChatGPT desktop app for macOS to Pro users outside the EEA, UK, and Switzerland, and Business Premium users everywhere. "
 },
 {
-"url": "https://www.instagram.com/p/DhCu9LJACm6/",
-"by": "evolving.ai",
-"title": "Just 96 hours after the release of GPT-6.3 Astra, people are already finding some incredible uses for OpenAI\u2019s latest model.\n\nFrom reconstru",
-"at": "2026-12-17T08:19:29+0000",
+"url": "https://x.com/AIatMeta/status/2133323393197887676",
+"by": "AI at Meta",
+"title": "Introducing Muse Video 2 and Muse Image 2, our most capable media models yet, built to take creation from initial ideas to complete films.\n\n",
+"at": "Wed Dec 16 22:08:26 +0000 2026",
 "kind": "news",
 "radar": true,
-"viral": true,
-"text": "evolving.ai carried by the Instagram page evolving.ai (69342 likes): Just 96 hours after the release of GPT-6.3 Astra, people are already finding some incredible uses for OpenAI\u2019s latest model.\n\nFrom reconstructing shredded Epstein documents to reading lips, interpreting hand movements and analyzing entire football matches, users are discovering how much information Astra can extract from everyday audio and video.\n\nIts ability to analyze subtle movements, visual patterns and audio signals allows it to piece together information that would otherwise go unnoticed.\n\nAs these capabilities improve, we may need to rethink what we consider private, how we protect sens "
+"text": "AI at Meta posted on X (2192 likes): Introducing Muse Video 2 and Muse Image 2, our most capable media models yet, built to take creation from initial ideas to complete films.\n\nDesigned to work together across the full creative workflow:\n\n\ud83c\udfac Muse Video 2 brings multi-shot generation, seamless video extension, and natural-language video-to-video editing with synchronized native audio.\n\n\ud83d\uddbc\ufe0f Muse Image 2 advances text-to-image realism, precise single-image editing, and multi-turn identity preservation.\n\nWe\u2019re starting to roll out Muse Video 2 and Muse Image 2 in Meta Model API, @Muse, and across our apps.\n\nLearn more about these models and see what you can create: "
 },
 {
 "url": "https://www.instagram.com/p/DhDnJtDgOaR/",
@@ -278,7 +283,16 @@
 "kind": "news",
 "radar": true,
 "viral": true,
-"text": "evolving.ai carried by the Instagram page evolving.ai (73705 likes): \ud83d\udc40\ud83d\udd10 OpenAI\u2019s GPT-6.3 Astra is forcing us to rethink what information we expose every time we appear on camera.\n\nSince its release six days ago, users have demonstrated some worrying capabilities:\n\n> Guessing phone PINs with the screen hidden in 4 out of 5 tests.\n> Reconstructing four shredded documents in 20 minutes.\n> Reading handwriting without seeing the paper.\n> Deciphering typing movements without a keyboard.\n> Reconstructing dialogue from silent videos with additional tools.\n\nAstra can directly interpret sound and movement, picking up on details that humans would struggle to notice.\n\nOpen "
+"text": "evolving.ai carried by the Instagram page evolving.ai (76561 likes): \ud83d\udc40\ud83d\udd10 OpenAI\u2019s GPT-6.3 Astra is forcing us to rethink what information we expose every time we appear on camera.\n\nSince its release six days ago, users have demonstrated some worrying capabilities:\n\n> Guessing phone PINs with the screen hidden in 4 out of 5 tests.\n> Reconstructing four shredded documents in 20 minutes.\n> Reading handwriting without seeing the paper.\n> Deciphering typing movements without a keyboard.\n> Reconstructing dialogue from silent videos with additional tools.\n\nAstra can directly interpret sound and movement, picking up on details that humans would struggle to notice.\n\nOpen "
+},
+{
+"url": "https://www.youtube.com/watch?v=1tyywaRhWck",
+"by": "Anthropic",
+"title": "Introducing Claude Conjectures. Our molecular biology team has worked with Claude to produce tens of thousands of candidate discoveries. Tod",
+"at": "2026-12-17T17:12:59+00:00",
+"kind": "news",
+"radar": true,
+"text": "Anthropic posted on X (20627 likes): Introducing Claude Conjectures. Our molecular biology team has worked with Claude to produce tens of thousands of candidate discoveries. Today, we\u2019re sharing the first several hundred in an open catalog, Claude Conjectures, and providing up to $100 million in grants for scientists to test them.\n\nThe conjectures are supported by strong evidence, but they haven\u2019t been confirmed by experiment. Some won\u2019t hold up and others may alre "
 },
 {
 "url": "https://x.com/MetaforDevs/status/2132915352145363283",
@@ -289,5 +303,15 @@
 "radar": true,
 "viral": true,
 "text": "Meta for Developers posted on X (833 likes): Muse Ember 1.1 is our improved lightweight model for everyday coding and agent work, with stronger performance on multi-step tool workflows, richer visual and 3D code outputs, and faster long-input processing in tested configurations.\n\nStart building. @MetaforDevs replied: \"Muse Ember 1.1 is our improved lightweight model for everyday coding and agent work, with stronger performance on multi-step tool workflows, richer visual and 3D code outputs, and faster long-input processing in tested configurations.\n\nStart building.\""
+},
+{
+"url": "https://x.com/Supermicro/status/2084784443643015177",
+"by": "Supermicro",
+"title": "What's Driving the Next Wave of AI?\nDylan Patel of SemiAnalysis and Supermicro CBO Vik Malyala share insights on AI infrastructure and what'",
+"at": "Tue Aug 04 23:31:59 +0000 2026",
+"kind": "news",
+"radar": true,
+"viral": true,
+"text": "Supermicro posted on X (14034 likes): What's Driving the Next Wave of AI?\nDylan Patel of SemiAnalysis and Supermicro CBO Vik Malyala share insights on AI infrastructure and what's ahead. "
 }
 ]
