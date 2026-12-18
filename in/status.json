@@ -2,11 +2,10 @@
 "on": true,
 "pool": {
 "opinion": 7,
-"pain": 2,
-"fix": 1
+"pain": 2
 },
-"pool_total": 10,
-"booked": 13,
+"pool_total": 9,
+"booked": 14,
 "next": "2026-12-18T23:00:00Z",
 "missed": [],
 "problems": [],
@@ -277,7 +276,6 @@
 "https://openai.com/index/meet-skydive"
 ],
 "recent": [
-"Claude Code 2.1.335 lets you click a file path in a reply an",
 "Out of 243 public reviews of automation sellers, 6 scored 3 ",
 "Read the first quote you ever sent a customer, because it sh",
 "A scheduled job that downloads the same tool fresh on every ",
@@ -427,6 +425,7 @@
 "My client takes on new clients every month, and each setup n",
 "Accountants lose the first hour with each new client to sett",
 "Shop owners know the WhatsApp message that comes in late at ",
+"Online shops with a blog know it goes quiet the first busy w",
 "Most owners would gain more by automating the dull job they ",
 "Small business owners, hire your first person for the work c",
 "Owners who answer every message themselves become the reason",
@@ -434,9 +433,8 @@
 "Small business owners, your customer details belong in one p",
 "Small business owners with a team spend Friday afternoon cha",
 "Letting agents know the morning inbox full of people wanting",
-"Online shops with a blog know it goes quiet the first busy w",
 "Small business owners do not need more leads until every enq",
 "Owners should write down how a job is done before they hand "
 ],
-"at": "2026-12-18T19:25:50.730Z"
+"at": "2026-12-18T22:25:24.638Z"
 }

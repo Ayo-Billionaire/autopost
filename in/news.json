@@ -1,5 +1,29 @@
 [
 {
+"url": "https://openai.com/index/human-oversight-of-ai-research",
+"by": "OpenAI",
+"title": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
+"at": "2026-12-18T20:12Z",
+"kind": "news",
+"text": "Staying in the loop: Measuring human oversight of agent-mediated AI research. OpenAI December 18, 2026 Research Publication Safety and Alignment Staying in the loop: Measuring human oversight of agent-mediated AI research Share We believe that people must remain in control of the future \u2060 \u2014including the future of AI development. If we continue to scale model capabilities without augmenting our capacity for understanding, we risk offloading \u2060 (opens in a new window) the key decisions shaping AI to AI itself. Making evidence-based decisions, especially regarding safety and alignment, is important for reducing l oss of control risks \u2060 . We recently published reports on the rapid \u2060 adoption \u2060 of AI agents to conduct research at OpenAI, and a piece on the importance of preserving human understanding \u2060 . Today, we build on that work by sharing investigations on the most impactful decisions agents make during the research process, how human researchers oversee them, and how well researchers understand the systems they use. Key takeaways At OpenAI, agents are not just carrying out experiments for researchers. They increasingly make design decisions that affect what research is testing and how the results should be interpreted. Excluding bulk workflows, the number of research design decisions Codex made increased 16\u00d7 from April to November, compared with an 8\u00d7 increase in traffic. As researchers leverage agents to carry out their work, they can struggle to understand the decisions their agents make and the details of the systems they rely on. We asked OpenAI researchers to answer multiple-choice questions on what their agents did in a recent Codex session. For decisions personally rated most important to get right, researchers correctly selected what their agent had done 51 perc"
+},
+{
+"url": "https://www.anthropic.com/research/working-papers/2026-05",
+"by": "Anthropic",
+"title": "AI for Scientific Discovery: How Researchers Use Claude",
+"at": "2026-12-18T20:10Z",
+"kind": "news",
+"text": "AI for Scientific Discovery: How Researchers Use Claude. Published Dec 16, 2026 Series No. 2026-05 Markdown Download With figures (ZIP) See version history Abstract Artificial intelligence is reshaping scientific discovery. This paper studies how scientists use AI, drawing on 207,000 research sessions on Claude and Claude Code analyzed with privacy-preserving methods and supplemented with a survey of 528 scientists. We document heterogeneity in Claude usage across research fields and tasks: relative to the number of researchers, Claude is used more in the formal sciences, such as computer science, mathematics, and statistics, and less in health and lab-based physical sciences. Across tasks, scientists use Claude more for data analysis and writing, while they use it less to generate ideas and gather data. To explain the variation in usage, we build a new measure of how well AI can theoretically perform each research task and find that scientists\u2019 Claude usage follows estimated performance closely: the 20% of tasks that AI performs best receive two to four times as much usage as researchers\u2019 time on them predicts. Likewise, Claude usage is higher for tasks that are more suitable to improvements through reinforcement learning, less physical and interpersonal, and subject to fewer restrictions on AI use. Finally, we develop a simple model to assess AI\u2019s potential to accelerate scientific discovery. The acceleration potential is highest in computer science and statistics, while fields like chemistry and biology have lower acceleration potential as physical work remains a bottleneck. In our survey of researchers who actively use AI, about 40% expect AI models to carry out full research projects on their own by 2030. Keywords artificial intelligence, scientific discovery, AI a"
+},
+{
+"url": "https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review/",
+"by": "Google AI",
+"title": "Google\u2019s 2026 year in review: Research breakthroughs for the agentic era",
+"at": "2026-12-18T19:59Z",
+"kind": "news",
+"text": "Google\u2019s 2026 year in review: Research breakthroughs for the agentic era. Google\u2019s 2026 year in review: Research breakthroughs for the agentic era Dec 18, 2026 | x.com Facebook LinkedIn Mail Copy link This year, advances at the frontier transformed how people work, create, and solve problems. James Manyika SVP, Research, Labs, Technology & Society, Google & Alphabet Koray Kavukcuoglu SVP, Google DeepMind and Chief AI Architect, Google Demis Hassabis Co-founder and Chair, Google DeepMind and Chief Scientist, Alphabet Share x.com Facebook LinkedIn Mail Copy link Read AI-generated summary In our 2026 year in review, we're highlighting our latest research milestones across Gemini models, custom hardware, and scientific tools. These advances help researchers accelerate medical discoveries, improve disaster alerts for communities, and bring safer tools to your everyday workflow. Read our full annual review to explore all of our open models, research papers, and safety updates. Summaries were generated by Google AI. Generative AI is experimental. The pace of progress in AI this year was astounding. Advances at the frontier ushered in the agentic era and transformed how people work, create, and solve problems. The ingenious ways people are using these tools and the breakthroughs AI is helping to drive in science and medicine reinforce our conviction that, built and deployed safely and responsibly, AI could be one of the most beneficial technologies ever invented. To realize that ambitious goal, we take a bold approach to building AI and push the frontier of capabilities in ways that are useful for humanity and in service of human progress. AI is often framed in future terms, but the extraordinary advances our teams made in 2026, as we detail below, show how this technology is a"
+},
+{
 "url": "https://openai.com/index/how-we-built-intelligent-ui",
 "by": "OpenAI",
 "title": "How we built Intelligent UI in ChatGPT",
@@ -216,12 +240,12 @@
 "text": "Anthropic Economic Index report: Undercurrents. 01 Key findings Russell Legate-Yang, Eva Lyubich, Ryan Heller, Maxim Massenkoff, Peter McCrory Key findings In this report, we take stock of key indicators of the economic impacts of AI. We find the following: Labor productivity is growing faster in AI-exposed industries. Since 2025, labor productivity growth has increased in US industries like IT and finance, where AI is used for a larger share of work tasks. In the quarter of industries most exposed to AI, annual labor productivity growth has sped up by 6 percentage points more than in other industries, although AI is likely not the only cause. AI has not visibly affected unemployment or wages. Differences in unemployment and pay between workers in more and less AI-exposed jobs have held steady since the end of the pandemic, despite heightened concern about job loss among workers in surveys. Claude users report that AI is increasingly valuable at work. Among workers we interviewed in both April and October, the share in more AI-exposed jobs who said that AI raises their productivity \u201ca lot\u201d or \u201cenormously\u201d rose from 73% to 84%. Across all jobs, workers report that AI could do 44% of their work tasks entirely on its own, up from 36% in April. Career plans are changing, and tasks within firms are shifting. Enrollment in computing majors at four-year US colleges has fallen almost 20% since 2024 after years of growth. On average, majors with more exposure to AI have seen weaker enrollment growth. In our interviews with customers , firms have described broader roles for workers who adopt AI. The economic effects of AI are already being felt: people and firms are reporting substantial changes in the nature of work. Yet, for now, these effects remain largely beneath the surface"
 },
 {
-"url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.352",
+"url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.353",
 "by": "Claude Code",
-"title": "v2.1.352",
-"at": "2026-12-17T18:35:15Z",
+"title": "v2.1.353",
+"at": "2026-12-18T20:34:55Z",
 "kind": "builder",
-"text": "Claude Code v2.1.352 published 2026-12-17. ## What's changed - Added `/code-review --stack` to review a branch and those it is stacked on in one run, with findings grouped by branch. With `--comment`, each finding goes to its own branch's pull request - Added support in settings files for deny and ask rules on one parameter of an MCP tool, such as `mcp__github__create_pull_request(repo:acme*)` - Added `pluginRedirects` managed setting: organizations can move users from a plugin to a vetted copy in a marketplace they manage, keeping its enabled state and non-secret options - Added tabs to `/diff` for your session's repositories, such as one added with `/add-dir`, and `/diff` support for sessions started in a folder that holds several repositories - Added `sandbox.network.allowLocalPorts` to let sandboxed commands on macOS connect to specific localhost ports - Added fast mode (`/fast`) on Claude Models on Google Cloud (Anthropic managed), except in Claude Desktop, for Opus 5.5 and the newest Fable; it falls back to standard speed if refused - Added `OTEL_LOG_TOOL_NAMES` to log MCP, skill and plugin names, without tool inputs, in OpenTelemetry's tool, `skill_activated` and `plugin_loaded` events - Added Rust to the `/claude-api` skill: in Rust projects, Claude now uses the Anthropic SDK for Rust instead of suggesting cURL - Added a warning at startup when `CLAUDE_CONFIG_DIR` starts with `~`: it isn't expanded, so each project gets its own config folder - Added warnings to `/doctor` and `claude doctor` when macOS's file-watching service uses too much memory or your shell is slow to start even without its startup files - Fixed Claude in Chrome replacing a page you were filling in more often than before when you asked f"
+"text": "Claude Code v2.1.353 published 2026-12-18. ## What's changed - Skills from MCP servers are now generally available - Added `earlier_results` to `claude -p --output-format json`: the answers of earlier turns, when background work starts another turn - Added `ctrl+x d` to deny a blocked site or command and go on to the next prompt - Added image thumbnails to the fullscreen transcript in Ghostty and kitty, except on third-party providers; click to enlarge, or set `CLAUDE_CODE_IMAGE_THUMBNAILS=0` to turn them off - Added tooltips that show a link's address on hover in fullscreen, except on third-party providers - Added a hand pointer over buttons and links in fullscreen in Ghostty, kitty and foot, except on third-party providers - Added retirement warnings for Claude Opus 4.1, which retires on Bedrock on January 8, 2027 and was retired on Vertex on September 14, 2026; use `/model` to switch - Added a Claude in Chrome section to `claude doctor` that shows when your organization's policy disables it and names the policy key - Added `claude doctor` warnings on macOS and Linux for Windows-style sandbox paths in your own settings, and for a managed `sandbox.enabled: false` that turns off your own sandbox setting - Mods: Added an `{ asApp: true }` option to `$.mcp.call`, to call MCP tools marked app-only (`_meta.ui.visibility: [\"app\"]`), which stay hidden from the model - Fixed an invalid managed `sandbox` value, such as `false`, turning the sandbox on and blocking all sites on macOS (regression in 2.1.352) - Fixed a plugin's settings, secrets and data being deleted before managed `pluginRedirects` could move the plugin, when its old marketplace stopped listing it and `forceRemoveDeletedPlugins` was on - Fixed subagents sta"
 },
 {
 "url": "https://github.com/n8n-io/n8n/releases/tag/v2",
@@ -238,24 +262,6 @@
 "at": "2026-12-17T22:51:58Z",
 "kind": "builder",
 "text": "OpenAI's Codex rust-v0.179.0 published 2026-12-17. ## New Features - Press `Ctrl+X` then `o` to hide both sidebars and focus on the conversation without losing your draft. (#68006) - Use Vim-style motions to copy transcript text and press `Enter` to open links in select mode. (#67780, #67667) - Pin Cloud tasks in the agents overview, with device-local pins available when shared sections are unavailable. (#68016, #68029) - Open files and reveal them in your desktop file manager from the TUI sidebar on macOS and Linux. (#68082, #68294) - Expand individual commands within grouped transcript entries. (#68270) - Autocomplete MCP server names when using `/mcp login`. (#67641) ## Bug Fixes - Require separate approval when retrying a sandboxed command without sandbox restrictions. (#67933) - Preserve read-only sandbox restrictions when accessing directories through symlinks. (#68036) - Restore MCP tools on subsequent turns after temporary HTTP startup failures. (#67948) - Keep mouse-wheel scrolling working when TUI mouse capture is disabled. (#67596) - Fix pasting clipboard images that are available only as PNGs in WSL. (#67665) - Prevent duplicate or incomplete replies from appearing after reconnecting to Cloud threads. (#67796, #68277) ## Documentation - Refresh the `$openai-docs` skill\u2019s model migration and prompting guidance, including how to update reasoning and Fast mode settings. (#67984) ## Chores - Bundle a statically linked ripgrep binary for Linux ARM64 so file searches work on Alpine Linux. (#68001) - Reduce startup overhead by overlapping Linux accessibility checks and avoiding redundant Git operations. (#67550, #67583, #67700) - Reuse HTTP connections across model requests to reduce connection setup overhead. (#6802"
-},
-{
-"url": "https://www.instagram.com/reel/Dg8MyJwT2Eo/",
-"by": "openai",
-"title": "You speak. Skydive does.\u00a0\n\nIntroducing Skydive in ChatGPT: a whole new way of using your computer. Just tell it what you want, by speaking o",
-"at": "2026-12-14T19:26:03+0000",
-"kind": "news",
-"radar": true,
-"text": "openai carried by the Instagram page openai (47766 likes): You speak. Skydive does.\u00a0\n\nIntroducing Skydive in ChatGPT: a whole new way of using your computer. Just tell it what you want, by speaking or typing, and watch it happen at lightning speed.\n\nRolling out today in the ChatGPT desktop app for macOS to Pro users outside the EEA, UK, and Switzerland, and Business Premium users everywhere. "
-},
-{
-"url": "https://www.youtube.com/watch?v=PTuBIC_1tmc",
-"by": "OpenAI",
-"title": "Meet Skydive in ChatGPT. You speak. Skydive does.\n\nIntroducing Skydive in ChatGPT, a whole new way of using your computer. Just tell it what",
-"at": "2026-12-14T19:52:50+00:00",
-"kind": "news",
-"radar": true,
-"text": "OpenAI posted on X (88474 likes): Meet Skydive in ChatGPT. You speak. Skydive does.\n\nIntroducing Skydive in ChatGPT, a whole new way of using your computer. Just tell it what you want, by speaking or typing, and watch it happen at lightning speed.\n\nSkydive is the fastest way for AI to operate your computer, made possible by recent advancements in computer use speed, accuracy, and alignment from the GPT\u20116 model family.\n\nIt can start working while you\u2019re st "
 },
 {
 "url": "https://x.com/OpenAI/status/2132557293476823050",
@@ -276,6 +282,15 @@
 "text": "AI at Meta posted on X (2192 likes): Introducing Muse Video 2 and Muse Image 2, our most capable media models yet, built to take creation from initial ideas to complete films.\n\nDesigned to work together across the full creative workflow:\n\n\ud83c\udfac Muse Video 2 brings multi-shot generation, seamless video extension, and natural-language video-to-video editing with synchronized native audio.\n\n\ud83d\uddbc\ufe0f Muse Image 2 advances text-to-image realism, precise single-image editing, and multi-turn identity preservation.\n\nWe\u2019re starting to roll out Muse Video 2 and Muse Image 2 in Meta Model API, @Muse, and across our apps.\n\nLearn more about these models and see what you can create: "
 },
 {
+"url": "https://x.com/claudeai/status/2133624240683589660",
+"by": "Claude",
+"title": "You can now talk rather than type in almost any app on your computer with quick write.\n\nHold a shortcut and speak, or ask Claude to draft a ",
+"at": "Thu Dec 17 18:03:54 +0000 2026",
+"kind": "news",
+"radar": true,
+"text": "Claude posted on X (20888 likes): You can now talk rather than type in almost any app on your computer with quick write.\n\nHold a shortcut and speak, or ask Claude to draft a reply for you.\n\nTurn it on in the Claude desktop app. In beta on Free, Pro, Max, and Ultra. "
+},
+{
 "url": "https://www.instagram.com/p/DhDnJtDgOaR/",
 "by": "evolving.ai",
 "title": "\ud83d\udc40\ud83d\udd10 OpenAI\u2019s GPT-6.3 Astra is forcing us to rethink what information we expose every time we appear on camera.\n\nSince its release six days ag",
@@ -283,7 +298,7 @@
 "kind": "news",
 "radar": true,
 "viral": true,
-"text": "evolving.ai carried by the Instagram page evolving.ai (76561 likes): \ud83d\udc40\ud83d\udd10 OpenAI\u2019s GPT-6.3 Astra is forcing us to rethink what information we expose every time we appear on camera.\n\nSince its release six days ago, users have demonstrated some worrying capabilities:\n\n> Guessing phone PINs with the screen hidden in 4 out of 5 tests.\n> Reconstructing four shredded documents in 20 minutes.\n> Reading handwriting without seeing the paper.\n> Deciphering typing movements without a keyboard.\n> Reconstructing dialogue from silent videos with additional tools.\n\nAstra can directly interpret sound and movement, picking up on details that humans would struggle to notice.\n\nOpen "
+"text": "evolving.ai carried by the Instagram page evolving.ai (78420 likes): \ud83d\udc40\ud83d\udd10 OpenAI\u2019s GPT-6.3 Astra is forcing us to rethink what information we expose every time we appear on camera.\n\nSince its release six days ago, users have demonstrated some worrying capabilities:\n\n> Guessing phone PINs with the screen hidden in 4 out of 5 tests.\n> Reconstructing four shredded documents in 20 minutes.\n> Reading handwriting without seeing the paper.\n> Deciphering typing movements without a keyboard.\n> Reconstructing dialogue from silent videos with additional tools.\n\nAstra can directly interpret sound and movement, picking up on details that humans would struggle to notice.\n\nOpen "
 },
 {
 "url": "https://www.youtube.com/watch?v=1tyywaRhWck",
@@ -292,7 +307,7 @@
 "at": "2026-12-17T17:12:59+00:00",
 "kind": "news",
 "radar": true,
-"text": "Anthropic posted on X (20627 likes): Introducing Claude Conjectures. Our molecular biology team has worked with Claude to produce tens of thousands of candidate discoveries. Today, we\u2019re sharing the first several hundred in an open catalog, Claude Conjectures, and providing up to $100 million in grants for scientists to test them.\n\nThe conjectures are supported by strong evidence, but they haven\u2019t been confirmed by experiment. Some won\u2019t hold up and others may alre "
+"text": "Anthropic posted on X (21325 likes): Introducing Claude Conjectures. Our molecular biology team has worked with Claude to produce tens of thousands of candidate discoveries. Today, we\u2019re sharing the first several hundred in an open catalog, Claude Conjectures, and providing up to $100 million in grants for scientists to test them.\n\nThe conjectures are supported by strong evidence, but they haven\u2019t been confirmed by experiment. Some won\u2019t hold up and others may alre "
 },
 {
 "url": "https://x.com/MetaforDevs/status/2132915352145363283",
@@ -303,6 +318,15 @@
 "radar": true,
 "viral": true,
 "text": "Meta for Developers posted on X (833 likes): Muse Ember 1.1 is our improved lightweight model for everyday coding and agent work, with stronger performance on multi-step tool workflows, richer visual and 3D code outputs, and faster long-input processing in tested configurations.\n\nStart building. @MetaforDevs replied: \"Muse Ember 1.1 is our improved lightweight model for everyday coding and agent work, with stronger performance on multi-step tool workflows, richer visual and 3D code outputs, and faster long-input processing in tested configurations.\n\nStart building.\""
+},
+{
+"url": "https://www.youtube.com/watch?v=bu_S9DR5cjs",
+"by": "OpenAI",
+"title": "What\u2019s new for ChatGPT plugin developers. Developers have built over 25,000 plugins for ChatGPT and Codex. In this video, Corey Ching from O",
+"at": "2026-12-18T01:18:17+00:00",
+"kind": "news",
+"radar": true,
+"text": "OpenAI posted on X (2827 likes): What\u2019s new for ChatGPT plugin developers. Developers have built over 25,000 plugins for ChatGPT and Codex. In this video, Corey Ching from OpenAI walks through the latest updates to building, publishing, and growing your plugins.\nSee how plugin extensions can access device capabilities like the camera and microphone, how to catch and resolve issues before submitting your plugin for review, and how to use the new analytics dashboard to und "
 },
 {
 "url": "https://x.com/Supermicro/status/2084784443643015177",
