@@ -1,13 +1,12 @@
 {
 "on": true,
 "pool": {
-"story": 1,
 "opinion": 7,
 "pain": 3,
 "fix": 2
 },
-"pool_total": 13,
-"booked": 13,
+"pool_total": 12,
+"booked": 14,
 "next": "2026-12-18T11:00:00Z",
 "missed": [],
 "problems": [],
@@ -278,7 +277,6 @@
 "https://openai.com/index/meet-skydive"
 ],
 "recent": [
-"An automation that answers a cancellation by creating or can",
 "Google has released Gemini 4 Live for fast spoken conversati",
 "In your customer records, never let one blank box mean both ",
 "Claude Code 2.1.335 lets you click a file path in a reply an",
@@ -442,5 +440,5 @@
 "Small business owners do not need more leads until every enq",
 "Owners should write down how a job is done before they hand "
 ],
-"at": "2026-12-18T07:25:09.817Z"
+"at": "2026-12-18T10:24:41.804Z"
 }

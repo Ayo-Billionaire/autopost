@@ -187,9 +187,9 @@
 "url": "https://github.com/n8n-io/n8n/releases/tag/v2",
 "by": "n8n",
 "title": "v2",
-"at": "2026-12-17T08:18:35Z",
+"at": "2026-12-18T08:24:01Z",
 "kind": "builder",
-"text": "n8n v2 published 2026-12-17. ## [2.50.15](https://github.com/n8n-io/n8n/compare/n8n@2.50.14...n8n@2.50.15) (2026-12-17) ### Bug Fixes * Bump @opentelemetry/resources to 2.12.1 ([#47818](https://github.com/n8n-io/n8n/issues/47818)) ([a9c1ae2](https://github.com/n8n-io/n8n/commit/a9c1ae244389921375f2321c1e1d2549b2b7ebe6)) * **core, editor:** Let users who can share credentials reveal executions that used a deleted credential ([#47815](https://github.com/n8n-io/n8n/issues/47815)) ([5babb8d](https://github.com/n8n-io/n8n/commit/5babb8db11a2ffb0fa319444214757292a1a5f43)) * **core:** Cancel in-process sub-workflows at the worker drain deadline while queued jobs still run ([#47833](https://github.com/n8n-io/n8n/issues/47833)) ([a456a79](https://github.com/n8n-io/n8n/commit/a456a79fdba51a70a0775fc938799f0ec21e3489)) * **core:** Keep trigger files readable to a sub-workflow not awaited ([#47880](https://github.com/n8n-io/n8n/issues/47880)) ([a1e51f4](https://github.com/n8n-io/n8n/commit/a1e51f4b80994279b2f49e00feb252fae286eb27)) <!-- This is an auto-generated description by cubic. --> <a href=\"https://cubic.dev/pr/n8n-io/n8n/pull/47931?utm_source=github\" target=\"_blank\" rel=\"noopener noreferrer\" data-no-image-dialog=\"true\"><picture><source media=\"(prefers-color-scheme: dark)\" srcset=\"https://www.cubic.dev/buttons/review-in-cubic-dark.svg\"><source media=\"(prefers-color-scheme: light)\" srcset=\"https://www.cubic.dev/buttons/review-in-cubic-light.svg\"><img alt=\"View guided diff\" src=\"https://www.cubic.dev/buttons/review-in-cubic-light.svg\"></picture></a> <!-- End of auto-generated description by cubic. --> "
+"text": "n8n v2 published 2026-12-18. ## [2.50.16](https://github.com/n8n-io/n8n/compare/n8n@2.50.15...n8n@2.50.16) (2026-12-18) ### Bug Fixes * **core, AI Agent Node:** Handle multi-block auto-fix replies and deduplicate retried tool actions ([#48083](https://github.com/n8n-io/n8n/issues/48083)) ([089c264](https://github.com/n8n-io/n8n/commit/089c2641f10af120df5c265d75ab32e10961b28f)) * **core:** Abort and retry stalled Azure Blob requests ([#47003](https://github.com/n8n-io/n8n/issues/47003)) ([e1761af](https://github.com/n8n-io/n8n/commit/e1761af336aa3412288e7ee9e0e35f4a8c2eb2d6)) * **core:** Claim the next due scheduler task as soon as a run ends ([#48067](https://github.com/n8n-io/n8n/issues/48067)) ([f65bf9f](https://github.com/n8n-io/n8n/commit/f65bf9ffd72d88cf734a63756cdf76a8eba549a4)) * **core:** Match execution redaction to the run check in personal projects ([#47947](https://github.com/n8n-io/n8n/issues/47947)) ([a647f9d](https://github.com/n8n-io/n8n/commit/a647f9d366213c98d3f98cda0e121156fb1fdca8)) * **core:** Rebuild Postgres pool when every connection stays stuck ([#48055](https://github.com/n8n-io/n8n/issues/48055)) ([ceab5b7](https://github.com/n8n-io/n8n/commit/ceab5b7096ef91cdc351ad171136c2c14a16590f)) * **Google Sheets Trigger Node:** Offload XLSX parsing to a worker ([#47944](https://github.com/n8n-io/n8n/issues/47944)) ([dc949df](https://github.com/n8n-io/n8n/commit/dc949df90f2acbd1fb57d97c7165e724c1bdd34e)) ### Features * **editor:** Show which agent ran a workflow on the execution page ([#48073](https://github.com/n8n-io/n8n/issues/48073)) ([cc3072b](https://github.com/n8n-io/n8n/commit/cc3072bcad0e13bb8a971968edcaac3acd4c2f59)) <!-- This is an auto-generated description by cubic. --> "
 },
 {
 "url": "https://github.com/openai/codex/releases/tag/rust-v0.179.0",
@@ -245,14 +245,14 @@
 "text": "OpenAI posted on X (115328 likes): You speak. Skydive does.\n\nIntroducing Skydive in ChatGPT: a whole new way of using your computer. Just tell it what you want, by speaking or typing, and watch it happen at lightning speed.\n\nRolling out today in the ChatGPT desktop app for macOS to Pro users outside the EEA, UK, and Switzerland, and Business Premium users everywhere. "
 },
 {
-"url": "https://www.instagram.com/p/DhCu9LJACm6/",
+"url": "https://www.instagram.com/p/DhDnJtDgOaR/",
 "by": "evolving.ai",
-"title": "Just 96 hours after the release of GPT-6.3 Astra, people are already finding some incredible uses for OpenAI\u2019s latest model.\n\nFrom reconstru",
-"at": "2026-12-17T08:19:29+0000",
+"title": "\ud83d\udc40\ud83d\udd10 OpenAI\u2019s GPT-6.3 Astra is forcing us to rethink what information we expose every time we appear on camera.\n\nSince its release six days ag",
+"at": "2026-12-17T16:30:32+0000",
 "kind": "news",
 "radar": true,
 "viral": true,
-"text": "evolving.ai carried by the Instagram page evolving.ai (62561 likes): Just 96 hours after the release of GPT-6.3 Astra, people are already finding some incredible uses for OpenAI\u2019s latest model.\n\nFrom reconstructing shredded Epstein documents to reading lips, interpreting hand movements and analyzing entire football matches, users are discovering how much information Astra can extract from everyday audio and video.\n\nIts ability to analyze subtle movements, visual patterns and audio signals allows it to piece together information that would otherwise go unnoticed.\n\nAs these capabilities improve, we may need to rethink what we consider private, how we protect sens "
+"text": "evolving.ai carried by the Instagram page evolving.ai (63437 likes): \ud83d\udc40\ud83d\udd10 OpenAI\u2019s GPT-6.3 Astra is forcing us to rethink what information we expose every time we appear on camera.\n\nSince its release six days ago, users have demonstrated some worrying capabilities:\n\n> Guessing phone PINs with the screen hidden in 4 out of 5 tests.\n> Reconstructing four shredded documents in 20 minutes.\n> Reading handwriting without seeing the paper.\n> Deciphering typing movements without a keyboard.\n> Reconstructing dialogue from silent videos with additional tools.\n\nAstra can directly interpret sound and movement, picking up on details that humans would struggle to notice.\n\nOpen "
 },
 {
 "url": "https://x.com/DarioAmodei/status/2133656852638634030",
