@@ -1,11 +1,10 @@
 {
 "on": true,
 "pool": {
-"opinion": 6,
-"pain": 1
+"opinion": 6
 },
-"pool_total": 7,
-"booked": 13,
+"pool_total": 6,
+"booked": 14,
 "next": "2026-12-19T11:00:00Z",
 "missed": [],
 "problems": [],
@@ -276,7 +275,6 @@
 "https://openai.com/index/meet-skydive"
 ],
 "recent": [
-"A scheduled job that downloads the same tool fresh on every ",
 "ElevenLabs Enterprise workspaces can now ask its API for the",
 "Say the full date back whenever a customer books for next We",
 "The makers of Scarlet, a free AI video editor, posted on X t",
@@ -426,13 +424,13 @@
 "Online shops with a blog know it goes quiet the first busy w",
 "Small business owners with a team spend Friday afternoon cha",
 "Most owners would gain more by automating the dull job they ",
+"Letting agents know the morning inbox full of people wanting",
 "Small business owners, hire your first person for the work c",
 "Owners who answer every message themselves become the reason",
 "Small business owners should only trust an automation that t",
 "Small business owners, your customer details belong in one p",
-"Letting agents know the morning inbox full of people wanting",
 "Small business owners do not need more leads until every enq",
 "Owners should write down how a job is done before they hand "
 ],
-"at": "2026-12-19T07:24:41.197Z"
+"at": "2026-12-19T10:24:37.870Z"
 }
