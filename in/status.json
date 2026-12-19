@@ -1,12 +1,12 @@
 {
 "on": true,
 "pool": {
-"opinion": 7,
+"opinion": 6,
 "pain": 1
 },
-"pool_total": 8,
+"pool_total": 7,
 "booked": 14,
-"next": "2026-12-19T03:00:00Z",
+"next": "2026-12-19T07:00:00Z",
 "missed": [],
 "problems": [],
 "rejected": [
@@ -276,7 +276,6 @@
 "https://openai.com/index/meet-skydive"
 ],
 "recent": [
-"Read the first quote you ever sent a customer, because it sh",
 "A scheduled job that downloads the same tool fresh on every ",
 "ElevenLabs Enterprise workspaces can now ask its API for the",
 "Say the full date back whenever a customer books for next We",
@@ -435,5 +434,5 @@
 "Small business owners do not need more leads until every enq",
 "Owners should write down how a job is done before they hand "
 ],
-"at": "2026-12-19T01:25:01.991Z"
+"at": "2026-12-19T04:24:37.696Z"
 }
