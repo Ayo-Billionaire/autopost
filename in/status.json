@@ -4,10 +4,12 @@
 "opinion": 6
 },
 "pool_total": 6,
-"booked": 12,
-"next": "2026-12-19T19:00:00Z",
+"booked": 11,
+"next": "2026-12-19T23:00:00Z",
 "missed": [],
-"problems": [],
+"problems": [
+"only 17 posts in hand, under 3 days"
+],
 "rejected": [
 {
 "id": "planted-pol",
@@ -432,5 +434,5 @@
 "Small business owners do not need more leads until every enq",
 "Owners should write down how a job is done before they hand "
 ],
-"at": "2026-12-19T16:24:36.970Z"
+"at": "2026-12-19T19:24:42.667Z"
 }
