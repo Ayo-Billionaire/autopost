@@ -1,21 +1,5 @@
 [
  {
-  "id": "w261207a03",
-  "lane": "news",
-  "url": "https://x.com/OfficialLoganK/status/2128985771411673205",
-  "text": "Google's Gemini API team posted on X that you can now move up a quota tier instantly, which is the level that sets how much you may use the API.\n\nSo a business building on Gemini Neon can raise its usage at once instead of waiting.",
-  "means": "Developers who hit their Gemini allowance can step up to a bigger limit straight away and keep their product running without delay.",
-  "at": "2026-12-07T04:42:24Z"
- },
- {
-  "id": "w261208a01",
-  "lane": "news",
-  "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.339",
-  "text": "Claude Code 2.1.339 now asks you before a conversation carries on under a different account or organisation than the one it started on.\n\nYou can exit, change your login or continue in a copy, so work for one business stays out of another business's account.",
-  "means": "People who use Claude Code with more than one login get a warning before a chat moves between them after updating, and can choose what happens next.",
-  "at": "2026-12-08T04:42:12Z"
- },
- {
   "id": "w261208a02",
   "lane": "news",
   "url": "https://blog.google/innovation-and-ai/technology/developers-tools/kaggle-ai-evaluation-intensive-course-january-2027/",
@@ -1616,5 +1600,21 @@
   "long": "Owners should write down how a job is done before they hand it to anyone, whether that is a new hire or an automation.\n\nWhile the steps live only in your head, nobody else can do the job the way you would.\n\nA new person fills the gaps with guesses, and an automation does exactly what it is told and nothing more.\n\nEither way you end up checking every result yourself, which is the very work you wanted off your plate.\n\nWriting the steps down takes one quiet afternoon, and it is the part most owners skip.",
   "means": "Put the steps of a task on paper first, because handing over a job that only exists in memory leaves the owner checking all of it.",
   "at": "2026-12-18T04:44:03Z"
+ },
+ {
+  "id": "w261220a01",
+  "lane": "opinion",
+  "text": "Owners worry an automatic reminder feels cold, but customers only care that it arrives.\n\nOne sent by itself the day before beats the friendly one you meant to send and forgot.\n\nKeep your own replies for the moments that need a person, like a complaint.",
+  "long": "Plenty of owners hold back from automatic messages because they worry customers will find them cold.\n\nCustomers never see who pressed send, and what they notice is whether the reminder came at all.\n\nA booking reminder that goes out by itself the day before, with the time and the address, saves them a wasted trip and saves you an empty slot.\n\nThe friendly message you meant to write yourself and forgot does neither.\n\nYou can still write the automatic one in your own words, so it sounds like you on a good day.\n\nThen save your own time for the replies where your voice matters, like a complaint or a nervous first customer.",
+  "means": "Customers care that a reminder reaches them on time, so let routine messages send themselves and keep personal replies for the harder conversations.",
+  "at": "2026-12-20T04:43:31Z"
+ },
+ {
+  "id": "w261220a02",
+  "lane": "opinion",
+  "text": "Small business owners should start automating with their smallest boring job, not a plan to change the whole business.\n\nThe big plan stalls the first busy week, but a small job running by itself is working by Friday.\n\nSo start with a job you have already done twice this week.",
+  "long": "Most owners who try automation start too big, with a plan to change how the whole business runs.\n\nThat plan needs weeks of decisions, and it stalls the first time the shop gets busy.\n\nA small job is different, because you can watch it working before the week is out.\n\nGood places to begin are the booking confirmation you type out every day, or the invoice reminder you keep meaning to send.\n\nOnce that runs by itself, you know what handing a job over feels like, and the next one is easier to choose.\n\nBegin with whichever job you have already done twice this week.",
+  "means": "Pick one small repeated task to hand over first, see it run, then move on, rather than planning a big overhaul that never gets finished.",
+  "at": "2026-12-20T04:43:31Z"
  }
 ]
