@@ -32,49 +32,6 @@
   "style": "colour"
  },
  {
-  "id": "w261125b21",
-  "lane": "builder",
-  "ok": true,
-  "slides": 1,
-  "images": [
-   "w261125b21.jpg"
-  ],
-  "cover": "single",
-  "why": [],
-  "text": "When an AI voice agent must open every call with the same words, set them as its fixed first message instead of a rule in the prompt.\n\nIn one test, an agent followed the prompt rule for its opening only 1 time in 8.",
-  "at": 1795957195
- },
- {
-  "id": "w261127b15",
-  "lane": "news",
-  "ok": true,
-  "slides": 4,
-  "images": [
-   "w261127b15-1.jpg",
-   "w261127b15-2.jpg",
-   "w261127b15-3.jpg",
-   "w261127b15-4.jpg"
-  ],
-  "cover": "text (source page has no picture; no KIE_API_KEY)",
-  "proof_line": " Describe a workflow in Claude, and Make creates the scenario, connects to the required apps, and runs it.",
-  "why": [],
-  "text": "Make.com now has a plugin for Claude, so you describe a regular job in plain words and it builds the scenario, links the apps and runs it.\n\nIt works on every Make.com plan, in Claude Chat, Cowork and Claude Code.",
-  "at": 1795957195
- },
- {
-  "id": "w261126a22",
-  "lane": "buyers",
-  "ok": true,
-  "slides": 1,
-  "images": [
-   "w261126a22.jpg"
-  ],
-  "cover": "single",
-  "why": [],
-  "text": "21 of 190 public reviews of automation sellers came from buyers hiring the same seller again, and every one of those 21 scored 4.7 or higher out of 5.\n\nWhen you choose a builder, ask how many of their customers have come back for a second job.",
-  "at": 1795957195
- },
- {
   "id": "w261125b17",
   "lane": "lesson",
   "ok": true,
@@ -104,38 +61,12 @@
   "style": "colour"
  },
  {
-  "id": "w261125c16",
-  "lane": "builder",
-  "ok": true,
-  "slides": 1,
-  "images": [
-   "w261125c16.jpg"
-  ],
-  "cover": "single",
-  "why": [],
-  "text": "When an n8n step is only an HTTP call to an image or AI model API, test your fix by sending that exact request straight to the API.\n\nYou learn whether the fix works without paying for another full run of the workflow.",
-  "at": 1795957195
- },
- {
   "id": "w261125c08",
   "lane": "opinion",
   "ok": true,
   "text": "Add a rush fee to any job a customer wants sooner than your normal turnaround.\n\nThe evenings you give up to finish it early have a cost, and customers who truly need speed will pay it.",
   "at": 1795985879,
   "style": "colour"
- },
- {
-  "id": "w261125b13",
-  "lane": "opinion",
-  "ok": true,
-  "slides": 1,
-  "images": [
-   "w261125b13.jpg"
-  ],
-  "cover": "single",
-  "why": [],
-  "text": "Start with a boring automation, like sending the invoice the moment a job is marked done, before you pay for an AI chatbot on your website.\n\nThe invoice brings in money every week, while the chatbot mostly answers questions you could have put on a page.",
-  "at": 1795959160
  },
  {
   "id": "w261126b23",
