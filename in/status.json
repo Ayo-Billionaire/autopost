@@ -1,15 +1,16 @@
 {
 "on": true,
 "pool": {
-"opinion": 7
+"opinion": 7,
+"pain": 1,
+"fix": 1,
+"story": 2
 },
-"pool_total": 7,
-"booked": 7,
-"next": "2026-12-20T19:00:00Z",
+"pool_total": 11,
+"booked": 13,
+"next": "2026-12-20T23:00:00Z",
 "missed": [],
-"problems": [
-"only 14 posts in hand, under 3 days"
-],
+"problems": [],
 "rejected": [
 {
 "id": "planted-pol",
@@ -277,15 +278,6 @@
 "https://openai.com/index/meet-skydive"
 ],
 "recent": [
-"Say the full date back whenever a customer books for next We",
-"The makers of Scarlet, a free AI video editor, posted on X t",
-"When you want an AI to write more simply, give it a hard lim",
-"One big customer who pays most of your bills feels safe righ",
-"When you summarise an AI agent's log by keeping only its tex",
-"Google's Gemini API now lets an AI agent take new rules or n",
-"Ignore the score out of 10 that an AI gives your writing.\n\nT",
-"Claude Code 2.1.336 lets you answer an agent teammate's requ",
-"Never tell an AI to check a website when it cannot open webs",
 "Nobody will tell people about your best work while you keep ",
 "A test script that writes to your database should create its",
 "OpenAI's Codex 0.174.0 turns its /status command into a tabb",
@@ -427,13 +419,26 @@
 "Most owners would gain more by automating the dull job they ",
 "Letting agents know the morning inbox full of people wanting",
 "Small business owners, hire your first person for the work c",
+"Online shop owners know the basket with the size picked and ",
+"Tutors know the Sunday evening run of messages from parents ",
+"Estate agents know the enquiry from a property website that ",
+"Plumbers who service boilers know the customers whose yearly",
+"Clinics lose the patient who rings at seven in the evening, ",
+"Gardeners get most of their enquiries while they are out on ",
+"Estate agents know the enquiry from a property website that ",
+"Cafe owners get supplier invoices mixed in with the bookings",
+"Online shop owners know the basket with the size picked and ",
 "Owners who answer every message themselves become the reason",
 "Small business owners should only trust an automation that t",
 "Small business owners, your customer details belong in one p",
 "Small business owners do not need more leads until every enq",
 "Owners should write down how a job is done before they hand ",
 "Owners worry an automatic reminder feels cold, but customers",
-"Small business owners should start automating with their sma"
+"Small business owners should start automating with their sma",
+"Clinic owners with a shared inbox know the second email from",
+"Small business owners who sell home improvements know the ev",
+"My client runs a property business, and property requests ar",
+"My client has an interior design business, and nobody there "
 ],
-"at": "2026-12-20T16:24:22.851Z"
+"at": "2026-12-20T19:24:26.294Z"
 }
