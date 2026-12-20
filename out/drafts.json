@@ -1,93 +1,5 @@
 [
  {
-  "id": "w261208a02",
-  "lane": "news",
-  "url": "https://blog.google/innovation-and-ai/technology/developers-tools/kaggle-ai-evaluation-intensive-course-january-2027/",
-  "text": "Google and Kaggle have opened sign ups for a free five day course on testing AI agents, running from the 25th to the 29th of January 2027.\n\nIt teaches developers to build repeatable tests that show whether their agents work, whatever model they are built on.",
-  "means": "Anyone building AI agents can register now at no cost and spend a week in January learning how to check that their agents actually work.",
-  "at": "2026-12-08T04:42:12Z"
- },
- {
-  "id": "w261208b01",
-  "lane": "news",
-  "url": "https://x.com/claudeai/status/2130290328305565878",
-  "text": "You can now sort your business's transactions, reconcile your accounts and manage your bills in QuickBooks from inside Claude, Claude posted on X.\n\nYou review and approve every change before it is saved, and it comes with every Claude plan in the US.",
-  "means": "US owners who keep their books in QuickBooks can ask Claude to tidy categories, match accounts and handle bills, while still signing off each edit themselves.",
-  "at": "2026-12-08T16:42:32Z"
- },
- {
-  "id": "w261208b02",
-  "lane": "news",
-  "url": "https://x.com/zapier/status/2130045060779540897",
-  "text": "Zapier's new AutomationBench 1.5, a test of which AI models finish real work with nobody watching, only counts a task if a model gets it right all 5 times.\n\nOn 100 real workflows, Gemini 4 Neon scored 71% and every other model scored below 50%, Zapier posted on X.",
-  "means": "Anyone choosing a model to run unattended jobs now has a stricter ranking that rewards doing the task correctly every time, and Google's model currently leads it.",
-  "at": "2026-12-08T16:42:32Z"
- },
- {
-  "id": "w261208b03",
-  "lane": "news",
-  "url": "https://elevenlabs.io/docs/changelog/2026/12/7",
-  "text": "ElevenLabs now offers official SDKs, ready made code for connecting an app to it, in six more languages, including Go, Java, Ruby and Rust.\n\nThey are available to everyone, so more developers can add ElevenLabs voices and voice agents without writing that code by hand.",
-  "means": "Teams whose apps are not built in Python or JavaScript can now plug in ElevenLabs speech and agents using supported packages instead of building the link themselves.",
-  "at": "2026-12-08T16:42:32Z"
- },
- {
-  "id": "w261209a01",
-  "lane": "news",
-  "url": "https://deepmind.google/blog/nano-banana-3-brings-precise-creative-control-to-your-images/",
-  "text": "Google's new Nano Banana 3 image model lets you pick out one object in a picture and change it while the rest of the scene stays as it was.\n\nIt can also make transparent backgrounds, and you can try it today in the Gemini app, Google AI Studio, Google Flow and the Gemini API.",
-  "means": "Owners who make their own product photos or adverts can now fix one detail in an image without the whole picture being redrawn.",
-  "at": "2026-12-09T04:43:06Z"
- },
- {
-  "id": "w261209a02",
-  "lane": "news",
-  "url": "https://blog.google/products/marketingplatform/analytics/end-of-year-analytics/",
-  "text": "Google Analytics now has Ask Advisor, a beta built with Gemini, so you can ask in plain words why fewer visitors bought in a certain week and where they dropped off.\n\nIt explains the change rather than only showing numbers, and works on properties set up in English.",
-  "means": "Before planning next year, an owner can question their website figures like talking to an analyst and learn what caused a drop, not just see it.",
-  "at": "2026-12-09T04:43:06Z"
- },
- {
-  "id": "w261209a03",
-  "lane": "news",
-  "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.340",
-  "text": "Claude Code 2.1.340 lets a company's admins lock the effort level for their whole organisation, so nobody on the team can change how hard Claude works on a task.\n\nThey set it once in the managed settings, which apply to everyone in the organisation.",
-  "means": "Businesses paying for Claude Code across a team can now fix one effort setting for all staff, keeping work and usage consistent.",
-  "at": "2026-12-09T04:43:06Z"
- },
- {
-  "id": "w261209a04",
-  "lane": "news",
-  "url": "https://github.com/openai/codex/releases/tag/rust-v0.175.0",
-  "text": "OpenAI's Codex 0.175.0 lets a script start a Codex Cloud task with codex exec --cloud and stream the results back as JSON, a format other programs can read.\n\nIt can also resume an existing Cloud conversation, so a scheduled job can hand work to Codex with nobody typing.",
-  "means": "People who automate their coding work can now trigger Codex Cloud jobs from their own scripts and feed the output straight into other steps.",
-  "at": "2026-12-09T04:43:06Z"
- },
- {
-  "id": "w261209b01",
-  "lane": "news",
-  "url": "https://x.com/AnthropicAI/status/2130380794904317956",
-  "text": "Anthropic posted on X that a PhD student who studies galaxies used Claude to find a new dwarf planet candidate hidden in public telescope data.\n\nThe find was sitting in data anyone could look at, so it is worth asking Claude what your own old orders and enquiries might be hiding.",
-  "means": "An AI assistant helped spot something new in records that already existed, so owners can point it at their own past sales data for missed patterns.",
-  "at": "2026-12-09T16:42:16Z"
- },
- {
-  "id": "w261209b02",
-  "lane": "news",
-  "url": "https://blog.google/products-and-platforms/products/search/nano-banana-3-search/",
-  "text": "You can now create and edit images right inside Google Search with Nano Banana 3, Google's newest image model.\n\nTap the plus button in the Search box to upload a photo and change it, and it works for signed in users aged 18 or over wherever AI Mode is available.",
-  "means": "Owners can mock up product shots or shop changes from a normal Google search, without opening a separate design app or learning new software.",
-  "at": "2026-12-09T16:42:16Z"
- },
- {
-  "id": "w261210a01",
-  "lane": "news",
-  "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/",
-  "text": "Google AI Ultra subscribers can now use Gemini 4 models inside other coding agents, such as Amp, OpenCode and Pi, in a pilot that runs until the 9th of January 2027.\n\nIt comes with a separate monthly allowance, so your usual Gemini app limits stay the same.",
-  "means": "People paying for Google's top plan can try its newest models in the coding apps they already prefer, without spending their normal allowance.",
-  "at": "2026-12-10T04:47:00Z"
- },
- {
   "id": "w261210a02",
   "lane": "news",
   "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.341",
@@ -1616,5 +1528,104 @@
   "long": "Most owners who try automation start too big, with a plan to change how the whole business runs.\n\nThat plan needs weeks of decisions, and it stalls the first time the shop gets busy.\n\nA small job is different, because you can watch it working before the week is out.\n\nGood places to begin are the booking confirmation you type out every day, or the invoice reminder you keep meaning to send.\n\nOnce that runs by itself, you know what handing a job over feels like, and the next one is easier to choose.\n\nBegin with whichever job you have already done twice this week.",
   "means": "Pick one small repeated task to hand over first, see it run, then move on, rather than planning a big overhaul that never gets finished.",
   "at": "2026-12-20T04:43:31Z"
+ },
+ {
+  "id": "w261220b01",
+  "lane": "pain",
+  "pain": "P13",
+  "text": "Online shop owners know the basket with the size picked and the address half typed, and then no payment.\n\nNobody follows it up, so the shopper forgets or buys the same thing from a shop that reminded them.\n\nHow much was left in unpaid baskets in your shop last month?",
+  "long": "Online shop owners know the basket with the size picked and the address half typed, and then no payment.\n\nThe shopper wanted it enough to start checking out, and then the phone rang or the bus came.\n\nYour shop can see the basket, but nobody has time to write to each person who left one.\n\nSo the shopper forgets about it, or buys the same thing later from a shop that reminded them.\n\nHow much was left in unpaid baskets in your shop last month?",
+  "means": "Every unpaid basket is a sale that nearly happened, and with no follow up message that shopper forgets or pays someone else instead.",
+  "at": "2026-12-20T16:47:06Z"
+ },
+ {
+  "id": "w261220b02",
+  "lane": "pain",
+  "pain": "P18",
+  "text": "Tutors know the Sunday evening run of messages from parents who need to move this week's lesson.\n\nEach change goes into the diary by hand, and with no reminder going out, a pupil still turns up at the old time.\n\nHow often did a pupil miss a lesson last term?",
+  "long": "Tutors know the Sunday evening run of messages from parents who need to move this week's lesson.\n\nOne wants Tuesday instead of Monday, and another asks if there is anything later on Thursday.\n\nYou answer each one, then copy every change into the diary by hand and hope nothing slipped.\n\nNobody sends a reminder the day before, because that would mean another round of messages.\n\nSo a pupil still turns up at the old time, or forgets the new one completely.\n\nHow often did a pupil miss a lesson last term?",
+  "means": "Lesson changes that arrive by message get copied into the diary by hand, and with no reminder sent, pupils miss the new slot.",
+  "at": "2026-12-20T16:47:06Z"
+ },
+ {
+  "id": "w261220b03",
+  "lane": "pain",
+  "pain": "P01",
+  "text": "Estate agents know the enquiry from a property website that lands at nine and is still in the inbox at lunch.\n\nSomeone has to type the name, number and budget across, and by then the buyer is viewing with another agent.\n\nHow long does a new enquiry wait for a call back?",
+  "long": "Estate agents know the buyer enquiry that arrives from a property website at nine and is still in the inbox at lunch.\n\nThe morning is full of viewings and calls, so the copying waits.\n\nBefore anyone can ring, someone has to type the name, number, budget and what they are looking for into your customer list.\n\nBuyers enquire with several agents at once, and the first agent to ring is the one they view with.\n\nHow long does a new enquiry wait for a call back?",
+  "means": "Enquiries from property websites wait for someone to retype them, and that delay hands the buyer to whichever agent calls first.",
+  "at": "2026-12-20T16:47:06Z"
+ },
+ {
+  "id": "w261220b04",
+  "lane": "pain",
+  "pain": "P16",
+  "text": "Plumbers who service boilers know the customers whose yearly service was due months ago.\n\nEvery date is written down, but nobody had time to send reminders, so the work went to whoever got in touch first.\n\nHow many of your customers are overdue for a service right now?",
+  "long": "Plumbers who service boilers know the customers whose yearly service was due months ago and who never heard a word.\n\nEvery date is written down somewhere, in a notebook, a spreadsheet or an old invoice.\n\nGoing through them and sending each reminder is a job for a quiet evening, and in winter there are none.\n\nSo the customer forgets, and the job goes to whoever reminded them first.\n\nHow many of your customers are overdue for a service right now?",
+  "means": "Service reminders that rely on someone remembering get skipped in busy months, and the repeat work quietly goes to another firm.",
+  "at": "2026-12-20T16:47:06Z"
+ },
+ {
+  "id": "w261220b05",
+  "lane": "pain",
+  "pain": "P06",
+  "text": "Clinic owners with a shared inbox know the second email from a patient asking if anyone got the first.\n\nEveryone thought someone else had answered it, and now the patient is annoyed before they have even booked.\n\nHow many emails in your inbox are still waiting for a reply?",
+  "long": "Clinic owners with one shared inbox know the second email from a patient, asking if anyone got the first one.\n\nReception saw it, you saw it on your phone between patients, and both of you thought the other would answer.\n\nNothing in the inbox shows who has picked an email up and who has not.\n\nSo the oldest messages slide down under the newer ones, and the patient is annoyed before they have even booked.\n\nHow many emails in your inbox are still waiting for a reply?",
+  "means": "In a shared inbox nobody can see who owns each email, so patients get ignored by accident and arrive already unhappy.",
+  "at": "2026-12-20T16:47:06Z"
+ },
+ {
+  "id": "w261220b06",
+  "lane": "fix",
+  "pain": "P11",
+  "text": "Clinics lose the patient who rings at seven in the evening, gets voicemail and books elsewhere.\n\nAn AI receptionist answers instead, so the appointment is booked in your calendar and the confirmation goes out.\n\nHow many calls does your clinic miss after closing each week?",
+  "long": "Clinics lose the patient who rings at seven in the evening, hears the voicemail and books with whoever answers next.\n\nPlenty of people only get to ring after work, when the front desk has gone home.\n\nAn AI receptionist answers those calls and asks the patient what they need.\n\nIt finds a free slot and books it into your calendar without anyone at the desk, then sends the patient a confirmation.\n\nYou arrive in the morning to new bookings instead of a list of voicemails to return.\n\nHow many calls does your clinic miss after closing each week?",
+  "means": "Calls after closing can be answered and booked by an AI receptionist, so the clinic keeps patients who would have gone elsewhere.",
+  "at": "2026-12-20T16:47:06Z"
+ },
+ {
+  "id": "w261220b07",
+  "lane": "fix",
+  "pain": "P05",
+  "text": "Gardeners get most of their enquiries while they are out on a job with mud on their hands.\n\nAn automation texts each person your quote link as soon as their enquiry lands, so nobody waits until you are home.\n\nHow many enquiries went cold last month before you sent a quote?",
+  "long": "Gardeners get most of their enquiries while they are out on a job with mud on their hands.\n\nYou see the message, mean to send the quote link at lunch, and then it is dark and you are driving home.\n\nAn automation sends your quote link by text the moment the enquiry comes in.\n\nThe customer gets it while they are still thinking about the garden, not the next evening.\n\nYou come back to people who have already heard from you instead of enquiries gone cold.\n\nHow many enquiries went cold last month before you sent a quote?",
+  "means": "The quote link can go out by text the minute someone enquires, so customers hear back while the owner is still working.",
+  "at": "2026-12-20T16:47:06Z"
+ },
+ {
+  "id": "w261220b08",
+  "lane": "fix",
+  "pain": "P10",
+  "text": "Cafe owners get supplier invoices mixed in with the bookings, the newsletters and the spam.\n\nAn automation picks out each invoice as it arrives and saves it in one folder, ready for month end.\n\nHow often does your bookkeeper ask for an invoice you cannot find?",
+  "long": "Cafe owners get invoices from every supplier mixed in with the bookings, the newsletters and the spam.\n\nSome arrive as attachments and some as a download link, from addresses you barely recognise.\n\nAn automation watches the inbox, picks out each invoice as it arrives and saves it to one folder.\n\nAt month end everything your bookkeeper needs is already sitting there in one place.\n\nHow often does your bookkeeper ask for an invoice you cannot find?",
+  "means": "Supplier invoices can be pulled out of the inbox and stored together as they come in, so month end paperwork is already gathered.",
+  "at": "2026-12-20T16:47:06Z"
+ },
+ {
+  "id": "w261220b09",
+  "lane": "fix",
+  "pain": "P15",
+  "text": "Small business owners who sell home improvements know the evening spent rebuilding a proposal from the last one.\n\nAn automation fills your proposal template from the deal, ready for you to check and send.\n\nHow many proposals did you put together by hand last month?",
+  "long": "Small business owners who sell home improvements know the evening spent rebuilding a proposal from the last one.\n\nYou copy the old document, change the name, the address, the measurements and the price, and read it twice in case anything from the last customer slipped through.\n\nAn automation takes those details from the deal in your customer list and puts them into your proposal template.\n\nThe document is then ready for you to read over and send.\n\nHow many proposals did you put together by hand last month?",
+  "means": "Proposal details already sit in the deal record, so the template can fill itself and the owner only reviews and sends it.",
+  "at": "2026-12-20T16:47:06Z"
+ },
+ {
+  "id": "w261220b10",
+  "lane": "story",
+  "seed": "S01",
+  "text": "My client runs a property business, and property requests arrive by email.\n\nMake.com reads each one as it lands, pulls out the beds, baths, budget, pets and location, and matches it against nearly 2,000 listings.\n\nFree 15 minute call, link in bio.",
+  "long": "My client runs a property business, and every property request arrives by email.\n\nEvery listing they have sits in one spreadsheet, nearly 2,000 of them.\n\nMake.com reads each request the moment it arrives and pulls out the beds, baths, budget, pets and location, so nobody types them in.\n\nThen it checks that request against the whole spreadsheet of listings by itself.\n\nFree 15 minute call, link in bio.",
+  "means": "Requests sent by email get read and matched to listings with nobody retyping them, a setup any owner matching requests by eye could copy.",
+  "at": "2026-12-20T16:47:06Z"
+ },
+ {
+  "id": "w261220b11",
+  "lane": "story",
+  "seed": "S02",
+  "text": "My client has an interior design business, and nobody there collects or files the team's Friday reports by hand.\n\nMake.com checks each one as it arrives, files it in Google Drive and sends it on to the team.\n\nFree 15 minute call, link in bio.",
+  "long": "My client has an interior design business, and every Friday each person on the team sends in a weekly report.\n\nNobody there collects those reports or files them by hand.\n\nMake.com checks each report as it comes in and files it in Google Drive.\n\nThen it sends the report on to the rest of the team.\n\nIt has been running since August 2025.\n\nFree 15 minute call, link in bio.",
+  "means": "Weekly team reports can be checked, stored and shared the moment they arrive, so no one spends Friday gathering them.",
+  "at": "2026-12-20T16:47:06Z"
  }
 ]
