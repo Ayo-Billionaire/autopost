@@ -144,15 +144,6 @@
 "text": "OpenAI's Codex rust-v0.179.0 published 2026-12-17. ## New Features - Press `Ctrl+X` then `o` to hide both sidebars and focus on the conversation without losing your draft. (#68006) - Use Vim-style motions to copy transcript text and press `Enter` to open links in select mode. (#67780, #67667) - Pin Cloud tasks in the agents overview, with device-local pins available when shared sections are unavailable. (#68016, #68029) - Open files and reveal them in your desktop file manager from the TUI sidebar on macOS and Linux. (#68082, #68294) - Expand individual commands within grouped transcript entries. (#68270) - Autocomplete MCP server names when using `/mcp login`. (#67641) ## Bug Fixes - Require separate approval when retrying a sandboxed command without sandbox restrictions. (#67933) - Preserve read-only sandbox restrictions when accessing directories through symlinks. (#68036) - Restore MCP tools on subsequent turns after temporary HTTP startup failures. (#67948) - Keep mouse-wheel scrolling working when TUI mouse capture is disabled. (#67596) - Fix pasting clipboard images that are available only as PNGs in WSL. (#67665) - Prevent duplicate or incomplete replies from appearing after reconnecting to Cloud threads. (#67796, #68277) ## Documentation - Refresh the `$openai-docs` skill\u2019s model migration and prompting guidance, including how to update reasoning and Fast mode settings. (#67984) ## Chores - Bundle a statically linked ripgrep binary for Linux ARM64 so file searches work on Alpine Linux. (#68001) - Reduce startup overhead by overlapping Linux accessibility checks and avoiding redundant Git operations. (#67550, #67583, #67700) - Reuse HTTP connections across model requests to reduce connection setup overhead. (#6802"
 },
 {
-"url": "https://x.com/sundarpichai/status/2133230996388827377",
-"by": "Sundar Pichai",
-"title": "Gemini Titanium is our new frontier cybersecurity model with state-of-the-art performance built for the hardest security tasks.\n\nIt excels a",
-"at": "Wed Dec 16 16:01:17 +0000 2026",
-"kind": "news",
-"radar": true,
-"text": "Sundar Pichai posted on X (23728 likes): Gemini Titanium is our new frontier cybersecurity model with state-of-the-art performance built for the hardest security tasks.\n\nIt excels across seven core cyber defense capabilities: vulnerability discovery, exploitation, penetration testing, patching, reverse engineering malware, security operations, and AI red teaming.\n\nTitanium leads ExploitBench PLUS at 63.5% (testing whether AI agents can exploit known bugs in Chrome's JS engine) and tops CWE-bench v2 at patching vulnerabilities with 77.1% pass@1.\n\nAvailable to approved partners through Fairwind Beacon, a new dedicated tier of our Fairwind Program with additional vetting and the strongest security controls. "
-},
-{
 "url": "https://x.com/claudeai/status/2133624240683589660",
 "by": "Claude",
 "title": "You can now talk rather than type in almost any app on your computer with quick write.\n\nHold a shortcut and speak, or ask Claude to draft a ",
@@ -160,6 +151,15 @@
 "kind": "news",
 "radar": true,
 "text": "Claude posted on X (20888 likes): You can now talk rather than type in almost any app on your computer with quick write.\n\nHold a shortcut and speak, or ask Claude to draft a reply for you.\n\nTurn it on in the Claude desktop app. In beta on Free, Pro, Max, and Ultra. "
+},
+{
+"url": "https://www.youtube.com/watch?v=1tyywaRhWck",
+"by": "Anthropic",
+"title": "Introducing Claude Conjectures. Our molecular biology team has worked with Claude to produce tens of thousands of candidate discoveries. Tod",
+"at": "2026-12-17T17:12:59+00:00",
+"kind": "news",
+"radar": true,
+"text": "Anthropic posted on X (23697 likes): Introducing Claude Conjectures. Our molecular biology team has worked with Claude to produce tens of thousands of candidate discoveries. Today, we\u2019re sharing the first several hundred in an open catalog, Claude Conjectures, and providing up to $100 million in grants for scientists to test them.\n\nThe conjectures are supported by strong evidence, but they haven\u2019t been confirmed by experiment. Some won\u2019t hold up and others may alre "
 },
 {
 "url": "https://www.instagram.com/reel/DhF0TU8gBP8/",
@@ -198,7 +198,7 @@
 "kind": "news",
 "radar": true,
 "viral": true,
-"text": "evolving.ai carried by the Instagram page evolving.ai (28029 likes): \ud83d\udc40\ud83d\udd10 One week after the release of GPT-6.3 Astra, people are still discovering what OpenAI\u2019s new AI model can uncover from ordinary photos and videos.\n\nThe latest experiments circulating on X include:\n\n\u2192 Reconstructing conversations between world leaders from silent WWII footage.\n\u2192 Creating a working 3D-printed key from two photos.\n\u2192 Identifying someone\u2019s location from buildings visible through their window.\n\u2192 Predicting dice rolls and roulette outcomes.\n\u2192 Interpreting animal behavior and attempting to translate cat sounds.\n\nAstra can reason directly across video and audio, allowing it to analyz "
+"text": "evolving.ai carried by the Instagram page evolving.ai (28285 likes): \ud83d\udc40\ud83d\udd10 One week after the release of GPT-6.3 Astra, people are still discovering what OpenAI\u2019s new AI model can uncover from ordinary photos and videos.\n\nThe latest experiments circulating on X include:\n\n\u2192 Reconstructing conversations between world leaders from silent WWII footage.\n\u2192 Creating a working 3D-printed key from two photos.\n\u2192 Identifying someone\u2019s location from buildings visible through their window.\n\u2192 Predicting dice rolls and roulette outcomes.\n\u2192 Interpreting animal behavior and attempting to translate cat sounds.\n\nAstra can reason directly across video and audio, allowing it to analyz "
 },
 {
 "url": "https://x.com/GoogleAI/status/2134004771342168358",
@@ -216,6 +216,6 @@
 "at": "2026-12-18T23:37:19+00:00",
 "kind": "news",
 "radar": true,
-"text": "OpenAI posted on X (22226 likes): What\u2019s new with GPT-6.3 Astra?. GPT\u20116.3 Astra is now available in ChatGPT, Codex, and the API. It follows your feedback more closely over long conversations, weighs conflicting evidence, and interprets sound and motion in video.\n\nGPT\u20116.3 Astra is also better at designing interactive websites and coding advanced visualizations. We even used it to create the visuals and animations throughout this video.\n\nOn Plus, Pro, and eligible "
+"text": "OpenAI posted on X (22586 likes): What\u2019s new with GPT-6.3 Astra?. GPT\u20116.3 Astra is now available in ChatGPT, Codex, and the API. It follows your feedback more closely over long conversations, weighs conflicting evidence, and interprets sound and motion in video.\n\nGPT\u20116.3 Astra is also better at designing interactive websites and coding advanced visualizations. We even used it to create the visuals and animations throughout this video.\n\nOn Plus, Pro, and eligible "
 }
 ]
