@@ -1,14 +1,14 @@
 {
 "on": true,
 "pool": {
-"opinion": 6
+"opinion": 5
 },
-"pool_total": 6,
+"pool_total": 5,
 "booked": 10,
-"next": "2026-12-20T03:00:00Z",
+"next": "2026-12-20T07:00:00Z",
 "missed": [],
 "problems": [
-"only 16 posts in hand, under 3 days"
+"only 15 posts in hand, under 3 days"
 ],
 "rejected": [
 {
@@ -277,7 +277,6 @@
 "https://openai.com/index/meet-skydive"
 ],
 "recent": [
-"ElevenLabs Enterprise workspaces can now ask its API for the",
 "Say the full date back whenever a customer books for next We",
 "The makers of Scarlet, a free AI video editor, posted on X t",
 "When you want an AI to write more simply, give it a hard lim",
@@ -434,5 +433,5 @@
 "Small business owners do not need more leads until every enq",
 "Owners should write down how a job is done before they hand "
 ],
-"at": "2026-12-20T01:24:49.445Z"
+"at": "2026-12-20T04:24:42.702Z"
 }
