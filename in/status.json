@@ -3,11 +3,10 @@
 "pool": {
 "opinion": 7,
 "pain": 1,
-"fix": 1,
 "story": 2
 },
-"pool_total": 11,
-"booked": 13,
+"pool_total": 10,
+"booked": 14,
 "next": "2026-12-20T23:00:00Z",
 "missed": [],
 "problems": [],
@@ -278,7 +277,6 @@
 "https://openai.com/index/meet-skydive"
 ],
 "recent": [
-"Nobody will tell people about your best work while you keep ",
 "A test script that writes to your database should create its",
 "OpenAI's Codex 0.174.0 turns its /status command into a tabb",
 "Before you build a spreadsheet of leads for new software, op",
@@ -428,6 +426,7 @@
 "Estate agents know the enquiry from a property website that ",
 "Cafe owners get supplier invoices mixed in with the bookings",
 "Online shop owners know the basket with the size picked and ",
+"Small business owners who sell home improvements know the ev",
 "Owners who answer every message themselves become the reason",
 "Small business owners should only trust an automation that t",
 "Small business owners, your customer details belong in one p",
@@ -436,9 +435,8 @@
 "Owners worry an automatic reminder feels cold, but customers",
 "Small business owners should start automating with their sma",
 "Clinic owners with a shared inbox know the second email from",
-"Small business owners who sell home improvements know the ev",
 "My client runs a property business, and property requests ar",
 "My client has an interior design business, and nobody there "
 ],
-"at": "2026-12-20T19:24:26.294Z"
+"at": "2026-12-20T22:24:36.679Z"
 }
