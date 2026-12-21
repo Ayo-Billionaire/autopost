@@ -1,41 +1,5 @@
 [
  {
-  "id": "w261210a02",
-  "lane": "news",
-  "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.341",
-  "text": "Claude Code 2.1.341 fixes scheduled tasks that sometimes ran in several sessions at once.\n\nSo a job you set to run on a timer no longer risks doing its work twice, and it also runs in a background session after that session restarts.",
-  "means": "Anyone running timed jobs in Claude Code should update, because the duplicate runs that could send or change things twice are now fixed.",
-  "at": "2026-12-10T04:47:00Z"
- },
- {
-  "id": "w261210a03",
-  "lane": "motivation",
-  "text": "Read a rude message from a customer twice before you reply, and answer only the question inside it.\n\nThe bad mood belongs to them, but the reply with your name on it stays in their inbox for good.",
-  "means": "Stay calm with difficult customers by replying to what they actually need, since your written words outlast their temper.",
-  "at": "2026-12-10T04:47:00Z"
- },
- {
-  "id": "w261210a04",
-  "lane": "motivation",
-  "text": "Write down the kinds of jobs you will not take, and keep that list where you can see it.\n\nA slow week makes every bad job look tempting, so decide in a calm week rather than a desperate one.",
-  "means": "Set your limits on unsuitable work ahead of time, so money worries do not push you into jobs you will regret.",
-  "at": "2026-12-10T04:47:00Z"
- },
- {
-  "id": "w261210a05",
-  "lane": "motivation",
-  "text": "Offer your happiest customers the bigger version of what you already do for them.\n\nThey already trust your work, so asking them is far easier than finding a stranger who might say yes.",
-  "means": "Grow sales by going back to satisfied buyers with a larger offer, instead of spending all your effort chasing new people.",
-  "at": "2026-12-10T04:47:00Z"
- },
- {
-  "id": "w261210a06",
-  "lane": "motivation",
-  "text": "Send a customer to a competitor when that competitor suits the job better.\n\nYou lose one job, but people remember who was honest with them when the next job comes up.",
-  "means": "Turning away work that fits someone else better builds trust, and trust brings people back later with work that suits you.",
-  "at": "2026-12-10T04:47:00Z"
- },
- {
   "id": "w261210a07",
   "lane": "motivation",
   "text": "When a customer says your price is too much, offer a smaller job at the same rate instead of a lower price.\n\nA discount tells them your price was never real, but a smaller job keeps your price and still lets them start.",
@@ -1627,5 +1591,50 @@
   "long": "My client has an interior design business, and every Friday each person on the team sends in a weekly report.\n\nNobody there collects those reports or files them by hand.\n\nMake.com checks each report as it comes in and files it in Google Drive.\n\nThen it sends the report on to the rest of the team.\n\nIt has been running since August 2025.\n\nFree 15 minute call, link in bio.",
   "means": "Weekly team reports can be checked, stored and shared the moment they arrive, so no one spends Friday gathering them.",
   "at": "2026-12-20T16:47:06Z"
+ },
+ {
+  "id": "w261221a01",
+  "lane": "pain",
+  "pain": "P09",
+  "text": "Builders give up their evenings to setting up each new customer, long before anyone measures a wall.\n\nYou make the project folder, copy the last takeoff sheet and rebuild the estimate line by line after the tools are put away.\n\nHow many evenings a month go on setting up new jobs?",
+  "long": "Builders know that a new customer brings a stack of setup before the first wall is measured.\n\nFirst comes the project folder, made by hand and named so you can find it again next month.\n\nThen the takeoff sheet, copied from the last job, with every quantity cleared and typed in fresh.\n\nThe estimate gets rebuilt the same way, usually at the kitchen table after a full day on site.\n\nMiss one line from the old job, and the customer sees a figure that belongs to somebody else's work.\n\nHow many evenings a month go on setting up new jobs?",
+  "means": "Every new customer costs a builder time copying old folders, sheets and estimates by hand, and that work can be built from templates automatically.",
+  "at": "2026-12-21T04:44:57Z"
+ },
+ {
+  "id": "w261221a02",
+  "lane": "fix",
+  "pain": "P07",
+  "text": "Small business owners who fit kitchens know the second round of typing that starts when a customer says yes.\n\nMark the deal as won, and an automation creates the job card and materials list, so nobody types the job twice.\n\nHow many jobs did you set up by hand last month?",
+  "long": "Small business owners who install kitchens know that a yes from the customer usually means typing the whole job out again.\n\nEverything is already in the quote, but it still has to go onto the job board by hand.\n\nThen someone writes out the materials list, often late in the evening.\n\nAn automation can take that over, so marking the deal as won creates the job card for you.\n\nIt writes the materials list at the same moment, and the van gets loaded from a list nobody had to type.\n\nYou check it and get on with fitting, instead of spending the night copying.\n\nHow many jobs did you set up by hand last month?",
+  "means": "When a kitchen job is won, the job card and the materials list can appear on their own, so the owner stops retyping the quote.",
+  "at": "2026-12-21T04:44:57Z"
+ },
+ {
+  "id": "w261221a03",
+  "lane": "fix",
+  "pain": "P08",
+  "text": "Consultants copy each new client from the contact form into the accounting software before they can bill.\n\nAn automation creates the customer in your accounting software as the form arrives, so the first invoice never waits.\n\nHow many clients did you type in by hand this month?",
+  "long": "For consultants, each new client means typing their company details from the contact form into the accounting software.\n\nUntil someone does it, the first invoice cannot be raised, and that job keeps sliding to the end of the week.\n\nAn automation does that copying for you.\n\nWhen the contact form comes in, it creates the customer in your accounting software with their details already filled in.\n\nSo when the first piece of work is finished, the customer is already there and the invoice takes a few clicks.\n\nHow many clients did you type in by hand this month?",
+  "means": "A consultant can let the contact form set up each new customer in the books, so billing is ready the day the work ends.",
+  "at": "2026-12-21T04:44:57Z"
+ },
+ {
+  "id": "w261221a04",
+  "lane": "story",
+  "seed": "S03",
+  "text": "My client sells signs through a Shopify store, and their whole blog starts in a planning sheet in Google Sheets.\n\nMake.com has AI write a post from each row and publish it to the store, as it has since April 2025.\n\nFree 15 minute call, link in bio.",
+  "long": "My client sells signs through a Shopify store, and every blog post they publish is first a single row in a planning sheet.\n\nThat sheet lives in Google Sheets, and each row holds one topic they want on the blog.\n\nMake.com picks up the row, has AI write the post from it and puts it live on the Shopify store.\n\nThe team decides what the blog should cover, and nobody has to write or upload each post by hand.\n\nIt has been running since April 2025.\n\nFree 15 minute call, link in bio.",
+  "means": "A sign shop only plans its blog topics in a spreadsheet, and the writing and publishing happen without anyone doing them by hand.",
+  "at": "2026-12-21T04:44:57Z"
+ },
+ {
+  "id": "w261221a05",
+  "lane": "story",
+  "seed": "S04",
+  "text": "My client brings on new clients every month, and since March 2026 nobody there has set up a new client by hand.\n\nMake.com reads the onboarding form and creates their Google Drive folder, Notion page and Slack channels.\n\nFree 15 minute call, link in bio.",
+  "long": "My client brings on new clients every month, and nobody on the team builds a new client's space by hand.\n\nIt all starts when the new client fills in the onboarding form.\n\nMake.com first matches that client to the right record.\n\nThen it creates a Google Drive folder and a Notion page for them, and sets up their Slack channels.\n\nThe team gets a ready space for every new client without doing the setup themselves.\n\nIt has been running since March 2026.\n\nFree 15 minute call, link in bio.",
+  "means": "One onboarding form now sets up everything a new client needs, so the team skips the same folder and channel setup every month.",
+  "at": "2026-12-21T04:44:57Z"
  }
 ]
