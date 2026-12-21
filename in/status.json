@@ -1,12 +1,12 @@
 {
 "on": true,
 "pool": {
-"opinion": 7,
+"opinion": 6,
 "story": 2
 },
-"pool_total": 9,
+"pool_total": 8,
 "booked": 14,
-"next": "2026-12-21T03:00:00Z",
+"next": "2026-12-21T07:00:00Z",
 "missed": [],
 "problems": [],
 "rejected": [
@@ -276,7 +276,6 @@
 "https://openai.com/index/meet-skydive"
 ],
 "recent": [
-"OpenAI's Codex 0.174.0 turns its /status command into a tabb",
 "Before you build a spreadsheet of leads for new software, op",
 "ElevenLabs Studio can now design a voice from a written desc",
 "When you ask AI to help you sell, tell it which material to ",
@@ -436,5 +435,5 @@
 "My client runs a property business, and property requests ar",
 "My client has an interior design business, and nobody there "
 ],
-"at": "2026-12-21T01:24:29.606Z"
+"at": "2026-12-21T04:24:21.232Z"
 }
