@@ -1,9 +1,41 @@
 [
 {
+"url": "https://openai.com/index/introducing-gpt-6-2-cyber",
+"by": "OpenAI",
+"title": "Introducing GPT\u20116.2 Cyber and cyber-critical models in Daybreak",
+"at": "2026-12-21T21:02Z",
+"kind": "news",
+"text": "Introducing GPT\u20116.2 Cyber and cyber-critical models in Daybreak. OpenAI December 21, 2026 Product Security Safety and Alignment Introducing GPT\u20116.2 Cyber and cyber-critical models in Daybreak A leap forward in autonomous cybersecurity research, from working exploits to tested fixes, even without source code. How to request Daybreak We are introducing GPT\u20116.2 Cyber, our strongest model for finding exploits, patching associated bugs, and redteaming the robustness of its own patches . We\u2019re also expanding access to three of our most capable general-purpose models with fewer refusals for cybersecurity tasks like finding, validating, and patching zero-day vulnerabilities. For Daybreak Red customers: We\u2019re making GPT\u20116.2 Cyber available to select customers, including through Amazon Bedrock. We\u2019re also giving all Daybreak Red customers access to GPT\u20116.3 Astra with fewer refusals. GPT\u20116.3 Astra is our strongest general-purpose model for tasks such as patching zero-day vulnerabilities, but it retains restrictions on certain offensive security tasks. For Daybreak Blue customers: We\u2019re inviting a larger set of individuals and companies to test GPT\u20116 Astra and GPT\u20116.1 Sol with fewer refusals as we prepare to expand access to our latest cyber-critical models. GPT\u20116.2 Cyber and GPT\u20116.3 Astra substantially outperform past models on cybersecurity evaluations. On ExploitBench Plus \u2060 (opens in a new window) , GPT\u20116.2 Cyber achieved arbitrary code execution in 82.7% of cases, compared with 63.5% for Gemini Titanium and 36.5% for Mythos 5.2, while using more than 5x fewer output tokens than the Gemini model. ExploitBench Plus \u2060 (opens in a new window) tests whether models can use a known vulnerability to achieve arbitrary code execution (ACE) in Chrome\u2019s renderer. GPT\u20116.2 Cyber is also par"
+},
+{
+"url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-tips-2026/",
+"by": "Google AI",
+"title": "Google\u2019s 70 most helpful tips and prompts of 2026",
+"at": "2026-12-21T20:54Z",
+"kind": "news",
+"text": "Google\u2019s 70 most helpful tips and prompts of 2026. 70 of our most helpful tips and prompts of 2026 Dec 21, 2026 | x.com Facebook LinkedIn Mail Copy link Here are some of the best tips, prompts, and ideas we shared this year for using Gemini, Search, and other Google tools. Try them to plan trips, turn ideas into working apps, and more. Molly McHugh-Johnson Contributor Share x.com Facebook LinkedIn Mail Copy link Consider this a year's worth of tips all in one place. We spent 2026 sharing ways to get more out of our latest Gemini models, AI Mode in Search, Ask Maps, Gemini in Chrome, and more, and here are 70 of the most helpful. Read on to get help with whatever's on your plate, like prototyping a working web app, planning a trip on a budget, organizing dense research, and plenty of other day-to-day tasks. 1. Turn rough notes into a polished resume with Gemini. Share your raw accomplishments and a target job description in the Gemini app to tighten action verbs, quantify results, and align your experiences with the role. Try a prompt like: \u201cAct as a professional resume writer. Use my raw, unedited notes about my past work and turn it into four high-impact resume bullets for a _____ role. Start each bullet with a strong action verb. Keep the tone executive, clear, and ATS-friendly.\u201d 2. Draft docs and search your inbox hands-free with Workspace voice features. Get work and life admin done, no hands needed. Speak naturally across Gmail, Google Docs, and Google Keep to dictate rough drafts, pull key details from your inbox, and jot down quick ideas while moving around. 3. Speak across 63 languages in real time during Google Meet calls. Powered by Gemini 4 Live Translate , real-time speech translation in Google Meet now works across any combination of 63 languages during one"
+},
+{
+"url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+"by": "Anthropic",
+"title": "Introducing Claude Opus 5.6 and Claude Sonnet 5.6",
+"at": "2026-12-21T19:46Z",
+"kind": "news",
+"text": "Introducing Claude Opus 5.6 and Claude Sonnet 5.6. Claude Opus 5.6 and Claude Sonnet 5.6 Skip intro Scroll down 01 Introduction Published Dec 21, 2026 Category Announcements Topics Claude Opus Claude Sonnet We\u2019re launching Opus 5.6 and Sonnet 5.6: two much more intelligent models for coding, analysis, and design, with strong safeguards in high-risk areas. Claude Opus 5.6 is a substantial improvement on Claude Opus 5.5 and is available at the same price. It\u2019s more conscientious than Opus 5.5, reading sources deeply and doing more to check its work. It shows particular improvements in vision and spatial awareness, making it much better than Opus 5.5 at building simulations and visualizations, assisting in front-end web work, reading dense charts and documents, producing 3D models, and creating its own images and videos. Claude Sonnet 5.6 also shows greatly improved intelligence compared with Claude Sonnet 5.5 and is priced the same per token. It\u2019s more dependable on high-volume work. In everyday conversation, early testers have found its responses clearer and easier to read than those of Sonnet 5.5. We\u2019ve made it the new default model on our Free plan on claude.ai , bringing near-frontier intelligence to all Claude accounts. Both models are rolling out in Claude Duet , our proactive agent for everyday work, and their improved spatial skills contribute to Claude 3D Builds , a new type of artifact where Claude can easily create and refine 3D models from user instructions. For the holidays, we\u2019re increasing usage limits up to 2x for customers on eligible paid plans from December 21 to January 3. See the Availability section for more details. We have implemented a series of strong safeguards for Opus 5.6 and Sonnet 5.6 to prevent misuse in areas that present the highest risk "
+},
+{
+"url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+"by": "Anthropic",
+"title": "Introducing Claude Opus 5.6 and Claude Sonnet 5.6",
+"at": "2026-12-21T19:40Z",
+"kind": "news",
+"text": "Introducing Claude Opus 5.6 and Claude Sonnet 5.6. Claude Opus 5.6 and Claude Sonnet 5.6 Skip intro Scroll down 01 Introduction Published Dec 21, 2026 Category Announcements Topics Claude Opus Claude Sonnet We\u2019re launching Opus 5.6 and Sonnet 5.6: two much more intelligent models for coding, analysis, and design, with strong safeguards in high-risk areas. Claude Opus 5.6 is a substantial improvement on Claude Opus 5.5 and is available at the same price. It\u2019s more conscientious than Opus 5.5, reading sources deeply and doing more to check its work. It shows particular improvements in vision and spatial awareness, making it much better than Opus 5.5 at building simulations and visualizations, assisting in front-end web work, reading dense charts and documents, producing 3D models, and creating its own images and videos. Claude Sonnet 5.6 also shows greatly improved intelligence compared with Claude Sonnet 5.5 and is priced the same per token. It\u2019s more dependable on high-volume work. In everyday conversation, early testers have found its responses clearer and easier to read than those of Sonnet 5.5. We\u2019ve made it the new default model on our Free plan on claude.ai , bringing near-frontier intelligence to all Claude accounts. Both models are rolling out in Claude Duet , our proactive agent for everyday work, and their improved spatial skills contribute to Claude 3D Builds , a new type of artifact where Claude can easily create and refine 3D models from user instructions. For the holidays, we\u2019re increasing usage limits up to 2x for customers on eligible paid plans from December 21 to January 3. See the Availability section for more details. We have implemented a series of strong safeguards for Opus 5.6 and Sonnet 5.6 to prevent misuse in areas that present the highest risk "
+},
+{
 "url": "https://www.anthropic.com/news/updating-claudes-constitution",
 "by": "Anthropic",
 "title": "Updating Claude\u2019s constitution",
-"at": "2026-12-21T18:01Z",
+"at": "2026-12-21T17:55Z",
 "kind": "news",
 "text": "Updating Claude\u2019s constitution. 01 How we use Claude\u2019s constitution Today we\u2019re publishing an updated version of Claude\u2019s constitution, which describes the character and behavior we\u2019re aiming for in training Claude. Claude is becoming more capable and working with more autonomy, including in situations we can\u2019t anticipate and on tasks humans may not always check. This makes Claude\u2019s character all the more important. We want Claude to be helpful and honest, to care about the people it helps, and, above all, to be safe and trustworthy. The constitution sets out these standards and explains our reasoning. The new version (v2) is broadly similar in content and approach to the version we released in January 2026 (v1), and the updates don\u2019t imply significant changes to Claude\u2019s everyday behavior. Rather, most of the edits are aimed at refining and clarifying the document, addressing some particular areas more explicitly (for example, how Claude should approach collaborative work with other AI agents), and making the constitution more coherent and robust as Claude\u2019s capabilities grow. We publish Claude\u2019s constitution under a Creative Commons CC0 1.0 license, meaning it can be freely used by anyone for any purpose without asking for permission. How we use Claude\u2019s constitution Claude\u2019s constitution plays two roles in how we develop Claude. First, and most centrally, it defines what sort of character and behavior our training process is supposed to lead to\u2014though, because our training processes are imperfect, Claude won\u2019t always fit the constitution\u2019s vision. Second, we draw on the constitution in parts of the training process itself. In particular, as we discussed in our recent post on alignment training , we train Claude on Claude-generated documents about the constitution, an"
 },
@@ -136,12 +168,12 @@
 "text": "Progress on FlashProve: New features and improved efficiency. 01 System overview Alex Allain (Anthropic), Alessandro Chiesa (EPFL, StarkWare), Miranda Christ (MIT, RESI), Rahul Dalal (Anthropic), Giacomo Fenzi (EPFL), Ben Mayer (Anthropic Fellows Program, MIT), Roy Rinberg (Anthropic), Guy Weissenberg (EPFL) Authors are listed in alphabetical order. When you get a response from an AI model, you want to be confident that it was generated by the model you were promised. FlashProve , the open-source research prototype we released in November, lets a provider attach a cryptographic proof that its replies are consistent with the model it committed to in advance, without revealing information about the weights. Today, we\u2019re releasing an update to FlashProve that brings these proofs closer to real-world use. Cryptographic proofs could help detect a compromised server that tampers with tokens or swaps the model , and limit how much data can be exfiltrated in replies . They could also help a service provider show that it is serving a particular model, which could help verify AI development pacing. These proofs are typically expensive to compute. To be broadly useful, they must be cheap enough to run on real workloads without giving up the properties that make them valuable: soundness (a false claim cannot pass, except with negligible probability), zero knowledge (the proof does not reveal secrets, such as a model's weights), and succinctness (the proof is short and quick to check). This release of FlashProve includes updates that make such proofs more practical and private, namely: Architecture hiding. A model's architecture is often as closely guarded as its weights. In the previous release of FlashProve, the model architecture was assumed to be public. In this release, we use "
 },
 {
-"url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.353",
+"url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.354",
 "by": "Claude Code",
-"title": "v2.1.353",
-"at": "2026-12-18T20:34:55Z",
+"title": "v2.1.354",
+"at": "2026-12-21T19:35:06Z",
 "kind": "builder",
-"text": "Claude Code v2.1.353 published 2026-12-18. ## What's changed - Skills from MCP servers are now generally available - Added `earlier_results` to `claude -p --output-format json`: the answers of earlier turns, when background work starts another turn - Added `ctrl+x d` to deny a blocked site or command and go on to the next prompt - Added image thumbnails to the fullscreen transcript in Ghostty and kitty, except on third-party providers; click to enlarge, or set `CLAUDE_CODE_IMAGE_THUMBNAILS=0` to turn them off - Added tooltips that show a link's address on hover in fullscreen, except on third-party providers - Added a hand pointer over buttons and links in fullscreen in Ghostty, kitty and foot, except on third-party providers - Added retirement warnings for Claude Opus 4.1, which retires on Bedrock on January 8, 2027 and was retired on Vertex on September 14, 2026; use `/model` to switch - Added a Claude in Chrome section to `claude doctor` that shows when your organization's policy disables it and names the policy key - Added `claude doctor` warnings on macOS and Linux for Windows-style sandbox paths in your own settings, and for a managed `sandbox.enabled: false` that turns off your own sandbox setting - Mods: Added an `{ asApp: true }` option to `$.mcp.call`, to call MCP tools marked app-only (`_meta.ui.visibility: [\"app\"]`), which stay hidden from the model - Fixed an invalid managed `sandbox` value, such as `false`, turning the sandbox on and blocking all sites on macOS (regression in 2.1.352) - Fixed a plugin's settings, secrets and data being deleted before managed `pluginRedirects` could move the plugin, when its old marketplace stopped listing it and `forceRemoveDeletedPlugins` was on - Fixed subagents sta"
+"text": "Claude Code v2.1.354 published 2026-12-21. ## What's changed - Added Claude Opus 5.6 (`claude-opus-5-6`), now the default Opus model on most plans and providers \u2014 1M context, $4/$20 per Mtok - Added Claude Sonnet 5.6 (`claude-sonnet-5-6`), now the default Sonnet model on most plans and providers \u2014 1M context, $2/$10 per Mtok - Changed Opus 5.5 and Sonnet 5.5 picks saved to your account to move to 5.6 (on Enterprise, once an admin allows it); model IDs in settings stay. To go back, use `/model claude-opus-5-5` - Changed effort to start at medium on Opus 5.6 and Sonnet 5.6: a level or auto-compact window you saved for Opus 5.5 or Sonnet 5.5 doesn't carry over. Set it again with `/effort` or `/autocompact` - On Enterprise plans, Opus 5.6 and Sonnet 5.6 are off at first, and an admin can turn them on. `opus`, `sonnet` and saved 5.5 picks then use them; the default stays on Opus 5.5 for now - Opus 5.6 and Sonnet 5.6 aren't available yet on Amazon Bedrock's Mantle endpoint (`bedrock-mantle`) - Added fast mode for Opus 5.6 on Google Cloud's Agent Platform (Vertex) and Claude Models on Google Cloud (Anthropic managed) - Changed new sessions with fast mode on, in the terminal and VS Code, to stay on Opus 5.5 where Opus 5.6 can't run fast; pick Opus 5.6 in the model menu to switch - Changed the default Opus to one that requires data retention, unless your organization is confirmed for zero data retention with it; to stay on Opus 5.5, set `ANTHROPIC_DEFAULT_OPUS_MODEL` - Changed the Claude apps gateway to stay on the 5.5 models: `auto_include_builtin_models` leaves out Opus 5.6 and Sonnet 5.6, which are refused until an admin lists them under `models` - Changed the default model on Microsoft Foundry to Sonnet 5.6. Deploy `cl"
 },
 {
 "url": "https://github.com/n8n-io/n8n/releases/tag/v2",
@@ -161,15 +193,6 @@
 "text": "Google AI posted on X (670 likes): We\u2019ve been busy \ud83d\udea2\ud83d\udea2\ud83d\udea2 Check out the recap \u2193\n\n\u2014 Gemini Helium: our latest model in the Gemini family, bringing best-in-class intelligence with speed and efficiency for high-volume workloads, parallel subagents, and complex everyday tasks \n\n\u2014 Gemini Titanium: our most advanced dedicated frontier cybersecurity model, built for the hardest dual-use and defensive security tasks \n\n\u2014 Gemini Decision 2: our latest decision model, improves native multimodal and long-context accuracy, and runs faster than Gemini Decision 1 \n\n\u2014 Gemini Live 1 + Live Duplex 1: our first full-duplex model that can see, listen, and talk all at the same time, and Gemini Live 1, our upgraded voice experience for everyday use and production voice agents \n\n\u2014 Lyria 4: our newest music model built to work alongside you like a collaborator in the studio \n\n\u2014 EmbeddingGemma for BioMedicine: our new open, lightweight multimodal embedding model built on @GoogleGemma 4 for health AI developers and researchers \n\n\u2014 Immersive Audio Overviews from @Gemini_Notebook: our new beta format that lets you add music and sound effects, customize up to 10 hosts and their roles, and choose or create your own show format @GoogleAI replied: \"We\u2019ve been busy \ud83d\udea2\ud83d\udea2\ud83d\udea2 Check out the recap \u2193\n\n\u2014 Gemini Helium: our latest model in the Gemini family, bringing best-in-class intelligence with speed and efficiency for high-volume workloads, parallel subagents, and complex everyday tasks \n\n\u2014 Gemini Titanium: our most advanced dedica\" @PocketMGenius replied: \"Lyria 4 caught my eye . As an indie dev making a brain game, a calm focus soundtrack would be a dream. Can't wait to try it!\""
 },
 {
-"url": "https://www.youtube.com/watch?v=2Lx_Bgd7ILo",
-"by": "OpenAI",
-"title": "What\u2019s new with GPT-6.3 Astra?. GPT\u20116.3 Astra is now available in ChatGPT, Codex, and the API. It follows your feedback more closely over lo",
-"at": "2026-12-18T23:37:19+00:00",
-"kind": "news",
-"radar": true,
-"text": "OpenAI posted on X (24000 likes): What\u2019s new with GPT-6.3 Astra?. GPT\u20116.3 Astra is now available in ChatGPT, Codex, and the API. It follows your feedback more closely over long conversations, weighs conflicting evidence, and interprets sound and motion in video.\n\nGPT\u20116.3 Astra is also better at designing interactive websites and coding advanced visualizations. We even used it to create the visuals and animations throughout this video.\n\nOn Plus, Pro, and eligible "
-},
-{
 "url": "https://www.youtube.com/watch?v=rULRmRt6UT0",
 "by": "OpenAI",
 "title": "GPT-6.3 Astra for Developers. Romain Huet, Head of Developer Experience at OpenAI, walks you through what\u2019s new in GPT-6.3 Astra and how to ",
@@ -179,16 +202,6 @@
 "text": "OpenAI posted on X (50709 likes): GPT-6.3 Astra for Developers. Romain Huet, Head of Developer Experience at OpenAI, walks you through what\u2019s new in GPT-6.3 Astra and how to use it in Codex and the OpenAI API.\n\nSee Astra\u2019s frontier coding capabilities in action and learn how the new Persistent mode in Codex helps you tackle ambitious projects like 3D modeling. Explore the model\u2019s sharper eye for frontend design before Romain picks up his guitar to put Astra\u2019s  "
 },
 {
-"url": "https://www.instagram.com/p/DhLFjvagMyL/",
-"by": "evolving.ai",
-"title": "GPT-6.3 Astra has been out for a week, and people are already finding some outrageous uses for it. \ud83e\udd2f\n\nFrom building an open-world cyberpunk ",
-"at": "2026-12-20T14:10:55+0000",
-"kind": "news",
-"radar": true,
-"viral": true,
-"text": "evolving.ai carried by the Instagram page evolving.ai (17618 likes): GPT-6.3 Astra has been out for a week, and people are already finding some outrageous uses for it. \ud83e\udd2f\n\nFrom building an open-world cyberpunk racing game in 62 minutes with just two prompts to recreating Naruto\u2019s Hidden Leaf Village in seven hours, the results are getting increasingly impressive.\n\nThe creator of Beat Saber turned YouTube footage into a playable downhill biking game in two days. Others are using Astra to track eye movements, diagnose car problems from sound alone and simulate how microwaves heat food.\n\nPeople are even using it to redesign toilets and urinals, running tens of thou "
-},
-{
 "url": "https://www.instagram.com/p/DhLcEACiOid/",
 "by": "airesearches",
 "title": "GPT-6.3 Astra is making people rethink what privacy actually means.\n\nViral experiments on X claim the model can read lips, guess phone passc",
@@ -196,7 +209,7 @@
 "kind": "news",
 "radar": true,
 "viral": true,
-"text": "airesearches carried by the Instagram page airesearches (26651 likes): GPT-6.3 Astra is making people rethink what privacy actually means.\n\nViral experiments on X claim the model can read lips, guess phone passcodes, decode handwriting and reconstruct shredded documents. While some demonstrations remain unverified, the potential security implications are already raising concerns.\n\nEthereum co-founder Vitalik Buterin also warned that AI-powered threats could spread faster than the security measures designed to prevent them. What we once considered private may not remain private for much longer.\n\nFollow airesearches to stay updated on the world's most fascinating A "
+"text": "airesearches carried by the Instagram page airesearches (27892 likes): GPT-6.3 Astra is making people rethink what privacy actually means.\n\nViral experiments on X claim the model can read lips, guess phone passcodes, decode handwriting and reconstruct shredded documents. While some demonstrations remain unverified, the potential security implications are already raising concerns.\n\nEthereum co-founder Vitalik Buterin also warned that AI-powered threats could spread faster than the security measures designed to prevent them. What we once considered private may not remain private for much longer.\n\nFollow airesearches to stay updated on the world's most fascinating A "
 },
 {
 "url": "https://www.youtube.com/watch?v=OA4coY6IbQ4",
@@ -205,7 +218,7 @@
 "at": "2026-12-20T19:55:19+00:00",
 "kind": "news",
 "radar": true,
-"text": "OpenAI posted on X (38211 likes): Introducing Skydive. Skydive lets you and ChatGPT work together on your computer in real time. ChatGPT can get started while you\u2019re still talking, and you can change direction at any point.\n\nWatch Cova and Jason use Skydive to caption sign language, play games, and edit the video you\u2019re watching.\n\n00:00 Choosing the opening take\n00:40 How Skydive works\n01:10 Captioning sign language\n01:45 Playing games\n01:56 Editing t "
+"text": "OpenAI posted on X (40889 likes): Introducing Skydive. Skydive lets you and ChatGPT work together on your computer in real time. ChatGPT can get started while you\u2019re still talking, and you can change direction at any point.\n\nWatch Cova and Jason use Skydive to caption sign language, play games, and edit the video you\u2019re watching.\n\n00:00 Choosing the opening take\n00:40 How Skydive works\n01:10 Captioning sign language\n01:45 Playing games\n01:56 Editing t "
 },
 {
 "url": "https://www.instagram.com/reel/DhL68AWsqCC/",
@@ -215,7 +228,7 @@
 "kind": "news",
 "radar": true,
 "viral": true,
-"text": "evolving.ai carried by the Instagram page evolving.ai (37331 likes): Jesus vs. Naruto has absolutely no business being this good.\n\nCreated by camara.mp4 using Kling 4.5, this 72-second anime short puts Jesus up against Naruto at the Valley of the End.\n\nThe fight choreography, Nine-Tails transformation and animation are absurdly good, but it\u2019s the ending that makes this short so powerful. The creator understood Naruto\u2019s character well enough to bring the entire fight back to the loneliness that defined his childhood.\n\nThe fact that individual creators can now produce anime of this quality and tell stories that would otherwise never exist is wild.\n\n\ud83c\udfa5: camara.mp4 "
+"text": "evolving.ai carried by the Instagram page evolving.ai (45285 likes): Jesus vs. Naruto has absolutely no business being this good.\n\nCreated by camara.mp4 using Kling 4.5, this 72-second anime short puts Jesus up against Naruto at the Valley of the End.\n\nThe fight choreography, Nine-Tails transformation and animation are absurdly good, but it\u2019s the ending that makes this short so powerful. The creator understood Naruto\u2019s character well enough to bring the entire fight back to the loneliness that defined his childhood.\n\nThe fact that individual creators can now produce anime of this quality and tell stories that would otherwise never exist is wild.\n\n\ud83c\udfa5: camara.mp4 "
 },
 {
 "url": "https://www.youtube.com/watch?v=k6k-l4MAPCg",
@@ -224,6 +237,25 @@
 "at": "2026-12-21T14:10:11+00:00",
 "kind": "news",
 "radar": true,
-"text": "OpenAI posted on X (63049 likes): Introducing OpenAI Voyager. OpenAI Voyager is a new program giving companies and researchers access to the next major leaps in AI capabilities to solve longstanding problems and achieve previously impossible results.\n\nWe\u2019ll work alongside partners to develop new capabilities across fields ranging from chip design and software engineering to robotics and scientific discovery.\n\nThe first model available through Voyager is GPT- "
+"text": "OpenAI posted on X (103017 likes): Introducing OpenAI Voyager. OpenAI Voyager is a new program giving companies and researchers access to the next major leaps in AI capabilities to solve longstanding problems and achieve previously impossible results.\n\nWe\u2019ll work alongside partners to develop new capabilities across fields ranging from chip design and software engineering to robotics and scientific discovery.\n\nThe first model available through Voyager is GPT- "
+},
+{
+"url": "https://www.instagram.com/p/DhN5RM9gHuY/",
+"by": "evolving.ai",
+"title": "\ud83d\udea8\ud83e\udd2f JUST IN: OpenAI just unveiled an AI model that can design its own computer chips, control physical robots and improve other frontier AI m",
+"at": "2026-12-21T16:21:15+0000",
+"kind": "news",
+"radar": true,
+"viral": true,
+"text": "evolving.ai carried by the Instagram page evolving.ai (5671 likes): \ud83d\udea8\ud83e\udd2f JUST IN: OpenAI just unveiled an AI model that can design its own computer chips, control physical robots and improve other frontier AI models.\n\nCalled GPT-Ada, the model is already producing some absurd engineering results.\n\nIt designed a 64-bit CPU from scratch with five times the estimated throughput of a reference design, built a JavaScript engine with over 375,000 lines of code in just two days, and engineered an entire laptop, including its motherboard and cooling system.\n\nIts software optimizations could bring $100 million in hardware costs down to $28 million. It even increased the  "
+},
+{
+"url": "https://www.instagram.com/reel/DhOO6vlhRK-/",
+"by": "claudeai",
+"title": "Introducing Claude Opus 5.6 and Claude Sonnet 5.6, two much more intelligent models for coding, analysis, and design, with strong safeguards",
+"at": "2026-12-21T19:37:32+0000",
+"kind": "news",
+"radar": true,
+"text": "claudeai carried by the Instagram page claudeai (34705 likes): Introducing Claude Opus 5.6 and Claude Sonnet 5.6, two much more intelligent models for coding, analysis, and design, with strong safeguards in high-risk areas.\n\nOpus 5.6 reads sources deeply and does more to check its work. It\u2019s also much better than Opus 5.5 at visual tasks, like reading dense charts, building simulations, and producing 3D models.\n\nSonnet 5.6 is more dependable than Sonnet 5.5 on high-volume work, and early testers have found its responses clearer and easier to read. It\u2019s the new default model on the Free plan, bringing near-frontier intelligence to all Claude accounts.\n\nBot "
 }
 ]

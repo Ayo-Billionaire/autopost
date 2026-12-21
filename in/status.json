@@ -3,11 +3,11 @@
 "pool": {
 "opinion": 6,
 "story": 3,
-"fix": 2,
+"fix": 1,
 "pain": 3
 },
-"pool_total": 14,
-"booked": 13,
+"pool_total": 13,
+"booked": 14,
 "next": "2026-12-21T23:00:00Z",
 "missed": [],
 "problems": [],
@@ -278,7 +278,6 @@
 "https://openai.com/index/meet-skydive"
 ],
 "recent": [
-"Learn enough about your own bookkeeping to read the numbers,",
 "A new automated test that passes the first time you run it h",
 "Claude Code 2.1.337 lets you install a plugin, an add on for",
 "When AI writes text that goes straight to your customers, re",
@@ -428,6 +427,7 @@
 "My client runs a property business, and property requests ar",
 "Small business owners who fit kitchens know the second round",
 "Builders give up their evenings to setting up each new custo",
+"Consultants copy each new client from the contact form into ",
 "Small business owners should only trust an automation that t",
 "Small business owners, your customer details belong in one p",
 "Small business owners do not need more leads until every enq",
@@ -435,7 +435,6 @@
 "Owners worry an automatic reminder feels cold, but customers",
 "Small business owners should start automating with their sma",
 "My client has an interior design business, and nobody there ",
-"Consultants copy each new client from the contact form into ",
 "My client sells signs through a Shopify store, and their who",
 "My client brings on new clients every month, and since March",
 "Restaurant owners answer the same WhatsApp questions all eve",
@@ -443,5 +442,5 @@
 "Estate agents know the buyer who asked by email for a garden",
 "Florists know the newsletter that was meant to go out every "
 ],
-"at": "2026-12-21T19:24:32.067Z"
+"at": "2026-12-21T22:24:28.779Z"
 }
