@@ -1,35 +1,5 @@
 [
  {
-  "id": "w261210a07",
-  "lane": "motivation",
-  "text": "When a customer says your price is too much, offer a smaller job at the same rate instead of a lower price.\n\nA discount tells them your price was never real, but a smaller job keeps your price and still lets them start.",
-  "means": "Protect your rates by cutting the size of the work rather than the price whenever someone says they cannot afford it.",
-  "at": "2026-12-10T04:47:00Z"
- },
- {
-  "id": "w261210a08",
-  "lane": "motivation",
-  "text": "Growing your business will cost you some of the work you enjoy most.\n\nSomeone else will have to do it while you sell and manage, so accept that before you hire rather than after.",
-  "means": "Expanding means letting go of favourite tasks, and being ready for that makes hiring and handing over much smoother.",
-  "at": "2026-12-10T04:47:00Z"
- },
- {
-  "id": "w261210a09",
-  "lane": "lesson",
-  "seed": "N26120720",
-  "text": "Ask an AI chat assistant the questions your buyers would ask, and see whether it names your business.\n\nWhen I asked two of them 44 such questions, my business came up in 0 answers.\n\nLog out before you test, because a chat that remembers you will lean towards you.",
-  "means": "Buyers now ask chatbots for recommendations, so check honestly whether those chatbots know you exist, and fix your presence if not.",
-  "at": "2026-12-10T04:47:00Z"
- },
- {
-  "id": "w261210a10",
-  "lane": "lesson",
-  "seed": "N26121018",
-  "text": "When a customer asks what your monthly maintenance fee covered, answer with what you actually did.\n\nName each safeguard and what it protects them from, and give the number of runs and errors for that month.",
-  "means": "A customer questioning a recurring charge wants proof of value, so show concrete protections and real activity figures instead of reassurance.",
-  "at": "2026-12-10T04:47:00Z"
- },
- {
   "id": "w261210a11",
   "lane": "lesson",
   "seed": "N26121020",
@@ -1636,5 +1606,41 @@
   "long": "My client brings on new clients every month, and nobody on the team builds a new client's space by hand.\n\nIt all starts when the new client fills in the onboarding form.\n\nMake.com first matches that client to the right record.\n\nThen it creates a Google Drive folder and a Notion page for them, and sets up their Slack channels.\n\nThe team gets a ready space for every new client without doing the setup themselves.\n\nIt has been running since March 2026.\n\nFree 15 minute call, link in bio.",
   "means": "One onboarding form now sets up everything a new client needs, so the team skips the same folder and channel setup every month.",
   "at": "2026-12-21T04:44:57Z"
+ },
+ {
+  "id": "w261221b01",
+  "lane": "fix",
+  "pain": "P12",
+  "text": "Restaurant owners answer the same WhatsApp questions all evening, about parking and when the kitchen closes.\n\nAn automated assistant replies to those at once and passes anything else, like a table for twelve, to you.\n\nHow many WhatsApp messages did you answer last Saturday?",
+  "long": "Restaurant owners spend the evening rush answering WhatsApp messages that ask the same few things, like where to park and when the kitchen closes.\n\nEach reply only takes a minute, but they land while you are seating guests and checking on the kitchen, so people wait or give up.\n\nAn automated WhatsApp assistant replies to those common questions the moment they come in, using the answers you have given it.\n\nAnything it should not handle, such as a table for twelve or a complaint, is passed straight to a person on your team.\n\nYou stop typing the same reply all night and only pick up the messages that really need you.\n\nHow many WhatsApp messages did you answer last Saturday?",
+  "means": "Common customer questions on WhatsApp get answered automatically, so the owner only deals with bookings and problems that need a real person.",
+  "at": "2026-12-21T16:43:42Z"
+ },
+ {
+  "id": "w261221b02",
+  "lane": "pain",
+  "pain": "P02",
+  "text": "Small business owners with an agency know the new client who sends files before anyone has made them a folder.\n\nSo the files sit in an inbox while their Google Drive folder and project page are made by hand.\n\nHow many days does a new client wait before their folder is ready?",
+  "long": "Small business owners with an agency know the new client who sends files before anyone has made them a folder.\n\nThe contract is signed and they are keen to start, but nothing is set up for them yet.\n\nSo the files wait in someone's inbox while the Google Drive folder and the project page are made by hand, and the team chat channel comes later when somebody remembers.\n\nWhen one piece is missed, the first week starts with people asking where things are instead of doing the work.\n\nHow many days does a new client wait before their folder is ready?",
+  "means": "Setting up each new client's folders and pages by hand delays the start of paid work, and it is a job a system can do the moment they sign.",
+  "at": "2026-12-21T16:43:42Z"
+ },
+ {
+  "id": "w261221b03",
+  "lane": "pain",
+  "pain": "P04",
+  "text": "Estate agents know the buyer who asked by email for a garden near a good school, then bought through someone else.\n\nThe right house was on your books, but nobody had time to check every request against the listings.\n\nHow many buyer emails are waiting to be matched right now?",
+  "long": "Estate agents know the buyer who asked by email for a garden near a good school, then bought through someone else.\n\nRequests like that arrive all day, each with its own budget, area and number of bedrooms.\n\nSomeone has to read every one and scroll through the listings by eye to find a match.\n\nOn a busy day that gets left until tomorrow, and by then the keen buyers are already viewing with another agent.\n\nThe right house was on your books the whole time, but nobody had the hours to check that request against it.\n\nHow many buyer emails are waiting to be matched right now?",
+  "means": "Buyers are lost when their emailed wishes sit unread, because matching each one to the houses you list is slow work done by eye.",
+  "at": "2026-12-21T16:43:42Z"
+ },
+ {
+  "id": "w261221b04",
+  "lane": "pain",
+  "pain": "P14",
+  "text": "Florists know the newsletter that was meant to go out every month and last went out in the spring.\n\nEach busy week pushes it back, and the people who signed up to hear from you have heard nothing since.\n\nHow many months has your mailing list gone without hearing from you?",
+  "long": "Florists know the newsletter that was meant to go out every month and last went out in the spring.\n\nThe people on your list signed up because they like your flowers and want to know what is in season.\n\nEach busy week pushes the next one back, because orders come first and writing it takes an evening you do not have.\n\nBy the time a big week like Valentine's comes round, you are writing to a list that has not heard from you in months.\n\nHow many months has your mailing list gone without hearing from you?",
+  "means": "A shop's email list goes cold when nobody has time to write, even though customers asked to hear from the shop regularly.",
+  "at": "2026-12-21T16:43:42Z"
  }
 ]
