@@ -3,11 +3,12 @@
 "pool": {
 "opinion": 6,
 "story": 3,
-"fix": 1
+"fix": 2,
+"pain": 3
 },
-"pool_total": 10,
-"booked": 14,
-"next": "2026-12-21T19:00:00Z",
+"pool_total": 14,
+"booked": 13,
+"next": "2026-12-21T23:00:00Z",
 "missed": [],
 "problems": [],
 "rejected": [
@@ -436,7 +437,11 @@
 "My client has an interior design business, and nobody there ",
 "Consultants copy each new client from the contact form into ",
 "My client sells signs through a Shopify store, and their who",
-"My client brings on new clients every month, and since March"
+"My client brings on new clients every month, and since March",
+"Restaurant owners answer the same WhatsApp questions all eve",
+"Small business owners with an agency know the new client who",
+"Estate agents know the buyer who asked by email for a garden",
+"Florists know the newsletter that was meant to go out every "
 ],
-"at": "2026-12-21T16:24:45.184Z"
+"at": "2026-12-21T19:24:32.067Z"
 }

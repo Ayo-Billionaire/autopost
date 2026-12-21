@@ -1,5 +1,29 @@
 [
 {
+"url": "https://www.anthropic.com/news/updating-claudes-constitution",
+"by": "Anthropic",
+"title": "Updating Claude\u2019s constitution",
+"at": "2026-12-21T18:01Z",
+"kind": "news",
+"text": "Updating Claude\u2019s constitution. 01 How we use Claude\u2019s constitution Today we\u2019re publishing an updated version of Claude\u2019s constitution, which describes the character and behavior we\u2019re aiming for in training Claude. Claude is becoming more capable and working with more autonomy, including in situations we can\u2019t anticipate and on tasks humans may not always check. This makes Claude\u2019s character all the more important. We want Claude to be helpful and honest, to care about the people it helps, and, above all, to be safe and trustworthy. The constitution sets out these standards and explains our reasoning. The new version (v2) is broadly similar in content and approach to the version we released in January 2026 (v1), and the updates don\u2019t imply significant changes to Claude\u2019s everyday behavior. Rather, most of the edits are aimed at refining and clarifying the document, addressing some particular areas more explicitly (for example, how Claude should approach collaborative work with other AI agents), and making the constitution more coherent and robust as Claude\u2019s capabilities grow. We publish Claude\u2019s constitution under a Creative Commons CC0 1.0 license, meaning it can be freely used by anyone for any purpose without asking for permission. How we use Claude\u2019s constitution Claude\u2019s constitution plays two roles in how we develop Claude. First, and most centrally, it defines what sort of character and behavior our training process is supposed to lead to\u2014though, because our training processes are imperfect, Claude won\u2019t always fit the constitution\u2019s vision. Second, we draw on the constitution in parts of the training process itself. In particular, as we discussed in our recent post on alignment training , we train Claude on Claude-generated documents about the constitution, an"
+},
+{
+"url": "https://www.anthropic.com/news/updating-claudes-constitution",
+"by": "Anthropic",
+"title": "Updating Claude\u2019s constitution",
+"at": "2026-12-21T17:55Z",
+"kind": "news",
+"text": "Updating Claude\u2019s constitution. 01 How we use Claude\u2019s constitution Today we\u2019re publishing an updated version of Claude\u2019s constitution, which describes the character and behavior we\u2019re aiming for in training Claude. Claude is becoming more capable and working with more autonomy, including in situations we can\u2019t anticipate and on tasks humans may not always check. This makes Claude\u2019s character all the more important. We want Claude to be helpful and honest, to care about the people it helps, and, above all, to be safe and trustworthy. The constitution sets out these standards and explains our reasoning. The new version (v2) is broadly similar in content and approach to the version we released in January 2026 (v1), and the updates don\u2019t imply significant changes to Claude\u2019s everyday behavior. Rather, most of the edits are aimed at refining and clarifying the document, addressing some particular areas more explicitly (for example, how Claude should approach collaborative work with other AI agents), and making the constitution more coherent and robust as Claude\u2019s capabilities grow. We publish Claude\u2019s constitution under a Creative Commons CC0 1.0 license, meaning it can be freely used by anyone for any purpose without asking for permission. How we use Claude\u2019s constitution Claude\u2019s constitution plays two roles in how we develop Claude. First, and most centrally, it defines what sort of character and behavior our training process is supposed to lead to\u2014though, because our training processes are imperfect, Claude won\u2019t always fit the constitution\u2019s vision. Second, we draw on the constitution in parts of the training process itself. In particular, as we discussed in our recent post on alignment training , we train Claude on Claude-generated documents about the constitution, an"
+},
+{
+"url": "https://www.anthropic.com/research/aligning-claude",
+"by": "Anthropic",
+"title": "Sharing our current approach to aligning Claude",
+"at": "2026-12-21T17:55Z",
+"kind": "news",
+"text": "Sharing our current approach to aligning Claude. We\u2019re publishing two technical reports on our process for alignment \u2014how we train our AI models to behave safely, follow user instructions, collaborate well with humans, and be honest. Greater transparency about this aspect of our work will, we hope, be useful for informing public scientific discussions about alignment, risk assessment, and industry safety standards. Our first report provides an overview of our alignment training methods as of December 2026. We train models in three main stages: pretraining, supervised fine-tuning, and reinforcement learning. We apply alignment interventions during all three stages. For instance, we filter examples of AI misalignment out of pretraining, augment supervised fine-tuning with data that improves alignment, and apply rewards during reinforcement learning that incentivize safe behavior. Our alignment training methods have changed substantially over time in response to new evidence, and we expect they will continue to evolve in the future. For instance, we previously applied a method called inoculation prompting , which aims to stop models that learn to cheat in training from misbehaving more broadly. We recently scaled the practice back after finding it had little benefit in our current training process. Our second report describes our alignment evaluations. Alignment evaluations are one way we assess how well our alignment training methods work. We test models for a wide range of behaviors, such as whether they lie about their work, cheat on difficult tasks, or take reckless actions like deleting important files. We also use a range of evaluation methods, including replaying episodes from real internal traffic at Anthropic, and using another model to try to elicit misaligned be"
+},
+{
 "url": "https://openai.com/index/voyager",
 "by": "OpenAI",
 "title": "Introducing OpenAI Voyager",
@@ -128,15 +152,6 @@
 "text": "n8n v2 published 2026-12-21. ## [2.50.17](https://github.com/n8n-io/n8n/compare/n8n@2.50.16...n8n@2.50.17) (2026-12-21) ### Bug Fixes * **API:** Stream executions with run data so the main is not blocked ([#48169](https://github.com/n8n-io/n8n/issues/48169)) ([102e52e](https://github.com/n8n-io/n8n/commit/102e52e61b8a6f0e58e2a04f91415a0b217a587c)) * **editor:** Keep the \"Shared with me\" filter when the credentials list loads again ([#48156](https://github.com/n8n-io/n8n/issues/48156)) ([0afffc3](https://github.com/n8n-io/n8n/commit/0afffc3cd7b888b72c118f966ae3ac0ed9c15ba1)) * **editor:** Keep the credential Save button disabled until the credential name loads ([#48178](https://github.com/n8n-io/n8n/issues/48178)) ([1d6bd78](https://github.com/n8n-io/n8n/commit/1d6bd78e4f9a43f93ca700594da3784686bb9f43)) * **editor:** Pair avatars with names in execution headers and stack them in the sidebar ([#48228](https://github.com/n8n-io/n8n/issues/48228)) ([13d0acd](https://github.com/n8n-io/n8n/commit/13d0acdfde6dd9253d0f7f99692a768688ce1d5d)) * **editor:** Protect unsaved credentials when dismissing password ([#48150](https://github.com/n8n-io/n8n/issues/48150)) ([a1bc95c](https://github.com/n8n-io/n8n/commit/a1bc95ca1436de1523c6d6a9f15e0d1ffe21dbdc)) ### Features * **core, editor:** Show who started an execution in the execution lists ([#48216](https://github.com/n8n-io/n8n/issues/48216)) ([05b3a36](https://github.com/n8n-io/n8n/commit/05b3a366cd88a05e0c3f88aa089fbd29ffdf9b8d)) * **core:** Disable or block the Git node with node soft exclude ([#48139](https://github.com/n8n-io/n8n/issues/48139)) ([01a66de](https://github.com/n8n-io/n8n/commit/01a66de1f953d190bdccb554a190f068abbc3101)) <!-- This is an auto-gen"
 },
 {
-"url": "https://x.com/claudeai/status/2133624240683589660",
-"by": "Claude",
-"title": "You can now talk rather than type in almost any app on your computer with quick write.\n\nHold a shortcut and speak, or ask Claude to draft a ",
-"at": "Thu Dec 17 18:03:54 +0000 2026",
-"kind": "news",
-"radar": true,
-"text": "Claude posted on X (20888 likes): You can now talk rather than type in almost any app on your computer with quick write.\n\nHold a shortcut and speak, or ask Claude to draft a reply for you.\n\nTurn it on in the Claude desktop app. In beta on Free, Pro, Max, and Ultra. "
-},
-{
 "url": "https://x.com/GoogleAI/status/2134004771342168358",
 "by": "Google AI",
 "title": "We\u2019ve been busy \ud83d\udea2\ud83d\udea2\ud83d\udea2 Check out the recap \u2193\n\n\u2014 Gemini Helium: our latest model in the Gemini family, bringing best-in-class intelligence with ",
@@ -171,7 +186,7 @@
 "kind": "news",
 "radar": true,
 "viral": true,
-"text": "evolving.ai carried by the Instagram page evolving.ai (17351 likes): GPT-6.3 Astra has been out for a week, and people are already finding some outrageous uses for it. \ud83e\udd2f\n\nFrom building an open-world cyberpunk racing game in 62 minutes with just two prompts to recreating Naruto\u2019s Hidden Leaf Village in seven hours, the results are getting increasingly impressive.\n\nThe creator of Beat Saber turned YouTube footage into a playable downhill biking game in two days. Others are using Astra to track eye movements, diagnose car problems from sound alone and simulate how microwaves heat food.\n\nPeople are even using it to redesign toilets and urinals, running tens of thou "
+"text": "evolving.ai carried by the Instagram page evolving.ai (17618 likes): GPT-6.3 Astra has been out for a week, and people are already finding some outrageous uses for it. \ud83e\udd2f\n\nFrom building an open-world cyberpunk racing game in 62 minutes with just two prompts to recreating Naruto\u2019s Hidden Leaf Village in seven hours, the results are getting increasingly impressive.\n\nThe creator of Beat Saber turned YouTube footage into a playable downhill biking game in two days. Others are using Astra to track eye movements, diagnose car problems from sound alone and simulate how microwaves heat food.\n\nPeople are even using it to redesign toilets and urinals, running tens of thou "
 },
 {
 "url": "https://www.instagram.com/p/DhLcEACiOid/",
@@ -181,7 +196,7 @@
 "kind": "news",
 "radar": true,
 "viral": true,
-"text": "airesearches carried by the Instagram page airesearches (24663 likes): GPT-6.3 Astra is making people rethink what privacy actually means.\n\nViral experiments on X claim the model can read lips, guess phone passcodes, decode handwriting and reconstruct shredded documents. While some demonstrations remain unverified, the potential security implications are already raising concerns.\n\nEthereum co-founder Vitalik Buterin also warned that AI-powered threats could spread faster than the security measures designed to prevent them. What we once considered private may not remain private for much longer.\n\nFollow airesearches to stay updated on the world's most fascinating A "
+"text": "airesearches carried by the Instagram page airesearches (26651 likes): GPT-6.3 Astra is making people rethink what privacy actually means.\n\nViral experiments on X claim the model can read lips, guess phone passcodes, decode handwriting and reconstruct shredded documents. While some demonstrations remain unverified, the potential security implications are already raising concerns.\n\nEthereum co-founder Vitalik Buterin also warned that AI-powered threats could spread faster than the security measures designed to prevent them. What we once considered private may not remain private for much longer.\n\nFollow airesearches to stay updated on the world's most fascinating A "
 },
 {
 "url": "https://www.youtube.com/watch?v=OA4coY6IbQ4",
@@ -190,7 +205,7 @@
 "at": "2026-12-20T19:55:19+00:00",
 "kind": "news",
 "radar": true,
-"text": "OpenAI posted on X (35089 likes): Introducing Skydive. Skydive lets you and ChatGPT work together on your computer in real time. ChatGPT can get started while you\u2019re still talking, and you can change direction at any point.\n\nWatch Cova and Jason use Skydive to caption sign language, play games, and edit the video you\u2019re watching.\n\n00:00 Choosing the opening take\n00:40 How Skydive works\n01:10 Captioning sign language\n01:45 Playing games\n01:56 Editing t "
+"text": "OpenAI posted on X (38211 likes): Introducing Skydive. Skydive lets you and ChatGPT work together on your computer in real time. ChatGPT can get started while you\u2019re still talking, and you can change direction at any point.\n\nWatch Cova and Jason use Skydive to caption sign language, play games, and edit the video you\u2019re watching.\n\n00:00 Choosing the opening take\n00:40 How Skydive works\n01:10 Captioning sign language\n01:45 Playing games\n01:56 Editing t "
 },
 {
 "url": "https://www.instagram.com/reel/DhL68AWsqCC/",
@@ -200,6 +215,15 @@
 "kind": "news",
 "radar": true,
 "viral": true,
-"text": "evolving.ai carried by the Instagram page evolving.ai (29296 likes): Jesus vs. Naruto has absolutely no business being this good.\n\nCreated by camara.mp4 using Kling 4.5, this 72-second anime short puts Jesus up against Naruto at the Valley of the End.\n\nThe fight choreography, Nine-Tails transformation and animation are absurdly good, but it\u2019s the ending that makes this short so powerful. The creator understood Naruto\u2019s character well enough to bring the entire fight back to the loneliness that defined his childhood.\n\nThe fact that individual creators can now produce anime of this quality and tell stories that would otherwise never exist is wild.\n\n\ud83c\udfa5: camara.mp4 "
+"text": "evolving.ai carried by the Instagram page evolving.ai (37331 likes): Jesus vs. Naruto has absolutely no business being this good.\n\nCreated by camara.mp4 using Kling 4.5, this 72-second anime short puts Jesus up against Naruto at the Valley of the End.\n\nThe fight choreography, Nine-Tails transformation and animation are absurdly good, but it\u2019s the ending that makes this short so powerful. The creator understood Naruto\u2019s character well enough to bring the entire fight back to the loneliness that defined his childhood.\n\nThe fact that individual creators can now produce anime of this quality and tell stories that would otherwise never exist is wild.\n\n\ud83c\udfa5: camara.mp4 "
+},
+{
+"url": "https://www.youtube.com/watch?v=k6k-l4MAPCg",
+"by": "OpenAI",
+"title": "Introducing OpenAI Voyager. OpenAI Voyager is a new program giving companies and researchers access to the next major leaps in AI capabiliti",
+"at": "2026-12-21T14:10:11+00:00",
+"kind": "news",
+"radar": true,
+"text": "OpenAI posted on X (63049 likes): Introducing OpenAI Voyager. OpenAI Voyager is a new program giving companies and researchers access to the next major leaps in AI capabilities to solve longstanding problems and achieve previously impossible results.\n\nWe\u2019ll work alongside partners to develop new capabilities across fields ranging from chip design and software engineering to robotics and scientific discovery.\n\nThe first model available through Voyager is GPT- "
 }
 ]
