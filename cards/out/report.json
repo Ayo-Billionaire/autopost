@@ -1,17 +1,5 @@
 [
  {
-  "id": "w261125c10",
-  "lane": "opinion",
-  "ok": true,
-  "why": [],
-  "size": 80,
-  "font": true,
-  "photo": 432,
-  "margin": 178,
-  "text": "Put your working hours in the first email you send any new customer.\n\nA customer who knows them from the start does not feel ignored when you leave a message unanswered at night.",
-  "at": 1796006528
- },
- {
   "id": "w261125c12",
   "lane": "lesson",
   "ok": true,
@@ -3212,6 +3200,25 @@
   "audio_id": "1744948239772680",
   "song": "Jordan Olmos - Greatness",
   "reel_fb": "w261220b09-reel-fb.mp4",
+  "fb_music": "pulse"
+ },
+ {
+  "id": "w261220b05",
+  "lane": "pain",
+  "ok": true,
+  "why": [],
+  "size": 66,
+  "font": true,
+  "photo": 432,
+  "margin": 112,
+  "text": "Clinic owners with a shared inbox know the second email from a patient asking if anyone got the first.\n\nEveryone thought someone else had answered it, and now the patient is annoyed before they have even booked.\n\nHow many emails in your inbox are still waiting for a reply?",
+  "at": 1797820968,
+  "reel": "w261220b05-reel.mp4",
+  "reel_sheet": "w261220b05-reel-sheet.jpg",
+  "reel_s": 7.0,
+  "audio_id": "351866282607327",
+  "song": "Nick Gallant - Wildflowers",
+  "reel_fb": "w261220b05-reel-fb.mp4",
   "fb_music": "pulse"
  }
 ]
