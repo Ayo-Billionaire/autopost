@@ -1,22 +1,5 @@
 [
  {
-  "id": "w261125c12",
-  "lane": "lesson",
-  "ok": true,
-  "why": [],
-  "size": 80,
-  "font": true,
-  "photo": 432,
-  "margin": 131,
-  "text": "When you ask an AI to redo a draft, give it every correction you have made so far, plus the draft you turned down.\n\nPass on only your newest complaint and it fixes that one while the earlier mistakes come back.",
-  "at": 1796017314,
-  "reel": "w261125c12-reel.mp4",
-  "reel_sheet": "w261125c12-reel-sheet.jpg",
-  "reel_s": 7.0,
-  "audio_id": "1033455569449469",
-  "song": "LAVLO - Peace"
- },
- {
   "id": "w261125c11",
   "lane": "opinion",
   "ok": true,
@@ -3220,5 +3203,24 @@
   "song": "Nick Gallant - Wildflowers",
   "reel_fb": "w261220b05-reel-fb.mp4",
   "fb_music": "pulse"
+ },
+ {
+  "id": "w261217d11",
+  "lane": "opinion",
+  "ok": true,
+  "why": [],
+  "size": 66,
+  "font": true,
+  "photo": 432,
+  "margin": 112,
+  "text": "Owners who answer every message themselves become the reason their business moves slowly.\n\nMost of those messages could be answered without you, and every reply comes out of the work only you can do.\n\nWhich messages in your week truly need you to answer them?",
+  "at": 1797831751,
+  "reel": "w261217d11-reel.mp4",
+  "reel_sheet": "w261217d11-reel-sheet.jpg",
+  "reel_s": 7.0,
+  "audio_id": "973266493758189",
+  "song": "Jennah Bell - You Can Do It Too (Instrumental)",
+  "reel_fb": "w261217d11-reel-fb.mp4",
+  "fb_music": "bright"
  }
 ]
