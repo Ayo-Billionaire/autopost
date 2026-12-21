@@ -1,22 +1,5 @@
 [
  {
-  "id": "w261125c11",
-  "lane": "opinion",
-  "ok": true,
-  "why": [],
-  "size": 80,
-  "font": true,
-  "photo": 432,
-  "margin": 131,
-  "text": "Hand a new helper a whole job from start to finish, not just the dull steps you want gone.\n\nSomeone who only does the boring half never learns why it matters, so they cannot spot when it goes wrong.",
-  "at": 1796028125,
-  "reel": "w261125c11-reel.mp4",
-  "reel_sheet": "w261125c11-reel-sheet.jpg",
-  "reel_s": 7.0,
-  "audio_id": "392354088402489",
-  "song": "Alex Blue - Dance With Me"
- },
- {
   "id": "w261127b16",
   "lane": "buyers",
   "ok": true,
@@ -3222,5 +3205,24 @@
   "song": "Jennah Bell - You Can Do It Too (Instrumental)",
   "reel_fb": "w261217d11-reel-fb.mp4",
   "fb_music": "bright"
+ },
+ {
+  "id": "w261220b10",
+  "lane": "story",
+  "ok": true,
+  "why": [],
+  "size": 66,
+  "font": true,
+  "photo": 432,
+  "margin": 189,
+  "text": "My client runs a property business, and property requests arrive by email.\n\nMake.com reads each one as it lands, pulls out the beds, baths, budget, pets and location, and matches it against nearly 2,000 listings.\n\nFree 15 minute call, link in bio.",
+  "at": 1797842548,
+  "reel": "w261220b10-reel.mp4",
+  "reel_sheet": "w261220b10-reel-sheet.jpg",
+  "reel_s": 7.0,
+  "audio_id": "918281840255304",
+  "song": "Giulio Cercato - Sweet Lover",
+  "reel_fb": "w261220b10-reel-fb.mp4",
+  "fb_music": "pulse"
  }
 ]
