@@ -1,5 +1,21 @@
 [
 {
+"url": "https://openai.com/index/voyager",
+"by": "OpenAI",
+"title": "Introducing OpenAI Voyager",
+"at": "2026-12-21T14:07Z",
+"kind": "news",
+"text": "Introducing OpenAI Voyager. OpenAI Resize the artwork. Use the arrow keys to move a square. Press Enter to select the next square. 00:00 Everything you see in this video was made by GPT-Ada from a single prompt. We iterated on the prompt, but the entire video came from one run. 1 of 5 \u201cGPT-Ada through Voyager has demonstrated abilities on complex silicon design tasks that, for us, have not been possible with previous models. This inflection point in AI-driven design has arrived faster than anticipated, and we look forward to seeing how this evolves.\u201d Alex Starr, Corporate Fellow Applied AI, AMD \u201cI\u2019ve spent two weeks testing GPT-Ada on my toughest engineering problems, and it\u2019s the biggest jump I\u2019ve seen between generations of models. It got further in two hours than previous versions did in days.\u201d Tom Pritchard, Staff Engineer, Shopify \u201cUntil now, AI made us faster at what we already knew how to do. GPT-Ada is the first that\u2019s made us more ambitious. A single filmmaker can now direct work that once took a team of specialists in 3D modeling, simulation, lighting, and compositing. We\u2019re building entire stories around shots we once would have ruled out.\u201d Axultan Alimkulov, Head of Product at Higgsfield \u201cGame development will never be the same. Working with GPT-Ada has been one of those \u2018gradually, then all at once\u2019 moments for us. The most exciting thing might be how many ideas we can now just try.\u201d Daniel Vogel, Chief Operating Officer, Epic Games \u201cGPT-Ada has unlocked new capabilities for us through its speed and token efficiency on our hardest engineering tasks. It demonstrates the skill and reasoning of an experienced PCB layout engineer, jointly optimizing placement and routing for demanding high-speed, mixed-signal boards and designs with tight power constraints. It "
+},
+{
+"url": "https://openai.com/index/next-generation-game-development",
+"by": "OpenAI",
+"title": "The next generation of game development",
+"at": "2026-12-21T13:57Z",
+"kind": "news",
+"text": "The next generation of game development. OpenAI December 21, 2026 The next generation of game development Share The time and cost of building a game often determine which ideas get explored and which features get developed. With our latest AI models, game developers can test more ideas in less time, take on more ambitious projects, and spend more time refining what makes a game fun to play. Through OpenAI Voyager \u2060 , we\u2019re giving select companies and research organizations earlier access to our most advanced AI capabilities. The first model we are making available through the Voyager program, GPT\u2011Ada, can create increasingly realistic, fully editable 3D worlds. They can handle much of the technical work involved in building those worlds while giving artists precise control over everything from the way a character moves to how light falls across a room. To explore what these capabilities could mean for game developers and animation studios, we used GPT\u2011Ada to build two games. Alongside filmmakers at Native Foreign \u2060 (opens in a new window) and Amersia \u2060 (opens in a new window) , we turned the world of their upcoming animated film CRITTERZ into a playable game. Using footage and concept art from the production, GPT\u2011Ada recreated the film\u2019s characters and environments and animated them in new situations. At OpenAI, a small team built an original game from scratch in Unreal Engine \u2060 (opens in a new window) , drawing on what we learned from experts at Epic Games. With GPT\u2011Ada, the team tested dozens of prototypes and created a world in which players could break apart hundreds of individually modeled objects. For game studios, faster prototyping gives developers greater creative freedom to explore ideas in parallel. For filmmakers, it could make it practical to develop a game"
+},
+{
 "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
 "by": "Anthropic",
 "title": "Expanding our safeguards on AI research",
@@ -112,13 +128,13 @@
 "text": "n8n v2 published 2026-12-21. ## [2.50.17](https://github.com/n8n-io/n8n/compare/n8n@2.50.16...n8n@2.50.17) (2026-12-21) ### Bug Fixes * **API:** Stream executions with run data so the main is not blocked ([#48169](https://github.com/n8n-io/n8n/issues/48169)) ([102e52e](https://github.com/n8n-io/n8n/commit/102e52e61b8a6f0e58e2a04f91415a0b217a587c)) * **editor:** Keep the \"Shared with me\" filter when the credentials list loads again ([#48156](https://github.com/n8n-io/n8n/issues/48156)) ([0afffc3](https://github.com/n8n-io/n8n/commit/0afffc3cd7b888b72c118f966ae3ac0ed9c15ba1)) * **editor:** Keep the credential Save button disabled until the credential name loads ([#48178](https://github.com/n8n-io/n8n/issues/48178)) ([1d6bd78](https://github.com/n8n-io/n8n/commit/1d6bd78e4f9a43f93ca700594da3784686bb9f43)) * **editor:** Pair avatars with names in execution headers and stack them in the sidebar ([#48228](https://github.com/n8n-io/n8n/issues/48228)) ([13d0acd](https://github.com/n8n-io/n8n/commit/13d0acdfde6dd9253d0f7f99692a768688ce1d5d)) * **editor:** Protect unsaved credentials when dismissing password ([#48150](https://github.com/n8n-io/n8n/issues/48150)) ([a1bc95c](https://github.com/n8n-io/n8n/commit/a1bc95ca1436de1523c6d6a9f15e0d1ffe21dbdc)) ### Features * **core, editor:** Show who started an execution in the execution lists ([#48216](https://github.com/n8n-io/n8n/issues/48216)) ([05b3a36](https://github.com/n8n-io/n8n/commit/05b3a366cd88a05e0c3f88aa089fbd29ffdf9b8d)) * **core:** Disable or block the Git node with node soft exclude ([#48139](https://github.com/n8n-io/n8n/issues/48139)) ([01a66de](https://github.com/n8n-io/n8n/commit/01a66de1f953d190bdccb554a190f068abbc3101)) <!-- This is an auto-gen"
 },
 {
-"url": "https://www.youtube.com/watch?v=1tyywaRhWck",
-"by": "Anthropic",
-"title": "Introducing Claude Conjectures. Our molecular biology team has worked with Claude to produce tens of thousands of candidate discoveries. Tod",
-"at": "2026-12-17T17:12:59+00:00",
+"url": "https://x.com/claudeai/status/2133624240683589660",
+"by": "Claude",
+"title": "You can now talk rather than type in almost any app on your computer with quick write.\n\nHold a shortcut and speak, or ask Claude to draft a ",
+"at": "Thu Dec 17 18:03:54 +0000 2026",
 "kind": "news",
 "radar": true,
-"text": "Anthropic posted on X (23697 likes): Introducing Claude Conjectures. Our molecular biology team has worked with Claude to produce tens of thousands of candidate discoveries. Today, we\u2019re sharing the first several hundred in an open catalog, Claude Conjectures, and providing up to $100 million in grants for scientists to test them.\n\nThe conjectures are supported by strong evidence, but they haven\u2019t been confirmed by experiment. Some won\u2019t hold up and others may alre "
+"text": "Claude posted on X (20888 likes): You can now talk rather than type in almost any app on your computer with quick write.\n\nHold a shortcut and speak, or ask Claude to draft a reply for you.\n\nTurn it on in the Claude desktop app. In beta on Free, Pro, Max, and Ultra. "
 },
 {
 "url": "https://x.com/GoogleAI/status/2134004771342168358",
@@ -139,23 +155,13 @@
 "text": "OpenAI posted on X (24000 likes): What\u2019s new with GPT-6.3 Astra?. GPT\u20116.3 Astra is now available in ChatGPT, Codex, and the API. It follows your feedback more closely over long conversations, weighs conflicting evidence, and interprets sound and motion in video.\n\nGPT\u20116.3 Astra is also better at designing interactive websites and coding advanced visualizations. We even used it to create the visuals and animations throughout this video.\n\nOn Plus, Pro, and eligible "
 },
 {
-"url": "https://www.instagram.com/p/DhIgfqFAI7h/",
-"by": "evolving.ai",
-"title": "\ud83d\udc40 AI can now analyze where someone is looking during a conversation using ordinary video footage.\n\nBody language analyst Jes\u00fas Enrique Rosas",
-"at": "2026-12-19T14:08:34+0000",
-"kind": "news",
-"radar": true,
-"viral": true,
-"text": "evolving.ai carried by the Instagram page evolving.ai (13899 likes): \ud83d\udc40 AI can now analyze where someone is looking during a conversation using ordinary video footage.\n\nBody language analyst Jes\u00fas Enrique Rosas (Knesix) used Grok to build a gaze analyzer, demonstrating it on an interview with Aaron Taylor-Johnson and Lily-Rose Depp for Werwulf.\n\nThe tool analyzes eye orientation frame by frame and projects a visual line showing where it estimates a person is looking.\n\nWhile the results are impressive, the creator notes that even with 4K footage, AI struggles to accurately track rapid, subtle eye movements that humans instinctively pick up on.\n\nThe technology cou "
-},
-{
 "url": "https://www.youtube.com/watch?v=rULRmRt6UT0",
 "by": "OpenAI",
 "title": "GPT-6.3 Astra for Developers. Romain Huet, Head of Developer Experience at OpenAI, walks you through what\u2019s new in GPT-6.3 Astra and how to ",
 "at": "2026-12-19T17:04:35+00:00",
 "kind": "news",
 "radar": true,
-"text": "OpenAI posted on X (49775 likes): GPT-6.3 Astra for Developers. Romain Huet, Head of Developer Experience at OpenAI, walks you through what\u2019s new in GPT-6.3 Astra and how to use it in Codex and the OpenAI API.\n\nSee Astra\u2019s frontier coding capabilities in action and learn how the new Persistent mode in Codex helps you tackle ambitious projects like 3D modeling. Explore the model\u2019s sharper eye for frontend design before Romain picks up his guitar to put Astra\u2019s  "
+"text": "OpenAI posted on X (50709 likes): GPT-6.3 Astra for Developers. Romain Huet, Head of Developer Experience at OpenAI, walks you through what\u2019s new in GPT-6.3 Astra and how to use it in Codex and the OpenAI API.\n\nSee Astra\u2019s frontier coding capabilities in action and learn how the new Persistent mode in Codex helps you tackle ambitious projects like 3D modeling. Explore the model\u2019s sharper eye for frontend design before Romain picks up his guitar to put Astra\u2019s  "
 },
 {
 "url": "https://www.instagram.com/p/DhLFjvagMyL/",
@@ -165,7 +171,7 @@
 "kind": "news",
 "radar": true,
 "viral": true,
-"text": "evolving.ai carried by the Instagram page evolving.ai (16884 likes): GPT-6.3 Astra has been out for a week, and people are already finding some outrageous uses for it. \ud83e\udd2f\n\nFrom building an open-world cyberpunk racing game in 62 minutes with just two prompts to recreating Naruto\u2019s Hidden Leaf Village in seven hours, the results are getting increasingly impressive.\n\nThe creator of Beat Saber turned YouTube footage into a playable downhill biking game in two days. Others are using Astra to track eye movements, diagnose car problems from sound alone and simulate how microwaves heat food.\n\nPeople are even using it to redesign toilets and urinals, running tens of thou "
+"text": "evolving.ai carried by the Instagram page evolving.ai (17351 likes): GPT-6.3 Astra has been out for a week, and people are already finding some outrageous uses for it. \ud83e\udd2f\n\nFrom building an open-world cyberpunk racing game in 62 minutes with just two prompts to recreating Naruto\u2019s Hidden Leaf Village in seven hours, the results are getting increasingly impressive.\n\nThe creator of Beat Saber turned YouTube footage into a playable downhill biking game in two days. Others are using Astra to track eye movements, diagnose car problems from sound alone and simulate how microwaves heat food.\n\nPeople are even using it to redesign toilets and urinals, running tens of thou "
 },
 {
 "url": "https://www.instagram.com/p/DhLcEACiOid/",
@@ -175,7 +181,7 @@
 "kind": "news",
 "radar": true,
 "viral": true,
-"text": "airesearches carried by the Instagram page airesearches (21667 likes): GPT-6.3 Astra is making people rethink what privacy actually means.\n\nViral experiments on X claim the model can read lips, guess phone passcodes, decode handwriting and reconstruct shredded documents. While some demonstrations remain unverified, the potential security implications are already raising concerns.\n\nEthereum co-founder Vitalik Buterin also warned that AI-powered threats could spread faster than the security measures designed to prevent them. What we once considered private may not remain private for much longer.\n\nFollow airesearches to stay updated on the world's most fascinating A "
+"text": "airesearches carried by the Instagram page airesearches (24663 likes): GPT-6.3 Astra is making people rethink what privacy actually means.\n\nViral experiments on X claim the model can read lips, guess phone passcodes, decode handwriting and reconstruct shredded documents. While some demonstrations remain unverified, the potential security implications are already raising concerns.\n\nEthereum co-founder Vitalik Buterin also warned that AI-powered threats could spread faster than the security measures designed to prevent them. What we once considered private may not remain private for much longer.\n\nFollow airesearches to stay updated on the world's most fascinating A "
 },
 {
 "url": "https://www.youtube.com/watch?v=OA4coY6IbQ4",
@@ -184,6 +190,16 @@
 "at": "2026-12-20T19:55:19+00:00",
 "kind": "news",
 "radar": true,
-"text": "OpenAI posted on X (32471 likes): Introducing Skydive. Skydive lets you and ChatGPT work together on your computer in real time. ChatGPT can get started while you\u2019re still talking, and you can change direction at any point.\n\nWatch Cova and Jason use Skydive to caption sign language, play games, and edit the video you\u2019re watching.\n\n00:00 Choosing the opening take\n00:40 How Skydive works\n01:10 Captioning sign language\n01:45 Playing games\n01:56 Editing t "
+"text": "OpenAI posted on X (35089 likes): Introducing Skydive. Skydive lets you and ChatGPT work together on your computer in real time. ChatGPT can get started while you\u2019re still talking, and you can change direction at any point.\n\nWatch Cova and Jason use Skydive to caption sign language, play games, and edit the video you\u2019re watching.\n\n00:00 Choosing the opening take\n00:40 How Skydive works\n01:10 Captioning sign language\n01:45 Playing games\n01:56 Editing t "
+},
+{
+"url": "https://www.instagram.com/reel/DhL68AWsqCC/",
+"by": "evolving.ai",
+"title": "Jesus vs. Naruto has absolutely no business being this good.\n\nCreated by camara.mp4 using Kling 4.5, this 72-second anime short puts Jesus u",
+"at": "2026-12-20T22:00:20+0000",
+"kind": "news",
+"radar": true,
+"viral": true,
+"text": "evolving.ai carried by the Instagram page evolving.ai (29296 likes): Jesus vs. Naruto has absolutely no business being this good.\n\nCreated by camara.mp4 using Kling 4.5, this 72-second anime short puts Jesus up against Naruto at the Valley of the End.\n\nThe fight choreography, Nine-Tails transformation and animation are absurdly good, but it\u2019s the ending that makes this short so powerful. The creator understood Naruto\u2019s character well enough to bring the entire fight back to the loneliness that defined his childhood.\n\nThe fact that individual creators can now produce anime of this quality and tell stories that would otherwise never exist is wild.\n\n\ud83c\udfa5: camara.mp4 "
 }
 ]
