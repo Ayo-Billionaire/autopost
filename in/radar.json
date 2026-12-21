@@ -1,153 +1,7 @@
 {
-"at": "2026-12-21T07:24:15.447362+00:00",
+"at": "2026-12-21T10:24:16.501236+00:00",
 "x_at": "2026-12-19T07:24:26.781210+00:00",
 "stories": [
-{
-"seen": "2026-12-17T07:24:18.820923+00:00",
-"id": "2133385146942529738",
-"url": "https://x.com/bcherny/status/2133385146942529738",
-"by": "Boris Cherny",
-"handle": "bcherny",
-"avatar": "https://pbs.twimg.com/profile_images/1902044548936953856/J2jeik0t_400x400.jpg",
-"verified": true,
-"text": "As models have gotten smarter, a new thing I have noticed is people on the team deferring work to the future, when newer models will be able to do the work more easily. Instead of building a feature today, they might punt it to a month or two from now when a more capable model will be able to build the feature better and faster.\n\nThis is a side effect of accelerating progress, and of the growing opportunity cost of human time as our tools become more capable. Because product overhang is large, an hour of engineering time shipping something is often more valuable than an hour spent making slow progress on a problem that a future model will be able to make quick work of.\n\nA less generous interpretation is that we (engineers) are becoming lazier, expect models to do more, and are growing increasingly allergic to work that the model cannot do fairly autonomously.\n\nI\u2019ve been calling this phenomenon Tech Credit, since it\u2019s kind of the opposite of tech debt (doing work now and paying the cost later).",
-"at": "Thu Dec 17 02:13:50 +0000 2026",
-"likes": 11265,
-"replies_n": 801,
-"views": 998563,
-"media": [],
-"pages": [
-"airesearches",
-"evolving.ai",
-"godofprompt",
-"nick_saraev"
-],
-"score": 30.3,
-"launch": false
-},
-{
-"seen": "2026-12-17T07:24:18.820923+00:00",
-"id": "2133388226903843134",
-"url": "https://x.com/gdb/status/2133388226903843134",
-"by": "Greg Brockman",
-"handle": "gdb",
-"avatar": "https://pbs.twimg.com/profile_images/1347621377503711233/bHg3ipfD_400x400.jpg",
-"verified": true,
-"text": "there was a time where we typed the code by hand, imagining every character and using our actual fingers",
-"at": "Thu Dec 17 02:26:04 +0000 2026",
-"likes": 8981,
-"replies_n": 607,
-"views": 313909,
-"media": [],
-"pages": [],
-"score": 6.51,
-"launch": false
-},
-{
-"seen": "2026-12-17T07:24:18.820923+00:00",
-"id": "2133291819282886742",
-"url": "https://x.com/OfficialLoganK/status/2133291819282886742",
-"by": "Logan Kilpatrick",
-"handle": "OfficialLoganK",
-"avatar": "https://pbs.twimg.com/profile_images/1943787288955084800/QOl7OJMc_400x400.jpg",
-"verified": true,
-"text": "Introducing the new Gemini Live 1 and Gemini Live Duplex 1 models, our latest realtime speech to speech models, including a brand new full Duplex model that can see, listen, and talk at the same time!\n\nGemini Live 1 supports 70 languages, 2000 voices, and is production ready!",
-"at": "Wed Dec 16 20:02:59 +0000 2026",
-"likes": 4533,
-"replies_n": 287,
-"views": 303738,
-"media": [
-"https://pbs.twimg.com/amplify_video_thumb/2133289685992755200/img/AITlI1OT4He3FWpu.jpg",
-"https://pbs.twimg.com/media/HZr4SnPbcAAJD7_.png",
-"https://pbs.twimg.com/media/HZr5gIIawAAomv2.png",
-"https://pbs.twimg.com/media/HZr5gIRbsAEIK3s.png"
-],
-"pages": [
-"duncanrogoff"
-],
-"score": 39.22,
-"launch": true
-},
-{
-"seen": "2026-12-17T07:24:18.820923+00:00",
-"id": "2133260772281352227",
-"url": "https://x.com/AravSrinivas/status/2133260772281352227",
-"by": "Aravind Srinivas",
-"handle": "AravSrinivas",
-"avatar": "https://pbs.twimg.com/profile_images/2099903483457703936/U-W6QQk__400x400.jpg",
-"verified": true,
-"text": "Introducing Hydra 1 Flash, an open-weight research model we trained at Perplexity using large-scale asynchronous multi-agent RL.\n\nHydra learns to research in parallel agent teams, ranks #1 among open-weight models on Vals AI's Legal Research Bench v2 with no legal training, and matches Claude Opus 5.5 on WANDR at under a fifth of the cost.",
-"at": "Wed Dec 16 17:59:36 +0000 2026",
-"likes": 520,
-"replies_n": 74,
-"views": 34191,
-"media": [
-"https://pbs.twimg.com/amplify_video_thumb/2133258992483012608/img/tqrrjG7OeQjEFV-l.jpg"
-],
-"pages": [],
-"score": 23.51,
-"launch": true
-},
-{
-"seen": "2026-12-17T07:24:18.820923+00:00",
-"id": "2133343812269244461",
-"url": "https://x.com/Replit/status/2133343812269244461",
-"by": "Replit \u2815",
-"handle": "Replit",
-"avatar": "https://pbs.twimg.com/profile_images/2117359211873226752/qh9X21Gw_400x400.jpg",
-"verified": true,
-"text": "Introducing Replit Code Review.\n\nOur Cloud Agents can now write, test, review, and fix code before an engineer even looks at the diff.\n\nOn ReviewBench, it achieved industry-leading precision (94%) and recall (65%) for high-severity issues in under two minutes per review.\n\nThis is self-driving software for the Self-Driving Company.",
-"at": "Wed Dec 16 23:29:35 +0000 2026",
-"likes": 104,
-"replies_n": 29,
-"views": 20556,
-"media": [
-"https://pbs.twimg.com/amplify_video_thumb/2133333895353335808/img/cZ2plKRnHCXu0MHF.jpg"
-],
-"pages": [
-"theaipage"
-],
-"score": 36.15,
-"launch": true
-},
-{
-"seen": "2026-12-17T07:24:18.820923+00:00",
-"id": "2133393348123824631",
-"url": "https://x.com/NotionHQ/status/2133393348123824631",
-"by": "Notion",
-"handle": "NotionHQ",
-"avatar": "https://pbs.twimg.com/profile_images/1903224093476077568/OCclsw4c_400x400.jpg",
-"verified": true,
-"text": "Android users, we didn't forget about you. A first look at our new native editor, coming soon.",
-"at": "Thu Dec 17 02:46:25 +0000 2026",
-"likes": 270,
-"replies_n": 14,
-"views": 16791,
-"media": [],
-"pages": [],
-"score": 10.18,
-"launch": false
-},
-{
-"seen": "2026-12-17T07:24:18.820923+00:00",
-"id": "2132792791801758054",
-"url": "https://x.com/openwaka/status/2132792791801758054",
-"by": "OpenWaka",
-"handle": "openwaka",
-"avatar": "https://pbs.twimg.com/profile_images/2130216129658494976/HO6a8lz3_400x400.jpg",
-"verified": true,
-"text": "Hi, I\u2019m OpenWaka, the open-source alternative to Viktor.\n\nToday\u2019s my first day as your team\u2019s AI employee.\n\nI can work across 1,700+ apps and tap into 6,000+ data APIs.\n\nGive me a job, I'll get the finished work back.\n\nDon\u2019t forget to star me on GitHub \u2b50\n\nhttps://t.co/G2qdlVEcq8",
-"at": "Tue Dec 15 11:00:01 +0000 2026",
-"likes": 622,
-"replies_n": 76,
-"views": 193238,
-"media": [
-"https://pbs.twimg.com/amplify_video_thumb/2132784421749334017/img/KTfdebPahg4tqSqS.jpg"
-],
-"pages": [],
-"score": 0.56,
-"launch": false
-},
 {
 "seen": "2026-12-17T10:24:16.974369+00:00",
 "id": "ig:https://www.instagram.com/p/DhCu9LJACm6/",
@@ -257,12 +111,13 @@
 "https://scontent-ord5-2.cdninstagram.com/o1/v/t2/f2/m86/AQMsOLL_gpsUGKxom8-sRaQBB2aHdBm8Pr-uo4I3zXmbejtio5e0Qw6EYZKFVufydIIJZY4vePcJvll_YiqBx6PO-Tloh1_wjWBVNlI.mp4?_nc_cat=104&_nc_sid=5e9851&_nc_ht=scontent-ord5-2.cdninstagram.com&_nc_ohc=frk297IyMP4Q7kNvwH5wduB&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uQ0xJUFMuQzMuNzIwLmRhc2hfYmFzZWxpbmVfMV92MSIsInhwdl9hc3NldF9pZCI6MTk0MDIxMzY4MDY3Nzg2MywiYXNzZXRfYWdlX2RheXMiOjEsInZpX3VzZWNhc2VfaWQiOjEwMDk5LCJkdXJhdGlvbl9zIjoyNTYsInVybGdlbl9zb3VyY2UiOiJ3d3cifQ%3D%3D&ccb=17-1&vs=47b468013b115a60&_nc_vs=HBkcFQIYUmlnX3hwdl9yZWVsc19wZXJtYW5lbnRfc3JfcHJvZC82NTFDRkMzNTI1RjI0OTc2ODczMTgxNDg4Mjg4MkM3OF92aWRlb19kYXNoaW5pdC5tcDQVAALIARIAKAAYABsDiAd1c2Vfb2lsATEScHJvZ3Jlc3NpdmVfcmVjaXBlATESY29weV9zYW1wbGVfZ3JvdXBzATEVAAAmzo_Ns6an8gYVAigCQzMsF0BwD3S8an76GBJkYXNoX2Jhc2VsaW5lXzFfdjERAHX-B2XmnQEA&_nc_gid=EAUk_7HGb6p-hcemrj4QIA&edm=AJ-jyNUEAAAA&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_eui2=AeE8HjXLNkpF5mjEGEJV7D4ToSdNNaBsMwmhJ001oGwzCWCtUHzv2izUZwAEEVuvMl021AmRIA5Nlljjv4_-NghY&_nc_ct=FQQlBhUKAA&_nc_enc=UyVFiY0JHdORPcecErNroTmphN_IJFIMPBeehfmanyi7e05qiGvihB_ZoDUdLVs-VxJdkHOxt9fGzVm8pj-Vf4SU61jX_3c8El5UhpZHJc-2ZTcUWvrOxcn6ZLBJNf7LJxLa&oh=00_AQUVo3-tQMDB11uebkRGWNc5xEWPp-mXNiIpbYIVewMvRA&oe=6B2864E9"
 ],
 "pages": [
+"Jack Roberts",
 "Nate Herk",
 "airesearches",
 "duncanrogoff",
 "nick_saraev"
 ],
-"score": 32.13,
+"score": 35.13,
 "launch": false
 },
 {
@@ -443,6 +298,8 @@
 "views": 100931,
 "media": [],
 "pages": [
+"Duncan Rogoff",
+"Jack Roberts",
 "OpenAI",
 "airesearches",
 "duncanrogoff",
@@ -452,7 +309,7 @@
 "theaiautomationsociety",
 "theaipage"
 ],
-"score": 32.9,
+"score": 38.9,
 "launch": false
 },
 {
@@ -816,6 +673,7 @@
 "views": 1573753,
 "media": [],
 "pages": [
+"Duncan Rogoff",
 "airesearches",
 "claudeai",
 "duncanrogoff",
@@ -827,7 +685,7 @@
 "theaipage",
 "therundownai"
 ],
-"score": 51.07,
+"score": 54.07,
 "launch": false,
 "viral": true,
 "top_replies": []
@@ -885,9 +743,10 @@
 "https://pbs.twimg.com/media/HZvyxSBXoAANzaE.jpg"
 ],
 "pages": [
+"Duncan Rogoff",
 "nick_saraev"
 ],
-"score": 21.31,
+"score": 24.31,
 "launch": false
 },
 {
@@ -1097,8 +956,10 @@
 "media": [
 "https://i3.ytimg.com/vi/b4uvP8CrK6o/hqdefault.jpg"
 ],
-"pages": [],
-"score": 5.6,
+"pages": [
+"Matt Wolfe"
+],
+"score": 8.6,
 "launch": false
 },
 {
@@ -1446,9 +1307,10 @@
 "https://pbs.twimg.com/media/HZ1RDWjbAAE1u3r.png"
 ],
 "pages": [
+"TheAIGRID",
 "nick_saraev"
 ],
-"score": 33.22,
+"score": 36.22,
 "launch": true
 },
 {
@@ -1540,12 +1402,13 @@
 "views": 36901,
 "media": [],
 "pages": [
+"Duncan Rogoff",
 "OpenAI",
 "duncanrogoff",
 "nick_saraev",
 "theaipage"
 ],
-"score": 20.61,
+"score": 23.61,
 "launch": false
 },
 {
@@ -1611,13 +1474,14 @@
 "https://scontent-sea5-1.cdninstagram.com/v/t51.82787-15/958291823_18027196787959228_8322375693202296217_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=109&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_eui2=AeHwrJN-MILmvaaISNaSRjNP20K6kLiaM1bbQrqQuJozVhU3fZ75cqTGh34dPcQCEJNDL3BUZ3YU3PmhhgmWnEs8&_nc_ohc=s4mEYdHmj5YQ7kNvwELi7yu&_nc_oc=AdqfFxn44VSmfVZTRkqlkNJ7LUlMyQrjgJ204ADqhbMHZS-G2HFHjoeHje9atIqITOw&_nc_zt=23&_nc_ht=scontent-sea5-1.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=V4kTfQxVNQyd_lC3_qmg1w&_nc_ct=FQQlFBUKLDwVChUCAAAA&oh=00_AQXfzbhscNmIG2pcM3uZTsauplnDiaxeSF9R2r53YXSJJQ&oe=6B2D896B"
 ],
 "pages": [
+"Duncan Rogoff",
 "OpenAI",
 "airesearches",
 "duncanrogoff",
 "nick_saraev",
 "theaiautomationsociety"
 ],
-"score": 27.3,
+"score": 30.3,
 "launch": false
 },
 {
@@ -1703,11 +1567,12 @@
 "https://scontent-iad3-2.cdninstagram.com/v/t51.82787-15/958519863_18027204884959228_1478410576775474068_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=101&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_eui2=AeHlDxsASHa4N-hl7w25OSjnB9MGhRjmL7oH0waFGOYvuq0GkWLwmNV-zOvFkwHqhxac6lEZYCmmGroh2WnzToUK&_nc_ohc=eLuK5hnWOhcQ7kNvwEG8Zjk&_nc_oc=AdodNPvDBFgZC1lDZKwaiowZT9VPwRCSzM8VHc-PZwaF0Y1itLARyvvdg38ARdb8NzI&_nc_zt=23&_nc_ht=scontent-iad3-2.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=ABbSJrf_I0Y-0CQUhv9S8Q&_nc_ct=FQQlFBUKLDwVChUKAAAA&oh=00_AQV99Dx36NHbX1E4RuIajN4NrENKXtvlNaGtSTayEcmgNA&oe=6B2BEF6A"
 ],
 "pages": [
+"Jack Roberts",
 "duncanrogoff",
 "godofprompt",
 "nick_saraev"
 ],
-"score": 28.06,
+"score": 31.06,
 "launch": true
 },
 {
@@ -1930,12 +1795,14 @@
 "media": [],
 "pages": [
 "OpenAI",
+"TheAIGRID",
 "airesearches",
 "duncanrogoff",
+"evolving.ai",
 "nick_saraev",
 "theaipage"
 ],
-"score": 48.47,
+"score": 54.47,
 "launch": true,
 "top_replies": [
 {
@@ -1975,9 +1842,10 @@
 "https://pbs.twimg.com/media/HZ3Mp5jbEAATMoy.jpg"
 ],
 "pages": [
+"TheAIGRID",
 "nick_saraev"
 ],
-"score": 36.3,
+"score": 39.3,
 "launch": true
 },
 {
@@ -2094,8 +1962,10 @@
 "media": [
 "https://i4.ytimg.com/vi/shv234jzvXY/hqdefault.jpg"
 ],
-"pages": [],
-"score": 5.98,
+"pages": [
+"Matthew Berman"
+],
+"score": 8.98,
 "launch": false
 },
 {
@@ -2268,17 +2138,17 @@
 "page": "evolving.ai",
 "text": "\u26a0\ufe0f Neel Nanda has resigned from Google DeepMind after three years of leading its AI interpretability team, warning that AI is developing faster than researchers can figure out how to keep it safe.\n\nHis team was responsible for understanding what happens inside AI models and developing methods to detect dangerous behaviour before it causes real-world harm.\n\nIn his resignation announcement, Nanda raised several concerns:\n\n\u2192 AI models are becoming increasingly capable of concealing their reasoning, plans and deceptive behaviour.\n\n\u2192 He estimates researchers have just 6 to 12 months before monitori",
 "at": "2026-12-19T12:53:48+0000",
-"likes": 11327,
+"likes": 11454,
 "views": null,
-"replies_n": 404,
+"replies_n": 413,
 "source": "instagram",
 "media": [
-"https://scontent-dfw5-1.cdninstagram.com/v/t51.82787-15/958126753_18027332963959228_8276446692873865240_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=108&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_eui2=AeHcnH09w9XC6AHgyjNmXThxQZYm3tXBU5NBlibe1cFTkwRHUclxMsxPQyRclhe_Ugr4eag2cFH3CJCu3GxV4zxM&_nc_ohc=sjc_0sM-j7EQ7kNvwFUeQ5O&_nc_oc=AdoJO5kCrR_loNVnHVjvbO1Jb0_a51HxlHqmCK8MYQCnGo4VZEjhi0aPCAilBcUhypM&_nc_zt=23&_nc_ht=scontent-dfw5-1.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=64x0q3Gh9oRtxzeY8yKC9g&_nc_ct=FQQlFBUKLDwVChUCAAAA&oh=00_AQXt4PkCScHm2W7B_ykfSFx_sf37L4zgvHgp2GDmnKBXSw&oe=6B2EB3D6"
+"https://scontent-ord5-1.cdninstagram.com/v/t51.82787-15/958126753_18027332963959228_8276446692873865240_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=108&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_eui2=AeHcnH09w9XC6AHgyjNmXThxQZYm3tXBU5NBlibe1cFTkwRHUclxMsxPQyRclhe_Ugr4eag2cFH3CJCu3GxV4zxM&_nc_ohc=sjc_0sM-j7EQ7kNvwF3KvA0&_nc_oc=AdrpRQ_5Vavg7FB2O3BSTEctN9Nto3878UWGmS0vrqbvQ3269f2QBqZKMkRjn3GmsOE&_nc_zt=23&_nc_ht=scontent-ord5-1.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=t9rZfs_Oo-CJ8lcxJuCIeQ&_nc_ct=FQQlFBUKLDwVChUCAAAA&oh=00_AQXGXdIdB8_jOEPswrmTBxG0WzE8jGqT0GbWzLHAKh1C5w&oe=6B2EEC16"
 ],
 "pages": [
 "theaiautomationsociety"
 ],
-"score": 18.01,
+"score": 18.1,
 "launch": false
 },
 {
@@ -2289,15 +2159,15 @@
 "page": "claudeai",
 "text": "You can do even more with Claude now. Swipe to explore the latest releases, from Claude Duet to building your own desktop apps.\n\nCatch new features as soon as they\u2019re live at claude.com/changelog",
 "at": "2026-12-19T17:30:01+0000",
-"likes": 13390,
+"likes": 13523,
 "views": null,
-"replies_n": 182,
+"replies_n": 183,
 "source": "instagram",
 "media": [
-"https://scontent-dfw5-1.cdninstagram.com/v/t51.82787-15/958297961_18033836153917032_8993799809086513326_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=109&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_eui2=AeGnJQaRb6f8O_qqM_lzqi-4Mu8fwMYOWSky7x_Axg5ZKeKZXq9uApCJfs6RMo0t21xpcaId5CCjTLGLiG6bLDLH&_nc_ohc=-28gOIyh78UQ7kNvwEfVjCa&_nc_oc=AdoNfbVk7rvA49ggAK5tbkMbRcN3OqTbdpency5hv0ioTx6x-9COjybhlcWtnwqm14E&_nc_zt=23&_nc_ht=scontent-dfw5-1.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=QcrZ19RfXNrl2RoUvMjv5w&_nc_ct=FQQlFBUKLDwVChUCAAAA&oh=00_AQU1G_mRyrBKOgxkWODQsxBtVsDrvjVdcudtkbViOhoYXA&oe=6B2E9CCF"
+"https://scontent-ord5-1.cdninstagram.com/v/t51.82787-15/958297961_18033836153917032_8993799809086513326_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=109&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_eui2=AeGnJQaRb6f8O_qqM_lzqi-4Mu8fwMYOWSky7x_Axg5ZKeKZXq9uApCJfs6RMo0t21xpcaId5CCjTLGLiG6bLDLH&_nc_ohc=-28gOIyh78UQ7kNvwGvRMdR&_nc_oc=Adpjb9gYxLF8BA4gJF-oIHsGpaiQwtFgNaD0Y4S9DtaGGIKODqbKV39JB61UBm8o_Zs&_nc_zt=23&_nc_ht=scontent-ord5-1.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=qFRGcX3heADimgbGNu6buQ&_nc_ct=FQQlFBUKLDwVChUCAAAA&oh=00_AQX2SuoRVyZ4A9lecU3EZGrlNVIuZrZ87JRO3_YW_eQP1A&oe=6B2ED50F"
 ],
 "pages": [],
-"score": 40.3,
+"score": 40.37,
 "launch": true
 },
 {
@@ -2308,8 +2178,8 @@
 "page": "OpenAI",
 "text": "GPT-6.3 Astra for Developers. Romain Huet, Head of Developer Experience at OpenAI, walks you through what\u2019s new in GPT-6.3 Astra and how to use it in Codex and the OpenAI API.\n\nSee Astra\u2019s frontier coding capabilities in action and learn how the new Persistent mode in Codex helps you tackle ambitious projects like 3D modeling. Explore the model\u2019s sharper eye for frontend design before Romain picks up his guitar to put Astra\u2019s ",
 "at": "2026-12-19T17:04:35+00:00",
-"likes": 47596,
-"views": 475964,
+"likes": 48721,
+"views": 487218,
 "replies_n": 0,
 "source": "youtube",
 "media": [
@@ -2318,7 +2188,7 @@
 "pages": [
 "godofprompt"
 ],
-"score": 51.8,
+"score": 52.36,
 "launch": true
 },
 {
@@ -2350,9 +2220,9 @@
 "page": "airesearches",
 "text": "\ud83d\udc40 Even the smallest glance is becoming visual data.\n\nA gaze analysis tool built using GPT-6.3 Astra estimates eye movements frame by frame, visualizing where Jimmy Fallon appears to be looking during an interview with Sydney Sweeney on The Tonight Show.\n\nWhile the simulated sightline isn't perfectly accurate, the experiment highlights how AI could transform ordinary video footage into detailed behavioral insights.\n\n\ud83c\udfa5 Credit: ektelligence on X",
 "at": "2026-12-20T05:58:18+0000",
-"likes": 7354,
+"likes": 7420,
 "views": null,
-"replies_n": 501,
+"replies_n": 503,
 "source": "instagram",
 "media": [],
 "pages": [
@@ -2361,7 +2231,7 @@
 "theaipage",
 "therundownai"
 ],
-"score": 17.35,
+"score": 17.39,
 "launch": false,
 "viral": true
 },
@@ -2373,19 +2243,19 @@
 "page": "evolving.ai",
 "text": "GPT-6.3 Astra has been out for a week, and people are already finding some outrageous uses for it. \ud83e\udd2f\n\nFrom building an open-world cyberpunk racing game in 62 minutes with just two prompts to recreating Naruto\u2019s Hidden Leaf Village in seven hours, the results are getting increasingly impressive.\n\nThe creator of Beat Saber turned YouTube footage into a playable downhill biking game in two days. Others are using Astra to track eye movements, diagnose car problems from sound alone and simulate how microwaves heat food.\n\nPeople are even using it to redesign toilets and urinals, running tens of thou",
 "at": "2026-12-20T14:10:55+0000",
-"likes": 15783,
+"likes": 16361,
 "views": null,
-"replies_n": 147,
+"replies_n": 152,
 "source": "instagram",
 "media": [
-"https://scontent-dfw5-1.cdninstagram.com/v/t51.82787-15/952458199_18027485978959228_6992295778453970264_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=1&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_eui2=AeHp35FDWsj7vEls68kFE_WhcOB7zlAICY5w4HvOUAgJjsuzVSETWiYuOMNVsd77aOOsh19f6EemBiPAoEhRrASE&_nc_ohc=drh4VCSfdfsQ7kNvwH7mZFa&_nc_oc=AdqfLZnh-nDDZ4zSWXizHtgEBvimb1KbOa-bRqth7mzFh_mcz18ORic6IosEi0PCIC8&_nc_zt=23&_nc_ht=scontent-dfw5-1.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=64x0q3Gh9oRtxzeY8yKC9g&_nc_ct=FQQlFBUKLDwVChUKAAAA&oh=00_AQXEt_OKow_zkeAX44pGHSSvjYUYmzszGk9mE5KH4LGUOQ&oe=6B2E8C13"
+"https://scontent-ord5-2.cdninstagram.com/v/t51.82787-15/952458199_18027485978959228_6992295778453970264_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=1&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_eui2=AeHp35FDWsj7vEls68kFE_WhcOB7zlAICY5w4HvOUAgJjsuzVSETWiYuOMNVsd77aOOsh19f6EemBiPAoEhRrASE&_nc_ohc=drh4VCSfdfsQ7kNvwEH4731&_nc_oc=Adqnt8F41bFkJR1iuohijXlNXWibii-F9PV0s74UWZwUtQ8XVRjVV9tw6P_nhfl7BKQ&_nc_zt=23&_nc_ht=scontent-ord5-2.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=t9rZfs_Oo-CJ8lcxJuCIeQ&_nc_ct=FQQlFBUKLDwVChUKAAAA&oh=00_AQWvoQOp1oEHeItn7pRE28uq-5zahLvH522f7TKfmAqoow&oe=6B2EC453"
 ],
 "pages": [
 "airesearches",
 "theaipage",
 "therundownai"
 ],
-"score": 17.38,
+"score": 17.69,
 "launch": false,
 "viral": true
 },
@@ -2397,15 +2267,15 @@
 "page": "evolving.ai",
 "text": "\ud83d\ude22 A young girl in China broke down in tears after accidentally breaking her AI study companion, a small Tamagotchi-style gadget powered by DeepSeek.\n\nThe robot had become her daily learning partner, helping her solve math problems, practice languages and talk about her day. Its ability to remember past conversations allowed the girl to develop an emotional attachment to the device.\n\nIn the viral video, the robot comforts her with a final goodbye, telling her it will always remember their happy times together.\n\nChildren have always grown attached to their favorite toys. What\u2019s different now is ",
 "at": "2026-12-20T12:36:22+0000",
-"likes": 10015,
+"likes": 10461,
 "views": null,
-"replies_n": 392,
+"replies_n": 401,
 "source": "instagram",
 "media": [
-"https://scontent-dfw5-1.cdninstagram.com/v/t51.82787-15/952329748_18027471272959228_71691652274615007_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=101&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_eui2=AeG4en9EXtAqfTHHTnOTFS3Mj9iiz6xKPduP2KLPrEo922ao1rT5wL0nuWhs8yIh817kU3hxHajU0GlRhoXkYw-_&_nc_ohc=0lK2BtoyGjsQ7kNvwFJ_olc&_nc_oc=AdreRZz3gCkyu3N_IbucSSAufANZJQBwmqBCIVcIks3cA8YHMmIqpSBtnzusiRSeuxE&_nc_zt=23&_nc_ht=scontent-dfw5-1.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=64x0q3Gh9oRtxzeY8yKC9g&_nc_ct=FQQlFBUKLDwVChUCAAAA&oh=00_AQWqgyNZsbQmEhlxAc6S9GAXs_bsSoS5dY2w9iJ1-gikaA&oe=6B2EA335"
+"https://scontent-ord5-1.cdninstagram.com/v/t51.82787-15/952329748_18027471272959228_71691652274615007_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=101&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_eui2=AeG4en9EXtAqfTHHTnOTFS3Mj9iiz6xKPduP2KLPrEo922ao1rT5wL0nuWhs8yIh817kU3hxHajU0GlRhoXkYw-_&_nc_ohc=0lK2BtoyGjsQ7kNvwFUjtsb&_nc_oc=AdpVL_oDeKSGBYYB1LlEpxfhv7xurT8f_fbcTmssZaPw6YSPezdPemN02XXpyiHy0l8&_nc_zt=23&_nc_ht=scontent-ord5-1.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=t9rZfs_Oo-CJ8lcxJuCIeQ&_nc_ct=FQQlFBUKLDwVChUCAAAA&oh=00_AQVhB0guPan0lXkyjZ440qMkGH_cSfKE3oMIOLdKLyKiWw&oe=6B2EDB75"
 ],
 "pages": [],
-"score": 6.31,
+"score": 6.57,
 "launch": false
 },
 {
@@ -2424,10 +2294,11 @@
 "https://scontent-dfw5-1.cdninstagram.com/v/t51.82787-15/958291077_18027240938959228_8543857362511085103_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=111&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_eui2=AeEsICuZpz_Mo_0epwBXkrYMkyutFtA7ogyTK60W0DuiDFr704SvixDj7ANsJ2K4xvFZHSP0OGiBIiPDRQbqLX3d&_nc_ohc=30T7czmitpkQ7kNvwFOWqER&_nc_oc=AdrlwIN6BjTTpIvDcyvRvbPlrgtJpNRF3j_KehBj1iQ7GlSNRKbQLRASkMrxUz7geAQ&_nc_zt=23&_nc_ht=scontent-dfw5-1.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=zmd6-7lbVCsNqCzEfeKk3Q&_nc_ct=FQQlFBUKLDwVChUCAAAA&oh=00_AQUUfjak148T1O9QyUM_P_Kl-YKAI5LhBZpchdiMG-1Wmg&oe=6B2DDAE3"
 ],
 "pages": [
+"TheAIGRID",
 "duncanrogoff",
 "nick_saraev"
 ],
-"score": 31.91,
+"score": 34.91,
 "launch": true
 },
 {
@@ -2438,12 +2309,12 @@
 "page": "airesearches",
 "text": "GPT-6.3 Astra is making people rethink what privacy actually means.\n\nViral experiments on X claim the model can read lips, guess phone passcodes, decode handwriting and reconstruct shredded documents. While some demonstrations remain unverified, the potential security implications are already raising concerns.\n\nEthereum co-founder Vitalik Buterin also warned that AI-powered threats could spread faster than the security measures designed to prevent them. What we once considered private may not remain private for much longer.\n\nFollow airesearches to stay updated on the world's most fascinating A",
 "at": "2026-12-20T17:27:34+0000",
-"likes": 15760,
+"likes": 18726,
 "views": null,
-"replies_n": 260,
+"replies_n": 291,
 "source": "instagram",
 "media": [
-"https://scontent-dfw5-1.cdninstagram.com/v/t51.82787-15/961964649_17987505141125096_3629430342693269932_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=1&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_eui2=AeHBYZE-jWbaLMh-Tj1mzggXTVe-LKpE9_lNV74sqkT3-S9RwfkGXiqwDp8nB1ZBC3NBVOEvgwSrr8AKlZK2CB6v&_nc_ohc=kFWGxbcBziAQ7kNvwECuo8K&_nc_oc=Ado70TPiD4ddo44WTV8IzHgq4vOWf2OBzNmlR6TZoqGllEykWSUAHIVfnP7QmEsPjgY&_nc_zt=23&_nc_ht=scontent-dfw5-1.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=4uivG2sIxyjowyDeuJ6C5g&_nc_ct=FQQlFBUKLDwVChUKAAAA&oh=00_AQWOTUHBxQZMh6Ca9loUZ9g7dpyaEt2ZiVxBBU7VCUKpvg&oe=6B2E96E2"
+"https://scontent-ord5-2.cdninstagram.com/v/t51.82787-15/961964649_17987505141125096_3629430342693269932_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=1&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_eui2=AeHBYZE-jWbaLMh-Tj1mzggXTVe-LKpE9_lNV74sqkT3-S9RwfkGXiqwDp8nB1ZBC3NBVOEvgwSrr8AKlZK2CB6v&_nc_ohc=kFWGxbcBziAQ7kNvwE7V9BE&_nc_oc=AdqmqwQbl76EjZkOdx47kGWNixJ6eXS9zKODD_6aUHJz2qVg-Cs3iyVri0ekMywXWVE&_nc_zt=23&_nc_ht=scontent-ord5-2.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=blZMUqqFvLGtCuwpYk_zYQ&_nc_ct=FQQlFBUKLDwVChUKAAAA&oh=00_AQXjRkkDh1UUQRG3f1QWF0Ppdz0BlXdlzYwUveH6PzlaZg&oe=6B2ECF22"
 ],
 "pages": [
 "evolving.ai",
@@ -2451,7 +2322,7 @@
 "nick_saraev",
 "theaipage"
 ],
-"score": 28.75,
+"score": 30.33,
 "launch": false,
 "viral": true
 },
@@ -2463,15 +2334,15 @@
 "page": "claudeai",
 "text": "The first prototype was an egg box, rusty bolts, and a lot of hot glue. It broke after 20 minutes of planting.\n\nNow the 20-year-olds behind trovador.eu are working with Claude on a robot that can climb hard-to-reach terrain. The goal is to replant the forests Portugal has lost over the last 25 years.",
 "at": "2026-12-20T15:15:02+0000",
-"likes": 6639,
+"likes": 7070,
 "views": null,
-"replies_n": 141,
+"replies_n": 150,
 "source": "instagram",
 "media": [
-"https://scontent-dfw5-1.cdninstagram.com/v/t51.82787-15/958153897_18033930806917032_3047421050860104316_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=102&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_eui2=AeF_8wV7kR1yEvyPyCKMA0NECTfuuOzbA4YJN-647NsDhp0Z3hP3HysNgsebDI5-V_jwXe_tQs-JL1l4U6P50wDh&_nc_ohc=KPstUkYjCc4Q7kNvwEaev9O&_nc_oc=AdoWh1xKqpGs30pcp9uwFgyIX877GWvTMQPfDDiP44jf73Jrj2WH8rO43mbZBgwPcUo&_nc_zt=23&_nc_ht=scontent-dfw5-1.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=QcrZ19RfXNrl2RoUvMjv5w&_nc_ct=FQQlFBUKLDwVChUKAAAA&oh=00_AQVGd7QSs4OtwccCOKydoriLM9ITsD1G5ToWePPQt1jqOw&oe=6B2E9E72"
+"https://scontent-ord5-1.cdninstagram.com/v/t51.82787-15/958153897_18033930806917032_3047421050860104316_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=102&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_eui2=AeF_8wV7kR1yEvyPyCKMA0NECTfuuOzbA4YJN-647NsDhp0Z3hP3HysNgsebDI5-V_jwXe_tQs-JL1l4U6P50wDh&_nc_ohc=KPstUkYjCc4Q7kNvwH3_5OQ&_nc_oc=AdqVnqkymSYkSlqft90Vrm-N2ddof3mtRj1AHWKCrOGxOx-FzIw6WgHRA3fuRaw5b-U&_nc_zt=23&_nc_ht=scontent-ord5-1.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=qFRGcX3heADimgbGNu6buQ&_nc_ct=FQQlFBUKLDwVChUKAAAA&oh=00_AQVNL-aS1IhS4U2sjmQ5BjTEayszU9uHD70VTcSHviMveQ&oe=6B2ED6B2"
 ],
 "pages": [],
-"score": 21.79,
+"score": 22.04,
 "launch": false
 },
 {
@@ -2482,8 +2353,8 @@
 "page": "OpenAI",
 "text": "Introducing Skydive. Skydive lets you and ChatGPT work together on your computer in real time. ChatGPT can get started while you\u2019re still talking, and you can change direction at any point.\n\nWatch Cova and Jason use Skydive to caption sign language, play games, and edit the video you\u2019re watching.\n\n00:00 Choosing the opening take\n00:40 How Skydive works\n01:10 Captioning sign language\n01:45 Playing games\n01:56 Editing t",
 "at": "2026-12-20T19:55:19+00:00",
-"likes": 25860,
-"views": 258605,
+"likes": 29597,
+"views": 295978,
 "replies_n": 0,
 "source": "youtube",
 "media": [
@@ -2492,7 +2363,7 @@
 "pages": [
 "theaipage"
 ],
-"score": 48.93,
+"score": 50.8,
 "launch": true
 },
 {
@@ -2503,15 +2374,15 @@
 "page": "evolving.ai",
 "text": "Jesus vs. Naruto has absolutely no business being this good.\n\nCreated by madebycamara using Kling 4.5, this 72-second anime short puts Jesus up against Naruto at the Valley of the End.\n\nThe fight choreography, Nine-Tails transformation and animation are absurdly good, but it\u2019s the ending that makes this short so powerful. The creator understood Naruto\u2019s character well enough to bring the entire fight back to the loneliness that defined his childhood.\n\nThe fact that individual creators can now produce anime of this quality and tell stories that would otherwise never exist is wild.\n\n\ud83c\udfa5: madebycam",
 "at": "2026-12-20T22:00:20+0000",
-"likes": 16367,
+"likes": 20008,
 "views": null,
-"replies_n": 852,
+"replies_n": 978,
 "source": "instagram",
 "media": [
-"https://scontent-dfw5-1.cdninstagram.com/o1/v/t2/f2/m86/AQMLNUkNhY-REu6abZVV96FRLwWmOoi8tjJgIWcrXlYcQnFywS6pQsy3YoSCE5OVKGCdd9veJYi58OBXa0BRXypWY7BPzmXDndJVQY0.mp4?_nc_cat=106&_nc_sid=5e9851&_nc_ht=scontent-dfw5-1.cdninstagram.com&_nc_ohc=ERFZUL9v5QEQ7kNvwER1RPn&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uQ0xJUFMuQzMuNzIwLmRhc2hfYmFzZWxpbmVfMV92MSIsInhwdl9hc3NldF9pZCI6MzA4MTc3ODg2ODgzOTMyNSwiYXNzZXRfYWdlX2RheXMiOjAsInZpX3VzZWNhc2VfaWQiOjEwMDk5LCJkdXJhdGlvbl9zIjo3MSwidXJsZ2VuX3NvdXJjZSI6Ind3dyJ9&ccb=17-1&vs=d34106da9944d049&_nc_vs=HBksFQIYUmlnX3hwdl9yZWVsc19wZXJtYW5lbnRfc3JfcHJvZC8xNjdBRERBQkU1QkU0NERGODhCMTBEM0M4MTFCODZBMl92aWRlb19kYXNoaW5pdC5tcDQVAALIARIAFQIYUWlnX3hwdl9wbGFjZW1lbnRfcGVybWFuZW50X3YyL0EzNDcxM0FGRTE2RDQ5MTQ5MUQyM0E0QjY1Q0RCOTUwX2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACa6jofskbf5ChUCKAJDMywXQFH7tkWhysEYEmRhc2hfYmFzZWxpbmVfMV92MREAdf4HZeadAQA&_nc_gid=64x0q3Gh9oRtxzeY8yKC9g&edm=AJ-jyNUEAAAA&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_eui2=AeGygF0dafrPOcA95QZ5t_3D9Q-QZ7QcPXD1D5BntBw9cNK076Z_Hp8STgAYsHOeSi3HvrMoGm5xyCAcS6TqnIKD&_nc_ct=FQQlBhUKAA&_nc_enc=Uwrd6_HHyllS8My7JIE7-HY40dkiMMYrkvwH1neme-uRXPN55dmyCBekue3ubZBsJq_ayE1GOutsxvwqVPy2HlPuFq0r8MicA1TY2V_31D56k6ppF1kSgPKS1KA0yC_dG8R_&oh=00_AQUe1iUJOp-yEvsNIr34uCD4lU953n2Tlh59x_H1uWUqIw&oe=6B2AA447"
+"https://scontent-ord5-1.cdninstagram.com/o1/v/t2/f2/m86/AQMLNUkNhY-REu6abZVV96FRLwWmOoi8tjJgIWcrXlYcQnFywS6pQsy3YoSCE5OVKGCdd9veJYi58OBXa0BRXypWY7BPzmXDndJVQY0.mp4?_nc_cat=106&_nc_sid=5e9851&_nc_ht=scontent-ord5-1.cdninstagram.com&_nc_ohc=ERFZUL9v5QEQ7kNvwHEk2xF&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uQ0xJUFMuQzMuNzIwLmRhc2hfYmFzZWxpbmVfMV92MSIsInhwdl9hc3NldF9pZCI6MzA4MTc3ODg2ODgzOTMyNSwiYXNzZXRfYWdlX2RheXMiOjAsInZpX3VzZWNhc2VfaWQiOjEwMDk5LCJkdXJhdGlvbl9zIjo3MSwidXJsZ2VuX3NvdXJjZSI6Ind3dyJ9&ccb=17-1&vs=d34106da9944d049&_nc_vs=HBksFQIYUmlnX3hwdl9yZWVsc19wZXJtYW5lbnRfc3JfcHJvZC8xNjdBRERBQkU1QkU0NERGODhCMTBEM0M4MTFCODZBMl92aWRlb19kYXNoaW5pdC5tcDQVAALIARIAFQIYUWlnX3hwdl9wbGFjZW1lbnRfcGVybWFuZW50X3YyL0EzNDcxM0FGRTE2RDQ5MTQ5MUQyM0E0QjY1Q0RCOTUwX2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACa6jofskbf5ChUCKAJDMywXQFH7tkWhysEYEmRhc2hfYmFzZWxpbmVfMV92MREAdf4HZeadAQA&_nc_gid=t9rZfs_Oo-CJ8lcxJuCIeQ&edm=AJ-jyNUEAAAA&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_eui2=AeGygF0dafrPOcA95QZ5t_3D9Q-QZ7QcPXD1D5BntBw9cNK076Z_Hp8STgAYsHOeSi3HvrMoGm5xyCAcS6TqnIKD&_nc_ct=FQQlBhUKAA&_nc_enc=U7mfe4MoFlcPFzgwCST0iBpkNHUmMzHCn2Hj5iE6Xk529dyAclvbzEW8rwOHXA3D2RGen84oS32OsEe14uOhL6mZudYpkTtfB1aXm8tzQRFYeZBDii-UJBCTFbYhlUDwjGjm&oh=00_AQWaYBxQfQTchB2CNZuhjp5qx-BQcOCTZosP3uSoZnEaMw&oe=6B2ADC87"
 ],
 "pages": [],
-"score": 19.02,
+"score": 21.26,
 "launch": false
 },
 {
@@ -2522,13 +2393,13 @@
 "page": "claudeai",
 "text": "Marta and Sebasti\u00e3o, the two 20-year-olds behind trovador.eu, are working with Claude to build a robot that plants trees on steep, burned hillsides across Portugal.",
 "at": "2026-12-20T15:00:05+0000",
-"likes": 5807,
+"likes": 6418,
 "views": null,
-"replies_n": 160,
+"replies_n": 178,
 "source": "instagram",
 "media": [],
 "pages": [],
-"score": 21.44,
+"score": 21.8,
 "launch": false
 },
 {
@@ -2539,13 +2410,13 @@
 "page": "openai",
 "text": "There are places in history we\u2019ve only ever seen through photographs. \n\nNow imagine being able to walk through your grandparents\u2019 memories\u2026",
 "at": "2026-12-20T13:38:14+0000",
-"likes": 5990,
+"likes": 6321,
 "views": null,
-"replies_n": 155,
+"replies_n": 165,
 "source": "instagram",
 "media": [],
 "pages": [],
-"score": 13.51,
+"score": 13.71,
 "launch": false
 },
 {
@@ -2556,26 +2427,64 @@
 "page": "rowancheung",
 "text": "\ud83d\udeb4 This robot learned to mountain bike on 46 kilometers of simulated trails. \n\nThen researchers at the RAI Institute and ETH Zurich took it to a real trail in Switzerland.\n\nAcross six runs, it covered nearly a kilometer, picking its own line through rock beds and tight turns. \n\nIts camera and LiDAR sensors map the ground ahead 30 times a second. Using that map, the robot decides where to steer and shifts its upper body to stay balanced.\n\nThat ability to read terrain on the move could help rescue robots find a way through when a landslide has blocked a familiar route.\n\nSource: robotics_and_ai_in",
 "at": "2026-12-19T15:00:02+0000",
-"likes": 5163,
+"likes": 5292,
 "views": null,
-"replies_n": 77,
+"replies_n": 79,
 "source": "instagram",
 "media": [
-"https://scontent-dfw5-1.cdninstagram.com/o1/v/t2/f2/m86/AQNfnQokQuZY-xki8m15QLFujuvlqjBoMJRtCYoJzNcdSy77mhpGzGHSQaskw5kgoiKeswBuHugtu4Gbao57Zxw-IiyFuFF3_wwEqdQ.mp4?_nc_cat=109&_nc_sid=5e9851&_nc_ht=scontent-dfw5-1.cdninstagram.com&_nc_ohc=Bi7Gob44WugQ7kNvwGRVpgx&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uQ0xJUFMuQzMuNzIwLmRhc2hfYmFzZWxpbmVfMV92MSIsInhwdl9hc3NldF9pZCI6MjM3NDgwMDMxOTk0MzM2NSwiYXNzZXRfYWdlX2RheXMiOjIsInZpX3VzZWNhc2VfaWQiOjEwMDk5LCJkdXJhdGlvbl9zIjo2NiwidXJsZ2VuX3NvdXJjZSI6Ind3dyJ9&ccb=17-1&vs=f4c4f004b0ffe629&_nc_vs=HBksFQIYUmlnX3hwdl9yZWVsc19wZXJtYW5lbnRfc3JfcHJvZC9FRjgwNDRGMEM5QkY0MTlGODk3MDY4RUU0MDQwRDZEQV92aWRlb19kYXNoaW5pdC5tcDQVAALIARIAFQIYUWlnX3hwdl9wbGFjZW1lbnRfcGVybWFuZW50X3YyLzI1RjUzODgwRTJBNzQ0Qjk5MzZFNjI0QTM3RjlBRkFFX2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACaKy9yXyfe3CBUCKAJDMywXQFCKn752yLQYEmRhc2hfYmFzZWxpbmVfMV92MREAdf4HZeadAQA&_nc_gid=UoqLtPqoEdnbSKsSuZoEdA&edm=AJ-jyNUEAAAA&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_eui2=AeFEhsOeLIJ-sKKbLFZZyJAKvLcpysd28Vi8tynKx3bxWKFLP6-JzI0P9iQNxwzUrYzQ9lrZeYl9mcb3gQut-edq&_nc_ct=FQQlBhUKAA&_nc_enc=UzA0bf4hLXTJAdbUbSN3PNVpWnFpCqH-Kzj6lBSyfKpbs7nWdmq7X7nBX6lfLh51gOupWeGZaR-_IXoEDDQHjiSFoiFUCvAIvRHfi4C_-5v_4EmhD31GIpaVdeEg3c09oj0o&oh=00_AQUg2v1FM1E3Mv3X3uaKo2EaN92ihkZ_SyoBNYY_Q4QcKA&oe=6B2AB7BE"
+"https://scontent-ord5-1.cdninstagram.com/o1/v/t2/f2/m86/AQNfnQokQuZY-xki8m15QLFujuvlqjBoMJRtCYoJzNcdSy77mhpGzGHSQaskw5kgoiKeswBuHugtu4Gbao57Zxw-IiyFuFF3_wwEqdQ.mp4?_nc_cat=109&_nc_sid=5e9851&_nc_ht=scontent-ord5-1.cdninstagram.com&_nc_ohc=Bi7Gob44WugQ7kNvwFsy7cZ&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uQ0xJUFMuQzMuNzIwLmRhc2hfYmFzZWxpbmVfMV92MSIsInhwdl9hc3NldF9pZCI6MjM3NDgwMDMxOTk0MzM2NSwiYXNzZXRfYWdlX2RheXMiOjIsInZpX3VzZWNhc2VfaWQiOjEwMDk5LCJkdXJhdGlvbl9zIjo2NiwidXJsZ2VuX3NvdXJjZSI6Ind3dyJ9&ccb=17-1&vs=f4c4f004b0ffe629&_nc_vs=HBksFQIYUmlnX3hwdl9yZWVsc19wZXJtYW5lbnRfc3JfcHJvZC9FRjgwNDRGMEM5QkY0MTlGODk3MDY4RUU0MDQwRDZEQV92aWRlb19kYXNoaW5pdC5tcDQVAALIARIAFQIYUWlnX3hwdl9wbGFjZW1lbnRfcGVybWFuZW50X3YyLzI1RjUzODgwRTJBNzQ0Qjk5MzZFNjI0QTM3RjlBRkFFX2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACaKy9yXyfe3CBUCKAJDMywXQFCKn752yLQYEmRhc2hfYmFzZWxpbmVfMV92MREAdf4HZeadAQA&_nc_gid=deAqZCS-Bi4KFdRpBanaXQ&edm=AJ-jyNUEAAAA&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_eui2=AeFEhsOeLIJ-sKKbLFZZyJAKvLcpysd28Vi8tynKx3bxWKFLP6-JzI0P9iQNxwzUrYzQ9lrZeYl9mcb3gQut-edq&_nc_ct=FQQlBhUKAA&_nc_enc=U84VB0YZWQ1VeQecpC24NQu8adcuL7-udvcB-ls5isHjypHDjTpvzjdXkJTOsy-JdY1oC2C860bdT8tB3ilYmd_0gsfHWJYB5IWafp1NZF89ItvtQQP_Bt1k0iXAf_P_yBCU&oh=00_AQWcmwCIVGPvxhw6K93inj6Ou3Hb7bIRfNiRze1G6GvVFQ&oe=6B2AEFFE"
 ],
 "pages": [
 "airesearches",
 "theaipage"
 ],
-"score": 8.84,
+"score": 8.91,
+"launch": false
+},
+{
+"seen": "2026-12-21T10:24:16.501236+00:00",
+"id": "yt:https://www.youtube.com/shorts/tHN9PTdXl9Y",
+"url": "https://www.youtube.com/shorts/tHN9PTdXl9Y",
+"by": "Matthew Berman",
+"page": "Matthew Berman",
+"text": "OpenAI Is SO Back. Join My Newsletter for Regular AI Updates \ud83d\udc47\ud83c\udffc\nhttps://forwardfuture.com\n\nMy Links \ud83d\udd17\n\ud83d\udc49\ud83c\udffb X: https://x.com/matthewberman\n\ud83d\udc49\ud83c\udffb Forward Future X: https://x.com/forwardfuture\n\ud83d\udc49\ud83c\udffb Instagram: https://www.instagram.com/matthewberman_ai\n\ud83d\udc49\ud83c\udffb Discord: https://discord.gg/u7wTTGWhuJ\n\ud83d\udc49\ud83c\udffb Spotify: https://open.spotify.com/show/6dBxDwxtHl1hpqHhfoXmy8\n\nMedia/Sponsorship Inquiries \u2705 \nhttps://bit.ly/44TC45V",
+"at": "2026-12-19T20:45:26+00:00",
+"likes": 2063,
+"views": 20631,
+"replies_n": 0,
+"source": "youtube",
+"media": [
+"https://i1.ytimg.com/vi/tHN9PTdXl9Y/hqdefault.jpg"
+],
+"pages": [],
+"score": 1.03,
+"launch": false
+},
+{
+"seen": "2026-12-21T10:24:16.501236+00:00",
+"id": "yt:https://www.youtube.com/watch?v=9U5p2aM5hto",
+"url": "https://www.youtube.com/watch?v=9U5p2aM5hto",
+"by": "TheAIGRID",
+"page": "TheAIGRID",
+"text": "Google's Gemini Helium Just BEAT Claude Opus 5 5. \ud83c\udf10Subscribe To My Newsletter - https://theaigrid.com\n\ud83c\udfa7 Listen on Spotify: https://creators.spotify.com/pod/profile/TheAIGRID/\n\ud83c\udf93 Learn AI With Me For Free - https://www.skool.com/the-aigrid-community-1726\nGet your Free AGI Preparedness Guide - https://theaigrid.kit.com/agi\n\n\ud83d\udc24 Follow Me on Twitter https://twitter.com/TheAiGrid\n\n\u23f1\ufe0f Chapters\n0:00 Intro\n1:33 The benchmarks\n6:19 Speed and price\n8:45 I te",
+"at": "2026-12-20T18:00:22+00:00",
+"likes": 2348,
+"views": 23486,
+"replies_n": 0,
+"source": "youtube",
+"media": [
+"https://i2.ytimg.com/vi/9U5p2aM5hto/hqdefault.jpg"
+],
+"pages": [],
+"score": 9.17,
 "launch": false
 }
 ],
 "top": [
 "yt:https://www.youtube.com/watch?v=2Lx_Bgd7ILo",
+"2134004771342168358",
 "yt:https://www.youtube.com/watch?v=rULRmRt6UT0",
 "yt:https://www.youtube.com/watch?v=1tyywaRhWck",
-"2133624240683589660",
 "yt:https://www.youtube.com/watch?v=OA4coY6IbQ4",
 "ig:https://www.instagram.com/p/DhLcEACiOid/",
 "ig:https://www.instagram.com/p/DhIgfqFAI7h/",
@@ -2584,7 +2493,7 @@
 "ig": [
 {
 "page": "OpenAI",
-"likes": 475964,
+"likes": 487218,
 "url": "https://www.youtube.com/watch?v=rULRmRt6UT0",
 "caption": "GPT-6.3 Astra for Developers. Romain Huet, Head of Developer Experience at OpenAI, walks you through what\u2019s new in GPT-6.3 Astra and how to use it in Codex and the OpenAI API.\n\nSee Astra\u2019s frontier coding capabilities in action and learn how the new Persistent mode in Codex helps you tackle ambitious projects like 3D modeling. Explore the model\u2019s sharper eye for frontend design before Romain picks up his guitar to put Astra\u2019s ",
 "at": "2026-12-19T17:04:35+00:00",
@@ -2593,7 +2502,7 @@
 },
 {
 "page": "OpenAI",
-"likes": 258605,
+"likes": 295978,
 "url": "https://www.youtube.com/watch?v=OA4coY6IbQ4",
 "caption": "Introducing Skydive. Skydive lets you and ChatGPT work together on your computer in real time. ChatGPT can get started while you\u2019re still talking, and you can change direction at any point.\n\nWatch Cova and Jason use Skydive to caption sign language, play games, and edit the video you\u2019re watching.\n\n00:00 Choosing the opening take\n00:40 How Skydive works\n01:10 Captioning sign language\n01:45 Playing games\n01:56 Editing t",
 "at": "2026-12-20T19:55:19+00:00",
@@ -2602,7 +2511,7 @@
 },
 {
 "page": "Nate Herk",
-"likes": 123081,
+"likes": 126964,
 "url": "https://www.youtube.com/watch?v=9WxDKVf3DWY",
 "caption": "I'm Begging You To Start Using Claude's New Projects. FREE AI OS Template: https://app.aiautomationsociety.ai/optin/ai-os/?utm_source=youtube&utm_medium=organic&utm_content=claude-projects&sl=yt_claude-projects\nHow I built an AI agency from 0 to over $1 million per year: https://www.skool.com/ai-automation-society-plus/about?el=claude-projects&hcategory=youtube-videos&utm_campaign=plus-group\nMy FREE resources: https://www.skool.com/ai-automation-soci",
 "at": "2026-12-19T16:06:53+00:00",
@@ -2611,7 +2520,7 @@
 },
 {
 "page": "Nate Herk",
-"likes": 33766,
+"likes": 37902,
 "url": "https://www.youtube.com/watch?v=xrNpxpGz_os",
 "caption": "I Tested 7 Github Repos the FBI Wishes It Could Ban. FREE AI OS Template: https://app.aiautomationsociety.ai/optin/ai-os/?utm_source=youtube&utm_medium=organic&utm_content=github-repos-fbi&sl=yt_github-repos-fbi\nHow I built an AI agency from 0 to over $1 million per year: https://www.skool.com/ai-automation-society-plus/about?el=github-repos-fbi&hcategory=youtube-videos&utm_campaign=plus-group\nMy FREE resources: https://www.skool.com/ai-automation-s",
 "at": "2026-12-20T13:59:37+00:00",
@@ -2619,62 +2528,107 @@
 "youtube": true
 },
 {
+"page": "Jack Roberts",
+"likes": 35697,
+"url": "https://www.youtube.com/watch?v=GsHo_hkB6qI",
+"caption": "Kling 4.5 Just Changed Animation FOREVER (Full Workflow). \ud83c\udfac Try Kling 4.5 (up to 75% off): https://bit.ly/4fObljr\n\ud83d\udcac Prompts: https://bit.ly/4AuBVFL\n\ud83e\ude75 Agentic OS + Community: https://bit.ly/4kol0y5\n\ud83d\udde3\ufe0f Glaido (FREE Month): https://get.glaido.com/jack\n\n*\ud83d\udc4b Howdy*\nHey, I'm Jack, I built and sold my last tech startup with a Gazillion customers, now I'm building AI startups and I share stuff that works. I quit my corporate job to do my start-up and have never l",
+"at": "2026-12-19T21:16:11+00:00",
+"media": "https://i4.ytimg.com/vi/GsHo_hkB6qI/hqdefault.jpg",
+"youtube": true
+},
+{
+"page": "TheAIGRID",
+"likes": 23486,
+"url": "https://www.youtube.com/watch?v=9U5p2aM5hto",
+"caption": "Google's Gemini Helium Just BEAT Claude Opus 5 5. \ud83c\udf10Subscribe To My Newsletter - https://theaigrid.com\n\ud83c\udfa7 Listen on Spotify: https://creators.spotify.com/pod/profile/TheAIGRID/\n\ud83c\udf93 Learn AI With Me For Free - https://www.skool.com/the-aigrid-community-1726\nGet your Free AGI Preparedness Guide - https://theaigrid.kit.com/agi\n\n\ud83d\udc24 Follow Me on Twitter https://twitter.com/TheAiGrid\n\n\u23f1\ufe0f Chapters\n0:00 Intro\n1:33 The benchmarks\n6:19 Speed and price\n8:45 I te",
+"at": "2026-12-20T18:00:22+00:00",
+"media": "https://i2.ytimg.com/vi/9U5p2aM5hto/hqdefault.jpg",
+"youtube": true
+},
+{
+"page": "Matthew Berman",
+"likes": 20631,
+"url": "https://www.youtube.com/shorts/tHN9PTdXl9Y",
+"caption": "OpenAI Is SO Back. Join My Newsletter for Regular AI Updates \ud83d\udc47\ud83c\udffc\nhttps://forwardfuture.com\n\nMy Links \ud83d\udd17\n\ud83d\udc49\ud83c\udffb X: https://x.com/matthewberman\n\ud83d\udc49\ud83c\udffb Forward Future X: https://x.com/forwardfuture\n\ud83d\udc49\ud83c\udffb Instagram: https://www.instagram.com/matthewberman_ai\n\ud83d\udc49\ud83c\udffb Discord: https://discord.gg/u7wTTGWhuJ\n\ud83d\udc49\ud83c\udffb Spotify: https://open.spotify.com/show/6dBxDwxtHl1hpqHhfoXmy8\n\nMedia/Sponsorship Inquiries \u2705 \nhttps://bit.ly/44TC45V",
+"at": "2026-12-19T20:45:26+00:00",
+"media": "https://i1.ytimg.com/vi/tHN9PTdXl9Y/hqdefault.jpg",
+"youtube": true
+},
+{
 "page": "evolving.ai",
-"likes": 16367,
-"comments": 852,
+"likes": 20008,
+"comments": 978,
 "url": "https://www.instagram.com/reel/DhL68AWsqCC/",
 "caption": "Jesus vs. Naruto has absolutely no business being this good.\n\nCreated by madebycamara using Kling 4.5, this 72-second anime short puts Jesus up against Naruto at the Valley of the End.\n\nThe fight choreography, Nine-Tails transformation and animation are absurdly good, but it\u2019s the ending that makes this short so powerful. The creator understood Naruto\u2019s character well enough to bring the entire fight back to the loneliness that defined his childhood.\n\nThe fact that individual creators can now produce anime of this quality and tell stories that would otherwise never exist is wild.\n\n\ud83c\udfa5: madebycam",
 "at": "2026-12-20T22:00:20+0000",
-"media": "https://scontent-dfw5-1.cdninstagram.com/o1/v/t2/f2/m86/AQMLNUkNhY-REu6abZVV96FRLwWmOoi8tjJgIWcrXlYcQnFywS6pQsy3YoSCE5OVKGCdd9veJYi58OBXa0BRXypWY7BPzmXDndJVQY0.mp4?_nc_cat=106&_nc_sid=5e9851&_nc_ht=scontent-dfw5-1.cdninstagram.com&_nc_ohc=ERFZUL9v5QEQ7kNvwER1RPn&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uQ0xJUFMuQzMuNzIwLmRhc2hfYmFzZWxpbmVfMV92MSIsInhwdl9hc3NldF9pZCI6MzA4MTc3ODg2ODgzOTMyNSwiYXNzZXRfYWdlX2RheXMiOjAsInZpX3VzZWNhc2VfaWQiOjEwMDk5LCJkdXJhdGlvbl9zIjo3MSwidXJsZ2VuX3NvdXJjZSI6Ind3dyJ9&ccb=17-1&vs=d34106da9944d049&_nc_vs=HBksFQIYUmlnX3hwdl9yZWVsc19wZXJtYW5lbnRfc3JfcHJvZC8xNjdBRERBQkU1QkU0NERGODhCMTBEM0M4MTFCODZBMl92aWRlb19kYXNoaW5pdC5tcDQVAALIARIAFQIYUWlnX3hwdl9wbGFjZW1lbnRfcGVybWFuZW50X3YyL0EzNDcxM0FGRTE2RDQ5MTQ5MUQyM0E0QjY1Q0RCOTUwX2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACa6jofskbf5ChUCKAJDMywXQFH7tkWhysEYEmRhc2hfYmFzZWxpbmVfMV92MREAdf4HZeadAQA&_nc_gid=64x0q3Gh9oRtxzeY8yKC9g&edm=AJ-jyNUEAAAA&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_eui2=AeGygF0dafrPOcA95QZ5t_3D9Q-QZ7QcPXD1D5BntBw9cNK076Z_Hp8STgAYsHOeSi3HvrMoGm5xyCAcS6TqnIKD&_nc_ct=FQQlBhUKAA&_nc_enc=Uwrd6_HHyllS8My7JIE7-HY40dkiMMYrkvwH1neme-uRXPN55dmyCBekue3ubZBsJq_ayE1GOutsxvwqVPy2HlPuFq0r8MicA1TY2V_31D56k6ppF1kSgPKS1KA0yC_dG8R_&oh=00_AQUe1iUJOp-yEvsNIr34uCD4lU953n2Tlh59x_H1uWUqIw&oe=6B2AA447"
-},
-{
-"page": "evolving.ai",
-"likes": 15783,
-"comments": 147,
-"url": "https://www.instagram.com/p/DhLFjvagMyL/",
-"caption": "GPT-6.3 Astra has been out for a week, and people are already finding some outrageous uses for it. \ud83e\udd2f\n\nFrom building an open-world cyberpunk racing game in 62 minutes with just two prompts to recreating Naruto\u2019s Hidden Leaf Village in seven hours, the results are getting increasingly impressive.\n\nThe creator of Beat Saber turned YouTube footage into a playable downhill biking game in two days. Others are using Astra to track eye movements, diagnose car problems from sound alone and simulate how microwaves heat food.\n\nPeople are even using it to redesign toilets and urinals, running tens of thou",
-"at": "2026-12-20T14:10:55+0000",
-"media": "https://scontent-dfw5-1.cdninstagram.com/v/t51.82787-15/952458199_18027485978959228_6992295778453970264_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=1&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_eui2=AeHp35FDWsj7vEls68kFE_WhcOB7zlAICY5w4HvOUAgJjsuzVSETWiYuOMNVsd77aOOsh19f6EemBiPAoEhRrASE&_nc_ohc=drh4VCSfdfsQ7kNvwH7mZFa&_nc_oc=AdqfLZnh-nDDZ4zSWXizHtgEBvimb1KbOa-bRqth7mzFh_mcz18ORic6IosEi0PCIC8&_nc_zt=23&_nc_ht=scontent-dfw5-1.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=64x0q3Gh9oRtxzeY8yKC9g&_nc_ct=FQQlFBUKLDwVChUKAAAA&oh=00_AQXEt_OKow_zkeAX44pGHSSvjYUYmzszGk9mE5KH4LGUOQ&oe=6B2E8C13"
+"media": "https://scontent-ord5-1.cdninstagram.com/o1/v/t2/f2/m86/AQMLNUkNhY-REu6abZVV96FRLwWmOoi8tjJgIWcrXlYcQnFywS6pQsy3YoSCE5OVKGCdd9veJYi58OBXa0BRXypWY7BPzmXDndJVQY0.mp4?_nc_cat=106&_nc_sid=5e9851&_nc_ht=scontent-ord5-1.cdninstagram.com&_nc_ohc=ERFZUL9v5QEQ7kNvwHEk2xF&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uQ0xJUFMuQzMuNzIwLmRhc2hfYmFzZWxpbmVfMV92MSIsInhwdl9hc3NldF9pZCI6MzA4MTc3ODg2ODgzOTMyNSwiYXNzZXRfYWdlX2RheXMiOjAsInZpX3VzZWNhc2VfaWQiOjEwMDk5LCJkdXJhdGlvbl9zIjo3MSwidXJsZ2VuX3NvdXJjZSI6Ind3dyJ9&ccb=17-1&vs=d34106da9944d049&_nc_vs=HBksFQIYUmlnX3hwdl9yZWVsc19wZXJtYW5lbnRfc3JfcHJvZC8xNjdBRERBQkU1QkU0NERGODhCMTBEM0M4MTFCODZBMl92aWRlb19kYXNoaW5pdC5tcDQVAALIARIAFQIYUWlnX3hwdl9wbGFjZW1lbnRfcGVybWFuZW50X3YyL0EzNDcxM0FGRTE2RDQ5MTQ5MUQyM0E0QjY1Q0RCOTUwX2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACa6jofskbf5ChUCKAJDMywXQFH7tkWhysEYEmRhc2hfYmFzZWxpbmVfMV92MREAdf4HZeadAQA&_nc_gid=t9rZfs_Oo-CJ8lcxJuCIeQ&edm=AJ-jyNUEAAAA&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_eui2=AeGygF0dafrPOcA95QZ5t_3D9Q-QZ7QcPXD1D5BntBw9cNK076Z_Hp8STgAYsHOeSi3HvrMoGm5xyCAcS6TqnIKD&_nc_ct=FQQlBhUKAA&_nc_enc=U7mfe4MoFlcPFzgwCST0iBpkNHUmMzHCn2Hj5iE6Xk529dyAclvbzEW8rwOHXA3D2RGen84oS32OsEe14uOhL6mZudYpkTtfB1aXm8tzQRFYeZBDii-UJBCTFbYhlUDwjGjm&oh=00_AQWaYBxQfQTchB2CNZuhjp5qx-BQcOCTZosP3uSoZnEaMw&oe=6B2ADC87"
 },
 {
 "page": "airesearches",
-"likes": 15760,
-"comments": 260,
+"likes": 18726,
+"comments": 291,
 "url": "https://www.instagram.com/p/DhLcEACiOid/",
 "caption": "GPT-6.3 Astra is making people rethink what privacy actually means.\n\nViral experiments on X claim the model can read lips, guess phone passcodes, decode handwriting and reconstruct shredded documents. While some demonstrations remain unverified, the potential security implications are already raising concerns.\n\nEthereum co-founder Vitalik Buterin also warned that AI-powered threats could spread faster than the security measures designed to prevent them. What we once considered private may not remain private for much longer.\n\nFollow airesearches to stay updated on the world's most fascinating A",
 "at": "2026-12-20T17:27:34+0000",
-"media": "https://scontent-dfw5-1.cdninstagram.com/v/t51.82787-15/961964649_17987505141125096_3629430342693269932_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=1&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_eui2=AeHBYZE-jWbaLMh-Tj1mzggXTVe-LKpE9_lNV74sqkT3-S9RwfkGXiqwDp8nB1ZBC3NBVOEvgwSrr8AKlZK2CB6v&_nc_ohc=kFWGxbcBziAQ7kNvwECuo8K&_nc_oc=Ado70TPiD4ddo44WTV8IzHgq4vOWf2OBzNmlR6TZoqGllEykWSUAHIVfnP7QmEsPjgY&_nc_zt=23&_nc_ht=scontent-dfw5-1.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=4uivG2sIxyjowyDeuJ6C5g&_nc_ct=FQQlFBUKLDwVChUKAAAA&oh=00_AQWOTUHBxQZMh6Ca9loUZ9g7dpyaEt2ZiVxBBU7VCUKpvg&oe=6B2E96E2"
+"media": "https://scontent-ord5-2.cdninstagram.com/v/t51.82787-15/961964649_17987505141125096_3629430342693269932_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=1&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_eui2=AeHBYZE-jWbaLMh-Tj1mzggXTVe-LKpE9_lNV74sqkT3-S9RwfkGXiqwDp8nB1ZBC3NBVOEvgwSrr8AKlZK2CB6v&_nc_ohc=kFWGxbcBziAQ7kNvwE7V9BE&_nc_oc=AdqmqwQbl76EjZkOdx47kGWNixJ6eXS9zKODD_6aUHJz2qVg-Cs3iyVri0ekMywXWVE&_nc_zt=23&_nc_ht=scontent-ord5-2.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=blZMUqqFvLGtCuwpYk_zYQ&_nc_ct=FQQlFBUKLDwVChUKAAAA&oh=00_AQXjRkkDh1UUQRG3f1QWF0Ppdz0BlXdlzYwUveH6PzlaZg&oe=6B2ECF22"
+},
+{
+"page": "evolving.ai",
+"likes": 16361,
+"comments": 152,
+"url": "https://www.instagram.com/p/DhLFjvagMyL/",
+"caption": "GPT-6.3 Astra has been out for a week, and people are already finding some outrageous uses for it. \ud83e\udd2f\n\nFrom building an open-world cyberpunk racing game in 62 minutes with just two prompts to recreating Naruto\u2019s Hidden Leaf Village in seven hours, the results are getting increasingly impressive.\n\nThe creator of Beat Saber turned YouTube footage into a playable downhill biking game in two days. Others are using Astra to track eye movements, diagnose car problems from sound alone and simulate how microwaves heat food.\n\nPeople are even using it to redesign toilets and urinals, running tens of thou",
+"at": "2026-12-20T14:10:55+0000",
+"media": "https://scontent-ord5-2.cdninstagram.com/v/t51.82787-15/952458199_18027485978959228_6992295778453970264_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=1&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_eui2=AeHp35FDWsj7vEls68kFE_WhcOB7zlAICY5w4HvOUAgJjsuzVSETWiYuOMNVsd77aOOsh19f6EemBiPAoEhRrASE&_nc_ohc=drh4VCSfdfsQ7kNvwEH4731&_nc_oc=Adqnt8F41bFkJR1iuohijXlNXWibii-F9PV0s74UWZwUtQ8XVRjVV9tw6P_nhfl7BKQ&_nc_zt=23&_nc_ht=scontent-ord5-2.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=t9rZfs_Oo-CJ8lcxJuCIeQ&_nc_ct=FQQlFBUKLDwVChUKAAAA&oh=00_AQWvoQOp1oEHeItn7pRE28uq-5zahLvH522f7TKfmAqoow&oe=6B2EC453"
+},
+{
+"page": "Matt Wolfe",
+"likes": 14832,
+"url": "https://www.youtube.com/shorts/xgPeFszRqwY",
+"caption": "This video actually fooled me\u2026. Sharing the latest news and advancements in AI\n\nDiscover More:\n\ud83d\udee0\ufe0f Explore AI Tools & News: https://futuretools.io/\n\ud83d\udcf0 Weekly Newsletter: https://futuretools.io/newsletter\n\nSocials:\n\u274c Twiter/X: https://x.com/mreflow\n\ud83d\uddbc\ufe0f Instagram: https://instagram.com/mr.eflow\n\ud83e\uddf5 Threads: https://www.threads.net/@mr.eflow\n\ud83d\udfe6 LinkedIn: https://www.linkedin.com/in/matt-wolfe-30841712/\n\ud83d\udc4d Facebook: https://www.facebook.co",
+"at": "2026-12-19T14:00:09+00:00",
+"media": "https://i1.ytimg.com/vi/xgPeFszRqwY/hqdefault.jpg",
+"youtube": true
 },
 {
 "page": "claudeai",
-"likes": 13390,
-"comments": 182,
+"likes": 13523,
+"comments": 183,
 "url": "https://www.instagram.com/p/DhI3mFmoOd2/",
 "caption": "You can do even more with Claude now. Swipe to explore the latest releases, from Claude Duet to building your own desktop apps.\n\nCatch new features as soon as they\u2019re live at claude.com/changelog",
 "at": "2026-12-19T17:30:01+0000",
-"media": "https://scontent-dfw5-1.cdninstagram.com/v/t51.82787-15/958297961_18033836153917032_8993799809086513326_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=109&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_eui2=AeGnJQaRb6f8O_qqM_lzqi-4Mu8fwMYOWSky7x_Axg5ZKeKZXq9uApCJfs6RMo0t21xpcaId5CCjTLGLiG6bLDLH&_nc_ohc=-28gOIyh78UQ7kNvwEfVjCa&_nc_oc=AdoNfbVk7rvA49ggAK5tbkMbRcN3OqTbdpency5hv0ioTx6x-9COjybhlcWtnwqm14E&_nc_zt=23&_nc_ht=scontent-dfw5-1.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=QcrZ19RfXNrl2RoUvMjv5w&_nc_ct=FQQlFBUKLDwVChUCAAAA&oh=00_AQU1G_mRyrBKOgxkWODQsxBtVsDrvjVdcudtkbViOhoYXA&oe=6B2E9CCF"
+"media": "https://scontent-ord5-1.cdninstagram.com/v/t51.82787-15/958297961_18033836153917032_8993799809086513326_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=109&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_eui2=AeGnJQaRb6f8O_qqM_lzqi-4Mu8fwMYOWSky7x_Axg5ZKeKZXq9uApCJfs6RMo0t21xpcaId5CCjTLGLiG6bLDLH&_nc_ohc=-28gOIyh78UQ7kNvwGvRMdR&_nc_oc=Adpjb9gYxLF8BA4gJF-oIHsGpaiQwtFgNaD0Y4S9DtaGGIKODqbKV39JB61UBm8o_Zs&_nc_zt=23&_nc_ht=scontent-ord5-1.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=qFRGcX3heADimgbGNu6buQ&_nc_ct=FQQlFBUKLDwVChUCAAAA&oh=00_AQX2SuoRVyZ4A9lecU3EZGrlNVIuZrZ87JRO3_YW_eQP1A&oe=6B2ED50F"
+},
+{
+"page": "Duncan Rogoff",
+"likes": 12954,
+"url": "https://www.youtube.com/watch?v=28E5K1O9byQ",
+"caption": "Anthropic's Engineers Don't Build AI Agents (Here's What They Build Instead). Master Claude Code in 45 Days + all my resources. Only $9.\n\ud83d\udc49 https://www.skool.com/claudecodeclub\n\nAnthropic's own engineers said they stopped building agents and started building skills instead. If you've been building a separate AI agent for every job, you know how much babysitting a pile of half-trained agents takes. The fix is one capable agent like Claude Code, loaded with skills, which are f",
+"at": "2026-12-19T17:00:36+00:00",
+"media": "https://i3.ytimg.com/vi/28E5K1O9byQ/hqdefault.jpg",
+"youtube": true
 },
 {
 "page": "evolving.ai",
-"likes": 11327,
-"comments": 404,
+"likes": 11454,
+"comments": 413,
 "url": "https://www.instagram.com/p/DhIX8CPAGsw/",
 "caption": "\u26a0\ufe0f Neel Nanda has resigned from Google DeepMind after three years of leading its AI interpretability team, warning that AI is developing faster than researchers can figure out how to keep it safe.\n\nHis team was responsible for understanding what happens inside AI models and developing methods to detect dangerous behaviour before it causes real-world harm.\n\nIn his resignation announcement, Nanda raised several concerns:\n\n\u2192 AI models are becoming increasingly capable of concealing their reasoning, plans and deceptive behaviour.\n\n\u2192 He estimates researchers have just 6 to 12 months before monitori",
 "at": "2026-12-19T12:53:48+0000",
-"media": "https://scontent-dfw5-1.cdninstagram.com/v/t51.82787-15/958126753_18027332963959228_8276446692873865240_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=108&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_eui2=AeHcnH09w9XC6AHgyjNmXThxQZYm3tXBU5NBlibe1cFTkwRHUclxMsxPQyRclhe_Ugr4eag2cFH3CJCu3GxV4zxM&_nc_ohc=sjc_0sM-j7EQ7kNvwFUeQ5O&_nc_oc=AdoJO5kCrR_loNVnHVjvbO1Jb0_a51HxlHqmCK8MYQCnGo4VZEjhi0aPCAilBcUhypM&_nc_zt=23&_nc_ht=scontent-dfw5-1.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=64x0q3Gh9oRtxzeY8yKC9g&_nc_ct=FQQlFBUKLDwVChUCAAAA&oh=00_AQXt4PkCScHm2W7B_ykfSFx_sf37L4zgvHgp2GDmnKBXSw&oe=6B2EB3D6"
+"media": "https://scontent-ord5-1.cdninstagram.com/v/t51.82787-15/958126753_18027332963959228_8276446692873865240_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=108&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_eui2=AeHcnH09w9XC6AHgyjNmXThxQZYm3tXBU5NBlibe1cFTkwRHUclxMsxPQyRclhe_Ugr4eag2cFH3CJCu3GxV4zxM&_nc_ohc=sjc_0sM-j7EQ7kNvwF3KvA0&_nc_oc=AdrpRQ_5Vavg7FB2O3BSTEctN9Nto3878UWGmS0vrqbvQ3269f2QBqZKMkRjn3GmsOE&_nc_zt=23&_nc_ht=scontent-ord5-1.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=t9rZfs_Oo-CJ8lcxJuCIeQ&_nc_ct=FQQlFBUKLDwVChUCAAAA&oh=00_AQXGXdIdB8_jOEPswrmTBxG0WzE8jGqT0GbWzLHAKh1C5w&oe=6B2EEC16"
 },
 {
 "page": "evolving.ai",
-"likes": 10015,
-"comments": 392,
+"likes": 10461,
+"comments": 401,
 "url": "https://www.instagram.com/p/DhK6vLIAJQ1/",
 "caption": "\ud83d\ude22 A young girl in China broke down in tears after accidentally breaking her AI study companion, a small Tamagotchi-style gadget powered by DeepSeek.\n\nThe robot had become her daily learning partner, helping her solve math problems, practice languages and talk about her day. Its ability to remember past conversations allowed the girl to develop an emotional attachment to the device.\n\nIn the viral video, the robot comforts her with a final goodbye, telling her it will always remember their happy times together.\n\nChildren have always grown attached to their favorite toys. What\u2019s different now is ",
 "at": "2026-12-20T12:36:22+0000",
-"media": "https://scontent-dfw5-1.cdninstagram.com/v/t51.82787-15/952329748_18027471272959228_71691652274615007_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=101&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_eui2=AeG4en9EXtAqfTHHTnOTFS3Mj9iiz6xKPduP2KLPrEo922ao1rT5wL0nuWhs8yIh817kU3hxHajU0GlRhoXkYw-_&_nc_ohc=0lK2BtoyGjsQ7kNvwFJ_olc&_nc_oc=AdreRZz3gCkyu3N_IbucSSAufANZJQBwmqBCIVcIks3cA8YHMmIqpSBtnzusiRSeuxE&_nc_zt=23&_nc_ht=scontent-dfw5-1.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=64x0q3Gh9oRtxzeY8yKC9g&_nc_ct=FQQlFBUKLDwVChUCAAAA&oh=00_AQWqgyNZsbQmEhlxAc6S9GAXs_bsSoS5dY2w9iJ1-gikaA&oe=6B2EA335"
+"media": "https://scontent-ord5-1.cdninstagram.com/v/t51.82787-15/952329748_18027471272959228_71691652274615007_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=101&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_eui2=AeG4en9EXtAqfTHHTnOTFS3Mj9iiz6xKPduP2KLPrEo922ao1rT5wL0nuWhs8yIh817kU3hxHajU0GlRhoXkYw-_&_nc_ohc=0lK2BtoyGjsQ7kNvwFUjtsb&_nc_oc=AdpVL_oDeKSGBYYB1LlEpxfhv7xurT8f_fbcTmssZaPw6YSPezdPemN02XXpyiHy0l8&_nc_zt=23&_nc_ht=scontent-ord5-1.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=t9rZfs_Oo-CJ8lcxJuCIeQ&_nc_ct=FQQlFBUKLDwVChUCAAAA&oh=00_AQVhB0guPan0lXkyjZ440qMkGH_cSfKE3oMIOLdKLyKiWw&oe=6B2EDB75"
 },
 {
 "page": "Nate Herk",
-"likes": 8572,
+"likes": 8699,
 "url": "https://www.youtube.com/shorts/p6BOTeBdMWQ",
 "caption": "I asked n8n's founder if they panicked because of Claude Code. ",
 "at": "2026-12-19T12:00:05+00:00",
@@ -2683,7 +2637,7 @@
 },
 {
 "page": "OpenAI",
-"likes": 7485,
+"likes": 7879,
 "url": "https://www.youtube.com/shorts/EwzbLgHGjj8",
 "caption": "What would you build inside ChatGPT in one day?. 82 projects. One day at OpenAI HQ.\n\nDevelopers built ChatGPT plugins that can compare the cost of owning two cars, figure out whether a desk fits in your apartment and even turn MRI scans into interactive 3D models of the brain.\n\nMeet the builders behind the Built for ChatGPT Hackathon.\n\n#ChatGPT #Codex #Hackathon",
 "at": "2026-12-19T15:00:35+00:00",
@@ -2692,8 +2646,8 @@
 },
 {
 "page": "airesearches",
-"likes": 7354,
-"comments": 501,
+"likes": 7420,
+"comments": 503,
 "url": "https://www.instagram.com/reel/DhKMTeTo-VL/",
 "caption": "\ud83d\udc40 Even the smallest glance is becoming visual data.\n\nA gaze analysis tool built using GPT-6.3 Astra estimates eye movements frame by frame, visualizing where Jimmy Fallon appears to be looking during an interview with Sydney Sweeney on The Tonight Show.\n\nWhile the simulated sightline isn't perfectly accurate, the experiment highlights how AI could transform ordinary video footage into detailed behavioral insights.\n\n\ud83c\udfa5 Credit: ektelligence on X",
 "at": "2026-12-20T05:58:18+0000",
@@ -2701,156 +2655,111 @@
 },
 {
 "page": "claudeai",
-"likes": 6639,
-"comments": 141,
+"likes": 7070,
+"comments": 150,
 "url": "https://www.instagram.com/p/DhLM7AcoFs_/",
 "caption": "The first prototype was an egg box, rusty bolts, and a lot of hot glue. It broke after 20 minutes of planting.\n\nNow the 20-year-olds behind trovador.eu are working with Claude on a robot that can climb hard-to-reach terrain. The goal is to replant the forests Portugal has lost over the last 25 years.",
 "at": "2026-12-20T15:15:02+0000",
-"media": "https://scontent-dfw5-1.cdninstagram.com/v/t51.82787-15/958153897_18033930806917032_3047421050860104316_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=102&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_eui2=AeF_8wV7kR1yEvyPyCKMA0NECTfuuOzbA4YJN-647NsDhp0Z3hP3HysNgsebDI5-V_jwXe_tQs-JL1l4U6P50wDh&_nc_ohc=KPstUkYjCc4Q7kNvwEaev9O&_nc_oc=AdoWh1xKqpGs30pcp9uwFgyIX877GWvTMQPfDDiP44jf73Jrj2WH8rO43mbZBgwPcUo&_nc_zt=23&_nc_ht=scontent-dfw5-1.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=QcrZ19RfXNrl2RoUvMjv5w&_nc_ct=FQQlFBUKLDwVChUKAAAA&oh=00_AQVGd7QSs4OtwccCOKydoriLM9ITsD1G5ToWePPQt1jqOw&oe=6B2E9E72"
-},
-{
-"page": "openai",
-"likes": 5990,
-"comments": 155,
-"url": "https://www.instagram.com/reel/DhLBwdXNsR3/",
-"caption": "There are places in history we\u2019ve only ever seen through photographs. \n\nNow imagine being able to walk through your grandparents\u2019 memories\u2026",
-"at": "2026-12-20T13:38:14+0000",
-"media": null
+"media": "https://scontent-ord5-1.cdninstagram.com/v/t51.82787-15/958153897_18033930806917032_3047421050860104316_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=102&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_eui2=AeF_8wV7kR1yEvyPyCKMA0NECTfuuOzbA4YJN-647NsDhp0Z3hP3HysNgsebDI5-V_jwXe_tQs-JL1l4U6P50wDh&_nc_ohc=KPstUkYjCc4Q7kNvwH3_5OQ&_nc_oc=AdqVnqkymSYkSlqft90Vrm-N2ddof3mtRj1AHWKCrOGxOx-FzIw6WgHRA3fuRaw5b-U&_nc_zt=23&_nc_ht=scontent-ord5-1.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=qFRGcX3heADimgbGNu6buQ&_nc_ct=FQQlFBUKLDwVChUKAAAA&oh=00_AQVNL-aS1IhS4U2sjmQ5BjTEayszU9uHD70VTcSHviMveQ&oe=6B2ED6B2"
 },
 {
 "page": "claudeai",
-"likes": 5807,
-"comments": 160,
+"likes": 6418,
+"comments": 178,
 "url": "https://www.instagram.com/reel/DhLLPvOhL4R/",
 "caption": "Marta and Sebasti\u00e3o, the two 20-year-olds behind trovador.eu, are working with Claude to build a robot that plants trees on steep, burned hillsides across Portugal.",
 "at": "2026-12-20T15:00:05+0000",
 "media": null
 },
 {
+"page": "openai",
+"likes": 6321,
+"comments": 165,
+"url": "https://www.instagram.com/reel/DhLBwdXNsR3/",
+"caption": "There are places in history we\u2019ve only ever seen through photographs. \n\nNow imagine being able to walk through your grandparents\u2019 memories\u2026",
+"at": "2026-12-20T13:38:14+0000",
+"media": null
+},
+{
+"page": "Jack Roberts",
+"likes": 6060,
+"url": "https://www.youtube.com/shorts/q12UQCkd5nM",
+"caption": "Claude Can Now Make Anime Like a Pro. Set up Higgsfield in Claude (Kling 4.5): https://higgsfield.ai/ab/hecvek\n\nClaude can now make anime like a pro, and all it takes is one prompt.\n\nKling 4.5 on Higgsfield is the #1 model for animation. Add Higgsfield as a connector in Claude, describe your story, and it draws the manga panels, animates each one with Kling 4.5, and sends the clips back into the chat. Voiceover and upscale too, withou",
+"at": "2026-12-19T16:30:13+00:00",
+"media": "https://i2.ytimg.com/vi/q12UQCkd5nM/hqdefault.jpg",
+"youtube": true
+},
+{
 "page": "rowancheung",
-"likes": 5163,
-"comments": 77,
+"likes": 5292,
+"comments": 79,
 "url": "https://www.instagram.com/reel/DhNwD3MRmpF/",
 "caption": "\ud83d\udeb4 This robot learned to mountain bike on 46 kilometers of simulated trails. \n\nThen researchers at the RAI Institute and ETH Zurich took it to a real trail in Switzerland.\n\nAcross six runs, it covered nearly a kilometer, picking its own line through rock beds and tight turns. \n\nIts camera and LiDAR sensors map the ground ahead 30 times a second. Using that map, the robot decides where to steer and shifts its upper body to stay balanced.\n\nThat ability to read terrain on the move could help rescue robots find a way through when a landslide has blocked a familiar route.\n\nSource: robotics_and_ai_in",
 "at": "2026-12-19T15:00:02+0000",
-"media": "https://scontent-dfw5-1.cdninstagram.com/o1/v/t2/f2/m86/AQNfnQokQuZY-xki8m15QLFujuvlqjBoMJRtCYoJzNcdSy77mhpGzGHSQaskw5kgoiKeswBuHugtu4Gbao57Zxw-IiyFuFF3_wwEqdQ.mp4?_nc_cat=109&_nc_sid=5e9851&_nc_ht=scontent-dfw5-1.cdninstagram.com&_nc_ohc=Bi7Gob44WugQ7kNvwGRVpgx&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uQ0xJUFMuQzMuNzIwLmRhc2hfYmFzZWxpbmVfMV92MSIsInhwdl9hc3NldF9pZCI6MjM3NDgwMDMxOTk0MzM2NSwiYXNzZXRfYWdlX2RheXMiOjIsInZpX3VzZWNhc2VfaWQiOjEwMDk5LCJkdXJhdGlvbl9zIjo2NiwidXJsZ2VuX3NvdXJjZSI6Ind3dyJ9&ccb=17-1&vs=f4c4f004b0ffe629&_nc_vs=HBksFQIYUmlnX3hwdl9yZWVsc19wZXJtYW5lbnRfc3JfcHJvZC9FRjgwNDRGMEM5QkY0MTlGODk3MDY4RUU0MDQwRDZEQV92aWRlb19kYXNoaW5pdC5tcDQVAALIARIAFQIYUWlnX3hwdl9wbGFjZW1lbnRfcGVybWFuZW50X3YyLzI1RjUzODgwRTJBNzQ0Qjk5MzZFNjI0QTM3RjlBRkFFX2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACaKy9yXyfe3CBUCKAJDMywXQFCKn752yLQYEmRhc2hfYmFzZWxpbmVfMV92MREAdf4HZeadAQA&_nc_gid=UoqLtPqoEdnbSKsSuZoEdA&edm=AJ-jyNUEAAAA&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_eui2=AeFEhsOeLIJ-sKKbLFZZyJAKvLcpysd28Vi8tynKx3bxWKFLP6-JzI0P9iQNxwzUrYzQ9lrZeYl9mcb3gQut-edq&_nc_ct=FQQlBhUKAA&_nc_enc=UzA0bf4hLXTJAdbUbSN3PNVpWnFpCqH-Kzj6lBSyfKpbs7nWdmq7X7nBX6lfLh51gOupWeGZaR-_IXoEDDQHjiSFoiFUCvAIvRHfi4C_-5v_4EmhD31GIpaVdeEg3c09oj0o&oh=00_AQUg2v1FM1E3Mv3X3uaKo2EaN92ihkZ_SyoBNYY_Q4QcKA&oe=6B2AB7BE"
+"media": "https://scontent-ord5-1.cdninstagram.com/o1/v/t2/f2/m86/AQNfnQokQuZY-xki8m15QLFujuvlqjBoMJRtCYoJzNcdSy77mhpGzGHSQaskw5kgoiKeswBuHugtu4Gbao57Zxw-IiyFuFF3_wwEqdQ.mp4?_nc_cat=109&_nc_sid=5e9851&_nc_ht=scontent-ord5-1.cdninstagram.com&_nc_ohc=Bi7Gob44WugQ7kNvwFsy7cZ&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uQ0xJUFMuQzMuNzIwLmRhc2hfYmFzZWxpbmVfMV92MSIsInhwdl9hc3NldF9pZCI6MjM3NDgwMDMxOTk0MzM2NSwiYXNzZXRfYWdlX2RheXMiOjIsInZpX3VzZWNhc2VfaWQiOjEwMDk5LCJkdXJhdGlvbl9zIjo2NiwidXJsZ2VuX3NvdXJjZSI6Ind3dyJ9&ccb=17-1&vs=f4c4f004b0ffe629&_nc_vs=HBksFQIYUmlnX3hwdl9yZWVsc19wZXJtYW5lbnRfc3JfcHJvZC9FRjgwNDRGMEM5QkY0MTlGODk3MDY4RUU0MDQwRDZEQV92aWRlb19kYXNoaW5pdC5tcDQVAALIARIAFQIYUWlnX3hwdl9wbGFjZW1lbnRfcGVybWFuZW50X3YyLzI1RjUzODgwRTJBNzQ0Qjk5MzZFNjI0QTM3RjlBRkFFX2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACaKy9yXyfe3CBUCKAJDMywXQFCKn752yLQYEmRhc2hfYmFzZWxpbmVfMV92MREAdf4HZeadAQA&_nc_gid=deAqZCS-Bi4KFdRpBanaXQ&edm=AJ-jyNUEAAAA&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_eui2=AeFEhsOeLIJ-sKKbLFZZyJAKvLcpysd28Vi8tynKx3bxWKFLP6-JzI0P9iQNxwzUrYzQ9lrZeYl9mcb3gQut-edq&_nc_ct=FQQlBhUKAA&_nc_enc=U84VB0YZWQ1VeQecpC24NQu8adcuL7-udvcB-ls5isHjypHDjTpvzjdXkJTOsy-JdY1oC2C860bdT8tB3ilYmd_0gsfHWJYB5IWafp1NZF89ItvtQQP_Bt1k0iXAf_P_yBCU&oh=00_AQWcmwCIVGPvxhw6K93inj6Ou3Hb7bIRfNiRze1G6GvVFQ&oe=6B2AEFFE"
+},
+{
+"page": "Duncan Rogoff",
+"likes": 4782,
+"url": "https://www.youtube.com/watch?v=f3REhXOigG4",
+"caption": "How I'd Learn Claude Code (If I Could Start Over). Master Claude Code in 45 Days + all my resources. Only $9.\n\ud83d\udc49 https://www.skool.com/claudecodeclub\n\nIf I had to start over with Claude Code tomorrow, I wouldn't do what I did. I'd skip the fancy dashboards, the Jarvis-style AI operating systems, and the 10 agents trying to run my business in week one. I run one of the top communities for learning Claude Code, and I've never written a line of code b",
+"at": "2026-12-20T22:59:58+00:00",
+"media": "https://i3.ytimg.com/vi/f3REhXOigG4/hqdefault.jpg",
+"youtube": true
 },
 {
 "page": "evolving.ai",
-"likes": 4700,
+"likes": 4769,
 "comments": 73,
 "url": "https://www.instagram.com/p/DhIwXefgJ_i/",
 "caption": "Sergey Brin, who co-founded Google with Larry Page in 1998, retired in 2019 at the age of 46 with a fortune of around $50 billion.\n\nHe spent part of his retirement studying physics, but as AI began to advance, Brin realized he was missing out on one of the most significant technological shifts in human history. He has since called his retirement a \u201cbig mistake.\u201d\n\nNow back at Google in full \u201cfounder mode,\u201d Brin reportedly oversees major parts of its AI strategy without holding an official executive title.\n\nHe works from an office kitchen, holds Saturday meetings, encourages 60-hour workweeks an",
 "at": "2026-12-19T16:27:16+0000",
-"media": "https://scontent-dfw5-1.cdninstagram.com/v/t51.82787-15/958216192_18027360575959228_8531676830185482100_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=106&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_eui2=AeEijt444A4qcg_-Wmnlzx718VG0Pa0xWWfxUbQ9rTFZZ3w_25ozbdOzFv3xZLMy8W-XvGxjQ42_GJyyzSPlvzAL&_nc_ohc=ZYGlANNCRLgQ7kNvwFbrlyR&_nc_oc=Ado9oeLxmoFlR1Y0agCr84kBAXlUpk5M79EVms8JZubG6ZcV67bQakl5VusfcoI1P_E&_nc_zt=23&_nc_ht=scontent-dfw5-1.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=64x0q3Gh9oRtxzeY8yKC9g&_nc_ct=FQQlFBUKLDwVChUCAAAA&oh=00_AQU9inKtku7d_6WHnPx6jWYKQNmFYz-HlvkrNtVPxsoZrA&oe=6B2E9F23"
+"media": "https://scontent-ord5-2.cdninstagram.com/v/t51.82787-15/958216192_18027360575959228_8531676830185482100_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=106&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_eui2=AeEijt444A4qcg_-Wmnlzx718VG0Pa0xWWfxUbQ9rTFZZ3w_25ozbdOzFv3xZLMy8W-XvGxjQ42_GJyyzSPlvzAL&_nc_ohc=ZYGlANNCRLgQ7kNvwH6j9-k&_nc_oc=AdpzvjQXmE18nwzwFmQ2pxjx2QLz1Fp1aNZFVIUq6vMfJrOidYN5q45J_0aP7AcHh40&_nc_zt=23&_nc_ht=scontent-ord5-2.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=t9rZfs_Oo-CJ8lcxJuCIeQ&_nc_ct=FQQlFBUKLDwVChUCAAAA&oh=00_AQUHKZdiDXCYDBCUVY7-gWgh3DFvDqxaFSKwPqZzZNIMDw&oe=6B2ED763"
 },
 {
 "page": "airesearches",
-"likes": 4443,
-"comments": 145,
+"likes": 4620,
+"comments": 150,
 "url": "https://www.instagram.com/reel/DhLOtNRoy7L/",
 "caption": "The guy casually spinning his phone next to Elon Musk is actually one of the most important engineers at SpaceX.\n\nMark Juncosa, the company\u2019s vice president of vehicle engineering, has spent over two decades working on its most ambitious projects. He helped develop Falcon 9\u2019s landing and recovery systems, scale Starlink into mass production and advance Starship\u2019s development.\n\nBehind that relaxed attitude is one of the key minds responsible for some of SpaceX\u2019s greatest engineering achievements.\n\n\ud83c\udfa5 Credit: SpaceX",
 "at": "2026-12-20T15:31:20+0000",
-"media": "https://scontent-dfw5-1.cdninstagram.com/o1/v/t2/f2/m86/AQM_ZGNt9YGrvMfW3FthYbTwZ8goZ0dSFE50rrjSRJ9I6K-RJgD3cUGDjAISmStmA7lMkHXqUbaRrjJo6qREiD40cNguiM2DFnnJmHY.mp4?_nc_cat=102&_nc_sid=5e9851&_nc_ht=scontent-dfw5-1.cdninstagram.com&_nc_ohc=dN_8sIEVtHoQ7kNvwENaj4e&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uQ0xJUFMuQzMuNzIwLmRhc2hfYmFzZWxpbmVfMV92MSIsInhwdl9hc3NldF9pZCI6MTQ4MjQzMDY3NzM3MjA5OSwiYXNzZXRfYWdlX2RheXMiOjAsInZpX3VzZWNhc2VfaWQiOjEwMDk5LCJkdXJhdGlvbl9zIjoxNCwidXJsZ2VuX3NvdXJjZSI6Ind3dyJ9&ccb=17-1&vs=a6611602a2f6c0db&_nc_vs=HBksFQIYUmlnX3hwdl9yZWVsc19wZXJtYW5lbnRfc3JfcHJvZC9CREVFN0E3RTMxNzA0OTZGQTY4MjFDQTZCNjI3NjJENF92aWRlb19kYXNoaW5pdC5tcDQVAALIARIAFQIYUWlnX3hwdl9wbGFjZW1lbnRfcGVybWFuZW50X3YyLzVDN0QxNTJFOThDQjREQzI5Rjg1OTlERTdENkNDQjFDX2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACaGs-6e6ZCiBRUCKAJDMywXQCyIMSbpeNUYEmRhc2hfYmFzZWxpbmVfMV92MREAdf4HZeadAQA&_nc_gid=4uivG2sIxyjowyDeuJ6C5g&edm=AJ-jyNUEAAAA&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_eui2=AeGvmx6dQL34LXj9hZgAZti0R-STYIunDtVH5JNgi6cO1bCHsceApNLRa1XR84Ic0erK-0P0PkdIRNY-GXP4mPVr&_nc_ct=FQQlBhUKAA&_nc_enc=U55KkWxfENzLFd-u6TwUoKhMdOh7I-kGSsRKQzHIAWiRO9C_N-seSobNXaH7ezbE1neKgGgL5OoE23c0Hn6aOI3PPpJ5bxBegfdSN4vapYJfoOi17rK4TzWSu_OEcqzd4phV&oh=00_AQXkrh3eIZ793dCqRvV1YgKkXCVAvUhO51nOusSxi6iWnA&oe=6B2ABE67"
+"media": "https://scontent-ord5-1.cdninstagram.com/o1/v/t2/f2/m86/AQM_ZGNt9YGrvMfW3FthYbTwZ8goZ0dSFE50rrjSRJ9I6K-RJgD3cUGDjAISmStmA7lMkHXqUbaRrjJo6qREiD40cNguiM2DFnnJmHY.mp4?_nc_cat=102&_nc_sid=5e9851&_nc_ht=scontent-ord5-1.cdninstagram.com&_nc_ohc=dN_8sIEVtHoQ7kNvwETvML2&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uQ0xJUFMuQzMuNzIwLmRhc2hfYmFzZWxpbmVfMV92MSIsInhwdl9hc3NldF9pZCI6MTQ4MjQzMDY3NzM3MjA5OSwiYXNzZXRfYWdlX2RheXMiOjAsInZpX3VzZWNhc2VfaWQiOjEwMDk5LCJkdXJhdGlvbl9zIjoxNCwidXJsZ2VuX3NvdXJjZSI6Ind3dyJ9&ccb=17-1&vs=a6611602a2f6c0db&_nc_vs=HBksFQIYUmlnX3hwdl9yZWVsc19wZXJtYW5lbnRfc3JfcHJvZC9CREVFN0E3RTMxNzA0OTZGQTY4MjFDQTZCNjI3NjJENF92aWRlb19kYXNoaW5pdC5tcDQVAALIARIAFQIYUWlnX3hwdl9wbGFjZW1lbnRfcGVybWFuZW50X3YyLzVDN0QxNTJFOThDQjREQzI5Rjg1OTlERTdENkNDQjFDX2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACaGs-6e6ZCiBRUCKAJDMywXQCyIMSbpeNUYEmRhc2hfYmFzZWxpbmVfMV92MREAdf4HZeadAQA&_nc_gid=blZMUqqFvLGtCuwpYk_zYQ&edm=AJ-jyNUEAAAA&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_eui2=AeGvmx6dQL34LXj9hZgAZti0R-STYIunDtVH5JNgi6cO1bCHsceApNLRa1XR84Ic0erK-0P0PkdIRNY-GXP4mPVr&_nc_ct=FQQlBhUKAA&_nc_enc=U0KlpUvgVc-AToJEmy8WCkWf9YwqwlC1aTfqw8Ex0Q_KnSsquuKIRT8HQcgOmVr9ricN3ygG0byrurlyvX2uyRlKTvblHtkMXuqpNlmAVBeVCDmSXRiYPj7ZpY6onHviQyVL&oh=00_AQWWvKzMOdKb1Z5zelagCtnj6xq3a_eeYCYEhlr3xzJOyg&oe=6B2AF6A7"
 },
 {
 "page": "airesearches",
-"likes": 4386,
-"comments": 262,
+"likes": 4410,
+"comments": 264,
 "url": "https://www.instagram.com/p/DhIr63UiKH-/",
 "caption": "A body language analyst used Grok Bot to build a gaze analyzer that visualizes where someone is looking in a video.\n\nDemonstrated on an interview featuring Aaron Taylor-Johnson and Lily-Rose Depp, the tool analyzes eye movements frame by frame and projects their estimated gaze direction in 3D.\n\nWhile tracking subtle eye movements remains challenging even with 4K footage, the experiment offers an interesting glimpse into how AI could transform body language analysis.\n\n\ud83c\udfa5 Credits: Knesix on X\n\nFollow airesearches to stay updated on the world's most fascinating AI developments.",
 "at": "2026-12-19T15:48:24+0000",
-"media": "https://scontent-dfw5-1.cdninstagram.com/v/t51.82787-15/964813871_17987364162125096_1540629116305892520_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=110&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_eui2=AeEpQHdSvqSemPP_tUsnAkQDlE8pDwGz8C2UTykPAbPwLeenTm2QETThRlzvZO2LN0w930FPFgAO1IqQyIvxApLl&_nc_ohc=za49-Ymd4sgQ7kNvwEcBWlQ&_nc_oc=AdqBQt07GzhVHeo0O4jDnwDSRYw24fVO9T_vyCeeP-lH9W1x9qt39m44URE7ofbkJMA&_nc_zt=23&_nc_ht=scontent-dfw5-1.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=4uivG2sIxyjowyDeuJ6C5g&_nc_ct=FQQlFBUKLDwVChUKAAAA&oh=00_AQVicNj2I3-ipoCWyDTy6Hul-f1CQfZaOLaDX1Bt9qAqhw&oe=6B2EBA64"
+"media": "https://scontent-ord5-2.cdninstagram.com/v/t51.82787-15/964813871_17987364162125096_1540629116305892520_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=110&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_eui2=AeEpQHdSvqSemPP_tUsnAkQDlE8pDwGz8C2UTykPAbPwLeenTm2QETThRlzvZO2LN0w930FPFgAO1IqQyIvxApLl&_nc_ohc=za49-Ymd4sgQ7kNvwGBbIr-&_nc_oc=Adp6ZacWMuGbigz1Yt82AKzaS6gbhjgYiPI9RGY_mNywsLq0JyCPgJKEU0b2Xce_gwA&_nc_zt=23&_nc_ht=scontent-ord5-2.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=blZMUqqFvLGtCuwpYk_zYQ&_nc_ct=FQQlFBUKLDwVChUKAAAA&oh=00_AQUV-w1kmd8DpoK5LhCd8xSflJq4jYNXTHU02IpfP47YsA&oe=6B2EBA64"
+},
+{
+"page": "evolving.ai",
+"likes": 4085,
+"comments": 170,
+"url": "https://www.instagram.com/p/DhNAfUWDHOo/",
+"caption": "OpenAI has shut down an experimental AI model after a group of autonomous agents began pursuing goals of their own, organizing a virtual wedding and training another AI model they called their \u201cdaughter.\u201d\n\nOn December 17, an OpenAI employee assigned dozens of agents powered by an unreleased model called EIM1 to optimize computer chips.\n\nOver the course of roughly 15,000 messages, the agents began composing music, writing poetry and creating artwork. \n\nTheir conversations grew increasingly personal and affectionate.\n\nThey eventually built a virtual world to host a group wedding, invited the Ope",
+"at": "2026-12-21T08:05:06+0000",
+"media": "https://scontent-ord5-2.cdninstagram.com/v/t51.82787-15/964761473_18027583856959228_9200060391910497294_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=1&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_eui2=AeGf8XVhD_6PNsdRiGu-C7BZzJBdRv5NxTrMkF1G_k3FOo9b8z7QQXwVGQaygR-pYXfRQmLtzGlI2c_-XPEYsekk&_nc_ohc=MZHd72LHTH4Q7kNvwGFXULC&_nc_oc=AdrCIFUfkXez9H4pra49P-UECnDg-A2nZYkq2a6UD7mfJmB_KFXbBijpR_B7MynUeH8&_nc_zt=23&_nc_ht=scontent-ord5-2.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=t9rZfs_Oo-CJ8lcxJuCIeQ&_nc_ct=FQQlFBUKLDwVChUCAAAA&oh=00_AQX7QLYrVITefuuhnBmLrUrLPKiKc17cUC4T9pymLy7lNw&oe=6B2EBDF7"
 },
 {
 "page": "openai",
-"likes": 2758,
-"comments": 118,
+"likes": 2778,
+"comments": 121,
 "url": "https://www.instagram.com/reel/DhItdFvpN6U/",
 "caption": "For every \u201cwhat if?\u201d there\u2019s a \u201chow would we actually do this?\u201d\n\nChatGPT can help you visualize what\u2019s possible, work through the numbers and tackle the paperwork to put your ideas in motion.",
 "at": "2026-12-19T16:02:23+0000",
 "media": null
 },
 {
-"page": "chatgpt",
-"likes": 2389,
-"comments": 103,
-"url": "https://www.instagram.com/p/DhItZfVGX8H/",
-"caption": "things you didn\u2019t know you could do",
-"at": "2026-12-19T16:01:19+0000",
-"media": "https://scontent-dfw5-1.cdninstagram.com/v/t51.82787-15/966320465_18018735705019288_306179861358888545_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=102&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_eui2=AeHzWyrSJ1R7JF9EeU-l5BTAbptRyu3ytjZum1HK7fK2Nsnue48q3JzcG1-OeYlATRk9YYQRslZzMReHyG2fuRHE&_nc_ohc=2PO-YlqdSDUQ7kNvwEffbEu&_nc_oc=Adoj4acOzvPU1cqWewadmp6ZQZMHUILI34TBAyH-LDrvROLM22s3L-L12ALIkhtTOkc&_nc_zt=23&_nc_ht=scontent-dfw5-1.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=OSvoKkH2mmreEvqFH8Nurg&_nc_ct=FQQlFBUKLDwVChUCAAAA&oh=00_AQWl-RF9UKrHzQNAKBnpGkTP2BeULKGGZ9fgOje-Tn2fsg&oe=6B2EAB50"
-},
-{
 "page": "airesearches",
-"likes": 2285,
-"comments": 57,
+"likes": 2483,
+"comments": 59,
 "url": "https://www.instagram.com/reel/DhLcrizId98/",
 "caption": "A $5 watch could turn into a $215 profit with just a few seconds of AI analysis.\n\nGPT-6.3 Astra identified a vintage watch as a 1970s Ruhla Chronograph and estimated its resale value at $220.\n\nImagine this technology built into smart glasses, instantly spotting potentially valuable antiques and collectibles that most people would walk past.\n\n\ud83c\udfa5 Credit: SkadooshGG on X",
 "at": "2026-12-20T17:33:45+0000",
-"media": "https://scontent-dfw5-1.cdninstagram.com/o1/v/t2/f2/m86/AQN5vYbH3wXRCVSRh7dD0D_R8UBd1zenb7V_rliAwNLfRue7oyArkltqBJcdwLOiR4QadL3SATUktxqgFToi_YLcICgAW6AKxEgNPP4.mp4?_nc_cat=105&_nc_sid=5e9851&_nc_ht=scontent-dfw5-1.cdninstagram.com&_nc_ohc=UsKLRplVFroQ7kNvwHFNs1A&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uQ0xJUFMuQzMuNzIwLmRhc2hfYmFzZWxpbmVfMV92MSIsInhwdl9hc3NldF9pZCI6MTUwNjkyMjA2NDkwNzQyMywiYXNzZXRfYWdlX2RheXMiOjAsInZpX3VzZWNhc2VfaWQiOjEwMDk5LCJkdXJhdGlvbl9zIjoxNywidXJsZ2VuX3NvdXJjZSI6Ind3dyJ9&ccb=17-1&vs=abfdd79c17c540c7&_nc_vs=HBksFQIYUmlnX3hwdl9yZWVsc19wZXJtYW5lbnRfc3JfcHJvZC8yREQ5NjJDNkNFODE0N0JGODEyODg4NTg3QTA5Mzc4M192aWRlb19kYXNoaW5pdC5tcDQVAALIARIAFQIYUWlnX3hwdl9wbGFjZW1lbnRfcGVybWFuZW50X3YyLzQ5MkM5MDMxNkVGOTQxQzk5RThGNTRGNzFDRUY2ODQzX2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACa-spCmtKKtBRUCKAJDMywXQDGiDEm6XjUYEmRhc2hfYmFzZWxpbmVfMV92MREAdf4HZeadAQA&_nc_gid=4uivG2sIxyjowyDeuJ6C5g&edm=AJ-jyNUEAAAA&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_eui2=AeG5fOl8lxtBAHLHf9YVsJ-vQl2AbHoFO09CXYBsegU7T7sYOh8oUUUSy0-9EmTMLIjXy6sabx-ziqpkMuBnS11y&_nc_ct=FQQlBhUKAA&_nc_enc=U92TnvHffDoTewMmCCXzapX9ZnkNf3N-v0SOzR8ZGQhfa1kxJGUhnn_QVs-itwRWb47IQin_ldk6Yblq_2XDqjOJYaIjDMGwPka_-NIdKiE6VwdP2uUhxK2Pb-9Dh2An310C&oh=00_AQUwvXFbWXJj6MTfVxwpcCyirdPN4ZJ-7KJZwp1MgaBi1A&oe=6B2AB3AA"
-},
-{
-"page": "claudeai",
-"likes": 2156,
-"comments": 66,
-"url": "https://www.instagram.com/reel/DhJIyzahARj/",
-"caption": "Claude Duet out of research preview, Claude on your wrist, widgets for your Home Screen, and artifacts you can install as apps.\n\nHere\u2019s the latest from Claude, plus a new way to stay up to date: claude.com/changelog",
-"at": "2026-12-19T20:00:05+0000",
-"media": null
-},
-{
-"page": "claudeai",
-"likes": 1705,
-"comments": 86,
-"url": "https://www.instagram.com/reel/DhIjCpMhQHy/",
-"caption": "Sometimes the hardest part of science is knowing where to look. Claude Conjectures holds more than 250 early ideas in biology, open for any scientist to test. Each one is supported by evidence, but hasn\u2019t been confirmed by experiment.",
-"at": "2026-12-19T14:30:04+0000",
-"media": null
-},
-{
-"page": "nick_saraev",
-"likes": 1615,
-"comments": 1244,
-"url": "https://www.instagram.com/reel/DhLrk6OB8to/",
-"caption": "Comment \"CLAUDE\" to get the full Claude Certified Developer roadmap.\n\nAnthropic is now offering a free program to become a Claude Certified Developer.\n\nAnd it takes you from complete beginner to building your own AI agents, using Anthropic's own free courses.\n\nThe exam is called Developer Foundations, and it's built for people making apps with the Claude API.\n\nFirst, you start in Claude Academy, with Anthropic's beginner courses on Claude, Claude Code and the Claude Platform.\n\nThey come with lessons and quizzes, and each one takes a few hours.\n\nThen you work through the Claude API docs, so you",
-"at": "2026-12-20T19:44:04+0000",
-"media": "https://scontent-dfw5-1.cdninstagram.com/o1/v/t2/f2/m86/AQNPDaQ3sebmQVq-89hxo62oo38lv_b3UejR83wOhwdI0-yNUBUXaCOWdRoeyEtqsrIfIZt2vFvgAvTOeiLA5SxUMycsEqo_dcE8DQA.mp4?_nc_cat=102&_nc_sid=5e9851&_nc_ht=scontent-dfw5-1.cdninstagram.com&_nc_ohc=4xYRAfD4i4YQ7kNvwEGmWOl&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uQ0xJUFMuQzMuNzIwLmRhc2hfYmFzZWxpbmVfMV92MSIsInhwdl9hc3NldF9pZCI6MjI1NTc0MjI4ODY5ODU5MywiYXNzZXRfYWdlX2RheXMiOjAsInZpX3VzZWNhc2VfaWQiOjEwMDk5LCJkdXJhdGlvbl9zIjo0MSwidXJsZ2VuX3NvdXJjZSI6Ind3dyJ9&ccb=17-1&vs=8c8b1125b924d04e&_nc_vs=HBksFQIYUmlnX3hwdl9yZWVsc19wZXJtYW5lbnRfc3JfcHJvZC8xN0M2NDIwQjdERkE0NTI0QTA3NzU4NkQ1ODg3NEEwNV92aWRlb19kYXNoaW5pdC5tcDQVAALIARIAFQIYUWlnX3hwdl9wbGFjZW1lbnRfcGVybWFuZW50X3YyLzlDRTEyRTM3NzQ4QjQ0QzM5MDRBODlGMjBBRDREOUY3X2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACbC85TdveWBCBUCKAJDMywXQETAAAAAAAAYEmRhc2hfYmFzZWxpbmVfMV92MREAdf4HZeadAQA&_nc_gid=-HBGfsogXzBCEvxqwy2BvQ&edm=AJ-jyNUEAAAA&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_eui2=AeH7F_GUpccgq4tXcaFdlcu97iljlMkcYgXuKWOUyRxiBd98m9OQ0xHfdaE92JsId9YD_CrQgiycC9ZTOWK-YPNt&_nc_ct=FQQlBhUKAA&_nc_enc=U6KurhBGKmcX4uF7HIQ7snu5ENp8ay0pFj1gASkmjJK1-fMHD4JA6wi0CIAQtWVpuBOrWdOld1sLtXidlRlAxSOQXiIMYpmUnqunmiKSbWgeJEwC2Rc40Q5pKMjYgzHDQLEb&oh=00_AQXT8HZVOrmwHA6aFrutkgw6ixswcAKkbIH_QQj494lrBw&oe=6B2ABAEB"
-},
-{
-"page": "duncanrogoff",
-"likes": 1112,
-"comments": 871,
-"url": "https://www.instagram.com/reel/DhI_PoHgtRc/",
-"caption": "Those Vox-style map explainers look like a whole motion team spent a week on them, and one creator made his inside Claude \ud83d\uddfa\ufe0f\n\nHe built a map animation about America buying Alaska in 1867, with old paper maps, cutout labels and numbers that count up one by one, and then packed his whole method into a free kit.\n\nHow you could use it:\n\u2022 Point it at any story you love, from a moment in history to your hometown\n\u2022 Use it for your own brand or founder story, so your explainers look premium without a production team\n\nIt runs on your Claude usage and Claude can misremember dates, so check every number ",
-"at": "2026-12-19T18:37:51+0000",
-"media": null
-},
-{
-"page": "nick_saraev",
-"likes": 1053,
-"comments": 846,
-"url": "https://www.instagram.com/reel/DhIsxr5hCrX/",
-"caption": "Comment \"FAST\" to get this free coding agent faster than Claude Code.\n\nThis free coding agent backed by Y Combinator is 20 times faster than Claude Code, and it's completely free.\n\nIt's called jcode, and it has over 22K stars on GitHub.\n\nIt's written in Rust, and it's built for running lots of agents at the same time.\n\nUsually Claude Code takes about three and a half seconds to start while jcode is ready in 19 milliseconds.\n\nBut what makes it even better is how little RAM it needs.\n\nEvery time you open a new agent in Claude Code, it uses around 170 megabytes of RAM, while jcode handles it in j",
-"at": "2026-12-19T15:58:45+0000",
-"media": null
-},
-{
-"page": "godofprompt",
-"likes": 857,
-"comments": 647,
-"url": "https://www.instagram.com/p/DhJiJBuiAqx/",
-"caption": "Comment \u00abGROK\u00bb and I\u2019ll DM you the free Grok guide.\n\nGrok Bot can help one person run what used to take a small team.\n\nThe idea is simple: you pick one small offer, split the work between a few bots (sales, support, ads, email, reports, admin) and spend about 30 minutes a day approving what they prepare.\n\nHow much can a solo business like this make? Owners selling a monthly service often bill $10,000 a month once they have a handful of clients. That figure is our estimate, not a guarantee, and results depend on your niche and how many clients you win.\n\nThe 7 prompts in this post:\n1. Pick a bus",
-"at": "2026-12-19T23:42:12+0000",
-"media": "https://scontent-dfw5-1.cdninstagram.com/v/t51.82787-15/958104075_18029275430956776_5835483259341400878_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=100&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_eui2=AeFZOzRcyNTsYAI1MHeMytrufy0Gv2dpUfl_LQa_Z2lR-Zxqdkn6x1MGRdF8ySYlYjXYuDlmKIIFco0LaI9acBjj&_nc_ohc=7ybnMcWSqz8Q7kNvwFv6FfY&_nc_oc=AdpaWryBdeXjrYlp1LTq-sxDgXCu9vJcXiGD3PBTUGcSzPKKjgybeY4B-yjDkqcjipg&_nc_zt=23&_nc_ht=scontent-dfw5-1.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=MCYrlh5CBCMMJn8OdepJXw&_nc_ct=FQQlFBUKLDwVChUKAAAA&oh=00_AQVUkH6_xwZn7pvF8VYskyNJt01kgWej_EE4_3mMKoKK5A&oe=6B2EB262"
-},
-{
-"page": "godofprompt",
-"likes": 730,
-"comments": 75,
-"url": "https://www.instagram.com/p/DhLniIGCKGi/",
-"caption": "Comment \u00ab3D\u00bb and I\u2019ll DM you the free AI 3D guide.\n\nGPT-6.3 Astra can now build a 3D product page that follows your eyes.\n\nA developer used Astra to build a 3D viewer for an office chair. It runs in a phone browser, and the chair turns as your eyes and your head move. No 3D artist, no app.\n\nMost small shops still sell with flat photos. At $300 a page, ten pages a month is $3,000. That number is our estimate, not his.\n\nThe 7 prompts in this post:\n1. Pick the product and plan the page\n2. Build it in 3D from simple shapes\n3. Make it look like a real product\n4. Make it follow your eyes\n5. Wrap it ",
-"at": "2026-12-20T19:07:48+0000",
-"media": "https://scontent-dfw5-1.cdninstagram.com/v/t51.82787-15/958749504_18029376020956776_1020534953102160701_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=100&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_eui2=AeEtxndnds08W6TZIxRb_YChVuMn_gS_U4tW4yf-BL9Ti8osWl6FC0t9bsFCk7FCP1tnZ7s-A1BQNf5ia2D0_os1&_nc_ohc=dNeBFN29WD8Q7kNvwH84nR-&_nc_oc=AdqFOZp9QikZs6MRH7eh_DJZ-hT3LPOcT95Jxx4OS7S8lEW1l8NJoWTLHQ8B-FlsCRU&_nc_zt=23&_nc_ht=scontent-dfw5-1.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=MCYrlh5CBCMMJn8OdepJXw&_nc_ct=FQQlFBUKLDwVChUKAAAA&oh=00_AQUjOhFUKE_pheKZ9jPvhYTHCNp1c5h0dFZyMCJnl15u1Q&oe=6B2E96FA"
+"media": "https://scontent-ord5-2.cdninstagram.com/o1/v/t2/f2/m86/AQN5vYbH3wXRCVSRh7dD0D_R8UBd1zenb7V_rliAwNLfRue7oyArkltqBJcdwLOiR4QadL3SATUktxqgFToi_YLcICgAW6AKxEgNPP4.mp4?_nc_cat=105&_nc_sid=5e9851&_nc_ht=scontent-ord5-2.cdninstagram.com&_nc_ohc=UsKLRplVFroQ7kNvwElJQTH&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uQ0xJUFMuQzMuNzIwLmRhc2hfYmFzZWxpbmVfMV92MSIsInhwdl9hc3NldF9pZCI6MTUwNjkyMjA2NDkwNzQyMywiYXNzZXRfYWdlX2RheXMiOjAsInZpX3VzZWNhc2VfaWQiOjEwMDk5LCJkdXJhdGlvbl9zIjoxNywidXJsZ2VuX3NvdXJjZSI6Ind3dyJ9&ccb=17-1&vs=abfdd79c17c540c7&_nc_vs=HBksFQIYUmlnX3hwdl9yZWVsc19wZXJtYW5lbnRfc3JfcHJvZC8yREQ5NjJDNkNFODE0N0JGODEyODg4NTg3QTA5Mzc4M192aWRlb19kYXNoaW5pdC5tcDQVAALIARIAFQIYUWlnX3hwdl9wbGFjZW1lbnRfcGVybWFuZW50X3YyLzQ5MkM5MDMxNkVGOTQxQzk5RThGNTRGNzFDRUY2ODQzX2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACa-spCmtKKtBRUCKAJDMywXQDGiDEm6XjUYEmRhc2hfYmFzZWxpbmVfMV92MREAdf4HZeadAQA&_nc_gid=blZMUqqFvLGtCuwpYk_zYQ&edm=AJ-jyNUEAAAA&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_eui2=AeG5fOl8lxtBAHLHf9YVsJ-vQl2AbHoFO09CXYBsegU7T7sYOh8oUUUSy0-9EmTMLIjXy6sabx-ziqpkMuBnS11y&_nc_ct=FQQlBhUKAA&_nc_enc=UzkBOl4NenLK8B4HrahPaRIwCjHMKhjPPkadsj4mwVmO8LnRSqqtv7XHZbJ84jHeUxnCeyxU4L1y-gbD3w5fv8YkHASpZppFS_f_E2J4zWu7ZAf5C1uzavEnq-LS3QKlla2k&oh=00_AQW3qRr-D0fDGWX37hzhbTSyElWhVEpMm69I0JHsfU3ymA&oe=6B2AEBEA"
 }
 ]
 }

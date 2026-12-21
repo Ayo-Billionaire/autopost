@@ -107,18 +107,9 @@
 "url": "https://github.com/n8n-io/n8n/releases/tag/v2",
 "by": "n8n",
 "title": "v2",
-"at": "2026-12-18T08:24:01Z",
+"at": "2026-12-21T08:20:31Z",
 "kind": "builder",
-"text": "n8n v2 published 2026-12-18. ## [2.50.16](https://github.com/n8n-io/n8n/compare/n8n@2.50.15...n8n@2.50.16) (2026-12-18) ### Bug Fixes * **core, AI Agent Node:** Handle multi-block auto-fix replies and deduplicate retried tool actions ([#48083](https://github.com/n8n-io/n8n/issues/48083)) ([089c264](https://github.com/n8n-io/n8n/commit/089c2641f10af120df5c265d75ab32e10961b28f)) * **core:** Abort and retry stalled Azure Blob requests ([#47003](https://github.com/n8n-io/n8n/issues/47003)) ([e1761af](https://github.com/n8n-io/n8n/commit/e1761af336aa3412288e7ee9e0e35f4a8c2eb2d6)) * **core:** Claim the next due scheduler task as soon as a run ends ([#48067](https://github.com/n8n-io/n8n/issues/48067)) ([f65bf9f](https://github.com/n8n-io/n8n/commit/f65bf9ffd72d88cf734a63756cdf76a8eba549a4)) * **core:** Match execution redaction to the run check in personal projects ([#47947](https://github.com/n8n-io/n8n/issues/47947)) ([a647f9d](https://github.com/n8n-io/n8n/commit/a647f9d366213c98d3f98cda0e121156fb1fdca8)) * **core:** Rebuild Postgres pool when every connection stays stuck ([#48055](https://github.com/n8n-io/n8n/issues/48055)) ([ceab5b7](https://github.com/n8n-io/n8n/commit/ceab5b7096ef91cdc351ad171136c2c14a16590f)) * **Google Sheets Trigger Node:** Offload XLSX parsing to a worker ([#47944](https://github.com/n8n-io/n8n/issues/47944)) ([dc949df](https://github.com/n8n-io/n8n/commit/dc949df90f2acbd1fb57d97c7165e724c1bdd34e)) ### Features * **editor:** Show which agent ran a workflow on the execution page ([#48073](https://github.com/n8n-io/n8n/issues/48073)) ([cc3072b](https://github.com/n8n-io/n8n/commit/cc3072bcad0e13bb8a971968edcaac3acd4c2f59)) <!-- This is an auto-generated description by cubic. --> "
-},
-{
-"url": "https://x.com/claudeai/status/2133624240683589660",
-"by": "Claude",
-"title": "You can now talk rather than type in almost any app on your computer with quick write.\n\nHold a shortcut and speak, or ask Claude to draft a ",
-"at": "Thu Dec 17 18:03:54 +0000 2026",
-"kind": "news",
-"radar": true,
-"text": "Claude posted on X (20888 likes): You can now talk rather than type in almost any app on your computer with quick write.\n\nHold a shortcut and speak, or ask Claude to draft a reply for you.\n\nTurn it on in the Claude desktop app. In beta on Free, Pro, Max, and Ultra. "
+"text": "n8n v2 published 2026-12-21. ## [2.50.17](https://github.com/n8n-io/n8n/compare/n8n@2.50.16...n8n@2.50.17) (2026-12-21) ### Bug Fixes * **API:** Stream executions with run data so the main is not blocked ([#48169](https://github.com/n8n-io/n8n/issues/48169)) ([102e52e](https://github.com/n8n-io/n8n/commit/102e52e61b8a6f0e58e2a04f91415a0b217a587c)) * **editor:** Keep the \"Shared with me\" filter when the credentials list loads again ([#48156](https://github.com/n8n-io/n8n/issues/48156)) ([0afffc3](https://github.com/n8n-io/n8n/commit/0afffc3cd7b888b72c118f966ae3ac0ed9c15ba1)) * **editor:** Keep the credential Save button disabled until the credential name loads ([#48178](https://github.com/n8n-io/n8n/issues/48178)) ([1d6bd78](https://github.com/n8n-io/n8n/commit/1d6bd78e4f9a43f93ca700594da3784686bb9f43)) * **editor:** Pair avatars with names in execution headers and stack them in the sidebar ([#48228](https://github.com/n8n-io/n8n/issues/48228)) ([13d0acd](https://github.com/n8n-io/n8n/commit/13d0acdfde6dd9253d0f7f99692a768688ce1d5d)) * **editor:** Protect unsaved credentials when dismissing password ([#48150](https://github.com/n8n-io/n8n/issues/48150)) ([a1bc95c](https://github.com/n8n-io/n8n/commit/a1bc95ca1436de1523c6d6a9f15e0d1ffe21dbdc)) ### Features * **core, editor:** Show who started an execution in the execution lists ([#48216](https://github.com/n8n-io/n8n/issues/48216)) ([05b3a36](https://github.com/n8n-io/n8n/commit/05b3a366cd88a05e0c3f88aa089fbd29ffdf9b8d)) * **core:** Disable or block the Git node with node soft exclude ([#48139](https://github.com/n8n-io/n8n/issues/48139)) ([01a66de](https://github.com/n8n-io/n8n/commit/01a66de1f953d190bdccb554a190f068abbc3101)) <!-- This is an auto-gen"
 },
 {
 "url": "https://www.youtube.com/watch?v=1tyywaRhWck",
@@ -128,6 +119,15 @@
 "kind": "news",
 "radar": true,
 "text": "Anthropic posted on X (23697 likes): Introducing Claude Conjectures. Our molecular biology team has worked with Claude to produce tens of thousands of candidate discoveries. Today, we\u2019re sharing the first several hundred in an open catalog, Claude Conjectures, and providing up to $100 million in grants for scientists to test them.\n\nThe conjectures are supported by strong evidence, but they haven\u2019t been confirmed by experiment. Some won\u2019t hold up and others may alre "
+},
+{
+"url": "https://x.com/GoogleAI/status/2134004771342168358",
+"by": "Google AI",
+"title": "We\u2019ve been busy \ud83d\udea2\ud83d\udea2\ud83d\udea2 Check out the recap \u2193\n\n\u2014 Gemini Helium: our latest model in the Gemini family, bringing best-in-class intelligence with ",
+"at": "Fri Dec 18 19:16:00 +0000 2026",
+"kind": "news",
+"radar": true,
+"text": "Google AI posted on X (670 likes): We\u2019ve been busy \ud83d\udea2\ud83d\udea2\ud83d\udea2 Check out the recap \u2193\n\n\u2014 Gemini Helium: our latest model in the Gemini family, bringing best-in-class intelligence with speed and efficiency for high-volume workloads, parallel subagents, and complex everyday tasks \n\n\u2014 Gemini Titanium: our most advanced dedicated frontier cybersecurity model, built for the hardest dual-use and defensive security tasks \n\n\u2014 Gemini Decision 2: our latest decision model, improves native multimodal and long-context accuracy, and runs faster than Gemini Decision 1 \n\n\u2014 Gemini Live 1 + Live Duplex 1: our first full-duplex model that can see, listen, and talk all at the same time, and Gemini Live 1, our upgraded voice experience for everyday use and production voice agents \n\n\u2014 Lyria 4: our newest music model built to work alongside you like a collaborator in the studio \n\n\u2014 EmbeddingGemma for BioMedicine: our new open, lightweight multimodal embedding model built on @GoogleGemma 4 for health AI developers and researchers \n\n\u2014 Immersive Audio Overviews from @Gemini_Notebook: our new beta format that lets you add music and sound effects, customize up to 10 hosts and their roles, and choose or create your own show format @GoogleAI replied: \"We\u2019ve been busy \ud83d\udea2\ud83d\udea2\ud83d\udea2 Check out the recap \u2193\n\n\u2014 Gemini Helium: our latest model in the Gemini family, bringing best-in-class intelligence with speed and efficiency for high-volume workloads, parallel subagents, and complex everyday tasks \n\n\u2014 Gemini Titanium: our most advanced dedica\" @PocketMGenius replied: \"Lyria 4 caught my eye . As an indie dev making a brain game, a calm focus soundtrack would be a dream. Can't wait to try it!\""
 },
 {
 "url": "https://www.youtube.com/watch?v=2Lx_Bgd7ILo",
@@ -155,7 +155,7 @@
 "at": "2026-12-19T17:04:35+00:00",
 "kind": "news",
 "radar": true,
-"text": "OpenAI posted on X (47596 likes): GPT-6.3 Astra for Developers. Romain Huet, Head of Developer Experience at OpenAI, walks you through what\u2019s new in GPT-6.3 Astra and how to use it in Codex and the OpenAI API.\n\nSee Astra\u2019s frontier coding capabilities in action and learn how the new Persistent mode in Codex helps you tackle ambitious projects like 3D modeling. Explore the model\u2019s sharper eye for frontend design before Romain picks up his guitar to put Astra\u2019s  "
+"text": "OpenAI posted on X (48721 likes): GPT-6.3 Astra for Developers. Romain Huet, Head of Developer Experience at OpenAI, walks you through what\u2019s new in GPT-6.3 Astra and how to use it in Codex and the OpenAI API.\n\nSee Astra\u2019s frontier coding capabilities in action and learn how the new Persistent mode in Codex helps you tackle ambitious projects like 3D modeling. Explore the model\u2019s sharper eye for frontend design before Romain picks up his guitar to put Astra\u2019s  "
 },
 {
 "url": "https://www.instagram.com/p/DhLFjvagMyL/",
@@ -165,7 +165,7 @@
 "kind": "news",
 "radar": true,
 "viral": true,
-"text": "evolving.ai carried by the Instagram page evolving.ai (15783 likes): GPT-6.3 Astra has been out for a week, and people are already finding some outrageous uses for it. \ud83e\udd2f\n\nFrom building an open-world cyberpunk racing game in 62 minutes with just two prompts to recreating Naruto\u2019s Hidden Leaf Village in seven hours, the results are getting increasingly impressive.\n\nThe creator of Beat Saber turned YouTube footage into a playable downhill biking game in two days. Others are using Astra to track eye movements, diagnose car problems from sound alone and simulate how microwaves heat food.\n\nPeople are even using it to redesign toilets and urinals, running tens of thou "
+"text": "evolving.ai carried by the Instagram page evolving.ai (16361 likes): GPT-6.3 Astra has been out for a week, and people are already finding some outrageous uses for it. \ud83e\udd2f\n\nFrom building an open-world cyberpunk racing game in 62 minutes with just two prompts to recreating Naruto\u2019s Hidden Leaf Village in seven hours, the results are getting increasingly impressive.\n\nThe creator of Beat Saber turned YouTube footage into a playable downhill biking game in two days. Others are using Astra to track eye movements, diagnose car problems from sound alone and simulate how microwaves heat food.\n\nPeople are even using it to redesign toilets and urinals, running tens of thou "
 },
 {
 "url": "https://www.instagram.com/p/DhLcEACiOid/",
@@ -175,7 +175,7 @@
 "kind": "news",
 "radar": true,
 "viral": true,
-"text": "airesearches carried by the Instagram page airesearches (15760 likes): GPT-6.3 Astra is making people rethink what privacy actually means.\n\nViral experiments on X claim the model can read lips, guess phone passcodes, decode handwriting and reconstruct shredded documents. While some demonstrations remain unverified, the potential security implications are already raising concerns.\n\nEthereum co-founder Vitalik Buterin also warned that AI-powered threats could spread faster than the security measures designed to prevent them. What we once considered private may not remain private for much longer.\n\nFollow airesearches to stay updated on the world's most fascinating A "
+"text": "airesearches carried by the Instagram page airesearches (18726 likes): GPT-6.3 Astra is making people rethink what privacy actually means.\n\nViral experiments on X claim the model can read lips, guess phone passcodes, decode handwriting and reconstruct shredded documents. While some demonstrations remain unverified, the potential security implications are already raising concerns.\n\nEthereum co-founder Vitalik Buterin also warned that AI-powered threats could spread faster than the security measures designed to prevent them. What we once considered private may not remain private for much longer.\n\nFollow airesearches to stay updated on the world's most fascinating A "
 },
 {
 "url": "https://www.youtube.com/watch?v=OA4coY6IbQ4",
@@ -184,6 +184,6 @@
 "at": "2026-12-20T19:55:19+00:00",
 "kind": "news",
 "radar": true,
-"text": "OpenAI posted on X (25860 likes): Introducing Skydive. Skydive lets you and ChatGPT work together on your computer in real time. ChatGPT can get started while you\u2019re still talking, and you can change direction at any point.\n\nWatch Cova and Jason use Skydive to caption sign language, play games, and edit the video you\u2019re watching.\n\n00:00 Choosing the opening take\n00:40 How Skydive works\n01:10 Captioning sign language\n01:45 Playing games\n01:56 Editing t "
+"text": "OpenAI posted on X (29597 likes): Introducing Skydive. Skydive lets you and ChatGPT work together on your computer in real time. ChatGPT can get started while you\u2019re still talking, and you can change direction at any point.\n\nWatch Cova and Jason use Skydive to caption sign language, play games, and edit the video you\u2019re watching.\n\n00:00 Choosing the opening take\n00:40 How Skydive works\n01:10 Captioning sign language\n01:45 Playing games\n01:56 Editing t "
 }
 ]
