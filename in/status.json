@@ -2,11 +2,13 @@
 "on": true,
 "pool": {
 "opinion": 6,
-"story": 2
+"story": 4,
+"pain": 1,
+"fix": 2
 },
-"pool_total": 8,
-"booked": 14,
-"next": "2026-12-21T07:00:00Z",
+"pool_total": 13,
+"booked": 13,
+"next": "2026-12-21T11:00:00Z",
 "missed": [],
 "problems": [],
 "rejected": [
@@ -433,7 +435,12 @@
 "Owners worry an automatic reminder feels cold, but customers",
 "Small business owners should start automating with their sma",
 "My client runs a property business, and property requests ar",
-"My client has an interior design business, and nobody there "
+"My client has an interior design business, and nobody there ",
+"Builders give up their evenings to setting up each new custo",
+"Small business owners who fit kitchens know the second round",
+"Consultants copy each new client from the contact form into ",
+"My client sells signs through a Shopify store, and their who",
+"My client brings on new clients every month, and since March"
 ],
-"at": "2026-12-21T04:24:21.232Z"
+"at": "2026-12-21T07:24:26.807Z"
 }
