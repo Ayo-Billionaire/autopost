@@ -1,61 +1,5 @@
 [
  {
-  "id": "w261201b02",
-  "lane": "news",
-  "ok": true,
-  "slides": 4,
-  "images": [
-   "w261201b02-1.jpg",
-   "w261201b02-2.jpg",
-   "w261201b02-3.jpg",
-   "w261201b02-4.jpg"
-  ],
-  "cover": "real",
-  "proof_line": "Together, they give builders one place to run long-horizon coding, testing, and multi-agent workflows across the Antigravity desktop app, command-line interface (CLI), and IDE extensions.",
-  "why": [],
-  "text": "Google Antigravity, the Google app for coding with AI agents, now has new features called Orchestrator, /swarm and Remote Agents.\n\nThey let several Gemini 4 models share one long coding job, from planning to testing, in the desktop app, the command line and code editor add ons.",
-  "at": 1796146973,
-  "reel": "w261201b02-reel.mp4",
-  "reel_sheet": "w261201b02-reel-sheet.jpg",
-  "reel_s": 14.5,
-  "audio_id": "750168916679326",
-  "song": "Brent Bourgeois - Piano For A Fallen World"
- },
- {
-  "id": "w261125c03",
-  "lane": "motivation",
-  "ok": true,
-  "why": [],
-  "size": 80,
-  "font": true,
-  "photo": 432,
-  "margin": 131,
-  "text": "Before you finish work today, write down the name of the first customer you will contact tomorrow.\n\nYou will start the morning with a sales message instead of a slow hour deciding what to do.",
-  "at": 1796146973,
-  "reel": "w261125c03-reel.mp4",
-  "reel_sheet": "w261125c03-reel-sheet.jpg",
-  "reel_s": 7.0,
-  "audio_id": "2301778509958269",
-  "song": "Julia Gartha - Let Me Love You (feat. Ariza)"
- },
- {
-  "id": "w261125c18",
-  "lane": "builder",
-  "ok": true,
-  "why": [],
-  "size": 72,
-  "font": true,
-  "photo": 432,
-  "margin": 134,
-  "text": "An expired GitHub token can be worse than no token, because calls that work anonymously start failing with error 401.\n\nWhen every GitHub API call suddenly returns 401, check for an old token left in your setup before anything else.",
-  "at": 1796157734,
-  "reel": "w261125c18-reel.mp4",
-  "reel_sheet": "w261125c18-reel-sheet.jpg",
-  "reel_s": 7.0,
-  "audio_id": "976299230340697",
-  "song": "Cy Curnin - Someday (Instrumental)"
- },
- {
   "id": "w261202a01",
   "lane": "news",
   "ok": true,
@@ -3215,6 +3159,25 @@
   "audio_id": "1379743266787702",
   "song": "Giulio Cercato - Imagination",
   "reel_fb": "w261221b03-reel-fb.mp4",
+  "fb_music": "bright"
+ },
+ {
+  "id": "w261222a01",
+  "lane": "fix",
+  "ok": true,
+  "why": [],
+  "size": 66,
+  "font": true,
+  "photo": 432,
+  "margin": 151,
+  "text": "Business owners with a design studio lose Friday afternoon chasing the team for weekly reports and filing them.\n\nAn automation files each report in the right folder as it arrives and sends it on, so you only have to read them.\n\nHow long do you spend on reports each Friday?",
+  "at": 1797972156,
+  "reel": "w261222a01-reel.mp4",
+  "reel_sheet": "w261222a01-reel-sheet.jpg",
+  "reel_s": 7.0,
+  "audio_id": "849342490718599",
+  "song": "Giulio Cercato - Level Up",
+  "reel_fb": "w261222a01-reel-fb.mp4",
   "fb_music": "bright"
  }
 ]
