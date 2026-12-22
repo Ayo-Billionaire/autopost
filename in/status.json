@@ -1,14 +1,14 @@
 {
 "on": true,
 "pool": {
-"opinion": 5,
+"opinion": 7,
 "story": 3,
-"fix": 1,
+"fix": 2,
 "pain": 2
 },
-"pool_total": 11,
-"booked": 14,
-"next": "2026-12-22T07:00:00Z",
+"pool_total": 14,
+"booked": 13,
+"next": "2026-12-22T11:00:00Z",
 "missed": [],
 "problems": [],
 "rejected": [
@@ -438,7 +438,10 @@
 "My client brings on new clients every month, and since March",
 "Restaurant owners answer the same WhatsApp questions all eve",
 "Estate agents know the buyer who asked by email for a garden",
-"Florists know the newsletter that was meant to go out every "
+"Florists know the newsletter that was meant to go out every ",
+"Business owners with a design studio lose Friday afternoon c",
+"Small business owners are told automation is for big compani",
+"Before paying for an expensive CRM, a small business needs a"
 ],
-"at": "2026-12-22T04:24:39.323Z"
+"at": "2026-12-22T07:24:26.025Z"
 }
