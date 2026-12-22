@@ -1,14 +1,14 @@
 {
 "on": true,
 "pool": {
-"opinion": 6,
+"opinion": 5,
 "story": 3,
 "fix": 1,
 "pain": 2
 },
-"pool_total": 12,
+"pool_total": 11,
 "booked": 14,
-"next": "2026-12-22T03:00:00Z",
+"next": "2026-12-22T07:00:00Z",
 "missed": [],
 "problems": [],
 "rejected": [
@@ -278,7 +278,6 @@
 "https://openai.com/index/meet-skydive"
 ],
 "recent": [
-"Claude Code 2.1.337 lets you install a plugin, an add on for",
 "When AI writes text that goes straight to your customers, re",
 "Personal Finance in Claude, still an early beta version, has",
 "Before you start a campaign made with an AI image or video t",
@@ -441,5 +440,5 @@
 "Estate agents know the buyer who asked by email for a garden",
 "Florists know the newsletter that was meant to go out every "
 ],
-"at": "2026-12-22T01:24:29.379Z"
+"at": "2026-12-22T04:24:39.323Z"
 }
