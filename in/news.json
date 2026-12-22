@@ -123,9 +123,9 @@
 "url": "https://github.com/n8n-io/n8n/releases/tag/v2",
 "by": "n8n",
 "title": "v2",
-"at": "2026-12-21T08:20:31Z",
+"at": "2026-12-22T08:21:59Z",
 "kind": "builder",
-"text": "n8n v2 published 2026-12-21. ## [2.50.17](https://github.com/n8n-io/n8n/compare/n8n@2.50.16...n8n@2.50.17) (2026-12-21) ### Bug Fixes * **API:** Stream executions with run data so the main is not blocked ([#48169](https://github.com/n8n-io/n8n/issues/48169)) ([102e52e](https://github.com/n8n-io/n8n/commit/102e52e61b8a6f0e58e2a04f91415a0b217a587c)) * **editor:** Keep the \"Shared with me\" filter when the credentials list loads again ([#48156](https://github.com/n8n-io/n8n/issues/48156)) ([0afffc3](https://github.com/n8n-io/n8n/commit/0afffc3cd7b888b72c118f966ae3ac0ed9c15ba1)) * **editor:** Keep the credential Save button disabled until the credential name loads ([#48178](https://github.com/n8n-io/n8n/issues/48178)) ([1d6bd78](https://github.com/n8n-io/n8n/commit/1d6bd78e4f9a43f93ca700594da3784686bb9f43)) * **editor:** Pair avatars with names in execution headers and stack them in the sidebar ([#48228](https://github.com/n8n-io/n8n/issues/48228)) ([13d0acd](https://github.com/n8n-io/n8n/commit/13d0acdfde6dd9253d0f7f99692a768688ce1d5d)) * **editor:** Protect unsaved credentials when dismissing password ([#48150](https://github.com/n8n-io/n8n/issues/48150)) ([a1bc95c](https://github.com/n8n-io/n8n/commit/a1bc95ca1436de1523c6d6a9f15e0d1ffe21dbdc)) ### Features * **core, editor:** Show who started an execution in the execution lists ([#48216](https://github.com/n8n-io/n8n/issues/48216)) ([05b3a36](https://github.com/n8n-io/n8n/commit/05b3a366cd88a05e0c3f88aa089fbd29ffdf9b8d)) * **core:** Disable or block the Git node with node soft exclude ([#48139](https://github.com/n8n-io/n8n/issues/48139)) ([01a66de](https://github.com/n8n-io/n8n/commit/01a66de1f953d190bdccb554a190f068abbc3101)) <!-- This is an auto-gen"
+"text": "n8n v2 published 2026-12-22. ## [2.50.18](https://github.com/n8n-io/n8n/compare/n8n@2.50.17...n8n@2.50.18) (2026-12-22) ### Bug Fixes * **core:** Read Azure Blob buffers with a single request ([#48363](https://github.com/n8n-io/n8n/issues/48363)) ([9fd2a50](https://github.com/n8n-io/n8n/commit/9fd2a500059f0e998bd879e46aee04c0cff8d4d5)) <!-- This is an auto-generated description by cubic. --> <a href=\"https://cubic.dev/pr/n8n-io/n8n/pull/48438?utm_source=github\" target=\"_blank\" rel=\"noopener noreferrer\" data-no-image-dialog=\"true\"><picture><source media=\"(prefers-color-scheme: dark)\" srcset=\"https://www.cubic.dev/buttons/review-in-cubic-dark.svg\"><source media=\"(prefers-color-scheme: light)\" srcset=\"https://www.cubic.dev/buttons/review-in-cubic-light.svg\"><img alt=\"View guided diff\" src=\"https://www.cubic.dev/buttons/review-in-cubic-light.svg\"></picture></a> <!-- End of auto-generated description by cubic. --> "
 },
 {
 "url": "https://x.com/GoogleAI/status/2134004771342168358",
@@ -153,7 +153,7 @@
 "kind": "news",
 "radar": true,
 "viral": true,
-"text": "airesearches carried by the Instagram page airesearches (29933 likes): GPT-6.3 Astra is making people rethink what privacy actually means.\n\nViral experiments on X claim the model can read lips, guess phone passcodes, decode handwriting and reconstruct shredded documents. While some demonstrations remain unverified, the potential security implications are already raising concerns.\n\nEthereum co-founder Vitalik Buterin also warned that AI-powered threats could spread faster than the security measures designed to prevent them. What we once considered private may not remain private for much longer.\n\nFollow airesearches to stay updated on the world's most fascinating A "
+"text": "airesearches carried by the Instagram page airesearches (30474 likes): GPT-6.3 Astra is making people rethink what privacy actually means.\n\nViral experiments on X claim the model can read lips, guess phone passcodes, decode handwriting and reconstruct shredded documents. While some demonstrations remain unverified, the potential security implications are already raising concerns.\n\nEthereum co-founder Vitalik Buterin also warned that AI-powered threats could spread faster than the security measures designed to prevent them. What we once considered private may not remain private for much longer.\n\nFollow airesearches to stay updated on the world's most fascinating A "
 },
 {
 "url": "https://www.youtube.com/watch?v=OA4coY6IbQ4",
@@ -162,7 +162,7 @@
 "at": "2026-12-20T19:55:19+00:00",
 "kind": "news",
 "radar": true,
-"text": "OpenAI posted on X (43710 likes): Introducing Skydive. Skydive lets you and ChatGPT work together on your computer in real time. ChatGPT can get started while you\u2019re still talking, and you can change direction at any point.\n\nWatch Cova and Jason use Skydive to caption sign language, play games, and edit the video you\u2019re watching.\n\n00:00 Choosing the opening take\n00:40 How Skydive works\n01:10 Captioning sign language\n01:45 Playing games\n01:56 Editing t "
+"text": "OpenAI posted on X (46064 likes): Introducing Skydive. Skydive lets you and ChatGPT work together on your computer in real time. ChatGPT can get started while you\u2019re still talking, and you can change direction at any point.\n\nWatch Cova and Jason use Skydive to caption sign language, play games, and edit the video you\u2019re watching.\n\n00:00 Choosing the opening take\n00:40 How Skydive works\n01:10 Captioning sign language\n01:45 Playing games\n01:56 Editing t "
 },
 {
 "url": "https://www.instagram.com/reel/DhL68AWsqCC/",
@@ -172,7 +172,7 @@
 "kind": "news",
 "radar": true,
 "viral": true,
-"text": "evolving.ai carried by the Instagram page evolving.ai (52105 likes): Jesus vs. Naruto has absolutely no business being this good.\n\nCreated by camara.mp4 using Kling 4.5, this 72-second anime short puts Jesus up against Naruto at the Valley of the End.\n\nThe fight choreography, Nine-Tails transformation and animation are absurdly good, but it\u2019s the ending that makes this short so powerful. The creator understood Naruto\u2019s character well enough to bring the entire fight back to the loneliness that defined his childhood.\n\nThe fact that individual creators can now produce anime of this quality and tell stories that would otherwise never exist is wild.\n\n\ud83c\udfa5: camara.mp4 "
+"text": "evolving.ai carried by the Instagram page evolving.ai (54227 likes): Jesus vs. Naruto has absolutely no business being this good.\n\nCreated by camara.mp4 using Kling 4.5, this 72-second anime short puts Jesus up against Naruto at the Valley of the End.\n\nThe fight choreography, Nine-Tails transformation and animation are absurdly good, but it\u2019s the ending that makes this short so powerful. The creator understood Naruto\u2019s character well enough to bring the entire fight back to the loneliness that defined his childhood.\n\nThe fact that individual creators can now produce anime of this quality and tell stories that would otherwise never exist is wild.\n\n\ud83c\udfa5: camara.mp4 "
 },
 {
 "url": "https://www.youtube.com/watch?v=k6k-l4MAPCg",
@@ -181,7 +181,7 @@
 "at": "2026-12-21T14:10:11+00:00",
 "kind": "news",
 "radar": true,
-"text": "OpenAI posted on X (129116 likes): Introducing OpenAI Voyager. OpenAI Voyager is a new program giving companies and researchers access to the next major leaps in AI capabilities to solve longstanding problems and achieve previously impossible results.\n\nWe\u2019ll work alongside partners to develop new capabilities across fields ranging from chip design and software engineering to robotics and scientific discovery.\n\nThe first model available through Voyager is GPT- "
+"text": "OpenAI posted on X (143515 likes): Introducing OpenAI Voyager. OpenAI Voyager is a new program giving companies and researchers access to the next major leaps in AI capabilities to solve longstanding problems and achieve previously impossible results.\n\nWe\u2019ll work alongside partners to develop new capabilities across fields ranging from chip design and software engineering to robotics and scientific discovery.\n\nThe first model available through Voyager is GPT- "
 },
 {
 "url": "https://www.instagram.com/p/DhN5RM9gHuY/",
@@ -191,7 +191,7 @@
 "kind": "news",
 "radar": true,
 "viral": true,
-"text": "evolving.ai carried by the Instagram page evolving.ai (7146 likes): \ud83d\udea8\ud83e\udd2f JUST IN: OpenAI just unveiled an AI model that can design its own computer chips, control physical robots and improve other frontier AI models.\n\nCalled GPT-Ada, the model is already producing some absurd engineering results.\n\nIt designed a 64-bit CPU from scratch with five times the estimated throughput of a reference design, built a JavaScript engine with over 375,000 lines of code in just two days, and engineered an entire laptop, including its motherboard and cooling system.\n\nIts software optimizations could bring $100 million in hardware costs down to $28 million. It even increased the  "
+"text": "evolving.ai carried by the Instagram page evolving.ai (7424 likes): \ud83d\udea8\ud83e\udd2f JUST IN: OpenAI just unveiled an AI model that can design its own computer chips, control physical robots and improve other frontier AI models.\n\nCalled GPT-Ada, the model is already producing some absurd engineering results.\n\nIt designed a 64-bit CPU from scratch with five times the estimated throughput of a reference design, built a JavaScript engine with over 375,000 lines of code in just two days, and engineered an entire laptop, including its motherboard and cooling system.\n\nIts software optimizations could bring $100 million in hardware costs down to $28 million. It even increased the  "
 },
 {
 "url": "https://www.instagram.com/reel/DhOO6vlhRK-/",
@@ -200,6 +200,6 @@
 "at": "2026-12-21T19:37:32+0000",
 "kind": "news",
 "radar": true,
-"text": "claudeai carried by the Instagram page claudeai (56978 likes): Introducing Claude Opus 5.6 and Claude Sonnet 5.6, two much more intelligent models for coding, analysis, and design, with strong safeguards in high-risk areas.\n\nOpus 5.6 reads sources deeply and does more to check its work. It\u2019s also much better than Opus 5.5 at visual tasks, like reading dense charts, building simulations, and producing 3D models.\n\nSonnet 5.6 is more dependable than Sonnet 5.5 on high-volume work, and early testers have found its responses clearer and easier to read. It\u2019s the new default model on the Free plan, bringing near-frontier intelligence to all Claude accounts.\n\nBot "
+"text": "claudeai carried by the Instagram page claudeai (60485 likes): Introducing Claude Opus 5.6 and Claude Sonnet 5.6, two much more intelligent models for coding, analysis, and design, with strong safeguards in high-risk areas.\n\nOpus 5.6 reads sources deeply and does more to check its work. It\u2019s also much better than Opus 5.5 at visual tasks, like reading dense charts, building simulations, and producing 3D models.\n\nSonnet 5.6 is more dependable than Sonnet 5.5 on high-volume work, and early testers have found its responses clearer and easier to read. It\u2019s the new default model on the Free plan, bringing near-frontier intelligence to all Claude accounts.\n\nBot "
 }
 ]
