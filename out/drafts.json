@@ -1,21 +1,5 @@
 [
  {
-  "id": "w261210a14",
-  "lane": "builder",
-  "seed": "N26121011",
-  "text": "When one bad item makes a whole batch of 25 fail, the batch can retry forever and nothing gets through.\n\nRetry a failed batch one item at a time and set the failures aside, so the good items still go out.",
-  "means": "Split failed groups into single retries, so one broken record cannot hold every other record hostage.",
-  "at": "2026-12-10T04:47:00Z"
- },
- {
-  "id": "w261210a15",
-  "lane": "builder",
-  "seed": "N26121022",
-  "text": "Fire a new follow up step by hand with test inboxes before its first real run.\n\nOne such test showed every follow up would have gone to our own inbox, because a reply goes to whoever sent the last message on the thread.",
-  "means": "Run new email sequences yourself with dummy addresses, since reply threading can quietly send messages to the wrong person.",
-  "at": "2026-12-10T04:47:00Z"
- },
- {
   "id": "w261210a16",
   "lane": "builder",
   "seed": "N26121015",
@@ -1643,5 +1627,22 @@
   "long": "Lots of small business owners shop around for the cheapest or easiest CRM before they have the basic habit in place.\n\nThat habit is every enquiry, quote and follow up being written down in one place by everyone, every time.\n\nA plain Google Sheet is enough to build it, and most owners already know how to use one.\n\nAn expensive system that half the team forgets to update tells you less about your customers than that sheet does.\n\nOnce everyone fills the sheet in without being reminded, you will know exactly what you want a CRM to do for you.\n\nGet the sheet working first, and only then spend money on software.",
   "means": "Get the whole team recording every customer in one simple shared sheet first, and only pay for a CRM once that habit sticks.",
   "at": "2026-12-22T04:43:42Z"
+ },
+ {
+  "id": "w261222q01",
+  "lane": "fix",
+  "pain": "P15",
+  "text": "Cleaning company owners keep asking each other what to charge for a job they have not seen yet.\n\nA form can ask for the rooms, the bathrooms and photos, and an automation fills your own prices into a quote for you to check.\n\nHow many jobs did you price too low last month?",
+  "long": "The same question keeps coming up among people who run cleaning companies, which is what to charge for a house they have only read about in a message.\n\nIt is hard to answer because the message leaves out what changes the price, like how many bathrooms there are, when it was last cleaned and whether builders have just left.\n\nSo get those answers first, with a short form that every new enquiry fills in, photos included.\n\nAn automation then takes the answers, works out the price from your own price list and puts the quote together.\n\nYou read it, change anything that looks wrong and send it, so the final price is still yours.\n\nHow many quotes last month turned out too low because something was missing from that first message?",
+  "means": "Collect the details that change the price with a form before quoting, let the quote build itself from your price list, then check it and send it.",
+  "at": "2026-12-22T10:32:28Z"
+ },
+ {
+  "id": "w261222q02",
+  "lane": "opinion",
+  "text": "Small business owners keep asking which app is best, but the better question is what it works with.\n\nAn app that does not talk to your calendar or your accounts leaves you typing the same customer in twice.\n\nCheck that before you compare prices.",
+  "long": "Ask a group of small business owners which app to use for bookings, hours or the books, and you will get a different answer from each of them.\n\nMost of those answers will be good apps, which is why the list never helps you choose.\n\nWhat matters more is whether the app passes its information to the others you already use.\n\nIf a booking does not reach your calendar, or an invoice does not reach your accounts, somebody has to type it in again, and that is usually you at night.\n\nSo before you look at the price, write down the apps you already pay for and check that the new one works with each of them.\n\nA cheap app that works with nothing else you use costs you more in evenings than it saves you in money.",
+  "means": "Choose software by whether it shares information with the tools already in use, because otherwise someone retypes everything, and only then look at what it costs.",
+  "at": "2026-12-22T10:32:28Z"
  }
 ]
