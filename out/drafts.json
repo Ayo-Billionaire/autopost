@@ -1,29 +1,5 @@
 [
  {
-  "id": "w261210a11",
-  "lane": "lesson",
-  "seed": "N26121020",
-  "text": "Once a customer has settled what they want and asked for your price, give them one number.\n\nWrite the unknowns into the quote as plain assumptions, and if the risk worries you, split the payment into stages rather than cutting the price.",
-  "means": "Do not stall or hedge when someone is ready to buy, and handle uncertainty through stated conditions and staged payments.",
-  "at": "2026-12-10T04:47:00Z"
- },
- {
-  "id": "w261210a12",
-  "lane": "lesson",
-  "seed": "N26121019",
-  "text": "When someone says their unfinished job is 80 to 90 percent done, do not price the rest from that.\n\nIf it were nearly done they would point at one broken part, so price from what actually works today.",
-  "means": "Taking over someone else's half done work needs your own inspection, because their estimate of progress will usually be too hopeful.",
-  "at": "2026-12-10T04:47:00Z"
- },
- {
-  "id": "w261210a13",
-  "lane": "builder",
-  "seed": "N26121001",
-  "text": "Before you build any job that watches another service, multiply its calls per run by its runs per month.\n\nOne watcher called a vendor API 3 times every 30 minutes, used up the 2,000 calls a month on its key and stopped the very work it was meant to watch.",
-  "means": "Monitoring can starve the thing it monitors, so budget API usage for a watcher before switching it on.",
-  "at": "2026-12-10T04:47:00Z"
- },
- {
   "id": "w261210a14",
   "lane": "builder",
   "seed": "N26121011",
@@ -1642,5 +1618,30 @@
   "long": "Florists know the newsletter that was meant to go out every month and last went out in the spring.\n\nThe people on your list signed up because they like your flowers and want to know what is in season.\n\nEach busy week pushes the next one back, because orders come first and writing it takes an evening you do not have.\n\nBy the time a big week like Valentine's comes round, you are writing to a list that has not heard from you in months.\n\nHow many months has your mailing list gone without hearing from you?",
   "means": "A shop's email list goes cold when nobody has time to write, even though customers asked to hear from the shop regularly.",
   "at": "2026-12-21T16:43:42Z"
+ },
+ {
+  "id": "w261222a01",
+  "lane": "fix",
+  "pain": "P03",
+  "text": "Business owners with a design studio lose Friday afternoon chasing the team for weekly reports and filing them.\n\nAn automation files each report in the right folder as it arrives and sends it on, so you only have to read them.\n\nHow long do you spend on reports each Friday?",
+  "long": "Design studios know the end of the week, when someone has to chase every person on the team for their report and then save each one in the right place.\n\nSome reports come in by email and some arrive in the team chat, so they all have to be gathered up before anyone can read them.\n\nAn automation takes that whole job over, filing each report in the right Google Drive folder the moment it arrives.\n\nIt then sends the report on to the people who need it, so nobody forwards anything by hand.\n\nFriday afternoon goes back to the work your clients pay for, and the reports are already waiting when you want them.\n\nHow long do you spend on reports each Friday?",
+  "means": "Weekly team reports can file and forward themselves as they come in, so the owner stops losing Friday to chasing and sorting them.",
+  "at": "2026-12-22T04:43:42Z"
+ },
+ {
+  "id": "w261222a02",
+  "lane": "opinion",
+  "text": "Small business owners are told automation is for big companies, but a small team needs it more.\n\nA big company shares the copying and chasing across an office, but in a small business it all lands on you.\n\nWho does the copying between apps in your business?",
+  "long": "Plenty of small business owners believe automation is something only big companies can afford or need.\n\nIt works the other way round, because a small team feels every hour of manual work far more.\n\nIn a big company, typing details from one app into another and chasing replies is shared out across an office full of staff.\n\nIn a small business that same work falls on one or two people, and most of the time on the owner once the customers have gone home.\n\nHanding even one of those jobs to an automation gives a small team back time it has no other way of getting.\n\nWhich person in your business ends up copying details between apps today?",
+  "means": "Small businesses gain the most from automation because the repetitive admin falls on so few people, usually the owner, so start by handing over one copying job.",
+  "at": "2026-12-22T04:43:42Z"
+ },
+ {
+  "id": "w261222a03",
+  "lane": "opinion",
+  "text": "Before paying for an expensive CRM, a small business needs a Google Sheet that everyone actually fills in.\n\nA costly system nobody keeps up to date tells you less about your customers than a plain sheet the whole team uses every day.",
+  "long": "Lots of small business owners shop around for the cheapest or easiest CRM before they have the basic habit in place.\n\nThat habit is every enquiry, quote and follow up being written down in one place by everyone, every time.\n\nA plain Google Sheet is enough to build it, and most owners already know how to use one.\n\nAn expensive system that half the team forgets to update tells you less about your customers than that sheet does.\n\nOnce everyone fills the sheet in without being reminded, you will know exactly what you want a CRM to do for you.\n\nGet the sheet working first, and only then spend money on software.",
+  "means": "Get the whole team recording every customer in one simple shared sheet first, and only pay for a CRM once that habit sticks.",
+  "at": "2026-12-22T04:43:42Z"
  }
 ]
