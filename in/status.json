@@ -3,12 +3,12 @@
 "pool": {
 "opinion": 7,
 "story": 2,
-"fix": 2,
-"pain": 2
+"pain": 2,
+"fix": 1
 },
-"pool_total": 13,
+"pool_total": 12,
 "booked": 14,
-"next": "2026-12-22T11:00:00Z",
+"next": "2026-12-22T15:00:00Z",
 "missed": [],
 "problems": [],
 "rejected": [
@@ -278,7 +278,6 @@
 "https://openai.com/index/meet-skydive"
 ],
 "recent": [
-"Personal Finance in Claude, still an early beta version, has",
 "Before you start a campaign made with an AI image or video t",
 "When a job you handed over comes back wrong, read the instru",
 "Before you pay for a real test of an AI automation, run ever",
@@ -428,6 +427,7 @@
 "Small business owners with an agency know the new client who",
 "Small business owners should only trust an automation that t",
 "My client has an interior design business, and nobody there ",
+"Restaurant owners answer the same WhatsApp questions all eve",
 "Small business owners, your customer details belong in one p",
 "Small business owners do not need more leads until every enq",
 "Owners should write down how a job is done before they hand ",
@@ -435,12 +435,11 @@
 "Small business owners should start automating with their sma",
 "My client sells signs through a Shopify store, and their who",
 "My client brings on new clients every month, and since March",
-"Restaurant owners answer the same WhatsApp questions all eve",
 "Estate agents know the buyer who asked by email for a garden",
 "Florists know the newsletter that was meant to go out every ",
 "Business owners with a design studio lose Friday afternoon c",
 "Small business owners are told automation is for big compani",
 "Before paying for an expensive CRM, a small business needs a"
 ],
-"at": "2026-12-22T10:24:36.933Z"
+"at": "2026-12-22T13:24:42.656Z"
 }
