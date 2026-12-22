@@ -1,14 +1,14 @@
 {
 "on": true,
 "pool": {
-"opinion": 7,
+"opinion": 8,
 "story": 2,
-"pain": 2,
-"fix": 1
+"pain": 1,
+"fix": 2
 },
-"pool_total": 12,
+"pool_total": 13,
 "booked": 14,
-"next": "2026-12-22T15:00:00Z",
+"next": "2026-12-22T19:00:00Z",
 "missed": [],
 "problems": [],
 "rejected": [
@@ -278,7 +278,6 @@
 "https://openai.com/index/meet-skydive"
 ],
 "recent": [
-"Before you start a campaign made with an AI image or video t",
 "When a job you handed over comes back wrong, read the instru",
 "Before you pay for a real test of an AI automation, run ever",
 "Google AI posted on X that Gemini 4 Neon is now rolling out ",
@@ -428,6 +427,7 @@
 "Small business owners should only trust an automation that t",
 "My client has an interior design business, and nobody there ",
 "Restaurant owners answer the same WhatsApp questions all eve",
+"Estate agents know the buyer who asked by email for a garden",
 "Small business owners, your customer details belong in one p",
 "Small business owners do not need more leads until every enq",
 "Owners should write down how a job is done before they hand ",
@@ -435,11 +435,12 @@
 "Small business owners should start automating with their sma",
 "My client sells signs through a Shopify store, and their who",
 "My client brings on new clients every month, and since March",
-"Estate agents know the buyer who asked by email for a garden",
 "Florists know the newsletter that was meant to go out every ",
 "Business owners with a design studio lose Friday afternoon c",
 "Small business owners are told automation is for big compani",
-"Before paying for an expensive CRM, a small business needs a"
+"Before paying for an expensive CRM, a small business needs a",
+"Cleaning company owners keep asking each other what to charg",
+"Small business owners keep asking which app is best, but the"
 ],
-"at": "2026-12-22T13:24:42.656Z"
+"at": "2026-12-22T16:24:49.878Z"
 }
