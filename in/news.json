@@ -1,5 +1,29 @@
 [
 {
+"url": "https://openai.com/index/chatgpt-financial-services-updates",
+"by": "OpenAI",
+"title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
+"at": "2026-12-22T19:12Z",
+"kind": "news",
+"text": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra. OpenAI December 22, 2026 Product The new ChatGPT for Financial Services gets smarter with GPT\u20116.3 Astra Stronger financial reasoning and judgment, improved financial search, and new tools help financial professionals evaluate more opportunities in greater depth. Contact sales Share Earlier this month, we released GPT\u20116.3 Astra \u2060 , which brings significant improvements in financial reasoning and judgment. As part of developing the model, we also trained it to use financial search tools more effectively, helping it find and synthesize information across complex financial documents. Today, we\u2019re building on those advances with an update to ChatGPT for Financial Services. Company Screeners and more precise financial search help investors find companies that meet their investment criteria and understand what\u2019s driving their performance. We\u2019re also adding consensus estimates from LSEG and private company data from Grata Intelligence. Through our work with leading financial institutions and investment firms, such as BBVA \u2060 , Evercore, Millennium \u2060 , Cantor Fitzgerald, and a16z, we know that one of the biggest challenges in delivering value from AI is applying frontier intelligence to the nuances of financial work. To close that gap, we partner closely with financial experts to bring their insights into how we train our models, evaluate performance, and build the tools financial professionals use every day. \u201c At Evercore, we believe financial services requires more than just powerful technology. It requires tools built around the way financial professionals work. We are working with OpenAI to help their models become a more natural extension of our teams, integrated into how we work and helping us deliver t"
+},
+{
+"url": "https://www.anthropic.com/research/oss-scanner-dec-2026",
+"by": "Anthropic",
+"title": "OSS Scanner: Early results and updates",
+"at": "2026-12-22T18:10Z",
+"kind": "news",
+"text": "OSS Scanner: Early results and updates. 01 Patch rates Milad Nasr, Sam Barani, Punit Shah, Nicholas Carlini In October, we released OSS Scanner , a free, opt-in tool that uses our most capable models to find vulnerabilities in open-source projects and suggest patches. Since then, 594 projects have enrolled, and their maintainers have patched 21,337 scanner-reported issues. Claude Mythos Preview showed that models can now find and exploit complex chains of vulnerabilities. We\u2019ve since seen models improve at writing high-quality patches, too. Through projects like the Cyber Verification Program and OSS Scanner , we give defenders access to these capabilities so they can patch flaws before attackers exploit them. In this post, we share early results from OSS Scanner, including patch rates, the accuracy of our findings, and patch quality. We also preview what\u2019s next and introduce new features, including reporting through GitHub Security Advisories and alerts about risks in dependencies. Patch rates With the release of Claude Mythos Preview in April, we scaled up our efforts to find and disclose vulnerabilities in open-source software. 1 By late May, we had found tens of thousands of potential security flaws, but discovery outpaced disclosure. Verification slowed down reporting. To ensure that reports were high-quality and actionable, we contracted several vulnerability research firms to manually validate findings before disclosure as part of our Coordinated Vulnerability Disclosure (CVD) program . Between April and early October, we shared 1,338 manually validated vulnerabilities, most of which we rated high or critical, and maintainers patched at least 496 (about 37%). 2 Over those six months, our scanning workflow improved at finding serious vulnerabilities, and Claude im"
+},
+{
+"url": "https://www.anthropic.com/research/will-claude-discover-dark-matter",
+"by": "Anthropic",
+"title": "Will Claude discover dark matter? No, but it can help (a lot)",
+"at": "2026-12-22T17:10Z",
+"kind": "news",
+"text": "Will Claude discover dark matter? No, but it can help (a lot). 01 Axions could explain dark matter Ben Safdi is a theoretical particle physics professor at UC Berkeley who focuses on understanding the microscopic nature of dark matter. Dark matter makes up the majority of matter in our universe, but we have no idea what it is. Safdi\u2019s hunch is that dark matter is made up of axions, extremely light particles that have been predicted but never detected. He received a New Horizons in Physics Prize this year for coming up with new ideas for how we might discover these particles. Below, he shares how he and his collaborators are using Claude to accelerate the process of discovering dark matter by developing the Cal Axion LC (CAL) experiment. When you think of the building blocks of life, dark matter is probably not the first thing that comes to mind, but maybe it should be. Without dark matter, there would not have been enough gravity to pull together the material that formed galaxies, stars, planets, and eventually us. Dark matter is so crucial to life that some people have invoked the anthropic principle (not to be confused with Anthropic the company) to explain why we have as much as we do: the amount of dark matter could be wildly different in parts of the universe too far away to be observed, but we necessarily live in a patch with the right amount for life. It\u2019s the same explanation for why we find ourselves on a planet, even though most of space is an empty, inhospitable vacuum. Scientists agree that dark matter must exist, otherwise it\u2019s impossible to explain the missing mass that holds galaxies together, but they don\u2019t know what it is (although there are several compelling theories). Many physicists, myself included, suspect that dark matter is made up of an undisco"
+},
+{
 "url": "https://elevenlabs.io/docs/changelog/2026/12/21",
 "by": "ElevenLabs",
 "title": "December 21, 2026",
@@ -205,7 +229,7 @@
 "at": "2026-12-21T14:10:11+00:00",
 "kind": "news",
 "radar": true,
-"text": "OpenAI posted on X (152957 likes): Introducing OpenAI Voyager. OpenAI Voyager is a new program giving companies and researchers access to the next major leaps in AI capabilities to solve longstanding problems and achieve previously impossible results.\n\nWe\u2019ll work alongside partners to develop new capabilities across fields ranging from chip design and software engineering to robotics and scientific discovery.\n\nThe first model available through Voyager is GPT- "
+"text": "OpenAI posted on X (156567 likes): Introducing OpenAI Voyager. OpenAI Voyager is a new program giving companies and researchers access to the next major leaps in AI capabilities to solve longstanding problems and achieve previously impossible results.\n\nWe\u2019ll work alongside partners to develop new capabilities across fields ranging from chip design and software engineering to robotics and scientific discovery.\n\nThe first model available through Voyager is GPT- "
 },
 {
 "url": "https://www.instagram.com/p/DhN5RM9gHuY/",
@@ -215,7 +239,7 @@
 "kind": "news",
 "radar": true,
 "viral": true,
-"text": "evolving.ai carried by the Instagram page evolving.ai (7721 likes): \ud83d\udea8\ud83e\udd2f JUST IN: OpenAI just unveiled an AI model that can design its own computer chips, control physical robots and improve other frontier AI models.\n\nCalled GPT-Ada, the model is already producing some absurd engineering results.\n\nIt designed a 64-bit CPU from scratch with five times the estimated throughput of a reference design, built a JavaScript engine with over 375,000 lines of code in just two days, and engineered an entire laptop, including its motherboard and cooling system.\n\nIts software optimizations could bring $100 million in hardware costs down to $28 million. It even increased the  "
+"text": "evolving.ai carried by the Instagram page evolving.ai (7791 likes): \ud83d\udea8\ud83e\udd2f JUST IN: OpenAI just unveiled an AI model that can design its own computer chips, control physical robots and improve other frontier AI models.\n\nCalled GPT-Ada, the model is already producing some absurd engineering results.\n\nIt designed a 64-bit CPU from scratch with five times the estimated throughput of a reference design, built a JavaScript engine with over 375,000 lines of code in just two days, and engineered an entire laptop, including its motherboard and cooling system.\n\nIts software optimizations could bring $100 million in hardware costs down to $28 million. It even increased the  "
 },
 {
 "url": "https://www.instagram.com/reel/DhOO6vlhRK-/",
@@ -224,6 +248,6 @@
 "at": "2026-12-21T19:37:32+0000",
 "kind": "news",
 "radar": true,
-"text": "claudeai carried by the Instagram page claudeai (64916 likes): Introducing Claude Opus 5.6 and Claude Sonnet 5.6, two much more intelligent models for coding, analysis, and design, with strong safeguards in high-risk areas.\n\nOpus 5.6 reads sources deeply and does more to check its work. It\u2019s also much better than Opus 5.5 at visual tasks, like reading dense charts, building simulations, and producing 3D models.\n\nSonnet 5.6 is more dependable than Sonnet 5.5 on high-volume work, and early testers have found its responses clearer and easier to read. It\u2019s the new default model on the Free plan, bringing near-frontier intelligence to all Claude accounts.\n\nBot "
+"text": "claudeai carried by the Instagram page claudeai (66078 likes): Introducing Claude Opus 5.6 and Claude Sonnet 5.6, two much more intelligent models for coding, analysis, and design, with strong safeguards in high-risk areas.\n\nOpus 5.6 reads sources deeply and does more to check its work. It\u2019s also much better than Opus 5.5 at visual tasks, like reading dense charts, building simulations, and producing 3D models.\n\nSonnet 5.6 is more dependable than Sonnet 5.5 on high-volume work, and early testers have found its responses clearer and easier to read. It\u2019s the new default model on the Free plan, bringing near-frontier intelligence to all Claude accounts.\n\nBot "
 }
 ]
