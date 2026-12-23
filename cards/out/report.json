@@ -1,44 +1,5 @@
 [
  {
-  "id": "w261202a02",
-  "lane": "news",
-  "ok": true,
-  "slides": 3,
-  "images": [
-   "w261202a02-1.jpg",
-   "w261202a02-2.jpg",
-   "w261202a02-3.jpg"
-  ],
-  "cover": "text (safe redraw)",
-  "proof_line": null,
-  "why": [],
-  "text": "Claude Code 2.1.334 adds a search box to the /model menu once the list holds more than 25 models.\n\nIt matches both model names and model IDs, so you can type to find the model you want instead of scrolling.",
-  "at": 1796212085,
-  "safe": true,
-  "reel": "w261202a02-reel.mp4",
-  "reel_sheet": "w261202a02-reel-sheet.jpg",
-  "reel_s": 10.5,
-  "audio_id": "888162299407391",
-  "song": "Chela Rivas - Winner"
- },
- {
-  "id": "w261128b16",
-  "lane": "buyers",
-  "ok": true,
-  "why": [],
-  "size": 66,
-  "font": true,
-  "photo": 432,
-  "margin": 170,
-  "text": "In 3 of 190 public reviews of automation sellers, the buyer said the job was finished or the problem fixed in under 24 hours.\n\nOne was a problem the buyer had been stuck on for weeks, so ask for a quote before you lose another week fighting a broken automation yourself.",
-  "at": 1796222546,
-  "reel": "w261128b16-reel.mp4",
-  "reel_sheet": "w261128b16-reel-sheet.jpg",
-  "reel_s": 7.0,
-  "audio_id": "430572327503818",
-  "song": "Trout Recording - Got It All"
- },
- {
   "id": "w261125c04",
   "lane": "motivation",
   "ok": true,
@@ -3152,6 +3113,25 @@
   "audio_id": "432524367902096",
   "song": "Brent Bourgeois - Piano Mystique",
   "reel_fb": "w261221a04-reel-fb.mp4",
+  "fb_music": "bright"
+ },
+ {
+  "id": "w261222q01",
+  "lane": "fix",
+  "ok": true,
+  "why": [],
+  "size": 66,
+  "font": true,
+  "photo": 432,
+  "margin": 112,
+  "text": "Cleaning company owners keep asking each other what to charge for a job they have not seen yet.\n\nA form can ask for the rooms, the bathrooms and photos, and an automation fills your own prices into a quote for you to check.\n\nHow many jobs did you price too low last month?",
+  "at": 1798036977,
+  "reel": "w261222q01-reel.mp4",
+  "reel_sheet": "w261222q01-reel-sheet.jpg",
+  "reel_s": 7.0,
+  "audio_id": "544713431841568",
+  "song": "bbox - Lofi Street",
+  "reel_fb": "w261222q01-reel-fb.mp4",
   "fb_music": "bright"
  }
 ]
