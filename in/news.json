@@ -1,5 +1,13 @@
 [
 {
+"url": "https://www.anthropic.com/research/tools-for-a-golden-library",
+"by": "Anthropic",
+"title": "Tools for building a golden library for all of mathematics",
+"at": "2026-12-23T20:45Z",
+"kind": "news",
+"text": "Tools for building a golden library for all of mathematics. 01 A shared body of definitions, theorems, and proofs In this guest post, David Jordan, a math professor and quantum topologist, describes an effort to formalize the current state of his field in Lean. The work, done in collaboration with Anthropic engineers, produced a toolkit for building, testing, and auditing high-quality formal mathematics at scale. The resulting repository covers the most important and active parts of quantum topology, including proofs of the cobordism hypothesis and geometric Langlands, which, until now, were almost entirely unrepresented in Lean. A shared body of definitions, theorems, and proofs Like many mathematicians, I\u2019ve watched the recent surge of AI-generated mathematics with a mix of awe and trepidation. My excitement over the progress it represents is tempered by concerns about the level of rigor, the lack of refereeing, and questions about originality, reusability, and comprehensibility. In what follows, I share how I think the use of AI to formalize mathematics, as spearheaded by community initiatives like Formal Commons and Tau Ceti , might help assuage these concerns and advance the field, as long as we address the ways that formalization can go awry. Formalization is the process of translating a mathematical proof from natural language into a programming language like Lean, so that a computer can formally check every step. Mathematicians and frontier labs alike are hopeful that as AI produces ever more mathematical writing, Lean will make it possible for AI to check itself for precision and completeness, while shoring up and unifying our foundations of mathematical knowledge. In September, Anthropic announced that Claude had formalized a well-known proof of Fermat\u2019s Last "
+},
+{
 "url": "https://openai.com/index/animating-worlds",
 "by": "OpenAI",
 "title": "Animating worlds",
@@ -203,16 +211,6 @@
 "text": "evolving.ai carried by the Instagram page evolving.ai (10473 likes): BREAKING: Anthropic just released Claude Opus 5.6 and Sonnet 5.6, overtaking OpenAI\u2019s GPT-6.3 Astra on several major benchmarks just days after its release.\n\nOpus 5.6 leads 10 of the 11 benchmarks in Anthropic\u2019s comparison and sets a new record of 65 on the Artificial Analysis Intelligence Index.\n\nEven at its lowest effort setting, Opus 5.6 beats every competing model tested on FrontierCode 2.0, while surpassing Claude Fable 5.2 in materials science at roughly a third of the cost.\n\nPerhaps even more impressive, Sonnet 5.6 now outperforms flagship models from both OpenAI and Google on two major "
 },
 {
-"url": "https://www.instagram.com/p/DhN5RM9gHuY/",
-"by": "evolving.ai",
-"title": "\ud83d\udea8\ud83e\udd2f JUST IN: OpenAI just unveiled an AI model that can design its own computer chips, control physical robots and improve other frontier AI m",
-"at": "2026-12-21T16:21:15+0000",
-"kind": "news",
-"radar": true,
-"viral": true,
-"text": "evolving.ai carried by the Instagram page evolving.ai (8023 likes): \ud83d\udea8\ud83e\udd2f JUST IN: OpenAI just unveiled an AI model that can design its own computer chips, control physical robots and improve other frontier AI models.\n\nCalled GPT-Ada, the model is already producing some absurd engineering results.\n\nIt designed a 64-bit CPU from scratch with five times the estimated throughput of a reference design, built a JavaScript engine with over 375,000 lines of code in just two days, and engineered an entire laptop, including its motherboard and cooling system.\n\nIts software optimizations could bring $100 million in hardware costs down to $28 million. It even increased the  "
-},
-{
 "url": "https://www.instagram.com/reel/DhOO6vlhRK-/",
 "by": "claudeai",
 "title": "Introducing Claude Opus 5.6 and Claude Sonnet 5.6, two much more intelligent models for coding, analysis, and design, with strong safeguards",
@@ -222,13 +220,23 @@
 "text": "claudeai carried by the Instagram page claudeai (67615 likes): Introducing Claude Opus 5.6 and Claude Sonnet 5.6, two much more intelligent models for coding, analysis, and design, with strong safeguards in high-risk areas.\n\nOpus 5.6 reads sources deeply and does more to check its work. It\u2019s also much better than Opus 5.5 at visual tasks, like reading dense charts, building simulations, and producing 3D models.\n\nSonnet 5.6 is more dependable than Sonnet 5.5 on high-volume work, and early testers have found its responses clearer and easier to read. It\u2019s the new default model on the Free plan, bringing near-frontier intelligence to all Claude accounts.\n\nBot "
 },
 {
+"url": "https://www.instagram.com/p/DhOh2sEoNlp/",
+"by": "claudeai",
+"title": "26 letters, one dinosaur, and a fictional neighborhood bakery. What will you make with Opus 5.6 and Sonnet 5.6?",
+"at": "2026-12-21T22:15:54+0000",
+"kind": "news",
+"radar": true,
+"viral": true,
+"text": "claudeai carried by the Instagram page claudeai (32390 likes): 26 letters, one dinosaur, and a fictional neighborhood bakery. What will you make with Opus 5.6 and Sonnet 5.6? "
+},
+{
 "url": "https://www.instagram.com/p/DhQihtBgOH4/",
 "by": "evolving.ai",
 "title": "\ud83e\udd2f Anthropic\u2019s Claude Opus 5.6 has only been released 24 hours ago, and some of the things people are already building with it are pretty inc",
 "at": "2026-12-22T17:00:15+0000",
 "kind": "news",
 "radar": true,
-"text": "evolving.ai carried by the Instagram page evolving.ai (23066 likes): \ud83e\udd2f Anthropic\u2019s Claude Opus 5.6 has only been released 24 hours ago, and some of the things people are already building with it are pretty incredible.\n\nFrom fully playable open-world games built in a matter of hours to bringing 12th-century Chinese paintings to life in 3D, we\u2019re starting to see just how far people can push Anthropic\u2019s latest model.\n\nOne developer spent just six hours creating a demolition simulator, with Claude writing a custom physics engine to calculate how more than 36,000 individual pieces break apart as a building collapses.\n\n\ud83c\udfae Here are some of the links to play:\n\nhttps://d "
+"text": "evolving.ai carried by the Instagram page evolving.ai (23421 likes): \ud83e\udd2f Anthropic\u2019s Claude Opus 5.6 has only been released 24 hours ago, and some of the things people are already building with it are pretty incredible.\n\nFrom fully playable open-world games built in a matter of hours to bringing 12th-century Chinese paintings to life in 3D, we\u2019re starting to see just how far people can push Anthropic\u2019s latest model.\n\nOne developer spent just six hours creating a demolition simulator, with Claude writing a custom physics engine to calculate how more than 36,000 individual pieces break apart as a building collapses.\n\n\ud83c\udfae Here are some of the links to play:\n\nhttps://d "
 },
 {
 "url": "https://www.instagram.com/p/DhQL9P8AH63/",
@@ -238,7 +246,7 @@
 "kind": "news",
 "radar": true,
 "viral": true,
-"text": "evolving.ai carried by the Instagram page evolving.ai (12679 likes): \ud83e\udd16\ud83d\udd13NVIDIA just open-sourced an AI agent that can take over a computer like a person, yet it never holds the passwords and never gets the final say.\n\nNOCA works through websites and desktop apps like you would, even when the software has no built-in way to automate it.\n\nThe AI runs in a locked sandbox, fixed rules decide which steps happen, each approval covers one exact action and a task only counts as done with recorded proof.\n\nIn NVIDIA\u2019s demos it booked a train trip and fixed a circuit board design, and NVIDIA reports 88.1% on OSWorld 1.0 and 44.4% on the harder 2.1 version.\n\nIt\u2019s an experim "
+"text": "evolving.ai carried by the Instagram page evolving.ai (12936 likes): \ud83e\udd16\ud83d\udd13NVIDIA just open-sourced an AI agent that can take over a computer like a person, yet it never holds the passwords and never gets the final say.\n\nNOCA works through websites and desktop apps like you would, even when the software has no built-in way to automate it.\n\nThe AI runs in a locked sandbox, fixed rules decide which steps happen, each approval covers one exact action and a task only counts as done with recorded proof.\n\nIn NVIDIA\u2019s demos it booked a train trip and fixed a circuit board design, and NVIDIA reports 88.1% on OSWorld 1.0 and 44.4% on the harder 2.1 version.\n\nIt\u2019s an experim "
 },
 {
 "url": "https://www.instagram.com/p/DhQl7mPkdU9/",
@@ -248,6 +256,6 @@
 "kind": "news",
 "radar": true,
 "viral": true,
-"text": "claudeai carried by the Instagram page claudeai (36606 likes): For the idea you couldn\u2019t stop thinking about this year. Usage now goes twice as far on eligible Pro, Max, Ultra and Team plans until Jan 3, 4pm PT, for accounts created before Dec 21, 10am PT. Most plans started before then also get one limit reset to use by Dec 24. \n\nLearn more at clau.de/2x-terms "
+"text": "claudeai carried by the Instagram page claudeai (37130 likes): For the idea you couldn\u2019t stop thinking about this year. Usage now goes twice as far on eligible Pro, Max, Ultra and Team plans until Jan 3, 4pm PT, for accounts created before Dec 21, 10am PT. Most plans started before then also get one limit reset to use by Dec 24. \n\nLearn more at clau.de/2x-terms "
 }
 ]
