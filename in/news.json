@@ -155,9 +155,9 @@
 "url": "https://github.com/n8n-io/n8n/releases/tag/v2",
 "by": "n8n",
 "title": "v2",
-"at": "2026-12-22T08:21:59Z",
+"at": "2026-12-23T09:27:45Z",
 "kind": "builder",
-"text": "n8n v2 published 2026-12-22. ## [2.50.18](https://github.com/n8n-io/n8n/compare/n8n@2.50.17...n8n@2.50.18) (2026-12-22) ### Bug Fixes * **core:** Read Azure Blob buffers with a single request ([#48363](https://github.com/n8n-io/n8n/issues/48363)) ([9fd2a50](https://github.com/n8n-io/n8n/commit/9fd2a500059f0e998bd879e46aee04c0cff8d4d5)) <!-- This is an auto-generated description by cubic. --> <a href=\"https://cubic.dev/pr/n8n-io/n8n/pull/48438?utm_source=github\" target=\"_blank\" rel=\"noopener noreferrer\" data-no-image-dialog=\"true\"><picture><source media=\"(prefers-color-scheme: dark)\" srcset=\"https://www.cubic.dev/buttons/review-in-cubic-dark.svg\"><source media=\"(prefers-color-scheme: light)\" srcset=\"https://www.cubic.dev/buttons/review-in-cubic-light.svg\"><img alt=\"View guided diff\" src=\"https://www.cubic.dev/buttons/review-in-cubic-light.svg\"></picture></a> <!-- End of auto-generated description by cubic. --> "
+"text": "n8n v2 published 2026-12-23. ## [2.50.19](https://github.com/n8n-io/n8n/compare/n8n@2.50.18...n8n@2.50.19) (2026-12-23) ### Bug Fixes * **Calendly Node:** Use PKCE for OAuth2 connections ([#48486](https://github.com/n8n-io/n8n/issues/48486)) ([49c61a9](https://github.com/n8n-io/n8n/commit/49c61a9abb0575d1f0f11c68bc3e9b19169cfe57)) * **core:** Show execution data when a sub-workflow uses a team project credential ([#48484](https://github.com/n8n-io/n8n/issues/48484)) ([45b51e3](https://github.com/n8n-io/n8n/commit/45b51e3214b0eaa4828cd589007c5f62c42dff67)) * **editor:** Hide Insights on Shared with you pages ([#48163](https://github.com/n8n-io/n8n/issues/48163)) ([3029c05](https://github.com/n8n-io/n8n/commit/3029c05093067cecce33a0e457ae66ff562e8b44)) * **editor:** Open the delete dialog for credential resolvers used by ([#48515](https://github.com/n8n-io/n8n/issues/48515)) ([8ae9490](https://github.com/n8n-io/n8n/commit/8ae9490bc60aeecd901e16841392a33eaf89fc93)) <!-- This is an auto-generated description by cubic. --> <a href=\"https://cubic.dev/pr/n8n-io/n8n/pull/48587?utm_source=github\" target=\"_blank\" rel=\"noopener noreferrer\" data-no-image-dialog=\"true\"><picture><source media=\"(prefers-color-scheme: dark)\" srcset=\"https://www.cubic.dev/buttons/review-in-cubic-dark.svg\"><source media=\"(prefers-color-scheme: light)\" srcset=\"https://www.cubic.dev/buttons/review-in-cubic-light.svg\"><img alt=\"View guided diff\" src=\"https://www.cubic.dev/buttons/review-in-cubic-light.svg\"></picture></a> <!-- End of auto-generated description by cubic. --> "
 },
 {
 "url": "https://github.com/openai/codex/releases/tag/rust-v0.180.0",
@@ -201,7 +201,7 @@
 "at": "2026-12-21T19:55:57+0000",
 "kind": "news",
 "radar": true,
-"text": "evolving.ai carried by the Instagram page evolving.ai (10419 likes): BREAKING: Anthropic just released Claude Opus 5.6 and Sonnet 5.6, overtaking OpenAI\u2019s GPT-6.3 Astra on several major benchmarks just days after its release.\n\nOpus 5.6 leads 10 of the 11 benchmarks in Anthropic\u2019s comparison and sets a new record of 65 on the Artificial Analysis Intelligence Index.\n\nEven at its lowest effort setting, Opus 5.6 beats every competing model tested on FrontierCode 2.0, while surpassing Claude Fable 5.2 in materials science at roughly a third of the cost.\n\nPerhaps even more impressive, Sonnet 5.6 now outperforms flagship models from both OpenAI and Google on two major "
+"text": "evolving.ai carried by the Instagram page evolving.ai (10444 likes): BREAKING: Anthropic just released Claude Opus 5.6 and Sonnet 5.6, overtaking OpenAI\u2019s GPT-6.3 Astra on several major benchmarks just days after its release.\n\nOpus 5.6 leads 10 of the 11 benchmarks in Anthropic\u2019s comparison and sets a new record of 65 on the Artificial Analysis Intelligence Index.\n\nEven at its lowest effort setting, Opus 5.6 beats every competing model tested on FrontierCode 2.0, while surpassing Claude Fable 5.2 in materials science at roughly a third of the cost.\n\nPerhaps even more impressive, Sonnet 5.6 now outperforms flagship models from both OpenAI and Google on two major "
 },
 {
 "url": "https://www.instagram.com/p/DhN5RM9gHuY/",
@@ -211,7 +211,7 @@
 "kind": "news",
 "radar": true,
 "viral": true,
-"text": "evolving.ai carried by the Instagram page evolving.ai (7947 likes): \ud83d\udea8\ud83e\udd2f JUST IN: OpenAI just unveiled an AI model that can design its own computer chips, control physical robots and improve other frontier AI models.\n\nCalled GPT-Ada, the model is already producing some absurd engineering results.\n\nIt designed a 64-bit CPU from scratch with five times the estimated throughput of a reference design, built a JavaScript engine with over 375,000 lines of code in just two days, and engineered an entire laptop, including its motherboard and cooling system.\n\nIts software optimizations could bring $100 million in hardware costs down to $28 million. It even increased the  "
+"text": "evolving.ai carried by the Instagram page evolving.ai (7986 likes): \ud83d\udea8\ud83e\udd2f JUST IN: OpenAI just unveiled an AI model that can design its own computer chips, control physical robots and improve other frontier AI models.\n\nCalled GPT-Ada, the model is already producing some absurd engineering results.\n\nIt designed a 64-bit CPU from scratch with five times the estimated throughput of a reference design, built a JavaScript engine with over 375,000 lines of code in just two days, and engineered an entire laptop, including its motherboard and cooling system.\n\nIts software optimizations could bring $100 million in hardware costs down to $28 million. It even increased the  "
 },
 {
 "url": "https://www.instagram.com/reel/DhOO6vlhRK-/",
@@ -220,7 +220,7 @@
 "at": "2026-12-21T19:37:32+0000",
 "kind": "news",
 "radar": true,
-"text": "claudeai carried by the Instagram page claudeai (67047 likes): Introducing Claude Opus 5.6 and Claude Sonnet 5.6, two much more intelligent models for coding, analysis, and design, with strong safeguards in high-risk areas.\n\nOpus 5.6 reads sources deeply and does more to check its work. It\u2019s also much better than Opus 5.5 at visual tasks, like reading dense charts, building simulations, and producing 3D models.\n\nSonnet 5.6 is more dependable than Sonnet 5.5 on high-volume work, and early testers have found its responses clearer and easier to read. It\u2019s the new default model on the Free plan, bringing near-frontier intelligence to all Claude accounts.\n\nBot "
+"text": "claudeai carried by the Instagram page claudeai (67188 likes): Introducing Claude Opus 5.6 and Claude Sonnet 5.6, two much more intelligent models for coding, analysis, and design, with strong safeguards in high-risk areas.\n\nOpus 5.6 reads sources deeply and does more to check its work. It\u2019s also much better than Opus 5.5 at visual tasks, like reading dense charts, building simulations, and producing 3D models.\n\nSonnet 5.6 is more dependable than Sonnet 5.5 on high-volume work, and early testers have found its responses clearer and easier to read. It\u2019s the new default model on the Free plan, bringing near-frontier intelligence to all Claude accounts.\n\nBot "
 },
 {
 "url": "https://www.instagram.com/reel/DhPiStAgRYm/",
@@ -230,7 +230,7 @@
 "kind": "news",
 "radar": true,
 "viral": true,
-"text": "evolving.ai carried by the Instagram page evolving.ai (22420 likes): Imagine showing this to an anime fan 10 years ago.\n\nthebluehorizon_ai used Higgsfield Kling 4.5 to create a three-minute anime crossover featuring around 50 iconic characters, all fighting over a single Dragon Ball.\n\nFrom Luffy going Gear 5 against the Beast Titan to Chainsaw Man fighting Ken Kaneki, the attention to detail makes this worth watching more than once. Even the ending loops perfectly back into the opening scene.\n\nAnime fans have spent decades debating what would happen if their favorite characters met. Now they can animate those encounters themselves.\n\nHow many characters did you  "
+"text": "evolving.ai carried by the Instagram page evolving.ai (23037 likes): Imagine showing this to an anime fan 10 years ago.\n\nthebluehorizon_ai used Higgsfield Kling 4.5 to create a three-minute anime crossover featuring around 50 iconic characters, all fighting over a single Dragon Ball.\n\nFrom Luffy going Gear 5 against the Beast Titan to Chainsaw Man fighting Ken Kaneki, the attention to detail makes this worth watching more than once. Even the ending loops perfectly back into the opening scene.\n\nAnime fans have spent decades debating what would happen if their favorite characters met. Now they can animate those encounters themselves.\n\nHow many characters did you  "
 },
 {
 "url": "https://www.instagram.com/p/DhQl7mPkdU9/",
@@ -240,6 +240,6 @@
 "kind": "news",
 "radar": true,
 "viral": true,
-"text": "claudeai carried by the Instagram page claudeai (30914 likes): For the idea you couldn\u2019t stop thinking about this year. Usage now goes twice as far on eligible Pro, Max, Ultra and Team plans until Jan 3, 4pm PT, for accounts created before Dec 21, 10am PT. Most plans started before then also get one limit reset to use by Dec 24. \n\nLearn more at clau.de/2x-terms "
+"text": "claudeai carried by the Instagram page claudeai (32705 likes): For the idea you couldn\u2019t stop thinking about this year. Usage now goes twice as far on eligible Pro, Max, Ultra and Team plans until Jan 3, 4pm PT, for accounts created before Dec 21, 10am PT. Most plans started before then also get one limit reset to use by Dec 24. \n\nLearn more at clau.de/2x-terms "
 }
 ]
