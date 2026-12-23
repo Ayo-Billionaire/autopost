@@ -2,12 +2,11 @@
 "on": true,
 "pool": {
 "opinion": 7,
-"story": 1,
-"fix": 1
+"story": 1
 },
-"pool_total": 9,
+"pool_total": 8,
 "booked": 14,
-"next": "2026-12-23T11:00:00Z",
+"next": "2026-12-23T15:00:00Z",
 "missed": [],
 "problems": [],
 "rejected": [
@@ -277,7 +276,6 @@
 "https://openai.com/index/meet-skydive"
 ],
 "recent": [
-"Google's Gemini API team posted on X that you can now move u",
 "Out of 258 public reviews of automation sellers, 13 said the",
 "When you put an example sentence inside your instructions to",
 "Have someone who knows the subject check AI written training",
@@ -427,6 +425,7 @@
 "Florists know the newsletter that was meant to go out every ",
 "Small business owners, your customer details belong in one p",
 "My client sells signs through a Shopify store, and their who",
+"Cleaning company owners keep asking each other what to charg",
 "Small business owners do not need more leads until every enq",
 "Owners should write down how a job is done before they hand ",
 "Owners worry an automatic reminder feels cold, but customers",
@@ -434,8 +433,7 @@
 "My client brings on new clients every month, and since March",
 "Small business owners are told automation is for big compani",
 "Before paying for an expensive CRM, a small business needs a",
-"Cleaning company owners keep asking each other what to charg",
 "Small business owners keep asking which app is best, but the"
 ],
-"at": "2026-12-23T10:24:41.000Z"
+"at": "2026-12-23T13:24:37.783Z"
 }
