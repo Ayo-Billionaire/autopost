@@ -1,22 +1,5 @@
 [
  {
-  "id": "w261125c19",
-  "lane": "builder",
-  "ok": true,
-  "why": [],
-  "size": 80,
-  "font": true,
-  "photo": 432,
-  "margin": 131,
-  "text": "When an AI coding agent tells you its git mistake cannot be undone, check before you believe it.\n\nA commit put on the main branch by mistake was moved back with a soft git reset, and nothing was lost.",
-  "at": 1796244165,
-  "reel": "w261125c19-reel.mp4",
-  "reel_sheet": "w261125c19-reel-sheet.jpg",
-  "reel_s": 7.0,
-  "audio_id": "458415298169476",
-  "song": "House of Waters - Standing"
- },
- {
   "id": "w261202a03",
   "lane": "news",
   "ok": true,
@@ -3135,5 +3118,24 @@
   "song": "Brian Withycombe - Listen To My Heart",
   "reel_fb": "w261223a01-reel-fb.mp4",
   "fb_music": "pulse"
+ },
+ {
+  "id": "w261223a06",
+  "lane": "fix",
+  "ok": true,
+  "why": [],
+  "size": 66,
+  "font": true,
+  "photo": 432,
+  "margin": 151,
+  "text": "Roofers get leads from quote websites, and each waits in the inbox until someone types it into the customer list.\n\nAn automation reads each lead email as it lands, adds the details to your customer list and tells the team at once.\n\nHow long does a new lead wait for a call?",
+  "at": 1798058562,
+  "reel": "w261223a06-reel.mp4",
+  "reel_sheet": "w261223a06-reel-sheet.jpg",
+  "reel_s": 7.0,
+  "audio_id": "437952925255755",
+  "song": "Last Jerónimo - House Of My Ancestors",
+  "reel_fb": "w261223a06-reel-fb.mp4",
+  "fb_music": "bright"
  }
 ]
