@@ -160,6 +160,14 @@
 "text": "n8n v2 published 2026-12-22. ## [2.50.18](https://github.com/n8n-io/n8n/compare/n8n@2.50.17...n8n@2.50.18) (2026-12-22) ### Bug Fixes * **core:** Read Azure Blob buffers with a single request ([#48363](https://github.com/n8n-io/n8n/issues/48363)) ([9fd2a50](https://github.com/n8n-io/n8n/commit/9fd2a500059f0e998bd879e46aee04c0cff8d4d5)) <!-- This is an auto-generated description by cubic. --> <a href=\"https://cubic.dev/pr/n8n-io/n8n/pull/48438?utm_source=github\" target=\"_blank\" rel=\"noopener noreferrer\" data-no-image-dialog=\"true\"><picture><source media=\"(prefers-color-scheme: dark)\" srcset=\"https://www.cubic.dev/buttons/review-in-cubic-dark.svg\"><source media=\"(prefers-color-scheme: light)\" srcset=\"https://www.cubic.dev/buttons/review-in-cubic-light.svg\"><img alt=\"View guided diff\" src=\"https://www.cubic.dev/buttons/review-in-cubic-light.svg\"></picture></a> <!-- End of auto-generated description by cubic. --> "
 },
 {
+"url": "https://github.com/openai/codex/releases/tag/rust-v0.180.0",
+"by": "OpenAI's Codex",
+"title": "0.180.0",
+"at": "2026-12-23T01:47:07Z",
+"kind": "builder",
+"text": "OpenAI's Codex rust-v0.180.0 published 2026-12-23. ## New Features - Set reasoning effort with `--effort` in `codex exec` and `codex review`. Local runs also support `--verbosity` and `--reasoning-summary`. (#68370, #68374, #68378) - Control service tier, approval reviewer, web search, and memory reads directly from local `codex exec` commands. (#68914, #68935, #68944, #68947) - Eligible `workspace-write` sessions now default to automatic approval review, while respecting explicit reviewer choices and managed policies. (#68884) - Codex can follow long-running MCP tasks to completion and display live progress in the TUI and `codex exec`. (#68372, #68972) - Start a new session, resume a thread by name or ID, or open settings while a turn is running. (#68939) - Open file links from either chat in split view, with local documents and media opening in their desktop apps and source locations staying in the sidebar. (#68566, #68986, #68987) ## Bug Fixes - Fixed `/export` silently omitting messages when conversation history was only partially loaded. (#68976) - Reopening a disconnected Cloud thread now avoids resending confirmed messages and preserves interrupted input for review. (#68767) - Automatic context compaction now accounts for incoming prompt text before starting a turn, reducing context overflows. (#68618) - Fixed Enter and Backspace not working correctly in external editors on Windows. (#68642) - Corrected right-to-left rendering for Markdown tables and prose containing inline hex colors. (#68760, #68908) - Fixed Linux sandbox permission enforcement across symlinks and bind mounts, and prevented concurrent sandbox runs from removing mount points still in use. (#68890, #68907) ## Documentation - Added configuration exa"
+},
+{
 "url": "https://www.youtube.com/watch?v=rULRmRt6UT0",
 "by": "OpenAI",
 "title": "GPT-6.3 Astra for Developers. Romain Huet, Head of Developer Experience at OpenAI, walks you through what\u2019s new in GPT-6.3 Astra and how to ",
@@ -187,25 +195,6 @@
 "text": "OpenAI posted on X (156567 likes): Introducing OpenAI Voyager. OpenAI Voyager is a new program giving companies and researchers access to the next major leaps in AI capabilities to solve longstanding problems and achieve previously impossible results.\n\nWe\u2019ll work alongside partners to develop new capabilities across fields ranging from chip design and software engineering to robotics and scientific discovery.\n\nThe first model available through Voyager is GPT- "
 },
 {
-"url": "https://www.instagram.com/reel/DhNrUQJMe8W/",
-"by": "evolving.ai",
-"title": "Imagine if Dune had been adapted by a Japanese anime studio.\n\nThis 42-second AI-generated short reimagines the final duel between Paul Atrei",
-"at": "2026-12-21T14:20:08+0000",
-"kind": "news",
-"radar": true,
-"viral": true,
-"text": "evolving.ai carried by the Instagram page evolving.ai (20506 likes): Imagine if Dune had been adapted by a Japanese anime studio.\n\nThis 42-second AI-generated short reimagines the final duel between Paul Atreides and Feyd-Rautha from Denis Villeneuve\u2019s Dune: Part Two, complete with Japanese voice acting, exaggerated fight choreography and the distinctive visual style of a dark fantasy anime.\n\nMade using Higgsfield Anime Studio, the scene offers a glimpse of what an entire animated adaptation of Frank Herbert\u2019s universe could look like.\n\nConsidering the original Dune novel was published in 1965 and its universe spans thousands of years, there is an incredible am "
-},
-{
-"url": "https://www.instagram.com/p/DhOR1vGgA9T/",
-"by": "evolving.ai",
-"title": "BREAKING: Anthropic just released Claude Opus 5.6 and Sonnet 5.6, overtaking OpenAI\u2019s GPT-6.3 Astra on several major benchmarks just days af",
-"at": "2026-12-21T19:55:57+0000",
-"kind": "news",
-"radar": true,
-"text": "evolving.ai carried by the Instagram page evolving.ai (10376 likes): BREAKING: Anthropic just released Claude Opus 5.6 and Sonnet 5.6, overtaking OpenAI\u2019s GPT-6.3 Astra on several major benchmarks just days after its release.\n\nOpus 5.6 leads 10 of the 11 benchmarks in Anthropic\u2019s comparison and sets a new record of 65 on the Artificial Analysis Intelligence Index.\n\nEven at its lowest effort setting, Opus 5.6 beats every competing model tested on FrontierCode 2.0, while surpassing Claude Fable 5.2 in materials science at roughly a third of the cost.\n\nPerhaps even more impressive, Sonnet 5.6 now outperforms flagship models from both OpenAI and Google on two major "
-},
-{
 "url": "https://www.instagram.com/p/DhN5RM9gHuY/",
 "by": "evolving.ai",
 "title": "\ud83d\udea8\ud83e\udd2f JUST IN: OpenAI just unveiled an AI model that can design its own computer chips, control physical robots and improve other frontier AI m",
@@ -213,7 +202,7 @@
 "kind": "news",
 "radar": true,
 "viral": true,
-"text": "evolving.ai carried by the Instagram page evolving.ai (7865 likes): \ud83d\udea8\ud83e\udd2f JUST IN: OpenAI just unveiled an AI model that can design its own computer chips, control physical robots and improve other frontier AI models.\n\nCalled GPT-Ada, the model is already producing some absurd engineering results.\n\nIt designed a 64-bit CPU from scratch with five times the estimated throughput of a reference design, built a JavaScript engine with over 375,000 lines of code in just two days, and engineered an entire laptop, including its motherboard and cooling system.\n\nIts software optimizations could bring $100 million in hardware costs down to $28 million. It even increased the  "
+"text": "evolving.ai carried by the Instagram page evolving.ai (7914 likes): \ud83d\udea8\ud83e\udd2f JUST IN: OpenAI just unveiled an AI model that can design its own computer chips, control physical robots and improve other frontier AI models.\n\nCalled GPT-Ada, the model is already producing some absurd engineering results.\n\nIt designed a 64-bit CPU from scratch with five times the estimated throughput of a reference design, built a JavaScript engine with over 375,000 lines of code in just two days, and engineered an entire laptop, including its motherboard and cooling system.\n\nIts software optimizations could bring $100 million in hardware costs down to $28 million. It even increased the  "
 },
 {
 "url": "https://www.instagram.com/reel/DhOO6vlhRK-/",
@@ -222,7 +211,26 @@
 "at": "2026-12-21T19:37:32+0000",
 "kind": "news",
 "radar": true,
-"text": "claudeai carried by the Instagram page claudeai (66663 likes): Introducing Claude Opus 5.6 and Claude Sonnet 5.6, two much more intelligent models for coding, analysis, and design, with strong safeguards in high-risk areas.\n\nOpus 5.6 reads sources deeply and does more to check its work. It\u2019s also much better than Opus 5.5 at visual tasks, like reading dense charts, building simulations, and producing 3D models.\n\nSonnet 5.6 is more dependable than Sonnet 5.5 on high-volume work, and early testers have found its responses clearer and easier to read. It\u2019s the new default model on the Free plan, bringing near-frontier intelligence to all Claude accounts.\n\nBot "
+"text": "claudeai carried by the Instagram page claudeai (66860 likes): Introducing Claude Opus 5.6 and Claude Sonnet 5.6, two much more intelligent models for coding, analysis, and design, with strong safeguards in high-risk areas.\n\nOpus 5.6 reads sources deeply and does more to check its work. It\u2019s also much better than Opus 5.5 at visual tasks, like reading dense charts, building simulations, and producing 3D models.\n\nSonnet 5.6 is more dependable than Sonnet 5.5 on high-volume work, and early testers have found its responses clearer and easier to read. It\u2019s the new default model on the Free plan, bringing near-frontier intelligence to all Claude accounts.\n\nBot "
+},
+{
+"url": "https://www.instagram.com/reel/DhPiStAgRYm/",
+"by": "evolving.ai",
+"title": "Imagine showing this to an anime fan 10 years ago.\n\nthebluehorizon_ai used Higgsfield Kling 4.5 to create a three-minute anime crossover fea",
+"at": "2026-12-22T07:40:13+0000",
+"kind": "news",
+"radar": true,
+"viral": true,
+"text": "evolving.ai carried by the Instagram page evolving.ai (21207 likes): Imagine showing this to an anime fan 10 years ago.\n\nthebluehorizon_ai used Higgsfield Kling 4.5 to create a three-minute anime crossover featuring around 50 iconic characters, all fighting over a single Dragon Ball.\n\nFrom Luffy going Gear 5 against the Beast Titan to Chainsaw Man fighting Ken Kaneki, the attention to detail makes this worth watching more than once. Even the ending loops perfectly back into the opening scene.\n\nAnime fans have spent decades debating what would happen if their favorite characters met. Now they can animate those encounters themselves.\n\nHow many characters did you  "
+},
+{
+"url": "https://www.instagram.com/p/DhQihtBgOH4/",
+"by": "evolving.ai",
+"title": "\ud83e\udd2f Anthropic\u2019s Claude Opus 5.6 has only been released 24 hours ago, and some of the things people are already building with it are pretty inc",
+"at": "2026-12-22T17:00:15+0000",
+"kind": "news",
+"radar": true,
+"text": "evolving.ai carried by the Instagram page evolving.ai (17546 likes): \ud83e\udd2f Anthropic\u2019s Claude Opus 5.6 has only been released 24 hours ago, and some of the things people are already building with it are pretty incredible.\n\nFrom fully playable open-world games built in a matter of hours to bringing 12th-century Chinese paintings to life in 3D, we\u2019re starting to see just how far people can push Anthropic\u2019s latest model.\n\nOne developer spent just six hours creating a demolition simulator, with Claude writing a custom physics engine to calculate how more than 36,000 individual pieces break apart as a building collapses.\n\n\ud83c\udfae Here are some of the links to play:\n\nhttps://d "
 },
 {
 "url": "https://www.instagram.com/p/DhQl7mPkdU9/",
@@ -232,6 +240,6 @@
 "kind": "news",
 "radar": true,
 "viral": true,
-"text": "claudeai carried by the Instagram page claudeai (25956 likes): For the idea you couldn\u2019t stop thinking about this year. Usage now goes twice as far on eligible Pro, Max, Ultra and Team plans until Jan 3, 4pm PT, for accounts created before Dec 21, 10am PT. Most plans started before then also get one limit reset to use by Dec 24. \n\nLearn more at clau.de/2x-terms "
+"text": "claudeai carried by the Instagram page claudeai (28842 likes): For the idea you couldn\u2019t stop thinking about this year. Usage now goes twice as far on eligible Pro, Max, Ultra and Team plans until Jan 3, 4pm PT, for accounts created before Dec 21, 10am PT. Most plans started before then also get one limit reset to use by Dec 24. \n\nLearn more at clau.de/2x-terms "
 }
 ]

@@ -1,13 +1,13 @@
 {
 "on": true,
 "pool": {
-"opinion": 8,
+"opinion": 7,
 "story": 2,
 "fix": 1
 },
-"pool_total": 11,
+"pool_total": 10,
 "booked": 14,
-"next": "2026-12-23T03:00:00Z",
+"next": "2026-12-23T07:00:00Z",
 "missed": [],
 "problems": [],
 "rejected": [
@@ -277,7 +277,6 @@
 "https://openai.com/index/meet-skydive"
 ],
 "recent": [
-"Google AI posted on X that Gemini 4 Neon is now rolling out ",
 "Advice an AI gave you about a customer goes out of date the ",
 "Google's Gemini API team posted on X that you can now move u",
 "Out of 258 public reviews of automation sellers, 13 said the",
@@ -439,5 +438,5 @@
 "Cleaning company owners keep asking each other what to charg",
 "Small business owners keep asking which app is best, but the"
 ],
-"at": "2026-12-23T01:24:32.686Z"
+"at": "2026-12-23T04:24:43.048Z"
 }
