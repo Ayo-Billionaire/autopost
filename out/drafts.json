@@ -1,69 +1,5 @@
 [
  {
-  "id": "w261210a16",
-  "lane": "builder",
-  "seed": "N26121015",
-  "text": "After an AI assistant builds a project board for you, read back every column and automation it made.\n\nOne build had the same column twice and automations nobody asked for, and they were only found a day later.",
-  "means": "Treat anything an AI set up as unchecked until you have inspected each part it created yourself.",
-  "at": "2026-12-10T04:47:00Z"
- },
- {
-  "id": "w261210a17",
-  "lane": "buyers",
-  "seed": "R26121004",
-  "text": "Out of 258 public reviews of automation sellers, 13 said the work came out exactly as they asked or needed, and all 13 gave 5 out of 5.\n\nSo write down what the finished automation must do before you hire anyone, because that list is what you will judge the work against.",
-  "means": "Buyers who are clear about requirements end up happiest, so prepare a written description of the result before hiring a builder.",
-  "at": "2026-12-10T04:47:00Z"
- },
- {
-  "id": "w261210b01",
-  "lane": "news",
-  "url": "https://x.com/OpenAI/status/2130769873542205743",
-  "text": "OpenAI posted on X that it has published a full technical report on the energy and water used to answer a typical ChatGPT or Codex question.\n\nSo when someone quotes you a scary figure about AI and water, you can now check it against the company's own numbers.",
-  "means": "There is now an official study of what one AI answer costs in power and water, useful when staff or customers raise the worry.",
-  "at": "2026-12-10T17:05:00Z"
- },
- {
-  "id": "w261211a01",
-  "lane": "news",
-  "url": "https://deepmind.google/blog/introducing-gemini-transcribe-live-1-and-gemini-transcribe-1/",
-  "text": "Google has released two models that turn speech into text, Gemini Transcribe Live 1 for live calls and Gemini Transcribe 1 for recordings.\n\nDevelopers can use them today in the Gemini API and add up to 1,000 of their own terms, such as product names, so they are spelled right.",
-  "means": "Anyone building a phone agent or meeting notes tool can now get cleaner written records of calls, including the unusual words their business uses.",
-  "at": "2026-12-11T04:42:19Z"
- },
- {
-  "id": "w261211a02",
-  "lane": "news",
-  "url": "https://x.com/claudeai/status/2131090969177334183",
-  "text": "Claude Duet, an agent that checks your connected email and calendar and picks up tasks without being asked, is out of research preview, Anthropic's Claude account posted on X.\n\nIt is included in the Pro, Max, Ultra and Team plans in more than 150 countries, with no waitlist.",
-  "means": "Owners on those Claude plans can now let an assistant watch their inbox and diary and start on routine work before they ask.",
-  "at": "2026-12-11T04:42:19Z"
- },
- {
-  "id": "w261211a03",
-  "lane": "news",
-  "url": "https://x.com/claudeai/status/2130738235211129256",
-  "text": "Explore, a new page for finding the artifacts people share in Claude and making your own version of them, is now in beta on web and desktop, Claude posted on X.\n\nCompanies on Team and Enterprise plans get their own Explore page, and anyone can browse the public one.",
-  "means": "Instead of building every Claude page from nothing, you can copy something another person already made and adapt it for your business.",
-  "at": "2026-12-11T04:42:19Z"
- },
- {
-  "id": "w261211a04",
-  "lane": "news",
-  "url": "https://github.com/openai/codex/releases/tag/rust-v0.177.0",
-  "text": "OpenAI's Codex 0.177.0 lets you switch between conversations, side chats and Command Center tasks without losing the live output or what you had typed.\n\nSo you can check on a long running task and come back to your work exactly where you left it.",
-  "means": "People coding with Codex can now jump between several jobs at once without the screen resetting each time they move.",
-  "at": "2026-12-11T04:42:19Z"
- },
- {
-  "id": "w261211a05",
-  "lane": "news",
-  "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.345",
-  "text": "Claude Code 2.1.345 lets you resume a workflow of agents that failed or that you stopped, by pressing p in the /workflows menu.\n\nAgents that had already finished do not run again, so only the unfinished part of the job is repeated.",
-  "means": "When a multi agent job breaks half way in Claude Code, restart it from the break instead of running everything from the beginning.",
-  "at": "2026-12-11T04:42:19Z"
- },
- {
   "id": "w261211a06",
   "lane": "news",
   "url": "https://blog.google/products-and-platforms/products/search/search-live-visual-responses-gemini-4-live/",
@@ -1644,5 +1580,77 @@
   "long": "Ask a group of small business owners which app to use for bookings, hours or the books, and you will get a different answer from each of them.\n\nMost of those answers will be good apps, which is why the list never helps you choose.\n\nWhat matters more is whether the app passes its information to the others you already use.\n\nIf a booking does not reach your calendar, or an invoice does not reach your accounts, somebody has to type it in again, and that is usually you at night.\n\nSo before you look at the price, write down the apps you already pay for and check that the new one works with each of them.\n\nA cheap app that works with nothing else you use costs you more in evenings than it saves you in money.",
   "means": "Choose software by whether it shares information with the tools already in use, because otherwise someone retypes everything, and only then look at what it costs.",
   "at": "2026-12-22T10:32:28Z"
+ },
+ {
+  "id": "w261223a01",
+  "lane": "pain",
+  "pain": "P11",
+  "text": "Plumbers lose work while lying under a sink with the phone buzzing in their back pocket.\n\nThe call goes to voicemail, and by the time you dry your hands and ring back, they have booked the next plumber.\n\nHow many missed calls did you return too late last week?",
+  "long": "Plumbers lose work while they are lying under someone's sink with the phone buzzing in their back pocket.\n\nYou cannot answer with both hands holding a pipe, so the call goes to voicemail.\n\nA caller with water coming through the ceiling does not wait for you, they ring the next plumber on the list.\n\nBy the time you dry your hands and ring back, the job has gone to whoever picked up.\n\nAfter hours it is worse, because the evening calls sit in voicemail until the morning.\n\nHow many missed calls did you return too late last week?",
+  "means": "Calls you miss while working, or after hours, turn into jobs for someone else, and an AI receptionist could answer and book them instead.",
+  "at": "2026-12-23T16:47:35Z"
+ },
+ {
+  "id": "w261223a02",
+  "lane": "pain",
+  "pain": "P05",
+  "text": "New enquiries reach window cleaners while they are up a ladder, so the quote link waits until the round is done.\n\nBy the evening the customer has already said yes to whoever sent a price first.\n\nHow long after an enquiry does your quote go out?",
+  "long": "New enquiries reach window cleaners while they are up a ladder, so the quote link waits until the round is done.\n\nYou mean to send it at lunch, but lunch is a sandwich in the van between two streets.\n\nBy the time you sit down in the evening, the customer has already said yes to whoever sent a price first.\n\nThe enquiry was yours, and the work still went to someone else.\n\nHow long after an enquiry does your quote go out?",
+  "means": "A slow quote loses the job, and sending the quote link by text the moment an enquiry arrives would keep it.",
+  "at": "2026-12-23T16:47:35Z"
+ },
+ {
+  "id": "w261223a03",
+  "lane": "pain",
+  "pain": "P10",
+  "text": "For bakery owners, month end means digging the flour, packaging and electricity invoices out of one crowded inbox.\n\nEach came on a different day from a different sender, and the bookkeeper wants them all by Friday.\n\nHow many hours went on finding supplier invoices last month?",
+  "long": "For bakery owners, month end means digging the flour, packaging and electricity invoices out of one crowded inbox.\n\nEach came on a different day from a different sender, mixed in with orders, newsletters and delivery updates.\n\nOne came as an attachment, and another only as a link you have to log in to see.\n\nThe bookkeeper wants every one of them by Friday, so the search happens at night after the ovens are cleaned.\n\nHow many hours went on finding supplier invoices last month?",
+  "means": "Owners lose evenings searching email for bills, when each invoice could be saved to one folder the day it arrives.",
+  "at": "2026-12-23T16:47:35Z"
+ },
+ {
+  "id": "w261223a04",
+  "lane": "pain",
+  "pain": "P13",
+  "text": "Handmade sellers with an online shop can see the baskets people left behind, but nobody has time to write to each shopper.\n\nSo the earrings sit there for a week, and the person who nearly bought them forgets your shop.\n\nHow many shoppers left a full basket this week?",
+  "long": "Handmade sellers with an online shop can see the baskets people left behind, but nobody has time to write to each shopper.\n\nSomeone picked the earrings, chose the gift box and stopped at the payment page.\n\nMaybe the phone rang or the bus came, and nothing ever reminded them to finish.\n\nA week later they have forgotten your shop's name, and the earrings are still waiting in a basket nobody will come back to.\n\nHow many shoppers left a full basket this week?",
+  "means": "Shoppers who nearly paid drift away because nobody follows up, and a message sent with their basket would bring some back.",
+  "at": "2026-12-23T16:47:35Z"
+ },
+ {
+  "id": "w261223a05",
+  "lane": "pain",
+  "pain": "P16",
+  "text": "Florists sell anniversary flowers to the same customers every year, and nobody reminds them when the date comes round.\n\nThe date is in last year's order, but a busy week passes and the customer buys supermarket flowers.\n\nHow many of last year's anniversary orders came back?",
+  "long": "Florists sell anniversary flowers to the same customers every year, and nobody reminds them when the date comes round.\n\nThe date is right there in last year's order, along with what they bought and the message on the card.\n\nA short note a week before would put your shop in their head first, but in a busy week nobody remembers to send it.\n\nSo the customer grabs supermarket flowers on the way home, and the order you could have taken goes elsewhere.\n\nHow many of last year's anniversary orders came back?",
+  "means": "Repeat orders slip away when reminders depend on memory, and a reminder sent from the saved date would go out on the right day.",
+  "at": "2026-12-23T16:47:35Z"
+ },
+ {
+  "id": "w261223a06",
+  "lane": "fix",
+  "pain": "P01",
+  "text": "Roofers get leads from quote websites, and each waits in the inbox until someone types it into the customer list.\n\nAn automation reads each lead email as it lands, adds the details to your customer list and tells the team at once.\n\nHow long does a new lead wait for a call?",
+  "long": "Roofers get leads from quote websites all day, and each one waits in the inbox until someone types it into the customer list.\n\nOn a busy day that typing happens at night, so a lead that came in at breakfast gets its first call the next morning.\n\nAn automation reads each lead email the moment it lands and pulls out the name, number, address and the job they want.\n\nIt adds them to your customer list and tells the team straight away, so someone can ring back from the roof.\n\nNobody copies anything, and no lead waits for the evening.\n\nHow long does a new lead wait for a call?",
+  "means": "Leads from quote sites can go into your customer records by themselves with an alert to the team, so calls back happen the same hour.",
+  "at": "2026-12-23T16:47:35Z"
+ },
+ {
+  "id": "w261223a07",
+  "lane": "fix",
+  "pain": "P06",
+  "text": "Letting agents share one inbox, so a tenant's email about a broken boiler sits while everyone thinks someone replied.\n\nAn automation tracks each email, shows you the open ones each morning, and marks them done once answered.\n\nHow many tenant emails waited over a day last week?",
+  "long": "Letting agents share one inbox, so a tenant's email about a broken boiler sits while everyone thinks someone replied.\n\nA few days later the tenant emails again, angrier, and now the landlord has heard about it too.\n\nAn automation keeps track of every email from the moment it lands in the shared inbox.\n\nEach morning it reminds you which emails are still open, and once one is answered it is marked done.\n\nNobody has to guess any more, because the list of what is waiting is in front of you before the kettle boils.\n\nHow many tenant emails waited over a day last week?",
+  "means": "A shared inbox stops losing emails when each one is tracked and the open ones are listed for you every morning.",
+  "at": "2026-12-23T16:47:35Z"
+ },
+ {
+  "id": "w261223a08",
+  "lane": "fix",
+  "pain": "P18",
+  "text": "Nail techs take bookings by Instagram message and text, then copy each one into the diary between clients.\n\nWith an automation, each booking lands in your calendar by itself and the client gets a reminder before they come in.\n\nHow many clients forgot their appointment last month?",
+  "long": "Nail techs take bookings by Instagram message and text, then copy each one into the diary between clients.\n\nIt gets done in a rush with someone waiting in the chair, so now and then a time goes in wrong or not at all.\n\nAnd because nobody has time to send reminders, some clients simply forget and the chair sits empty.\n\nWith an automation, each booking lands in your calendar by itself as soon as it is agreed.\n\nThe client then gets a reminder before they are due in, without you writing a word.\n\nHow many clients forgot their appointment last month?",
+  "means": "Bookings that arrive by message can go into the calendar on their own, with a reminder sent, so fewer clients forget.",
+  "at": "2026-12-23T16:47:35Z"
  }
 ]
