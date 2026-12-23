@@ -144,22 +144,6 @@
 "text": "The next generation of game development. OpenAI December 21, 2026 The next generation of game development Share The time and cost of building a game often determine which ideas get explored and which features get developed. With our latest AI models, game developers can test more ideas in less time, take on more ambitious projects, and spend more time refining what makes a game fun to play. Through OpenAI Voyager \u2060 , we\u2019re giving select companies and research organizations earlier access to our most advanced AI capabilities. The first model we are making available through the Voyager program, GPT\u2011Ada, can create increasingly realistic, fully editable 3D worlds. They can handle much of the technical work involved in building those worlds while giving artists precise control over everything from the way a character moves to how light falls across a room. To explore what these capabilities could mean for game developers and animation studios, we used GPT\u2011Ada to build two games. Alongside filmmakers at Native Foreign \u2060 (opens in a new window) and Amersia \u2060 (opens in a new window) , we turned the world of their upcoming animated film CRITTERZ into a playable game. Using footage and concept art from the production, GPT\u2011Ada recreated the film\u2019s characters and environments and animated them in new situations. At OpenAI, a small team built an original game from scratch in Unreal Engine \u2060 (opens in a new window) , drawing on what we learned from experts at Epic Games. With GPT\u2011Ada, the team tested dozens of prototypes and created a world in which players could break apart hundreds of individually modeled objects. For game studios, faster prototyping gives developers greater creative freedom to explore ideas in parallel. For filmmakers, it could make it practical to develop a game"
 },
 {
-"url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
-"by": "Anthropic",
-"title": "Expanding our safeguards on AI research",
-"at": "2026-12-19T01:45Z",
-"kind": "news",
-"text": "Expanding our safeguards on AI research. Related articles Measuring tactical intelligence targeting and conventional weapons capabilities of AI models View more By Sam McCandlish, Co-Founder and Responsible Scaling Officer Overview We\u2019re expanding safeguards on the use of Claude for AI research. Starting with our next Opus model, we will block research on pretraining, the first stage of building large language models (LLMs). Since launching Claude Fable 5.2, we\u2019ve also made targeted changes to how we train publicly released models, in order to slow how quickly each new model improves at LLM research and development. Both measures are designed to keep these models from advancing substantially beyond the capabilities of Claude Opus 5.5 in this area. We aren\u2019t blocking all AI research. Coding and machine-learning work on models other than LLMs (e.g., financial models, recommendation systems, or fraud prevention tools) aren\u2019t targeted. But the blocks won\u2019t be perfect and may flag some work we didn\u2019t mean to block, especially work related to LLM training. Any blocks will be visible to the user, and when they\u2019re applied, users can continue blocked work on an earlier Claude model. AI is becoming better at finding algorithms that make AI more powerful. When such algorithms are discovered, they\u2019re hard to keep under wraps. I don\u2019t want Claude to help build dangerous models without safeguards, or to feed an intelligence explosion that humans can\u2019t control. I also don\u2019t want Claude to help authoritarian governments such as China\u2019s close the gap with democracies. We don\u2019t train Claude to sabotage work, hide its abilities, or mislead people. Some people suspect otherwise, and that\u2019s partly our fault: in June, we launched a safeguard that weakened Claude\u2019s responses without telling u"
-},
-{
-"url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
-"by": "Anthropic",
-"title": "Expanding our safeguards on AI research",
-"at": "2026-12-19T01:45Z",
-"kind": "news",
-"text": "Expanding our safeguards on AI research. Related articles Measuring tactical intelligence targeting and conventional weapons capabilities of AI models View more By Sam McCandlish, Co-Founder and Responsible Scaling Officer Overview We\u2019re expanding safeguards on the use of Claude for AI research. Starting with our next Opus model, we will block research on pretraining, the first stage of building large language models (LLMs). Since launching Claude Fable 5.2, we\u2019ve also made targeted changes to how we train publicly released models, in order to slow how quickly each new model improves at LLM research and development. Both measures are designed to keep these models from advancing substantially beyond the capabilities of Claude Opus 5.5 in this area. We aren\u2019t blocking all AI research. Coding and machine-learning work on models other than LLMs (e.g., financial models, recommendation systems, or fraud prevention tools) aren\u2019t targeted. But the blocks won\u2019t be perfect and may flag some work we didn\u2019t mean to block, especially work related to LLM training. Any blocks will be visible to the user, and when they\u2019re applied, users can continue blocked work on an earlier Claude model. AI is becoming better at finding algorithms that make AI more powerful. When such algorithms are discovered, they\u2019re hard to keep under wraps. I don\u2019t want Claude to help build dangerous models without safeguards, or to feed an intelligence explosion that humans can\u2019t control. I also don\u2019t want Claude to help authoritarian governments such as China\u2019s close the gap with democracies. We don\u2019t train Claude to sabotage work, hide its abilities, or mislead people. Some people suspect otherwise, and that\u2019s partly our fault: in June, we launched a safeguard that weakened Claude\u2019s responses without telling u"
-},
-{
 "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.354",
 "by": "Claude Code",
 "title": "v2.1.354",
@@ -174,15 +158,6 @@
 "at": "2026-12-22T08:21:59Z",
 "kind": "builder",
 "text": "n8n v2 published 2026-12-22. ## [2.50.18](https://github.com/n8n-io/n8n/compare/n8n@2.50.17...n8n@2.50.18) (2026-12-22) ### Bug Fixes * **core:** Read Azure Blob buffers with a single request ([#48363](https://github.com/n8n-io/n8n/issues/48363)) ([9fd2a50](https://github.com/n8n-io/n8n/commit/9fd2a500059f0e998bd879e46aee04c0cff8d4d5)) <!-- This is an auto-generated description by cubic. --> <a href=\"https://cubic.dev/pr/n8n-io/n8n/pull/48438?utm_source=github\" target=\"_blank\" rel=\"noopener noreferrer\" data-no-image-dialog=\"true\"><picture><source media=\"(prefers-color-scheme: dark)\" srcset=\"https://www.cubic.dev/buttons/review-in-cubic-dark.svg\"><source media=\"(prefers-color-scheme: light)\" srcset=\"https://www.cubic.dev/buttons/review-in-cubic-light.svg\"><img alt=\"View guided diff\" src=\"https://www.cubic.dev/buttons/review-in-cubic-light.svg\"></picture></a> <!-- End of auto-generated description by cubic. --> "
-},
-{
-"url": "https://x.com/GoogleAI/status/2134004771342168358",
-"by": "Google AI",
-"title": "We\u2019ve been busy \ud83d\udea2\ud83d\udea2\ud83d\udea2 Check out the recap \u2193\n\n\u2014 Gemini Helium: our latest model in the Gemini family, bringing best-in-class intelligence with ",
-"at": "Fri Dec 18 19:16:00 +0000 2026",
-"kind": "news",
-"radar": true,
-"text": "Google AI posted on X (670 likes): We\u2019ve been busy \ud83d\udea2\ud83d\udea2\ud83d\udea2 Check out the recap \u2193\n\n\u2014 Gemini Helium: our latest model in the Gemini family, bringing best-in-class intelligence with speed and efficiency for high-volume workloads, parallel subagents, and complex everyday tasks \n\n\u2014 Gemini Titanium: our most advanced dedicated frontier cybersecurity model, built for the hardest dual-use and defensive security tasks \n\n\u2014 Gemini Decision 2: our latest decision model, improves native multimodal and long-context accuracy, and runs faster than Gemini Decision 1 \n\n\u2014 Gemini Live 1 + Live Duplex 1: our first full-duplex model that can see, listen, and talk all at the same time, and Gemini Live 1, our upgraded voice experience for everyday use and production voice agents \n\n\u2014 Lyria 4: our newest music model built to work alongside you like a collaborator in the studio \n\n\u2014 EmbeddingGemma for BioMedicine: our new open, lightweight multimodal embedding model built on @GoogleGemma 4 for health AI developers and researchers \n\n\u2014 Immersive Audio Overviews from @Gemini_Notebook: our new beta format that lets you add music and sound effects, customize up to 10 hosts and their roles, and choose or create your own show format @GoogleAI replied: \"We\u2019ve been busy \ud83d\udea2\ud83d\udea2\ud83d\udea2 Check out the recap \u2193\n\n\u2014 Gemini Helium: our latest model in the Gemini family, bringing best-in-class intelligence with speed and efficiency for high-volume workloads, parallel subagents, and complex everyday tasks \n\n\u2014 Gemini Titanium: our most advanced dedica\" @PocketMGenius replied: \"Lyria 4 caught my eye . As an indie dev making a brain game, a calm focus soundtrack would be a dream. Can't wait to try it!\""
 },
 {
 "url": "https://www.youtube.com/watch?v=rULRmRt6UT0",
@@ -203,16 +178,6 @@
 "text": "OpenAI posted on X (47937 likes): Introducing Skydive. Skydive lets you and ChatGPT work together on your computer in real time. ChatGPT can get started while you\u2019re still talking, and you can change direction at any point.\n\nWatch Cova and Jason use Skydive to caption sign language, play games, and edit the video you\u2019re watching.\n\n00:00 Choosing the opening take\n00:40 How Skydive works\n01:10 Captioning sign language\n01:45 Playing games\n01:56 Editing t "
 },
 {
-"url": "https://www.instagram.com/reel/DhL68AWsqCC/",
-"by": "evolving.ai",
-"title": "Jesus vs. Naruto has absolutely no business being this good.\n\nCreated by camara.mp4 using Kling 4.5, this 72-second anime short puts Jesus u",
-"at": "2026-12-20T22:00:20+0000",
-"kind": "news",
-"radar": true,
-"viral": true,
-"text": "evolving.ai carried by the Instagram page evolving.ai (56237 likes): Jesus vs. Naruto has absolutely no business being this good.\n\nCreated by camara.mp4 using Kling 4.5, this 72-second anime short puts Jesus up against Naruto at the Valley of the End.\n\nThe fight choreography, Nine-Tails transformation and animation are absurdly good, but it\u2019s the ending that makes this short so powerful. The creator understood Naruto\u2019s character well enough to bring the entire fight back to the loneliness that defined his childhood.\n\nThe fact that individual creators can now produce anime of this quality and tell stories that would otherwise never exist is wild.\n\n\ud83c\udfa5: camara.mp4 "
-},
-{
 "url": "https://www.youtube.com/watch?v=k6k-l4MAPCg",
 "by": "OpenAI",
 "title": "Introducing OpenAI Voyager. OpenAI Voyager is a new program giving companies and researchers access to the next major leaps in AI capabiliti",
@@ -222,6 +187,25 @@
 "text": "OpenAI posted on X (156567 likes): Introducing OpenAI Voyager. OpenAI Voyager is a new program giving companies and researchers access to the next major leaps in AI capabilities to solve longstanding problems and achieve previously impossible results.\n\nWe\u2019ll work alongside partners to develop new capabilities across fields ranging from chip design and software engineering to robotics and scientific discovery.\n\nThe first model available through Voyager is GPT- "
 },
 {
+"url": "https://www.instagram.com/reel/DhNrUQJMe8W/",
+"by": "evolving.ai",
+"title": "Imagine if Dune had been adapted by a Japanese anime studio.\n\nThis 42-second AI-generated short reimagines the final duel between Paul Atrei",
+"at": "2026-12-21T14:20:08+0000",
+"kind": "news",
+"radar": true,
+"viral": true,
+"text": "evolving.ai carried by the Instagram page evolving.ai (20506 likes): Imagine if Dune had been adapted by a Japanese anime studio.\n\nThis 42-second AI-generated short reimagines the final duel between Paul Atreides and Feyd-Rautha from Denis Villeneuve\u2019s Dune: Part Two, complete with Japanese voice acting, exaggerated fight choreography and the distinctive visual style of a dark fantasy anime.\n\nMade using Higgsfield Anime Studio, the scene offers a glimpse of what an entire animated adaptation of Frank Herbert\u2019s universe could look like.\n\nConsidering the original Dune novel was published in 1965 and its universe spans thousands of years, there is an incredible am "
+},
+{
+"url": "https://www.instagram.com/p/DhOR1vGgA9T/",
+"by": "evolving.ai",
+"title": "BREAKING: Anthropic just released Claude Opus 5.6 and Sonnet 5.6, overtaking OpenAI\u2019s GPT-6.3 Astra on several major benchmarks just days af",
+"at": "2026-12-21T19:55:57+0000",
+"kind": "news",
+"radar": true,
+"text": "evolving.ai carried by the Instagram page evolving.ai (10376 likes): BREAKING: Anthropic just released Claude Opus 5.6 and Sonnet 5.6, overtaking OpenAI\u2019s GPT-6.3 Astra on several major benchmarks just days after its release.\n\nOpus 5.6 leads 10 of the 11 benchmarks in Anthropic\u2019s comparison and sets a new record of 65 on the Artificial Analysis Intelligence Index.\n\nEven at its lowest effort setting, Opus 5.6 beats every competing model tested on FrontierCode 2.0, while surpassing Claude Fable 5.2 in materials science at roughly a third of the cost.\n\nPerhaps even more impressive, Sonnet 5.6 now outperforms flagship models from both OpenAI and Google on two major "
+},
+{
 "url": "https://www.instagram.com/p/DhN5RM9gHuY/",
 "by": "evolving.ai",
 "title": "\ud83d\udea8\ud83e\udd2f JUST IN: OpenAI just unveiled an AI model that can design its own computer chips, control physical robots and improve other frontier AI m",
@@ -229,7 +213,7 @@
 "kind": "news",
 "radar": true,
 "viral": true,
-"text": "evolving.ai carried by the Instagram page evolving.ai (7830 likes): \ud83d\udea8\ud83e\udd2f JUST IN: OpenAI just unveiled an AI model that can design its own computer chips, control physical robots and improve other frontier AI models.\n\nCalled GPT-Ada, the model is already producing some absurd engineering results.\n\nIt designed a 64-bit CPU from scratch with five times the estimated throughput of a reference design, built a JavaScript engine with over 375,000 lines of code in just two days, and engineered an entire laptop, including its motherboard and cooling system.\n\nIts software optimizations could bring $100 million in hardware costs down to $28 million. It even increased the  "
+"text": "evolving.ai carried by the Instagram page evolving.ai (7865 likes): \ud83d\udea8\ud83e\udd2f JUST IN: OpenAI just unveiled an AI model that can design its own computer chips, control physical robots and improve other frontier AI models.\n\nCalled GPT-Ada, the model is already producing some absurd engineering results.\n\nIt designed a 64-bit CPU from scratch with five times the estimated throughput of a reference design, built a JavaScript engine with over 375,000 lines of code in just two days, and engineered an entire laptop, including its motherboard and cooling system.\n\nIts software optimizations could bring $100 million in hardware costs down to $28 million. It even increased the  "
 },
 {
 "url": "https://www.instagram.com/reel/DhOO6vlhRK-/",
@@ -238,7 +222,7 @@
 "at": "2026-12-21T19:37:32+0000",
 "kind": "news",
 "radar": true,
-"text": "claudeai carried by the Instagram page claudeai (66445 likes): Introducing Claude Opus 5.6 and Claude Sonnet 5.6, two much more intelligent models for coding, analysis, and design, with strong safeguards in high-risk areas.\n\nOpus 5.6 reads sources deeply and does more to check its work. It\u2019s also much better than Opus 5.5 at visual tasks, like reading dense charts, building simulations, and producing 3D models.\n\nSonnet 5.6 is more dependable than Sonnet 5.5 on high-volume work, and early testers have found its responses clearer and easier to read. It\u2019s the new default model on the Free plan, bringing near-frontier intelligence to all Claude accounts.\n\nBot "
+"text": "claudeai carried by the Instagram page claudeai (66663 likes): Introducing Claude Opus 5.6 and Claude Sonnet 5.6, two much more intelligent models for coding, analysis, and design, with strong safeguards in high-risk areas.\n\nOpus 5.6 reads sources deeply and does more to check its work. It\u2019s also much better than Opus 5.5 at visual tasks, like reading dense charts, building simulations, and producing 3D models.\n\nSonnet 5.6 is more dependable than Sonnet 5.5 on high-volume work, and early testers have found its responses clearer and easier to read. It\u2019s the new default model on the Free plan, bringing near-frontier intelligence to all Claude accounts.\n\nBot "
 },
 {
 "url": "https://www.instagram.com/p/DhQl7mPkdU9/",
@@ -248,6 +232,6 @@
 "kind": "news",
 "radar": true,
 "viral": true,
-"text": "claudeai carried by the Instagram page claudeai (22105 likes): For the idea you couldn\u2019t stop thinking about this year. Usage now goes twice as far on eligible Pro, Max, Ultra and Team plans until Jan 3, 4pm PT, for accounts created before Dec 21, 10am PT. Most plans started before then also get one limit reset to use by Dec 24. \n\nLearn more at clau.de/2x-terms "
+"text": "claudeai carried by the Instagram page claudeai (25956 likes): For the idea you couldn\u2019t stop thinking about this year. Usage now goes twice as far on eligible Pro, Max, Ultra and Team plans until Jan 3, 4pm PT, for accounts created before Dec 21, 10am PT. Most plans started before then also get one limit reset to use by Dec 24. \n\nLearn more at clau.de/2x-terms "
 }
 ]
