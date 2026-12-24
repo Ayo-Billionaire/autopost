@@ -1,27 +1,5 @@
 [
  {
-  "id": "w261202a04",
-  "lane": "news",
-  "ok": true,
-  "slides": 3,
-  "images": [
-   "w261202a04-1.jpg",
-   "w261202a04-2.jpg",
-   "w261202a04-3.jpg"
-  ],
-  "cover": "text (safe redraw)",
-  "proof_line": null,
-  "why": [],
-  "text": "Notion posted on X that Notion Notetaker is here, built into Notion, to capture the ideas, decisions and next steps from your team's meetings.\n\nNotion says the more you use it, the better its long term memory gets for you, your team and your AI agents.",
-  "at": 1796298172,
-  "safe": true,
-  "reel": "w261202a04-reel.mp4",
-  "reel_sheet": "w261202a04-reel-sheet.jpg",
-  "reel_s": 10.5,
-  "audio_id": "1027405340061760",
-  "song": "Auralux - Trappy Tuesday"
- },
- {
   "id": "w261129a18",
   "lane": "buyers",
   "ok": true,
@@ -3135,6 +3113,25 @@
   "audio_id": "476469597922928",
   "song": "Tony Dark Eyes - Rock It",
   "reel_fb": "w261221a05-reel-fb.mp4",
+  "fb_music": "pulse"
+ },
+ {
+  "id": "w261223a07",
+  "lane": "fix",
+  "ok": true,
+  "why": [],
+  "size": 66,
+  "font": true,
+  "photo": 432,
+  "margin": 112,
+  "text": "Letting agents share one inbox, so a tenant's email about a broken boiler sits while everyone thinks someone replied.\n\nAn automation tracks each email, shows you the open ones each morning, and marks them done once answered.\n\nHow many tenant emails waited over a day last week?",
+  "at": 1798123391,
+  "reel": "w261223a07-reel.mp4",
+  "reel_sheet": "w261223a07-reel-sheet.jpg",
+  "reel_s": 7.0,
+  "audio_id": "1168728027539252",
+  "song": "Tony Dark Eyes - Dark",
+  "reel_fb": "w261223a07-reel-fb.mp4",
   "fb_music": "pulse"
  }
 ]
