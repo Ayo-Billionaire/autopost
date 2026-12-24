@@ -1,44 +1,5 @@
 [
  {
-  "id": "w261202a03",
-  "lane": "news",
-  "ok": true,
-  "slides": 3,
-  "images": [
-   "w261202a03-1.jpg",
-   "w261202a03-2.jpg",
-   "w261202a03-3.jpg"
-  ],
-  "cover": "text (safe redraw)",
-  "proof_line": null,
-  "why": [],
-  "text": "Zapier posted on X that you can now describe the automation you want and an AI agent builds the Zap, which is Zapier's name for one automation.\n\nZapier says these Zaps fix themselves when they break and can mix AI steps with ordinary steps.",
-  "at": 1796276548,
-  "safe": true,
-  "reel": "w261202a03-reel.mp4",
-  "reel_sheet": "w261202a03-reel-sheet.jpg",
-  "reel_s": 10.5,
-  "audio_id": "1469240064002956",
-  "song": "Jumbo - Just Gorgeous (feat. Plum Soul)"
- },
- {
-  "id": "w261125c15",
-  "lane": "lesson",
-  "ok": true,
-  "why": [],
-  "size": 80,
-  "font": true,
-  "photo": 432,
-  "margin": 131,
-  "text": "A shortened copy of a long note can hide the part that mattered, because nothing shows where it was cut.\n\nWhenever you keep a short version of anything, mark clearly that it was cut.",
-  "at": 1796276548,
-  "reel": "w261125c15-reel.mp4",
-  "reel_sheet": "w261125c15-reel-sheet.jpg",
-  "reel_s": 7.0,
-  "audio_id": "452395607140512",
-  "song": "Sugartapes - Romantic"
- },
- {
   "id": "w261202a05",
   "lane": "news",
   "ok": false,
@@ -3155,6 +3116,25 @@
   "audio_id": "472376501163840",
   "song": "Black Box - Dark Material",
   "reel_fb": "w261223a02-reel-fb.mp4",
+  "fb_music": "bright"
+ },
+ {
+  "id": "w261218a06",
+  "lane": "opinion",
+  "ok": true,
+  "why": [],
+  "size": 72,
+  "font": true,
+  "photo": 432,
+  "margin": 134,
+  "text": "Small business owners do not need more leads until every enquiry they already get is answered the same day.\n\nPaying for adverts while yesterday's enquiries sit unanswered just sends more people to whoever replies first.",
+  "at": 1798090972,
+  "reel": "w261218a06-reel.mp4",
+  "reel_sheet": "w261218a06-reel-sheet.jpg",
+  "reel_s": 7.0,
+  "audio_id": "382714362656666",
+  "song": "Mike Block - Sari Gelin",
+  "reel_fb": "w261218a06-reel-fb.mp4",
   "fb_music": "bright"
  }
 ]
