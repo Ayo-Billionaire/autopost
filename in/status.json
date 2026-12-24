@@ -2,12 +2,12 @@
 "on": true,
 "pool": {
 "opinion": 6,
-"pain": 2,
-"fix": 1
+"pain": 3,
+"fix": 3
 },
-"pool_total": 9,
-"booked": 14,
-"next": "2026-12-24T19:00:00Z",
+"pool_total": 12,
+"booked": 13,
+"next": "2026-12-24T23:00:00Z",
 "missed": [],
 "problems": [],
 "rejected": [
@@ -101,6 +101,18 @@
 "id": "w261215a01",
 "why": [
 "news carousel held or refused: slot given to a ready post"
+]
+},
+{
+"id": "w261224a04",
+"why": [
+"client story seed used in the last 4 days"
+]
+},
+{
+"id": "w261224a05",
+"why": [
+"client story seed used in the last 4 days"
 ]
 }
 ],
@@ -435,7 +447,10 @@
 "Small business owners keep asking which app is best, but the",
 "Handmade sellers with an online shop can see the baskets peo",
 "Florists sell anniversary flowers to the same customers ever",
-"Nail techs take bookings by Instagram message and text, then"
+"Nail techs take bookings by Instagram message and text, then",
+"If you are a builder, a customer's yes means typing out ever",
+"Service business owners know the finished job that cannot be",
+"Business owners with a fit out firm copy the last job's fold"
 ],
-"at": "2026-12-24T16:24:58.486Z"
+"at": "2026-12-24T19:24:39.663Z"
 }
