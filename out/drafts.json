@@ -1,45 +1,5 @@
 [
  {
-  "id": "w261211a06",
-  "lane": "news",
-  "url": "https://blog.google/products-and-platforms/products/search/search-live-visual-responses-gemini-4-live/",
-  "text": "Search Live in the Google app now shows short steps, comparisons and links on your screen while you talk to it, using the new Gemini 4 Live model.\n\nIt works wherever Google's AI Mode does, so a person asking out loud for a local shop sees a list of stores as they speak.",
-  "means": "Spoken searches now come with a list on screen, so local businesses should make sure Google has their details right.",
-  "at": "2026-12-11T04:42:19Z"
- },
- {
-  "id": "w261211b01",
-  "lane": "pain",
-  "text": "The shop closes, and the real work starts at the kitchen table, packing orders after everyone is in bed.\n\nEvery parcel needs wrapping and a label, and the tape loses its end when you are at your most tired.\n\nThe orders are good news, but that is hard to feel at midnight.",
-  "long": "The shop closes for the day, and then the second shift begins at the kitchen table with a pile of orders that need packing.\n\nEach one gets wrapped, labelled and checked against the order, because a wrong item in the wrong box costs more than the sale was worth.\n\nThe tape loses its end, the printer runs out of labels, and the stack of boxes by the door grows slower than you hoped.\n\nEverything has to be ready before the post office opens, so going to bed waits until the last parcel is sealed.\n\nThe orders are exactly what you wanted when you opened the shop, but at midnight they feel like a second job nobody pays you for.",
-  "means": "Packing orders after hours is a hidden cost of selling online, and naming it helps an owner decide which part to simplify or hand off.",
-  "at": "2026-12-11T06:13:07Z"
- },
- {
-  "id": "w261211b02",
-  "lane": "pain",
-  "text": "The job was finished weeks ago, and the money still has not landed in the account.\n\nYou have rewritten the reminder in your head again and again, trying to sound firm without sounding desperate.\n\nThe supplier you owe does not care who owes you.",
-  "long": "The work was done and the customer said they were happy, but weeks later the payment still has not arrived.\n\nThe first invoice went out on time, and the polite nudge after it got no reply at all.\n\nSo you open a blank message, type a line, delete it, and try again with softer words because you do not want to lose them.\n\nWhile you wait, your own bills keep their dates, and the supplier who sold you the materials expects to be paid this month.\n\nThe longer it goes on, the more it feels like you are the one who did something wrong.",
-  "means": "Late payers drain cash and confidence, and an owner who sees the pattern can set clear payment terms before the next job starts.",
-  "at": "2026-12-11T06:13:07Z"
- },
- {
-  "id": "w261211b03",
-  "lane": "pain",
-  "text": "A quiet afternoon in the shop turns into opening the sales app every few minutes to see if anything has changed.\n\nNothing has, and the photos for the new listings are still sitting on your phone.",
-  "long": "A slow afternoon starts with one quick look at the sales app, just to check.\n\nThen it becomes a habit, and you are opening it again before you have even put the phone down properly.\n\nThe numbers barely move, because buyers do not shop faster when you watch.\n\nMeanwhile the photos you took for the new listings stay on your phone, and the descriptions you meant to write stay in your head.\n\nThe work that would bring the next sale is exactly the work that refreshing the screen pushes back.",
-  "means": "Checking sales over and over feels like work but changes nothing, so the quiet hours are better spent getting new products online.",
-  "at": "2026-12-11T06:13:07Z"
- },
- {
-  "id": "w261211b04",
-  "lane": "pain",
-  "text": "The receipts for the year are in a shoebox, the glovebox and the bottom of a few different bags.\n\nEvery one you cannot find is money you spent and cannot claim back, and the slips that faded in the sun are no help either.\n\nSo the evening goes on sorting crumpled paper by month.",
-  "long": "Somewhere in the house there is a shoebox of receipts, and more are hiding in the car and in old coat pockets.\n\nAll year it felt fine to keep them that way, because the deadline was months off.\n\nNow the bookkeeping has to be done, and every missing slip is something you paid for and cannot claim against your tax.\n\nSome of the paper ones have faded so badly that you cannot read the amount any more.\n\nThe evening you planned for something else goes on laying receipts out across the floor and guessing which month each one belongs to.",
-  "means": "Loose receipts cost owners money at tax time, so a simple habit of keeping them in one place each week saves both cash and evenings.",
-  "at": "2026-12-11T06:13:07Z"
- },
- {
   "id": "w261211b05",
   "lane": "pain",
   "text": "Your ten o'clock never turned up, and you had turned away someone else who wanted that exact slot.\n\nThere is no text and no answer when you ring, so you stand there with an empty chair and an hour you cannot sell again.",
@@ -1652,5 +1612,50 @@
   "long": "Nail techs take bookings by Instagram message and text, then copy each one into the diary between clients.\n\nIt gets done in a rush with someone waiting in the chair, so now and then a time goes in wrong or not at all.\n\nAnd because nobody has time to send reminders, some clients simply forget and the chair sits empty.\n\nWith an automation, each booking lands in your calendar by itself as soon as it is agreed.\n\nThe client then gets a reminder before they are due in, without you writing a word.\n\nHow many clients forgot their appointment last month?",
   "means": "Bookings that arrive by message can go into the calendar on their own, with a reminder sent, so fewer clients forget.",
   "at": "2026-12-23T16:47:35Z"
+ },
+ {
+  "id": "w261224a01",
+  "lane": "pain",
+  "pain": "P07",
+  "text": "If you are a builder, a customer's yes means typing out everything you already put in the quote.\n\nThe job goes on the board by hand and so does the materials list, so a missed item only turns up on site.\n\nHow many jobs last month started with something missing from the van?",
+  "long": "If you are a builder, the moment a customer says yes is also the moment the copying starts.\n\nEvery measurement and every price is already sitting in the quote you sent them.\n\nNone of it moves by itself, so the job gets typed onto the board again, usually after a full day on site.\n\nThen someone writes the materials list out by hand from that quote, and nobody checks it against the original.\n\nA forgotten fitting only shows up when the van is unloaded and it is not there.\n\nHow many jobs last month started with something missing from the van?",
+  "means": "Builders retype every won quote into their job board and materials list by hand, and the mistakes from that copying only appear once work starts.",
+  "at": "2026-12-24T16:47:20Z"
+ },
+ {
+  "id": "w261224a02",
+  "lane": "fix",
+  "pain": "P08",
+  "text": "Service business owners know the finished job that cannot be billed because the customer is not in the accounts yet.\n\nAn automation adds them from your contact form as it arrives, so the invoice goes out the day the work ends.\n\nHow many invoices are waiting on that right now?",
+  "long": "Service business owners know the finished job that sits unbilled because nobody has added the customer to the accounting software.\n\nTheir name and billing address are already in the contact form they filled in at the start.\n\nAn automation reads that form as soon as it arrives and creates the customer in your accounting software with those details in place.\n\nNobody copies anything across, and nobody has to remember to do it at the end of the week.\n\nWhen the work is finished, the customer is already there, so you raise the invoice that afternoon.\n\nHow many invoices are waiting right now for a customer to be set up?",
+  "means": "Let the contact form add each new customer to your accounts for you, so billing never stalls on a setup job nobody got round to.",
+  "at": "2026-12-24T16:47:20Z"
+ },
+ {
+  "id": "w261224a03",
+  "lane": "fix",
+  "pain": "P09",
+  "text": "Business owners with a fit out firm copy the last job's folder for every new customer.\n\nAdd the customer, and an automation builds the folder, takeoff sheet and estimate from your templates with their details in.\n\nHow often has an old address slipped into a new estimate?",
+  "long": "Business owners with a fit out firm know that every new customer starts with somebody else's paperwork.\n\nYou copy the last job's folder, open the takeoff sheet and clear out the old quantities one cell at a time.\n\nThe estimate gets the same treatment, and it is easy to leave the previous customer's address at the top.\n\nAn automation does that setup instead, starting the moment you add the new customer to your records.\n\nIt builds the project folder and puts a fresh takeoff sheet and estimate inside, made from your own templates and already showing the right name and address.\n\nSo the first thing you open is a clean estimate for this job, ready for measuring and pricing.\n\nHow often has an old job's address slipped into a new estimate?",
+  "means": "Adding a customer can create their project folder, measuring sheet and estimate from templates, so fit out owners stop reworking old files and leaving old details behind.",
+  "at": "2026-12-24T16:47:20Z"
+ },
+ {
+  "id": "w261224a04",
+  "lane": "story",
+  "seed": "S01",
+  "text": "My client's property business has nearly 2,000 listings in one spreadsheet, and requests come by email.\n\nMake.com reads each one, pulls out what the person wants and matches it, a setup any owner matching by eye could copy.\n\nFree 15 minute call, link in bio.",
+  "long": "My client deals in property, and every listing they have, nearly 2,000 in all, lives in a single spreadsheet.\n\nPeople looking for a place send their requests by email, each with its own beds, baths, budget, pets and location.\n\nAny owner who reads requests and matches them against a list by eye can copy what happens there.\n\nMake.com, the automation platform, reads each email the moment it lands and pulls those details out, so nobody types them in.\n\nThen it matches the request against all of the listings by itself.\n\nI fixed their email automation in July, and in October they hired me again to repair the matching, because the first fix held.\n\nFree 15 minute call, link in bio.",
+  "means": "Requests by email can be read and matched to a big list of listings automatically, which any owner sorting enquiries by hand could set up too.",
+  "at": "2026-12-24T16:47:20Z"
+ },
+ {
+  "id": "w261224a05",
+  "lane": "story",
+  "seed": "S02",
+  "text": "My client's interior design studio has not collected a single Friday report by hand since August 2025.\n\nMake.com reads each weekly report as it lands, saves it to Google Drive and passes it on to the rest of the staff.\n\nFree 15 minute call, link in bio.",
+  "long": "My client has an interior design team, and each Friday every one of them sends in a weekly report.\n\nNobody there goes round collecting those reports, and nobody sits down to file them by hand once Friday is over.\n\nMake.com, the automation platform, checks each report the moment it arrives.\n\nIt saves the report into Google Drive and passes it on to the rest of the team.\n\nThat has happened every Friday since August 2025, with nobody doing it by hand.\n\nFree 15 minute call, link in bio.",
+  "means": "A design team's Friday updates are checked, stored and shared on arrival, so the owner never spends the end of the week chasing and filing them.",
+  "at": "2026-12-24T16:47:20Z"
  }
 ]
