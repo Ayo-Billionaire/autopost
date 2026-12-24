@@ -3,12 +3,12 @@
 "pool": {
 "opinion": 7,
 "story": 1,
-"pain": 4,
+"pain": 3,
 "fix": 2
 },
-"pool_total": 14,
+"pool_total": 13,
 "booked": 14,
-"next": "2026-12-23T23:00:00Z",
+"next": "2026-12-24T03:00:00Z",
 "missed": [],
 "problems": [],
 "rejected": [
@@ -278,7 +278,6 @@
 "https://openai.com/index/meet-skydive"
 ],
 "recent": [
-"Have someone who knows the subject check AI written training",
 "Do not let people who have never sold anything tell you your",
 "An AI voice agent named an office the caller never mentioned",
 "Claude Code 2.1.339 now asks you before a conversation carri",
@@ -428,6 +427,7 @@
 "Cleaning company owners keep asking each other what to charg",
 "Plumbers lose work while lying under a sink with the phone b",
 "Roofers get leads from quote websites, and each waits in the",
+"New enquiries reach window cleaners while they are up a ladd",
 "Small business owners do not need more leads until every enq",
 "Owners should write down how a job is done before they hand ",
 "Owners worry an automatic reminder feels cold, but customers",
@@ -436,12 +436,11 @@
 "Small business owners are told automation is for big compani",
 "Before paying for an expensive CRM, a small business needs a",
 "Small business owners keep asking which app is best, but the",
-"New enquiries reach window cleaners while they are up a ladd",
 "For bakery owners, month end means digging the flour, packag",
 "Handmade sellers with an online shop can see the baskets peo",
 "Florists sell anniversary flowers to the same customers ever",
 "Letting agents share one inbox, so a tenant's email about a ",
 "Nail techs take bookings by Instagram message and text, then"
 ],
-"at": "2026-12-23T22:25:20.471Z"
+"at": "2026-12-24T01:25:04.119Z"
 }
