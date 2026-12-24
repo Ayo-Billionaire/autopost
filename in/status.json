@@ -1,14 +1,14 @@
 {
 "on": true,
 "pool": {
-"opinion": 7,
+"opinion": 6,
 "story": 1,
 "pain": 3,
 "fix": 2
 },
-"pool_total": 13,
+"pool_total": 12,
 "booked": 14,
-"next": "2026-12-24T03:00:00Z",
+"next": "2026-12-24T07:00:00Z",
 "missed": [],
 "problems": [],
 "rejected": [
@@ -278,7 +278,6 @@
 "https://openai.com/index/meet-skydive"
 ],
 "recent": [
-"Do not let people who have never sold anything tell you your",
 "An AI voice agent named an office the caller never mentioned",
 "Claude Code 2.1.339 now asks you before a conversation carri",
 "Checking that the numbers in a report add up does not prove ",
@@ -442,5 +441,5 @@
 "Letting agents share one inbox, so a tenant's email about a ",
 "Nail techs take bookings by Instagram message and text, then"
 ],
-"at": "2026-12-24T01:25:04.119Z"
+"at": "2026-12-24T04:24:57.690Z"
 }
