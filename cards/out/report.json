@@ -1,24 +1,5 @@
 [
  {
-  "id": "w261202a05",
-  "lane": "news",
-  "ok": false,
-  "slides": 4,
-  "images": [
-   "w261202a05-1.jpg",
-   "w261202a05-2.jpg",
-   "w261202a05-3.jpg",
-   "w261202a05-4.jpg"
-  ],
-  "cover": "real",
-  "proof_line": "The Dataset Curator, Citation Checker, and Paper Finder skills are available on Google Antigravity today.",
-  "why": [
-   "slide 3: a word sits alone on the last line"
-  ],
-  "text": "Google Antigravity, Google's AI workbench for scientists, has a new Dataset Curator in its Scientific Literature plugin.\n\nIt pulls measurements and written findings out of research PDFs, charts and supplementary spreadsheets and gathers them in one place.",
-  "at": 1796287411
- },
- {
   "id": "w261202a04",
   "lane": "news",
   "ok": true,
