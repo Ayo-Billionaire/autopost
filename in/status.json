@@ -2,12 +2,11 @@
 "on": true,
 "pool": {
 "opinion": 6,
-"story": 1,
 "pain": 3,
 "fix": 2
 },
-"pool_total": 12,
-"booked": 13,
+"pool_total": 11,
+"booked": 14,
 "next": "2026-12-24T11:00:00Z",
 "missed": [],
 "problems": [],
@@ -278,7 +277,6 @@
 "https://openai.com/index/meet-skydive"
 ],
 "recent": [
-"An AI voice agent named an office the caller never mentioned",
 "Claude Code 2.1.339 now asks you before a conversation carri",
 "Checking that the numbers in a report add up does not prove ",
 "Give each AI helper only the instructions its one job needs.",
@@ -428,10 +426,10 @@
 "Roofers get leads from quote websites, and each waits in the",
 "New enquiries reach window cleaners while they are up a ladd",
 "Small business owners do not need more leads until every enq",
+"My client brings on new clients every month, and since March",
 "Owners should write down how a job is done before they hand ",
 "Owners worry an automatic reminder feels cold, but customers",
 "Small business owners should start automating with their sma",
-"My client brings on new clients every month, and since March",
 "Small business owners are told automation is for big compani",
 "Before paying for an expensive CRM, a small business needs a",
 "Small business owners keep asking which app is best, but the",
@@ -441,5 +439,5 @@
 "Letting agents share one inbox, so a tenant's email about a ",
 "Nail techs take bookings by Instagram message and text, then"
 ],
-"at": "2026-12-24T07:24:47.383Z"
+"at": "2026-12-24T10:24:49.115Z"
 }
