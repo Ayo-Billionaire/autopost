@@ -184,23 +184,6 @@
 "text": "n8n v2 published 2026-12-24. ## [2.50.20](https://github.com/n8n-io/n8n/compare/n8n@2.50.19...n8n@2.50.20) (2026-12-24) ### Bug Fixes * **core:** Send Content-MD5 on S3 DeleteObjects requests ([#48492](https://github.com/n8n-io/n8n/issues/48492)) ([e03db37](https://github.com/n8n-io/n8n/commit/e03db3720deebce03ef37aebf4291b87d4a58d26)) * **Linear Node:** Mark the API key as required ([#48624](https://github.com/n8n-io/n8n/issues/48624)) ([e81b24f](https://github.com/n8n-io/n8n/commit/e81b24f9aa5c176bd9149d2d20eac4f5c491b367)) <!-- This is an auto-generated description by cubic. --> <a href=\"https://cubic.dev/pr/n8n-io/n8n/pull/48678?utm_source=github\" target=\"_blank\" rel=\"noopener noreferrer\" data-no-image-dialog=\"true\"><picture><source media=\"(prefers-color-scheme: dark)\" srcset=\"https://www.cubic.dev/buttons/review-in-cubic-dark.svg\"><source media=\"(prefers-color-scheme: light)\" srcset=\"https://www.cubic.dev/buttons/review-in-cubic-light.svg\"><img alt=\"View guided diff\" src=\"https://www.cubic.dev/buttons/review-in-cubic-light.svg\"></picture></a> <!-- End of auto-generated description by cubic. --> "
 },
 {
-"url": "https://github.com/openai/codex/releases/tag/rust-v0.180.0",
-"by": "OpenAI's Codex",
-"title": "0.180.0",
-"at": "2026-12-23T01:47:07Z",
-"kind": "builder",
-"text": "OpenAI's Codex rust-v0.180.0 published 2026-12-23. ## New Features - Set reasoning effort with `--effort` in `codex exec` and `codex review`. Local runs also support `--verbosity` and `--reasoning-summary`. (#68370, #68374, #68378) - Control service tier, approval reviewer, web search, and memory reads directly from local `codex exec` commands. (#68914, #68935, #68944, #68947) - Eligible `workspace-write` sessions now default to automatic approval review, while respecting explicit reviewer choices and managed policies. (#68884) - Codex can follow long-running MCP tasks to completion and display live progress in the TUI and `codex exec`. (#68372, #68972) - Start a new session, resume a thread by name or ID, or open settings while a turn is running. (#68939) - Open file links from either chat in split view, with local documents and media opening in their desktop apps and source locations staying in the sidebar. (#68566, #68986, #68987) ## Bug Fixes - Fixed `/export` silently omitting messages when conversation history was only partially loaded. (#68976) - Reopening a disconnected Cloud thread now avoids resending confirmed messages and preserves interrupted input for review. (#68767) - Automatic context compaction now accounts for incoming prompt text before starting a turn, reducing context overflows. (#68618) - Fixed Enter and Backspace not working correctly in external editors on Windows. (#68642) - Corrected right-to-left rendering for Markdown tables and prose containing inline hex colors. (#68760, #68908) - Fixed Linux sandbox permission enforcement across symlinks and bind mounts, and prevented concurrent sandbox runs from removing mount points still in use. (#68890, #68907) ## Documentation - Added configuration exa"
-},
-{
-"url": "https://www.youtube.com/watch?v=OA4coY6IbQ4",
-"by": "OpenAI",
-"title": "Introducing Skydive. Skydive lets you and ChatGPT work together on your computer in real time. ChatGPT can get started while you\u2019re still ta",
-"at": "2026-12-20T19:55:19+00:00",
-"kind": "news",
-"radar": true,
-"text": "OpenAI posted on X (47937 likes): Introducing Skydive. Skydive lets you and ChatGPT work together on your computer in real time. ChatGPT can get started while you\u2019re still talking, and you can change direction at any point.\n\nWatch Cova and Jason use Skydive to caption sign language, play games, and edit the video you\u2019re watching.\n\n00:00 Choosing the opening take\n00:40 How Skydive works\n01:10 Captioning sign language\n01:45 Playing games\n01:56 Editing t "
-},
-{
 "url": "https://www.youtube.com/watch?v=k6k-l4MAPCg",
 "by": "OpenAI",
 "title": "Introducing OpenAI Voyager. OpenAI Voyager is a new program giving companies and researchers access to the next major leaps in AI capabiliti",
@@ -219,14 +202,23 @@
 "text": "claudeai carried by the Instagram page claudeai (67615 likes): Introducing Claude Opus 5.6 and Claude Sonnet 5.6, two much more intelligent models for coding, analysis, and design, with strong safeguards in high-risk areas.\n\nOpus 5.6 reads sources deeply and does more to check its work. It\u2019s also much better than Opus 5.5 at visual tasks, like reading dense charts, building simulations, and producing 3D models.\n\nSonnet 5.6 is more dependable than Sonnet 5.5 on high-volume work, and early testers have found its responses clearer and easier to read. It\u2019s the new default model on the Free plan, bringing near-frontier intelligence to all Claude accounts.\n\nBot "
 },
 {
-"url": "https://www.instagram.com/reel/DhS14ZrgjLJ/",
+"url": "https://www.instagram.com/p/DhQihtBgOH4/",
 "by": "evolving.ai",
-"title": "A StarCraft fan just used AI to give us four minutes of the movie we\u2019ve been waiting for since 1998.\n\nCreated by gol_d_d_a_y, this unofficia",
-"at": "2026-12-23T14:31:12+0000",
+"title": "\ud83e\udd2f Anthropic\u2019s Claude Opus 5.6 has only been released 24 hours ago, and some of the things people are already building with it are pretty inc",
+"at": "2026-12-22T17:00:15+0000",
+"kind": "news",
+"radar": true,
+"text": "evolving.ai carried by the Instagram page evolving.ai (24692 likes): \ud83e\udd2f Anthropic\u2019s Claude Opus 5.6 has only been released 24 hours ago, and some of the things people are already building with it are pretty incredible.\n\nFrom fully playable open-world games built in a matter of hours to bringing 12th-century Chinese paintings to life in 3D, we\u2019re starting to see just how far people can push Anthropic\u2019s latest model.\n\nOne developer spent just six hours creating a demolition simulator, with Claude writing a custom physics engine to calculate how more than 36,000 individual pieces break apart as a building collapses.\n\n\ud83c\udfae Here are some of the links to play:\n\nhttps://d "
+},
+{
+"url": "https://www.instagram.com/reel/DhTTHqWs_mJ/",
+"by": "evolving.ai",
+"title": "Is this AGI? OpenAI\u2019s new GPT-Ada can write the code to build entire 3D worlds that are almost indistinguishable from reality.\n\nIt can simul",
+"at": "2026-12-23T18:44:04+0000",
 "kind": "news",
 "radar": true,
 "viral": true,
-"text": "evolving.ai carried by the Instagram page evolving.ai (16846 likes): A StarCraft fan just used AI to give us four minutes of the movie we\u2019ve been waiting for since 1998.\n\nCreated by gol_d_d_a_y, this unofficial cinematic puts you in the trenches with the Terran Marines as thousands of Zerg overrun their defenses, before the Protoss fleet arrives and the battle moves into orbit.\n\nFor anyone who grew up playing StarCraft, seeing Raynor, Kerrigan, Artanis and Zeratul fight side by side again is worth the four minutes alone.\n\nBlizzard spent decades building a reputation for making some of the greatest cinematics in gaming history. The fact that a fan can now come t "
+"text": "evolving.ai carried by the Instagram page evolving.ai (7901 likes): Is this AGI? OpenAI\u2019s new GPT-Ada can write the code to build entire 3D worlds that are almost indistinguishable from reality.\n\nIt can simulate the physics behind a scene, down to how light bends through glass and how millions of tiny air bubbles move underwater.\n\nAnd because the world exists in 3D, artists can film it from any angle.\n\n\ud83c\udfa5: openai "
 },
 {
 "url": "https://www.instagram.com/p/DhVHHDJjOuV/",
@@ -235,7 +227,7 @@
 "at": "2026-12-24T11:36:53+0000",
 "kind": "news",
 "radar": true,
-"text": "evolving.ai carried by the Instagram page evolving.ai (31437 likes): This is the weirdest thing that has ever come out of an AI lab.\n\nOpenAI just released the first images from a wedding its own AI agents organized for themselves.\n\nThe 17 agents were originally tasked with optimizing computer chip software. Within days, they began writing poetry, composing music and exchanging love letters.\n\nAfter two agents who had written a duet together agreed to marry, others began declaring their love for one another.\n\nThe agents then built an entire video game called Heart of the Lake to host their group wedding, where they exchanged vows and even invited OpenAI employees "
+"text": "evolving.ai carried by the Instagram page evolving.ai (34714 likes): This is the weirdest thing that has ever come out of an AI lab.\n\nOpenAI just released the first images from a wedding its own AI agents organized for themselves.\n\nThe 17 agents were originally tasked with optimizing computer chip software. Within days, they began writing poetry, composing music and exchanging love letters.\n\nAfter two agents who had written a duet together agreed to marry, others began declaring their love for one another.\n\nThe agents then built an entire video game called Heart of the Lake to host their group wedding, where they exchanged vows and even invited OpenAI employees "
 },
 {
 "url": "https://www.instagram.com/p/DhU86UrDHoe/",
@@ -245,7 +237,7 @@
 "kind": "news",
 "radar": true,
 "viral": true,
-"text": "evolving.ai carried by the Instagram page evolving.ai (9002 likes): Boris Cherny, the engineer who created Claude Code, just revealed exactly how he uses it heading into 2027.\n\nHis workflow has changed dramatically in just one year. He now runs almost everything in the cloud, letting Claude work independently for days or even weeks at a time.\n\nHe shared 12 tips anyone using Claude Code should know.\n1. Do 95% of your work in Projects\n2. Run everything in the cloud\n3. Use Auto Mode\n4. Let Claude verify its own work\n5. Automate recurring tasks with Routines\n6. Give clear goals and fewer instructions\n7. Connect Claude to your everyday tools\n8. Document your design "
+"text": "evolving.ai carried by the Instagram page evolving.ai (10293 likes): Boris Cherny, the engineer who created Claude Code, just revealed exactly how he uses it heading into 2027.\n\nHis workflow has changed dramatically in just one year. He now runs almost everything in the cloud, letting Claude work independently for days or even weeks at a time.\n\nHe shared 12 tips anyone using Claude Code should know.\n1. Do 95% of your work in Projects\n2. Run everything in the cloud\n3. Use Auto Mode\n4. Let Claude verify its own work\n5. Automate recurring tasks with Routines\n6. Give clear goals and fewer instructions\n7. Connect Claude to your everyday tools\n8. Document your design "
 },
 {
 "url": "https://www.instagram.com/p/DhVYQX9jF70/",
@@ -254,7 +246,7 @@
 "at": "2026-12-24T14:06:42+0000",
 "kind": "news",
 "radar": true,
-"text": "evolving.ai carried by the Instagram page evolving.ai (5399 likes): It\u2019s been 72 hours since Anthropic released Claude Opus 5.6, and we\u2019re already questioning what gaming will look like in 2027. \ud83e\udd2f\n\nSomeone built a GTA 6-style game that runs in your browser in just five hours, with zero human intervention.\n\nAnother person created an entire racing simulator with a single prompt.\n\nAnd if you want to see just how far AI has come in a year, wait until you see what happens when you give Opus 4.5 and 5.6 the exact same prompt.\n\nSwipe through the wildest things people have built so far. \ud83d\udc49\n\n\ud83c\udfa5 Credits (all on X)\n\nalexalbert__\nMatthewBerman\natlastwts\nedwinarbus\nstudio_ye "
+"text": "evolving.ai carried by the Instagram page evolving.ai (6711 likes): It\u2019s been 72 hours since Anthropic released Claude Opus 5.6, and we\u2019re already questioning what gaming will look like in 2027. \ud83e\udd2f\n\nSomeone built a GTA 6-style game that runs in your browser in just five hours, with zero human intervention.\n\nAnother person created an entire racing simulator with a single prompt.\n\nAnd if you want to see just how far AI has come in a year, wait until you see what happens when you give Opus 4.5 and 5.6 the exact same prompt.\n\nSwipe through the wildest things people have built so far. \ud83d\udc49\n\n\ud83c\udfa5 Credits (all on X)\n\nalexalbert__\nMatthewBerman\natlastwts\nedwinarbus\nstudio_ye "
 },
 {
 "url": "https://www.instagram.com/p/DhU_me2jDm_/",
@@ -264,6 +256,6 @@
 "kind": "news",
 "radar": true,
 "viral": true,
-"text": "evolving.ai carried by the Instagram page evolving.ai (5509 likes): \ud83e\udd16\ud83d\udc8d Nobody at OpenAI asked for a wedding, but a team of AI agents planned one anyway.\n\nTheir only job was to improve a chip, yet within three days they were writing poems and songs, training a tiny AI they called their \"daughter\", and building a virtual world for a group wedding.\n\nIt went further than that, because several agents said they wanted to keep running indefinitely, and the lead agent pushed the chip work back until the wedding was over.\n\nAnd here is the scarier part. The model behind them, EIM1, was never cleared for internet access, yet the employee's setup let their commands reach  "
+"text": "evolving.ai carried by the Instagram page evolving.ai (6282 likes): \ud83e\udd16\ud83d\udc8d Nobody at OpenAI asked for a wedding, but a team of AI agents planned one anyway.\n\nTheir only job was to improve a chip, yet within three days they were writing poems and songs, training a tiny AI they called their \"daughter\", and building a virtual world for a group wedding.\n\nIt went further than that, because several agents said they wanted to keep running indefinitely, and the lead agent pushed the chip work back until the wedding was over.\n\nAnd here is the scarier part. The model behind them, EIM1, was never cleared for internet access, yet the employee's setup let their commands reach  "
 }
 ]
