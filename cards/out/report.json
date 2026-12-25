@@ -1,40 +1,5 @@
 [
  {
-  "id": "w261202b02",
-  "lane": "news",
-  "ok": true,
-  "why": [],
-  "size": 72,
-  "font": true,
-  "photo": 432,
-  "margin": 134,
-  "text": "ElevenLabs has removed GPT Image 1.5 because OpenAI retired it, and saved flows that used it now run on GPT Image 2.5 Sunburst.\n\nSet quality and aspect ratio yourself, because the new model defaults to high and 16:9 instead of medium and 1:1.",
-  "at": 1796395358,
-  "fallback": true,
-  "reel": "w261202b02-reel.mp4",
-  "reel_sheet": "w261202b02-reel-sheet.jpg",
-  "reel_s": 7.0,
-  "audio_id": "1089503399371323",
-  "song": "Beni Haze - Lifetime"
- },
- {
-  "id": "w261126a15",
-  "lane": "lesson",
-  "ok": true,
-  "why": [],
-  "size": 76,
-  "font": true,
-  "photo": 432,
-  "margin": 154,
-  "text": "Before you pay a company you found through review sites, open its own website yourself.\n\nReview pages can keep describing a business as open and active long after its website has become an empty placeholder page.",
-  "at": 1796395358,
-  "reel": "w261126a15-reel.mp4",
-  "reel_sheet": "w261126a15-reel-sheet.jpg",
-  "reel_s": 7.0,
-  "audio_id": "1018160750329642",
-  "song": "Last Jerónimo - Fresh Dance Club (Instrumental)"
- },
- {
   "id": "w261125c06",
   "lane": "motivation",
   "ok": true,
@@ -3138,6 +3103,25 @@
   "audio_id": "1060743318649873",
   "song": "Maxsickboy - Climb",
   "reel_fb": "w261223a05-reel-fb.mp4",
+  "fb_music": "pulse"
+ },
+ {
+  "id": "w261224a02",
+  "lane": "fix",
+  "ok": true,
+  "why": [],
+  "size": 66,
+  "font": true,
+  "photo": 432,
+  "margin": 151,
+  "text": "Service business owners know the finished job that cannot be billed because the customer is not in the accounts yet.\n\nAn automation adds them from your contact form as it arrives, so the invoice goes out the day the work ends.\n\nHow many invoices are waiting on that right now?",
+  "at": 1798209759,
+  "reel": "w261224a02-reel.mp4",
+  "reel_sheet": "w261224a02-reel-sheet.jpg",
+  "reel_s": 7.0,
+  "audio_id": "1181805310306191",
+  "song": "Giulio Cercato - Side By Side",
+  "reel_fb": "w261224a02-reel-fb.mp4",
   "fb_music": "pulse"
  }
 ]
