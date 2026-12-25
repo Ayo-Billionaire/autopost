@@ -1,13 +1,14 @@
 {
 "on": true,
 "pool": {
-"pain": 5,
+"pain": 4,
 "fix": 3,
-"story": 2
+"story": 2,
+"opinion": 2
 },
-"pool_total": 10,
+"pool_total": 11,
 "booked": 14,
-"next": "2026-12-25T15:00:00Z",
+"next": "2026-12-25T19:00:00Z",
 "missed": [],
 "problems": [],
 "rejected": [
@@ -289,7 +290,6 @@
 "https://openai.com/index/meet-skydive"
 ],
 "recent": [
-"Google Analytics now has Ask Advisor, a beta built with Gemi",
 "The receipts for the year are in a shoebox, the glovebox and",
 "Anthropic posted on X that a PhD student who studies galaxie",
 "You can now create and edit images right inside Google Searc",
@@ -448,7 +448,9 @@
 "My client's signage company plans its blog in Google Sheets,",
 "My client's team never sets up a folder or channel for a new",
 "The weekly reports come in on Friday, and the last hour of y",
-"The customer loves the finished job, and the review link you"
+"The customer loves the finished job, and the review link you",
+"The quiet weeks of January are the time to fill your diary f",
+"Chase every quote that gets no reply before the week is out."
 ],
-"at": "2026-12-25T14:56:19.561Z"
+"at": "2026-12-25T16:24:40.182Z"
 }
