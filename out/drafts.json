@@ -1,29 +1,5 @@
 [
  {
-  "id": "w261211b11",
-  "lane": "fix",
-  "text": "Keep a list of your regulars and roughly how often each of them usually books.\n\nWhen one of them goes quiet for longer than normal, send a short message offering a time this week, because regulars who drift away almost never say goodbye.",
-  "long": "Write down the names of your regular customers and how often each one normally books with you.\n\nA notebook works, and so does a simple spreadsheet or the notes in your booking app.\n\nOnce a week, look down the list for anyone who is overdue compared with their usual gap.\n\nSend each of them a short, friendly message with a couple of free times this week, so booking takes them one reply.\n\nA regular who stops coming rarely tells you why, so this small habit is often the only thing that brings them back before they settle in somewhere else.",
-  "means": "Noticing when a loyal customer has gone quiet, and reaching out with an easy time to book, keeps regulars from slipping away unnoticed.",
-  "at": "2026-12-11T06:13:07Z"
- },
- {
-  "id": "w261211c01",
-  "lane": "pain",
-  "text": "Another enquiry comes in for a job you priced last week, and you start the quote from a blank page again.\n\nYou work out the materials, hunt for last time's price and type it all out, and plenty of people never reply.\n\nWhich job do you end up pricing from scratch most often?",
-  "long": "The enquiry is for a job you have done many times, and you still open a blank page to price it.\n\nYou dig out the last quote to see what you charged, if you can find it at all.\n\nThen you work out the materials again, add your time and rewrite the same paragraph about what is included.\n\nIt takes most of an evening, because every quote gets the same care as the very first one you sent.\n\nPlenty of the people you quote never reply, so a lot of that evening goes nowhere.\n\nWhich job do you find yourself pricing from nothing every single time?",
-  "means": "Owners lose evenings rebuilding the same quote by hand, and spotting the job they price most is the first step to pricing it once.",
-  "at": "2026-12-11T16:44:33Z"
- },
- {
-  "id": "w261211c02",
-  "lane": "pain",
-  "text": "The tracking says delivered, and the buyer says nothing arrived.\n\nYou cannot see their doorstep, so you either send another one at your own cost or argue with someone who might be telling the truth.\n\nHow do you usually decide which way to go?",
-  "long": "The tracking page says the parcel was delivered yesterday afternoon, and the buyer messages to say nothing came.\n\nThey might be right, because parcels do get left at the wrong door or taken from a step.\n\nThey might also be wrong, and you have no way to see what happened on their street.\n\nSending a second one means paying for the item and the postage twice.\n\nRefusing means an unhappy buyer and maybe a bad review, over something neither of you can prove.\n\nHow do you usually decide whether to send another or hold your ground?",
-  "means": "A missing parcel claim leaves the seller paying twice or upsetting a buyer, so deciding a fair rule in advance saves stress each time.",
-  "at": "2026-12-11T16:44:33Z"
- },
- {
   "id": "w261211c03",
   "lane": "pain",
   "text": "Saturday is your busiest day, and the message comes in before opening to say one of your team is too ill to work.\n\nThe diary is full, so you either cover two customers at once or ring people to move them while they get ready to come in.\n\nWho do you ring first?",
@@ -1661,5 +1637,32 @@
   "long": "Small business owners should stop giving customers their personal mobile number.\n\nIt feels friendly at the start, when you only have a handful of customers and you want each one to feel looked after.\n\nOnce it is out, every question comes straight to you, at dinner and on holiday.\n\nNobody else in the business can see those messages, so nobody else can answer them when you are busy.\n\nA business number or a shared inbox lets someone else help, and it keeps your own phone for your own life.\n\nHow many customers have your personal number right now?",
   "means": "Owners who hand out their own phone number end up answering every customer themselves, so a shared business number lets others help and protects their evenings.",
   "at": "2026-12-25T04:46:02Z"
+ },
+ {
+  "id": "w261225b01",
+  "lane": "pain",
+  "pain": "P15",
+  "text": "The call went well, and the customer asked you to send over a proposal.\n\nSo tonight you open the last one, save a copy and change every name, price and date by hand, hoping you caught them all.\n\nHow long did your last proposal take to put together?",
+  "long": "The call went well, and the customer asked you to send over a proposal.\n\nThat evening you open the last proposal you sent, save a copy and start working down the page.\n\nEvery name, address, price and date has to be changed by hand, and the scope has to be rewritten for this job.\n\nThe details already sit in your notes or your customer list, but none of them reach the document unless you type them in.\n\nBy the time it goes out, the customer has had a whole day to cool off or to hear from someone else.\n\nHow long did your last proposal take to put together?",
+  "means": "Copying the last proposal and changing every detail by hand costs an evening for each deal, so time your next one and see what it really costs you.",
+  "at": "2026-12-25T14:20:07Z"
+ },
+ {
+  "id": "w261225b02",
+  "lane": "story",
+  "seed": "S03",
+  "text": "My client's signage company plans its blog in Google Sheets, one row per post, and nobody there writes the posts by hand.\n\nMake.com has AI turn each row into a post on their Shopify store, and it has done so since April 2025.\n\nFree 15 minute call, link in bio.",
+  "long": "My client runs a signage company, and their blog lives on their Shopify store.\n\nEach post they want starts as one row in a planning sheet in Google Sheets.\n\nMake.com, the automation platform, picks up that row, has AI write the post from it and publishes it to the store.\n\nNobody on the team writes a post or uploads it by hand, and the blog has kept going out since April 2025.\n\nIf you already keep a list of topics you mean to write about one day, that list is where the same setup would start.\n\nFree 15 minute call, link in bio.",
+  "means": "A plain planning sheet of topics can feed an automation that writes and publishes every blog post, so the team only has to plan what goes out.",
+  "at": "2026-12-25T14:20:07Z"
+ },
+ {
+  "id": "w261225b03",
+  "lane": "story",
+  "seed": "S04",
+  "text": "My client's team never sets up a folder or channel for a new client, because the onboarding form starts it.\n\nMake.com matches the client to their record, then creates their Google Drive folder, Notion page and Slack channels.\n\nFree 15 minute call, link in bio.",
+  "long": "My client runs a business that signs new clients every month.\n\nEach of those clients gets the same set of things made for them.\n\nNow that starts the moment the new client fills in the onboarding form.\n\nMake.com, the automation platform, matches them to the right record in the same run.\n\nThen it creates their Google Drive folder and Notion page and sets up their Slack channels, without anyone on the team doing it by hand.\n\nIt has been running since March 2026.\n\nFree 15 minute call, link in bio.",
+  "means": "When the onboarding form triggers the folder, page and channel setup, every new client arrives ready and nobody on the team spends time building their space.",
+  "at": "2026-12-25T14:20:07Z"
  }
 ]
