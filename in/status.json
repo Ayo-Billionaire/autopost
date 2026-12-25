@@ -1,13 +1,13 @@
 {
 "on": true,
 "pool": {
-"opinion": 6,
+"opinion": 5,
 "pain": 2,
 "fix": 2
 },
-"pool_total": 10,
+"pool_total": 9,
 "booked": 14,
-"next": "2026-12-25T03:00:00Z",
+"next": "2026-12-25T07:00:00Z",
 "missed": [],
 "problems": [],
 "rejected": [
@@ -289,7 +289,6 @@
 "https://openai.com/index/meet-skydive"
 ],
 "recent": [
-"The shop closes, and the real work starts at the kitchen tab",
 "The job was finished weeks ago, and the money still has not ",
 "A quiet afternoon in the shop turns into opening the sales a",
 "Google Analytics now has Ask Advisor, a beta built with Gemi",
@@ -450,5 +449,5 @@
 "Service business owners know the finished job that cannot be",
 "Business owners with a fit out firm copy the last job's fold"
 ],
-"at": "2026-12-25T01:24:47.278Z"
+"at": "2026-12-25T04:24:43.719Z"
 }
