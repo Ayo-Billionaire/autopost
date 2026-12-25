@@ -1,13 +1,5 @@
 [
  {
-  "id": "w261211c03",
-  "lane": "pain",
-  "text": "Saturday is your busiest day, and the message comes in before opening to say one of your team is too ill to work.\n\nThe diary is full, so you either cover two customers at once or ring people to move them while they get ready to come in.\n\nWho do you ring first?",
-  "long": "Saturday is the day the diary is fullest, and that is the morning a text arrives saying one of your team is ill.\n\nYou cannot blame them, but every booking they had is now yours to sort out.\n\nSome customers can move, and some have planned their whole day around this appointment.\n\nSo you work out who to ring, what to say and whether anyone can be squeezed in between your own customers.\n\nBy the time the doors open you have made a stack of phone calls and done nothing else.\n\nWho is the first person you ring when someone on your team calls in sick?",
-  "means": "A sick call on the busiest day dumps every booking on the owner, and having a plan for who to contact first takes the panic out.",
-  "at": "2026-12-11T16:44:33Z"
- },
- {
   "id": "w261211c04",
   "lane": "pain",
   "text": "A message lands late at night asking if you have this in a size twelve, and by breakfast there is a second one asking why you never answered.\n\nYou were asleep, but the buyer has already looked at another shop.\n\nWhat time do you stop answering messages for the day?",
@@ -1664,5 +1656,14 @@
   "long": "My client runs a business that signs new clients every month.\n\nEach of those clients gets the same set of things made for them.\n\nNow that starts the moment the new client fills in the onboarding form.\n\nMake.com, the automation platform, matches them to the right record in the same run.\n\nThen it creates their Google Drive folder and Notion page and sets up their Slack channels, without anyone on the team doing it by hand.\n\nIt has been running since March 2026.\n\nFree 15 minute call, link in bio.",
   "means": "When the onboarding form triggers the folder, page and channel setup, every new client arrives ready and nobody on the team spends time building their space.",
   "at": "2026-12-25T14:20:07Z"
+ },
+ {
+  "id": "w261225c01",
+  "lane": "pain",
+  "pain": "P03",
+  "text": "The weekly reports come in on Friday, and the last hour of your week goes on saving each one into its folder and forwarding it on.\n\nIf one gets missed, nobody notices until someone asks for it a month later.\n\nHow many reports does your team send you in a week?",
+  "long": "The weekly reports arrive on Friday, and the end of your week goes on dealing with them one at a time.\n\nYou open each one, find the folder it belongs in and save it there by hand.\n\nThen you forward it to whoever needs to read it, and move on to the next one.\n\nIt is slow work, and it always lands at the point in the week when you have the least left.\n\nIf one slips past you, nobody notices until someone asks for it a month later and it is not where it should be.\n\nHow many reports does your team send you in a week?",
+  "means": "Filing and forwarding weekly reports by hand eats the end of every week, so count how many arrive and you know what an automation could take off you.",
+  "at": "2026-12-25T14:34:21Z"
  }
 ]
