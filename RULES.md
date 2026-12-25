@@ -1,6 +1,6 @@
 # How a post is written
 
-Reader: a small business owner, any kind of business. Never a developer (Ayo 11 Dec 2026: "every post looked like it was written to developers"). Lanes: pain, fix, opinion, story (opinion added 17 Dec 2026: one strong view said to small business owners in its first paragraph, no number, no event, no client). News is stopped on every platform (Ayo 16 Dec 2026, after the LinkedIn and Threads audit). A post a developer would understand better than a shop owner is dropped.
+Reader: anyone. Topics come from a small business owner's week, never from developer work (Ayo 11 Dec 2026: "every post looked like it was written to developers"), but every post is written for everyone and said to "you" (Ayo 25 Dec 2026: "Grant Cardone focuses on small business owners but makes social media posts for everyone"). Never label the audience: no "small business owners", no "business owners", never open with "Owners". Lanes: pain, fix, opinion, story (opinion added 17 Dec 2026: one strong view said to you, no number, no event, no client). News is stopped on every platform (Ayo 16 Dec 2026, after the LinkedIn and Threads audit). A post a developer would understand better than a shop owner is dropped.
 
 1. Write the full thought first. Sum it up at the end. Keep only the summary.
 2. Plain British English a non native reader understands once. Say it the way a person says it to one other person.
@@ -42,7 +42,7 @@ Only 1 mentioned an alert for when something fails.
 Endings (Ayo 11 December 2026): pain and fix posts end on one natural owner question; a client story ends with exactly "Free 15 minute call, link in bio." as its last paragraph, and that line appears on no other post type.
 
 Ayo 16 December 2026 (LinkedIn and Threads audit):
-a. Every pain and fix post opens by naming one kind of owner and one place in the US, UK or Europe, said to the reader (If you run a cleaning company in Leeds), never as an invented person. Rotate the kind of owner and the place.
+a. Every pain and fix post opens on the moment itself, said to you (You finish the job, then spend the evening typing the invoice), never as an invented person and never with a city, state or country (Ayo 17 Dec 2026). A kind of business may appear as a detail, never as a label at the front (Ayo 25 Dec 2026).
 b. The closing question asks the owner for a number about their own business: how many, how much, how often or how long.
 c. No theme (parcels, bookings, invoices, pricing, reviews, messages, staff, stock) comes back within 3 days.
 d. Client stories come only from S seeds, may be retold from a new angle after 4 days, and never carry a number the seed does not give.
