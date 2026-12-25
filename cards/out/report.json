@@ -1,22 +1,5 @@
 [
  {
-  "id": "w261126a14",
-  "lane": "lesson",
-  "ok": true,
-  "why": [],
-  "size": 72,
-  "font": true,
-  "photo": 432,
-  "margin": 217,
-  "text": "Testing an AI assistant once tells you very little, because the same question can get a good answer one time and a poor one the next.\n\nAsk it the same thing several times before you let it answer your customers.",
-  "at": 1796363079,
-  "reel": "w261126a14-reel.mp4",
-  "reel_sheet": "w261126a14-reel-sheet.jpg",
-  "reel_s": 7.0,
-  "audio_id": "1388161098514399",
-  "song": "Giulio Cercato - Happy Days"
- },
- {
   "id": "w261202b02",
   "lane": "news",
   "ok": true,
@@ -3136,6 +3119,25 @@
   "audio_id": "2793991050742744",
   "song": "Giulio Cercato - Back To The Good Times",
   "reel_fb": "w261218a07-reel-fb.mp4",
+  "fb_music": "pulse"
+ },
+ {
+  "id": "w261223a05",
+  "lane": "pain",
+  "ok": true,
+  "why": [],
+  "size": 60,
+  "font": true,
+  "photo": 432,
+  "margin": 189,
+  "text": "Florists sell anniversary flowers to the same customers every year, and nobody reminds them when the date comes round.\n\nThe date is in last year's order, but a busy week passes and the customer buys supermarket flowers.\n\nHow many of last year's anniversary orders came back?",
+  "at": 1798188167,
+  "reel": "w261223a05-reel.mp4",
+  "reel_sheet": "w261223a05-reel-sheet.jpg",
+  "reel_s": 7.0,
+  "audio_id": "1060743318649873",
+  "song": "Maxsickboy - Climb",
+  "reel_fb": "w261223a05-reel-fb.mp4",
   "fb_music": "pulse"
  }
 ]
