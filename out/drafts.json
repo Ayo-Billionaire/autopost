@@ -1,21 +1,5 @@
 [
  {
-  "id": "w261211c05",
-  "lane": "pain",
-  "text": "Someone asks if they can pick your brain for five minutes, and an hour later you have planned their whole job for free.\n\nThen they thank you and do it themselves, or take your plan to someone cheaper.\n\nWhere do you draw the line between being helpful and working for nothing?",
-  "long": "It starts with a quick question, a message asking if they can pick your brain for five minutes.\n\nYou like helping, so you answer, and the questions keep coming until you have explained the whole job.\n\nYou have told them what to buy and what to watch out for, which is the part people normally pay you for.\n\nThen they thank you warmly and either do it themselves or hand your plan to someone who charges less.\n\nNone of that time shows up in your takings, and the next person who asks gets the same treatment.\n\nWhere do you draw the line between being helpful and giving your work away?",
-  "means": "Free advice quietly eats paid time, and deciding in advance how much help is free makes it easier to stop before the whole job is given away.",
-  "at": "2026-12-11T16:44:33Z"
- },
- {
-  "id": "w261211c06",
-  "lane": "fix",
-  "text": "Take a small deposit when someone books, and the no shows start to drop away.\n\nA person who has paid something keeps the appointment or cancels in time, and if they still do not turn up, part of the slot is paid for.\n\nHow much notice do you ask for before a booking can be moved?",
-  "long": "Ask for a small deposit at the time of booking, and take it off the final price when the customer comes in.\n\nMany booking apps can take it for you, so you never have to chase anyone for it.\n\nPut the rule in the confirmation message as well, saying how much notice they need to give to move the booking.\n\nPeople treat an appointment differently once they have paid towards it, so they turn up or tell you in time.\n\nIf someone still misses it, the deposit covers part of the time you kept free for them.\n\nHow much notice do you ask customers to give before they move a booking?",
-  "means": "Asking for money upfront at booking makes customers take the slot seriously, and covers some of the loss when someone still fails to show.",
-  "at": "2026-12-11T16:44:33Z"
- },
- {
   "id": "w261211c07",
   "lane": "fix",
   "text": "Send every new customer a short message straight after they pay, saying what happens next and when.\n\nTell them the posting day and where to track it, and most messages asking where the order is never get written.\n\nWhat does your order confirmation say right now?",
@@ -1666,5 +1650,23 @@
   "long": "The customer says the job looks brilliant, and you tell yourself you will text them the review link tonight.\n\nBy tonight there are quotes to send and tomorrow to plan, so the link never goes and that happy customer never writes a word.\n\nAn automation takes that job off you, because the moment you mark the job as done in your diary or job app, it texts the customer your Google review link.\n\nThe text goes out the same afternoon, while the work is fresh and they are still pleased with it.\n\nYou can still ask in person at the door, and the text then follows up on the conversation you already had.\n\nHow many reviews did you get last month without asking?",
   "means": "Let the review request go out by itself when a job is marked done, so happy customers get the link while they still remember the work.",
   "at": "2026-12-25T14:52:58Z"
+ },
+ {
+  "id": "w261225e01",
+  "lane": "opinion",
+  "q": "28ae16c458,fd4273be6e",
+  "text": "The quiet weeks of January are the time to fill your diary for spring.\n\nMessage last year's customers now with first pick of the dates, because a customer left to ring you can just as easily ring someone else.\n\nHow many of last year's customers have booked again?",
+  "long": "January is slow for a lot of businesses, and it is the best chance you get all year to fill the months that will be busy.\n\nEveryone who paid you last year already knows your work, so they are the easiest yes you will ever get.\n\nSend each of them a short message offering first pick of the spring dates before anyone else takes them.\n\nLeave them to ring you when they are ready, and some will ring whoever they happen to see first instead.\n\nBooking them now also shows you early which weeks are full and where you still have space to sell.\n\nHow many of last year's customers have booked again?",
+  "means": "Use the slow weeks to message past customers and book their spring dates early, rather than hoping they call back when the season starts.",
+  "at": "2026-12-25T14:59:12Z"
+ },
+ {
+  "id": "w261225e02",
+  "lane": "opinion",
+  "q": "2e90a614ff",
+  "text": "Chase every quote that gets no reply before the week is out.\n\nPeople go quiet on a quote because they got busy, and when they are ready, the one who followed up is the one they remember.\n\nHow many of last month's quotes did you never chase?",
+  "long": "Chase every quote that gets no reply before the week is out.\n\nA customer who asked for a price wanted the job done, and going quiet usually means work, family or the next bill got in the way.\n\nA short, friendly message asking if they have any questions about the price is all it takes.\n\nLeave it longer and the job fades from their mind, or someone else's price arrives and gets the yes.\n\nThey asked you for the price, so a follow up reads as good service and never as pushy.\n\nHow many of last month's quotes did you never chase?",
+  "means": "Silence after a quote rarely means no, so send a short friendly message the same week and stay in their mind when they decide.",
+  "at": "2026-12-25T14:59:12Z"
  }
 ]
