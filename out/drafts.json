@@ -1,21 +1,5 @@
 [
  {
-  "id": "w261211c07",
-  "lane": "fix",
-  "text": "Send every new customer a short message straight after they pay, saying what happens next and when.\n\nTell them the posting day and where to track it, and most messages asking where the order is never get written.\n\nWhat does your order confirmation say right now?",
-  "long": "Straight after someone pays, send a short message that tells them exactly what happens next.\n\nSay how long the order takes to prepare and the day they can expect it to be posted.\n\nTell them where the tracking will appear, so they know where to look instead of asking you.\n\nA buyer who knows the plan waits calmly, and one who hears nothing starts to worry after a few days.\n\nMost shop platforms let you edit the automatic confirmation email, so you write this once and it goes out every time.\n\nWhat does the confirmation email your buyers get say at the moment?",
-  "means": "Telling buyers the posting day and tracking details as soon as they pay heads off anxious messages and saves the owner answering them.",
-  "at": "2026-12-11T16:44:33Z"
- },
- {
-  "id": "w261211c08",
-  "lane": "fix",
-  "text": "Ask every new customer how they heard about you, and write the answer down.\n\nAfter a couple of months you will see which of the things you pay for bring people in, and which ones you could stop paying for tomorrow.\n\nWhere do most of your new customers find you at the moment?",
-  "long": "When someone new buys or books, ask them how they first heard about you.\n\nKeep the answers somewhere simple, like a note on your phone or a column in your booking app.\n\nWrite down whatever they say, whether it was a friend or the sign outside the door.\n\nAfter a couple of months the pattern is hard to miss.\n\nYou will know which adverts and listings bring in paying customers and which ones only cost you money.\n\nWhere are most of your new customers finding you right now?",
-  "means": "Recording where each new customer came from shows which marketing spend earns its keep, so the owner can cut what brings nobody in.",
-  "at": "2026-12-11T16:44:33Z"
- },
- {
   "id": "w261211c09",
   "lane": "fix",
   "text": "Send the invoice the same day you finish the job, while the customer is still pleased with the work.\n\nPut your bank details and the due date in the message itself, so they can pay from their phone without opening anything.\n\nWhen do you usually get round to sending your invoices?",
@@ -1668,5 +1652,23 @@
   "long": "Chase every quote that gets no reply before the week is out.\n\nA customer who asked for a price wanted the job done, and going quiet usually means work, family or the next bill got in the way.\n\nA short, friendly message asking if they have any questions about the price is all it takes.\n\nLeave it longer and the job fades from their mind, or someone else's price arrives and gets the yes.\n\nThey asked you for the price, so a follow up reads as good service and never as pushy.\n\nHow many of last month's quotes did you never chase?",
   "means": "Silence after a quote rarely means no, so send a short friendly message the same week and stay in their mind when they decide.",
   "at": "2026-12-25T14:59:12Z"
+ },
+ {
+  "id": "w261225f01",
+  "lane": "opinion",
+  "q": "330aab7ec0",
+  "text": "A quick job still costs you the drive, the parking and a slot that a bigger job could have filled.\n\nSo set a minimum charge for every visit, and tell the customer on the phone before you go.\n\nOnce they have heard the price before you arrive, nobody argues about it at the door.",
+  "long": "However small the job sounds on the phone, you still pay for the journey there and the parking, and you give up time that bigger work could have filled.\n\nThat is why every visit needs a minimum charge.\n\nWork out what it costs you just to turn up, with the travel, the setting up and the clearing away, and set your minimum above that.\n\nThen say it on the first call, before you book the visit, in one plain sentence that tells them what the minimum covers.\n\nAnyone who still books after hearing it has agreed to the price, and the people hoping for a favour drop out before you leave the house.\n\nA customer who knew the figure in advance has nothing to argue about when you knock on the door.",
+  "means": "Set a call out minimum that covers the cost of simply turning up, and say it before booking, so the price is settled before you arrive.",
+  "at": "2026-12-25T16:43:39Z"
+ },
+ {
+  "id": "w261225f02",
+  "lane": "opinion",
+  "q": "a8810a65ad",
+  "text": "Your next good hire is already friends with your best one.\n\nReliable people know other reliable people, and nobody puts forward a friend who would make them look bad.\n\nSo ask your best person who they would want working beside them, before you pay for another job advert.",
+  "long": "When a busy month means you need more hands, start looking among the people you already trust.\n\nSomeone who turns up on time and does the job properly has friends like that, and they know exactly which ones are dependable.\n\nThey also know that whoever they recommend reflects on them, so they only name someone they would happily work alongside.\n\nAsk your best person directly who they would want on the team, rather than putting a general shout out on your page.\n\nA thank you for each recommendation that stays past the first few months keeps the names coming.\n\nDo that before you spend another evening reading through replies to a job advert.",
+  "means": "When you need to grow the team, ask the person you trust most who they would recommend, because good workers vouch carefully for friends.",
+  "at": "2026-12-25T16:43:39Z"
  }
 ]
