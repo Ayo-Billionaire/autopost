@@ -2,15 +2,19 @@
 "on": true,
 "pool": {
 "pain": 4,
-"fix": 3,
+"fix": 2,
 "story": 2,
 "opinion": 4
 },
-"pool_total": 13,
-"booked": 13,
+"pool_total": 12,
+"booked": 14,
 "next": "2026-12-25T23:00:00Z",
-"missed": [],
-"problems": [],
+"missed": [
+"2026-12-25T19:00:00Z"
+],
+"problems": [
+"Threads missed 1 slot(s): 2026-12-25T19:00:00Z"
+],
 "rejected": [
 {
 "id": "planted-pol",
@@ -290,7 +294,6 @@
 "https://openai.com/index/meet-skydive"
 ],
 "recent": [
-"The receipts for the year are in a shoebox, the glovebox and",
 "Anthropic posted on X that a PhD student who studies galaxie",
 "You can now create and edit images right inside Google Searc",
 "Put a small card in every parcel asking the buyer to share a",
@@ -440,9 +443,9 @@
 "Florists sell anniversary flowers to the same customers ever",
 "Service business owners know the finished job that cannot be",
 "If you are a builder, a customer's yes means typing out ever",
+"Estate agents lose a good part of the morning matching buyer",
 "If you run a clinic, WhatsApp messages keep coming after you",
 "Consultants know the first morning with a new client goes on",
-"Estate agents lose a good part of the morning matching buyer",
 "Salon owners mean to write a blog post every month, and it i",
 "The call went well, and the customer asked you to send over ",
 "My client's signage company plans its blog in Google Sheets,",
@@ -454,5 +457,5 @@
 "A quick job still costs you the drive, the parking and a slo",
 "Your next good hire is already friends with your best one.\n\n"
 ],
-"at": "2026-12-25T19:24:41.759Z"
+"at": "2026-12-25T22:24:44.104Z"
 }
