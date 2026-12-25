@@ -1,26 +1,5 @@
 [
  {
-  "id": "w261202b01",
-  "lane": "news",
-  "ok": true,
-  "slides": 3,
-  "images": [
-   "w261202b01-1.jpg",
-   "w261202b01-2.jpg",
-   "w261202b01-3.jpg"
-  ],
-  "cover": "real",
-  "proof_line": null,
-  "why": [],
-  "text": "ChatGPT Plus now includes dots worldwide, which are OpenAI's assistants that take on ongoing jobs for you.\n\nAt work, a dot can track what you promised each prospect, flag deals that go quiet and draft the follow ups for you.",
-  "at": 1796352169,
-  "reel": "w261202b01-reel.mp4",
-  "reel_sheet": "w261202b01-reel-sheet.jpg",
-  "reel_s": 10.5,
-  "audio_id": "1028425365370677",
-  "song": "Company Money - Technicolor (Instrumental)"
- },
- {
   "id": "w261126a14",
   "lane": "lesson",
   "ok": true,
@@ -3119,6 +3098,25 @@
   "audio_id": "2371659366443335",
   "song": "COACH - Good Day",
   "reel_fb": "w261223a08-reel-fb.mp4",
+  "fb_music": "bright"
+ },
+ {
+  "id": "w261223a04",
+  "lane": "pain",
+  "ok": true,
+  "why": [],
+  "size": 66,
+  "font": true,
+  "photo": 432,
+  "margin": 112,
+  "text": "Handmade sellers with an online shop can see the baskets people left behind, but nobody has time to write to each shopper.\n\nSo the earrings sit there for a week, and the person who nearly bought them forgets your shop.\n\nHow many shoppers left a full basket this week?",
+  "at": 1798166572,
+  "reel": "w261223a04-reel.mp4",
+  "reel_sheet": "w261223a04-reel-sheet.jpg",
+  "reel_s": 7.0,
+  "audio_id": "593371403855914",
+  "song": "T.H.E. - Go Go Go",
+  "reel_fb": "w261223a04-reel-fb.mp4",
   "fb_music": "bright"
  }
 ]
