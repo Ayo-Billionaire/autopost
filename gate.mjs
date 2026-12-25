@@ -9,7 +9,10 @@ export const OWNER_RX = /\b(?:bakery|bakeries|bakers?|cake makers?|caf[eé]s?|co
 export const PLACE_RX = /\b(?:UK|US|USA|America|American|Britain|British|England|Scotland|Wales|Ireland|London|Manchester|Birmingham|Leeds|Liverpool|Bristol|Glasgow|Edinburgh|Cardiff|Belfast|Sheffield|Newcastle|Nottingham|Leicester|Brighton|Dublin|Texas|Florida|California|New York|New Jersey|Ohio|Georgia|Arizona|Colorado|Illinois|Chicago|Atlanta|Houston|Dallas|Austin|Miami|Denver|Phoenix|Seattle|Boston|Los Angeles|San Diego|Nashville|Charlotte|Europe|Germany|Berlin|Munich|France|Paris|Netherlands|Amsterdam|Rotterdam|Belgium|Brussels|Spain|Madrid|Barcelona|Portugal|Lisbon|Italy|Milan|Rome|Sweden|Stockholm|Denmark|Copenhagen|Norway|Oslo|Finland|Austria|Vienna|Switzerland|Zurich|Poland|Warsaw)\b/;
 // Ayo 2026-12-17 (angry: "why must the post come with a random city?"): no place in any pain or fix post; the opening names a kind of
 // owner or says business owners, and every fix says what an automation does (pain bank voice/automatable-pains.md)
-export const ownerOpening = (t) => { const first = String(t || "").split("\n\n")[0]; return (OWNER_RX.test(first) || /\b(?:small )?business owners?\b/i.test(first)) && !PLACE_RX.test(String(t || "")); };
+// Ayo 2026-12-25 ("Grant Cardone focuses on small business owners but makes social media posts for everyone"): no post has to say who it
+// is for any more; the topic stays an owner's week, said to "you", and the audience label itself is refused in every lane.
+export const AUDIENCE_RX = /\b(?:small )?business owners?\b|^\s*owners?\b/i;
+export const ownerOpening = (t) => !PLACE_RX.test(String(t || ""));
 export const AUTO_RX = /\b(?:automat\w*|by itself|on its own|without anyone|without you|the system|goes out|go out|lands? in|is (?:added|sent|filed|saved|created|booked|matched|answered)|are (?:added|sent|filed|saved|created|booked|matched|answered))\b/i;
 export const COST_Q = /\b(?:how (?:many|much|often|long)|what (?:does|did|do) (?:it|that|this) cost)\b/i;
 const DEV = /\b(?:APIs?|SDKs?|CLIs?|Claude Code|Codex|MCP|GitHub|repos?|repositor(?:y|ies)|deploy\w*|test scripts?|automated tests?|unit tests?|databases?|webhooks?|LLMs?|JSON|endpoints?|coding|coders?|developers?|devs|source code|codebase|code base|open source|release notes|changelog|version \d|v\d+(?:\.\d+)+|\d+\.\d+\.\d+|AI agents?|agent teammates?|AI models?|model release|benchmarks?|context window|prompt caching|Remote Control|Python|JavaScript|SQL|command line|pull request|bug fix\w*|log files?|scheduled jobs?)\b/i;
@@ -76,12 +79,12 @@ export function check(p, { history = [], seedText = null, batch = [], priv = [] 
   const last = all[all.length - 1] || "";
   if (p.lane === "news") bad.push("news is stopped (Ayo 16 December 2026): write pain, fix or story");
   if (OWNER_ONLY.includes(p.lane)) {
-    if (!ownerOpening(t)) bad.push("first paragraph must name a kind of owner or business owners, and no city, state or country anywhere (Ayo 17 December 2026)");
+    if (!ownerOpening(t)) bad.push("no city, state or country anywhere (Ayo 17 December 2026)");
     if (p.lane === "fix" && !AUTO_RX.test(t)) bad.push("a fix must say what the automation does instead of the person (Ayo 17 December 2026)");
     if (!/\?["')]?$/.test(last) || !COST_Q.test(last)) bad.push("end on a how many, how much, how often or how long question (Ayo 16 December 2026)");
   }
-  // Ayo 2026-12-17 ("start the opinion post now"): one strong view a small business owner would agree or argue with, said to owners
-  if (p.lane === "opinion" && !(OWNER_RX.test(t.split("\n\n")[0]) || /\b(?:owners?|small business(?:es)?|your (?:business|shop|team|customers?|clients?))\b/i.test(t.split("\n\n")[0]))) bad.push("opinion must speak to small business owners in its first paragraph (Ayo 17 December 2026)");
+  // Ayo 2026-12-25: posts are written for everyone, so no lane names its audience (was: opinion must speak to owners, 17 December 2026)
+  if (AUDIENCE_RX.test(t)) bad.push(`audience label, write to anyone as you (Ayo 25 December 2026): ${t.match(AUDIENCE_RX)[0].trim()}`);
   // Ayo 2026-12-11: a question a person would naturally ask may end a post; the Ask: line ban stays
   if (p.lane === "motivation" || p.lane === "opinion" || OWNER_ONLY.includes(p.lane)) {
     const claim = t.match(/\b(?:I|we|my|our)\b[^.]{0,40}\b(?:built|saw|found|told|asked|lost|earned|made|had|was|were|worked|tested|checked|learned|learnt|watched|spoke|met|paid|charged|hired|fired|started|quit|closed|won|signed|read|wrote|spent|said|did|went|got)\b/);
