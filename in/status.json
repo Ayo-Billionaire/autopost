@@ -1,13 +1,13 @@
 {
 "on": true,
 "pool": {
-"opinion": 5,
-"pain": 2,
-"fix": 2
+"opinion": 7,
+"pain": 4,
+"fix": 4
 },
-"pool_total": 9,
-"booked": 14,
-"next": "2026-12-25T07:00:00Z",
+"pool_total": 15,
+"booked": 13,
+"next": "2026-12-25T11:00:00Z",
 "missed": [],
 "problems": [],
 "rejected": [
@@ -447,7 +447,13 @@
 "Florists sell anniversary flowers to the same customers ever",
 "If you are a builder, a customer's yes means typing out ever",
 "Service business owners know the finished job that cannot be",
-"Business owners with a fit out firm copy the last job's fold"
+"Business owners with a fit out firm copy the last job's fold",
+"If you run a clinic, WhatsApp messages keep coming after you",
+"Consultants know the first morning with a new client goes on",
+"Estate agents lose a good part of the morning matching buyer",
+"Salon owners mean to write a blog post every month, and it i",
+"Small business owners who save their admin for Sunday are al",
+"Small business owners should stop giving customers their per"
 ],
-"at": "2026-12-25T04:24:43.719Z"
+"at": "2026-12-25T07:24:39.683Z"
 }
