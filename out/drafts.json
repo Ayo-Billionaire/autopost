@@ -1,13 +1,5 @@
 [
  {
-  "id": "w261211c04",
-  "lane": "pain",
-  "text": "A message lands late at night asking if you have this in a size twelve, and by breakfast there is a second one asking why you never answered.\n\nYou were asleep, but the buyer has already looked at another shop.\n\nWhat time do you stop answering messages for the day?",
-  "long": "Late at night, after the shop is shut and the phone is on charge, a message comes in asking whether you have something in a size twelve.\n\nYou see it first thing in the morning, along with a second message asking why nobody replied.\n\nThe buyer expected an answer as fast as a big online store would give one.\n\nAnswering at midnight would mean you never really stop work, and ignoring it can mean losing the sale.\n\nSo the phone ends up on the bedside table, buzzing with questions you feel you should answer.\n\nWhat time of night do you stop replying to customer messages?",
-  "means": "Buyers expect instant answers at any hour, and an owner who sets a clear cutoff time protects both the sale and their evenings.",
-  "at": "2026-12-11T16:44:33Z"
- },
- {
   "id": "w261211c05",
   "lane": "pain",
   "text": "Someone asks if they can pick your brain for five minutes, and an hour later you have planned their whole job for free.\n\nThen they thank you and do it themselves, or take your plan to someone cheaper.\n\nWhere do you draw the line between being helpful and working for nothing?",
@@ -1665,5 +1657,14 @@
   "long": "The weekly reports arrive on Friday, and the end of your week goes on dealing with them one at a time.\n\nYou open each one, find the folder it belongs in and save it there by hand.\n\nThen you forward it to whoever needs to read it, and move on to the next one.\n\nIt is slow work, and it always lands at the point in the week when you have the least left.\n\nIf one slips past you, nobody notices until someone asks for it a month later and it is not where it should be.\n\nHow many reports does your team send you in a week?",
   "means": "Filing and forwarding weekly reports by hand eats the end of every week, so count how many arrive and you know what an automation could take off you.",
   "at": "2026-12-25T14:34:21Z"
+ },
+ {
+  "id": "w261225d01",
+  "lane": "fix",
+  "q": "91a751b4e6,40de082bb6",
+  "text": "The customer loves the finished job, and the review link you meant to text them tonight never gets sent.\n\nMark the job done, and an automation texts them your Google review link that afternoon, while they are still pleased.\n\nHow many reviews did you get last month without asking?",
+  "long": "The customer says the job looks brilliant, and you tell yourself you will text them the review link tonight.\n\nBy tonight there are quotes to send and tomorrow to plan, so the link never goes and that happy customer never writes a word.\n\nAn automation takes that job off you, because the moment you mark the job as done in your diary or job app, it texts the customer your Google review link.\n\nThe text goes out the same afternoon, while the work is fresh and they are still pleased with it.\n\nYou can still ask in person at the door, and the text then follows up on the conversation you already had.\n\nHow many reviews did you get last month without asking?",
+  "means": "Let the review request go out by itself when a job is marked done, so happy customers get the link while they still remember the work.",
+  "at": "2026-12-25T14:52:58Z"
  }
 ]
