@@ -2,11 +2,11 @@
 "on": true,
 "pool": {
 "opinion": 7,
-"pain": 4,
+"pain": 3,
 "fix": 4
 },
-"pool_total": 15,
-"booked": 13,
+"pool_total": 14,
+"booked": 14,
 "next": "2026-12-25T11:00:00Z",
 "missed": [],
 "problems": [],
@@ -289,7 +289,6 @@
 "https://openai.com/index/meet-skydive"
 ],
 "recent": [
-"The job was finished weeks ago, and the money still has not ",
 "A quiet afternoon in the shop turns into opening the sales a",
 "Google Analytics now has Ask Advisor, a beta built with Gemi",
 "The receipts for the year are in a shoebox, the glovebox and",
@@ -439,12 +438,12 @@
 "Nail techs take bookings by Instagram message and text, then",
 "Handmade sellers with an online shop can see the baskets peo",
 "Owners should write down how a job is done before they hand ",
+"Florists sell anniversary flowers to the same customers ever",
 "Owners worry an automatic reminder feels cold, but customers",
 "Small business owners should start automating with their sma",
 "Small business owners are told automation is for big compani",
 "Before paying for an expensive CRM, a small business needs a",
 "Small business owners keep asking which app is best, but the",
-"Florists sell anniversary flowers to the same customers ever",
 "If you are a builder, a customer's yes means typing out ever",
 "Service business owners know the finished job that cannot be",
 "Business owners with a fit out firm copy the last job's fold",
@@ -455,5 +454,5 @@
 "Small business owners who save their admin for Sunday are al",
 "Small business owners should stop giving customers their per"
 ],
-"at": "2026-12-25T07:24:39.683Z"
+"at": "2026-12-25T10:24:41.417Z"
 }
