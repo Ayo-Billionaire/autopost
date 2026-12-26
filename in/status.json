@@ -1,14 +1,14 @@
 {
 "on": true,
 "pool": {
-"pain": 2,
+"pain": 7,
 "story": 1,
-"fix": 1,
-"opinion": 5
+"fix": 4,
+"opinion": 7
 },
-"pool_total": 9,
-"booked": 14,
-"next": "2026-12-26T19:00:00Z",
+"pool_total": 19,
+"booked": 13,
+"next": "2026-12-26T23:00:00Z",
 "missed": [
 "2026-12-25T19:00:00Z"
 ],
@@ -452,7 +452,17 @@
 "A quick job still costs you the drive, the parking and a slo",
 "Your next good hire is already friends with your best one.\n\n",
 "Give the price before you leave the driveway, while the cust",
-"Give every regular customer their own day and time, and keep"
+"Give every regular customer their own day and time, and keep",
+"You finish on site, sit in the van and copy the day's new le",
+"On Monday you find a customer email from Thursday that nobod",
+"Booking requests come in by text and on Instagram, and you c",
+"Your bookkeeper sends the list of missing supplier invoices,",
+"You open your shop's orders in the morning and see the peopl",
+"Someone fills in your enquiry form late at night, and your q",
+"The phone rings after you lock up, and the caller books with",
+"A good customer's invoice goes past its due date, and you pu",
+"The admin job you hate most is the first one to take off you",
+"Put your team on payroll software from their first wage, ins"
 ],
-"at": "2026-12-26T16:24:35.917Z"
+"at": "2026-12-26T19:24:38.792Z"
 }
