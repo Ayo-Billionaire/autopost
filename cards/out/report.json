@@ -1,22 +1,5 @@
 [
  {
-  "id": "w261126a01",
-  "lane": "motivation",
-  "ok": true,
-  "why": [],
-  "size": 72,
-  "font": true,
-  "photo": 432,
-  "margin": 176,
-  "text": "Read the first quote you ever sent a customer, because it shows how much better at the work you have become since.\n\nIf your quotes today still sound like that one, rewrite them this week around what you can do now.",
-  "at": 1796492548,
-  "reel": "w261126a01-reel.mp4",
-  "reel_sheet": "w261126a01-reel-sheet.jpg",
-  "reel_s": 7.0,
-  "audio_id": "2913736298667265",
-  "song": "Lance Taber - Kickstand"
- },
- {
   "id": "w261126a20",
   "lane": "builder",
   "ok": true,
@@ -3127,6 +3110,25 @@
   "audio_id": "1859567827945764",
   "song": "Company Money - Technicolor (feat. Manny Moura)",
   "reel_fb": "w261225a04-reel-fb.mp4",
+  "fb_music": "bright"
+ },
+ {
+  "id": "w261225a02",
+  "lane": "pain",
+  "ok": true,
+  "why": [],
+  "size": 66,
+  "font": true,
+  "photo": 432,
+  "margin": 112,
+  "text": "Consultants know the first morning with a new client goes on setup, not on the work they were hired for.\n\nYou make the Google Drive folder, the project page and the chat channel by hand, typing the same details into each one.\n\nHow long does it take you to set up one new client?",
+  "at": 1798306967,
+  "reel": "w261225a02-reel.mp4",
+  "reel_sheet": "w261225a02-reel-sheet.jpg",
+  "reel_s": 7.0,
+  "audio_id": "130136510998367",
+  "song": "Global Genius - Happy Birthday Mariachi",
+  "reel_fb": "w261225a02-reel-fb.mp4",
   "fb_music": "bright"
  }
 ]
