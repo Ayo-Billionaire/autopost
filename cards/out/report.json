@@ -1,44 +1,5 @@
 [
  {
-  "id": "w261203a01",
-  "lane": "news",
-  "ok": true,
-  "slides": 3,
-  "images": [
-   "w261203a01-1.jpg",
-   "w261203a01-2.jpg",
-   "w261203a01-3.jpg"
-  ],
-  "cover": "text (safe redraw)",
-  "proof_line": null,
-  "why": [],
-  "text": "Google has released Gemini 4 Live for fast spoken conversations and Gemini 4 Live Translate for live speech translation across more than 70 languages.\n\nYou can try both today in the Gemini app, Google Translate and Google AI Studio.",
-  "at": 1796449352,
-  "safe": true,
-  "reel": "w261203a01-reel.mp4",
-  "reel_sheet": "w261203a01-reel-sheet.jpg",
-  "reel_s": 10.5,
-  "audio_id": "665857722143060",
-  "song": "Giulio Cercato - Play To Win"
- },
- {
-  "id": "w261126a16",
-  "lane": "lesson",
-  "ok": true,
-  "why": [],
-  "size": 80,
-  "font": true,
-  "photo": 432,
-  "margin": 131,
-  "text": "In your customer records, never let one blank box mean both that nobody asked and that the answer was no.\n\nAdd a separate choice for not checked yet, so whoever reads it later knows whether to ask.",
-  "at": 1796449352,
-  "reel": "w261126a16-reel.mp4",
-  "reel_sheet": "w261126a16-reel-sheet.jpg",
-  "reel_s": 7.0,
-  "audio_id": "1719530634773795",
-  "song": "Scott Dugdale - Disco Nights"
- },
- {
   "id": "w261203a02",
   "lane": "news",
   "ok": false,
@@ -3145,6 +3106,25 @@
   "audio_id": "753342380593795",
   "song": "Tony Dark Eyes - Shine (Instrumental)",
   "reel_fb": "w261225a01-reel-fb.mp4",
+  "fb_music": "pulse"
+ },
+ {
+  "id": "w261225e01",
+  "lane": "opinion",
+  "ok": true,
+  "why": [],
+  "size": 66,
+  "font": true,
+  "photo": 432,
+  "margin": 112,
+  "text": "The quiet weeks of January are the time to fill your diary for spring.\n\nMessage last year's customers now with first pick of the dates, because a customer left to ring you can just as easily ring someone else.\n\nHow many of last year's customers have booked again?",
+  "at": 1798263754,
+  "reel": "w261225e01-reel.mp4",
+  "reel_sheet": "w261225e01-reel-sheet.jpg",
+  "reel_s": 7.0,
+  "audio_id": "3489568041370989",
+  "song": "Giulio Cercato - Easy Love",
+  "reel_fb": "w261225e01-reel-fb.mp4",
   "fb_music": "pulse"
  }
 ]
