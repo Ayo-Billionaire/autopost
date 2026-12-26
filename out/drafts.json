@@ -1,21 +1,5 @@
 [
  {
-  "id": "w261211c09",
-  "lane": "fix",
-  "text": "Send the invoice the same day you finish the job, while the customer is still pleased with the work.\n\nPut your bank details and the due date in the message itself, so they can pay from their phone without opening anything.\n\nWhen do you usually get round to sending your invoices?",
-  "long": "Write and send the invoice on the day the job is finished, before you move on to the next one.\n\nThe customer has just seen the work and is happy with it, which is the easiest moment for them to pay.\n\nPut your bank details and the due date in the body of the message, not only in an attachment.\n\nThat way they can pay from their phone in a minute without hunting for a file.\n\nAn invoice that waits a week arrives when the job is already old news, and it slides down their list.\n\nHow long after a job do your invoices normally go out?",
-  "means": "Billing on the day the work ends, with payment details right in the message, gets owners paid sooner and cuts down on chasing.",
-  "at": "2026-12-11T16:44:33Z"
- },
- {
-  "id": "w261211c10",
-  "lane": "fix",
-  "text": "For one week, keep a note on your phone of every task you do and roughly how long it took.\n\nBy the end of the week you will see which jobs eat your hours and bring in no money, and those are the first to drop or hand to someone else.\n\nWhich job do you expect to top that list?",
-  "long": "Start a note on your phone and add a line every time you switch to a new task this week.\n\nWrite what it was and roughly how long it took, even the small jobs like answering messages.\n\nIt feels like a chore for the first day or two, but it gets quick once it becomes a habit.\n\nAt the end of the week, read it back and mark the jobs that brought in money.\n\nThe ones that took hours and earned nothing are the first to cut or pass to someone else.\n\nWhich task do you expect to take up the most of your week?",
-  "means": "Logging tasks and their time for a week shows an owner where hours go unpaid, so they know exactly what to stop doing or hand over.",
-  "at": "2026-12-11T16:44:33Z"
- },
- {
   "id": "w261211c11",
   "lane": "fix",
   "text": "Keep a short list of customers who would happily come in sooner if a slot opened up.\n\nWhen someone cancels, message that list straight away, and the first to reply gets the slot instead of the chair sitting empty.\n\nWhat happens to your diary when someone cancels on the day?",
@@ -1670,5 +1654,23 @@
   "long": "When a busy month means you need more hands, start looking among the people you already trust.\n\nSomeone who turns up on time and does the job properly has friends like that, and they know exactly which ones are dependable.\n\nThey also know that whoever they recommend reflects on them, so they only name someone they would happily work alongside.\n\nAsk your best person directly who they would want on the team, rather than putting a general shout out on your page.\n\nA thank you for each recommendation that stays past the first few months keeps the names coming.\n\nDo that before you spend another evening reading through replies to a job advert.",
   "means": "When you need to grow the team, ask the person you trust most who they would recommend, because good workers vouch carefully for friends.",
   "at": "2026-12-25T16:43:39Z"
+ },
+ {
+  "id": "w261226a01",
+  "lane": "opinion",
+  "q": "ac4e445df5",
+  "text": "Give the price before you leave the driveway, while the customer is still standing there.\n\nFace to face you hear the one worry that would stop them saying yes, and you can answer it before you go.\n\nHow many of your quotes get a yes on the spot?",
+  "long": "Give the price before you leave the driveway, while the customer is still standing there.\n\nWriting the quote up at home that night feels more professional, but it hands the decision to someone reading an email on their own.\n\nIn person you hear the doubt behind the pause, maybe the start date or the cost, and you can answer it there and then.\n\nA price sent by email cannot hear that doubt, so it stays unanswered and the reply never comes.\n\nFor a bigger job, give a firm range on the spot and send the exact figure the same evening, so they already know roughly where it will land.\n\nHow many of your quotes get a yes on the spot?",
+  "means": "Pricing in person lets you deal with doubts while the customer is there, so give your figure on site instead of emailing it later.",
+  "at": "2026-12-26T04:43:39Z"
+ },
+ {
+  "id": "w261226a02",
+  "lane": "opinion",
+  "q": "c5363975b5",
+  "text": "Give every regular customer their own day and time, and keep it the same every visit.\n\nOnce the slot is theirs, nobody fights over the first week back in January, and extra visits go in the gaps that are left.\n\nHow many of your regulars have a fixed slot?",
+  "long": "Give every regular customer their own day and time, and keep it the same every visit.\n\nOnce the slot is theirs, nobody fights over the first week back in January, because the diary was settled long before.\n\nAnyone who wants an extra visit is offered the gaps that are left, and you tell them plainly that the other slots are already promised.\n\nThat is easy to accept, because the same promise is what protects their own slot.\n\nIf a regular keeps moving their day, offer them a new fixed one rather than squeezing them in wherever they ask.\n\nHow many of your regulars have a fixed slot?",
+  "means": "Fixed slots settle who gets which day before the busy weeks arrive, so set them for your regulars now and fit extras into the gaps.",
+  "at": "2026-12-26T04:43:39Z"
  }
 ]
