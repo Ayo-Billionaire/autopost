@@ -1,14 +1,14 @@
 {
 "on": true,
 "pool": {
-"pain": 3,
+"pain": 2,
 "story": 1,
 "fix": 1,
 "opinion": 5
 },
-"pool_total": 10,
+"pool_total": 9,
 "booked": 14,
-"next": "2026-12-26T15:00:00Z",
+"next": "2026-12-26T19:00:00Z",
 "missed": [
 "2026-12-25T19:00:00Z"
 ],
@@ -294,7 +294,6 @@
 "https://openai.com/index/meet-skydive"
 ],
 "recent": [
-"Add a sign up form for launch news to your profile before yo",
 "If you never put a price slip in the parcel, add one line to",
 "Claude Duet, an agent that checks your connected email and c",
 "Put your last order date for delivery before the holidays at",
@@ -455,5 +454,5 @@
 "Give the price before you leave the driveway, while the cust",
 "Give every regular customer their own day and time, and keep"
 ],
-"at": "2026-12-26T13:24:32.793Z"
+"at": "2026-12-26T16:24:35.917Z"
 }
