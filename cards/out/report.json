@@ -1,22 +1,5 @@
 [
  {
-  "id": "w261126a20",
-  "lane": "builder",
-  "ok": true,
-  "why": [],
-  "size": 72,
-  "font": true,
-  "photo": 432,
-  "margin": 134,
-  "text": "A scheduled job that downloads the same tool fresh on every run can start being refused for making too many requests.\n\nPin the exact version of the tool and cache the download, so each run reuses the copy it already has.",
-  "at": 1796503380,
-  "reel": "w261126a20-reel.mp4",
-  "reel_sheet": "w261126a20-reel-sheet.jpg",
-  "reel_s": 7.0,
-  "audio_id": "523966117385305",
-  "song": "Mike Floss - Big Leagues (Instrumental)"
- },
- {
   "id": "w261126a17",
   "lane": "lesson",
   "ok": true,
@@ -3129,6 +3112,25 @@
   "audio_id": "130136510998367",
   "song": "Global Genius - Happy Birthday Mariachi",
   "reel_fb": "w261225a02-reel-fb.mp4",
+  "fb_music": "bright"
+ },
+ {
+  "id": "w261225d01",
+  "lane": "fix",
+  "ok": true,
+  "why": [],
+  "size": 66,
+  "font": true,
+  "photo": 432,
+  "margin": 112,
+  "text": "The customer loves the finished job, and the review link you meant to text them tonight never gets sent.\n\nMark the job done, and an automation texts them your Google review link that afternoon, while they are still pleased.\n\nHow many reviews did you get last month without asking?",
+  "at": 1798317773,
+  "reel": "w261225d01-reel.mp4",
+  "reel_sheet": "w261225d01-reel-sheet.jpg",
+  "reel_s": 7.0,
+  "audio_id": "1315891575680030",
+  "song": "Ella Joy Meir - Birthday Acapella",
+  "reel_fb": "w261225d01-reel-fb.mp4",
   "fb_music": "bright"
  }
 ]
