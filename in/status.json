@@ -3,18 +3,14 @@
 "pool": {
 "pain": 7,
 "story": 1,
-"fix": 4,
-"opinion": 7
+"opinion": 7,
+"fix": 3
 },
-"pool_total": 19,
-"booked": 13,
+"pool_total": 18,
+"booked": 14,
 "next": "2026-12-26T23:00:00Z",
-"missed": [
-"2026-12-25T19:00:00Z"
-],
-"problems": [
-"Threads missed 1 slot(s): 2026-12-25T19:00:00Z"
-],
+"missed": [],
+"problems": [],
 "rejected": [
 {
 "id": "planted-pol",
@@ -294,7 +290,6 @@
 "https://openai.com/index/meet-skydive"
 ],
 "recent": [
-"If you never put a price slip in the parcel, add one line to",
 "Claude Duet, an agent that checks your connected email and c",
 "Put your last order date for delivery before the holidays at",
 "Ask for a review at the moment the customer says thank you, ",
@@ -444,10 +439,10 @@
 "My client's signage company plans its blog in Google Sheets,",
 "Salon owners mean to write a blog post every month, and it i",
 "Consultants know the first morning with a new client goes on",
+"The customer loves the finished job, and the review link you",
 "The call went well, and the customer asked you to send over ",
 "My client's team never sets up a folder or channel for a new",
 "The weekly reports come in on Friday, and the last hour of y",
-"The customer loves the finished job, and the review link you",
 "Chase every quote that gets no reply before the week is out.",
 "A quick job still costs you the drive, the parking and a slo",
 "Your next good hire is already friends with your best one.\n\n",
@@ -464,5 +459,5 @@
 "The admin job you hate most is the first one to take off you",
 "Put your team on payroll software from their first wage, ins"
 ],
-"at": "2026-12-26T19:24:38.792Z"
+"at": "2026-12-26T22:24:31.639Z"
 }
