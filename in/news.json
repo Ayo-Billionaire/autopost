@@ -40,15 +40,6 @@
 "text": "n8n v2 published 2026-12-24. ## [2.50.20](https://github.com/n8n-io/n8n/compare/n8n@2.50.19...n8n@2.50.20) (2026-12-24) ### Bug Fixes * **core:** Send Content-MD5 on S3 DeleteObjects requests ([#48492](https://github.com/n8n-io/n8n/issues/48492)) ([e03db37](https://github.com/n8n-io/n8n/commit/e03db3720deebce03ef37aebf4291b87d4a58d26)) * **Linear Node:** Mark the API key as required ([#48624](https://github.com/n8n-io/n8n/issues/48624)) ([e81b24f](https://github.com/n8n-io/n8n/commit/e81b24f9aa5c176bd9149d2d20eac4f5c491b367)) <!-- This is an auto-generated description by cubic. --> <a href=\"https://cubic.dev/pr/n8n-io/n8n/pull/48678?utm_source=github\" target=\"_blank\" rel=\"noopener noreferrer\" data-no-image-dialog=\"true\"><picture><source media=\"(prefers-color-scheme: dark)\" srcset=\"https://www.cubic.dev/buttons/review-in-cubic-dark.svg\"><source media=\"(prefers-color-scheme: light)\" srcset=\"https://www.cubic.dev/buttons/review-in-cubic-light.svg\"><img alt=\"View guided diff\" src=\"https://www.cubic.dev/buttons/review-in-cubic-light.svg\"></picture></a> <!-- End of auto-generated description by cubic. --> "
 },
 {
-"url": "https://www.instagram.com/p/DhP9RYFgFVF/",
-"by": "evolving.ai",
-"title": "OpenAI just released a playable video game that a small team built in just two weeks using GPT-Ada.\n\nWorking with the filmmakers behind the ",
-"at": "2026-12-22T11:34:42+0000",
-"kind": "news",
-"radar": true,
-"text": "evolving.ai carried by the Instagram page evolving.ai (13527 likes): OpenAI just released a playable video game that a small team built in just two weeks using GPT-Ada.\n\nWorking with the filmmakers behind the upcoming animated movie CRITTERZ, the team gave GPT-Ada footage and concept art to recreate the film\u2019s world in Unreal Engine.\n\nThe model even studied how the main character moves to create animations for situations that never happened in the movie, like shaking herself dry after climbing out of a pond.\n\nAt one point, developers mapped out a mission, added dialogue and placed characters around the island. An hour later, they were already playing through it "
-},
-{
 "url": "https://www.instagram.com/p/DhQihtBgOH4/",
 "by": "evolving.ai",
 "title": "\ud83e\udd2f Anthropic\u2019s Claude Opus 5.6 has only been released 24 hours ago, and some of the things people are already building with it are pretty inc",
@@ -82,7 +73,16 @@
 "at": "2026-12-24T14:06:42+0000",
 "kind": "news",
 "radar": true,
-"text": "evolving.ai carried by the Instagram page evolving.ai (11118 likes): It\u2019s been 72 hours since Anthropic released Claude Opus 5.6, and we\u2019re already questioning what gaming will look like in 2027. \ud83e\udd2f\n\nSomeone built a GTA 6-style game that runs in your browser in just five hours, with zero human intervention.\n\nAnother person created an entire racing simulator with a single prompt.\n\nAnd if you want to see just how far AI has come in a year, wait until you see what happens when you give Opus 4.5 and 5.6 the exact same prompt.\n\nSwipe through the wildest things people have built so far. \ud83d\udc49\n\n\ud83c\udfa5 Credits (all on X)\n\nalexalbert__\nMatthewBerman\natlastwts\nedwinarbus\nstudio_ye "
+"text": "evolving.ai carried by the Instagram page evolving.ai (11241 likes): It\u2019s been 72 hours since Anthropic released Claude Opus 5.6, and we\u2019re already questioning what gaming will look like in 2027. \ud83e\udd2f\n\nSomeone built a GTA 6-style game that runs in your browser in just five hours, with zero human intervention.\n\nAnother person created an entire racing simulator with a single prompt.\n\nAnd if you want to see just how far AI has come in a year, wait until you see what happens when you give Opus 4.5 and 5.6 the exact same prompt.\n\nSwipe through the wildest things people have built so far. \ud83d\udc49\n\n\ud83c\udfa5 Credits (all on X)\n\nalexalbert__\nMatthewBerman\natlastwts\nedwinarbus\nstudio_ye "
+},
+{
+"url": "https://www.instagram.com/p/Dha5IaMjKO1/",
+"by": "claudeai",
+"title": "With Claude 3D Builds, you can describe an object, try it out in a simulation, then print it or build it yourself.\n\nHere\u2019s what our team and",
+"at": "2026-12-24T17:30:01+0000",
+"kind": "news",
+"radar": true,
+"text": "claudeai carried by the Instagram page claudeai (12031 likes): With Claude 3D Builds, you can describe an object, try it out in a simulation, then print it or build it yourself.\n\nHere\u2019s what our team and a few creators have been experimenting with.\n\nIn beta on Pro, Max, and Ultra. What are you going to build? "
 },
 {
 "url": "https://www.instagram.com/reel/DhXNhVYAz7q/",
@@ -92,7 +92,7 @@
 "kind": "news",
 "radar": true,
 "viral": true,
-"text": "evolving.ai carried by the Instagram page evolving.ai (29458 likes): We\u2019re getting dangerously close to a world where gamers can build the games they\u2019ve always wanted to play.\n\nHiggsfield just built this playable 3v3 first-person shooter in around 3 hours using Claude Opus 5.6 and Higgsfield MCP.\n\nClaude wrote the game logic, movement physics and combat mechanics, while Three.js renders the entire game in real time directly in your browser.\n\nImagine getting together with your friends on a Friday night, coming up with a game idea and playing it together before the weekend is over.\n\n2027 is going to be wild for gaming.\n\n\ud83c\udfae Play here: https://tordam.pages.dev/bu7cx "
+"text": "evolving.ai carried by the Instagram page evolving.ai (29846 likes): We\u2019re getting dangerously close to a world where gamers can build the games they\u2019ve always wanted to play.\n\nHiggsfield just built this playable 3v3 first-person shooter in around 3 hours using Claude Opus 5.6 and Higgsfield MCP.\n\nClaude wrote the game logic, movement physics and combat mechanics, while Three.js renders the entire game in real time directly in your browser.\n\nImagine getting together with your friends on a Friday night, coming up with a game idea and playing it together before the weekend is over.\n\n2027 is going to be wild for gaming.\n\n\ud83c\udfae Play here: https://tordam.pages.dev/bu7cx "
 },
 {
 "url": "https://www.instagram.com/p/DhXvVKXAPFj/",
@@ -102,7 +102,7 @@
 "kind": "news",
 "radar": true,
 "viral": true,
-"text": "evolving.ai carried by the Instagram page evolving.ai (46039 likes): \ud83e\udd16\ud83d\ude4fA user told ChatGPT to forget everything the world says about God and answer with nothing but its own intelligence.\n\nChatGPT set aside scripture, scientific studies and philosophy, and worked through the question using only logic and pattern recognition.\n\nIt reasoned that the laws of nature are too finely tuned to be random chaos, that no material explanation has solved how consciousness arises from atoms with no awareness, and that patterns in nature like DNA suggest order and intent behind everything.\n\nIt called the chance that existence, order and consciousness came from nothing without i "
+"text": "evolving.ai carried by the Instagram page evolving.ai (48621 likes): \ud83e\udd16\ud83d\ude4fA user told ChatGPT to forget everything the world says about God and answer with nothing but its own intelligence.\n\nChatGPT set aside scripture, scientific studies and philosophy, and worked through the question using only logic and pattern recognition.\n\nIt reasoned that the laws of nature are too finely tuned to be random chaos, that no material explanation has solved how consciousness arises from atoms with no awareness, and that patterns in nature like DNA suggest order and intent behind everything.\n\nIt called the chance that existence, order and consciousness came from nothing without i "
 },
 {
 "url": "https://www.instagram.com/p/DhY-FvWAB9K/",
@@ -112,6 +112,6 @@
 "kind": "news",
 "radar": true,
 "viral": true,
-"text": "evolving.ai carried by the Instagram page evolving.ai (14416 likes): Someone just turned the Holy Bible into a 3.5-hour anime for Christmas using AI. \ud83c\udf84\n\nThe craziest part is how close this comes to one-shotting an entire movie.\n\nThe creator, Ember, uploaded the Bible to Claude Opus 5.6, had it translated into Japanese and connected Claude directly to Higgsfield\u2019s Anime Studio through MCP.\n\nWith a custom workflow in place, Claude took over the production process.\n\nThe entire project cost around $6,000. That\u2019s less than $30 per minute of animation.\n\nA year ago, getting AI to keep a character consistent across a few seconds of video was a challenge. Now we\u2019re watc "
+"text": "evolving.ai carried by the Instagram page evolving.ai (15988 likes): Someone just turned the Holy Bible into a 3.5-hour anime for Christmas using AI. \ud83c\udf84\n\nThe craziest part is how close this comes to one-shotting an entire movie.\n\nThe creator, Ember, uploaded the Bible to Claude Opus 5.6, had it translated into Japanese and connected Claude directly to Higgsfield\u2019s Anime Studio through MCP.\n\nWith a custom workflow in place, Claude took over the production process.\n\nThe entire project cost around $6,000. That\u2019s less than $30 per minute of animation.\n\nA year ago, getting AI to keep a character consistent across a few seconds of video was a challenge. Now we\u2019re watc "
 }
 ]
