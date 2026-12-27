@@ -1,13 +1,12 @@
 {
 "on": true,
 "pool": {
-"story": 1,
 "pain": 6,
 "opinion": 6,
 "fix": 3
 },
-"pool_total": 16,
-"booked": 13,
+"pool_total": 15,
+"booked": 14,
 "next": "2026-12-27T11:00:00Z",
 "missed": [],
 "problems": [],
@@ -290,7 +289,6 @@
 "https://openai.com/index/meet-skydive"
 ],
 "recent": [
-"Ask for a review at the moment the customer says thank you, ",
 "Keep a list of your regulars and roughly how often each of t",
 "A quiet afternoon in the shop turns into opening the sales a",
 "The shop closes, and the real work starts at the kitchen tab",
@@ -457,5 +455,5 @@
 "The admin job you hate most is the first one to take off you",
 "Put your team on payroll software from their first wage, ins"
 ],
-"at": "2026-12-27T07:24:39.352Z"
+"at": "2026-12-27T10:24:39.009Z"
 }
