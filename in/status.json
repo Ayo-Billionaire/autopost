@@ -1,13 +1,13 @@
 {
 "on": true,
 "pool": {
-"pain": 6,
 "opinion": 6,
+"pain": 5,
 "fix": 2
 },
-"pool_total": 14,
+"pool_total": 13,
 "booked": 14,
-"next": "2026-12-27T15:00:00Z",
+"next": "2026-12-27T19:00:00Z",
 "missed": [],
 "problems": [],
 "rejected": [
@@ -289,7 +289,6 @@
 "https://openai.com/index/meet-skydive"
 ],
 "recent": [
-"A quiet afternoon in the shop turns into opening the sales a",
 "The shop closes, and the real work starts at the kitchen tab",
 "Another enquiry comes in for a job you priced last week, and",
 "Take a small deposit when someone books, and the no shows st",
@@ -454,5 +453,5 @@
 "The admin job you hate most is the first one to take off you",
 "Put your team on payroll software from their first wage, ins"
 ],
-"at": "2026-12-27T13:24:45.523Z"
+"at": "2026-12-27T16:24:40.585Z"
 }
