@@ -3,11 +3,11 @@
 "pool": {
 "pain": 6,
 "opinion": 6,
-"fix": 3
+"fix": 2
 },
-"pool_total": 15,
+"pool_total": 14,
 "booked": 14,
-"next": "2026-12-27T11:00:00Z",
+"next": "2026-12-27T15:00:00Z",
 "missed": [],
 "problems": [],
 "rejected": [
@@ -289,7 +289,6 @@
 "https://openai.com/index/meet-skydive"
 ],
 "recent": [
-"Keep a list of your regulars and roughly how often each of t",
 "A quiet afternoon in the shop turns into opening the sales a",
 "The shop closes, and the real work starts at the kitchen tab",
 "Another enquiry comes in for a job you priced last week, and",
@@ -439,6 +438,7 @@
 "The call went well, and the customer asked you to send over ",
 "Chase every quote that gets no reply before the week is out.",
 "My client's team never sets up a folder or channel for a new",
+"Someone fills in your enquiry form late at night, and your q",
 "The weekly reports come in on Friday, and the last hour of y",
 "A quick job still costs you the drive, the parking and a slo",
 "Your next good hire is already friends with your best one.\n\n",
@@ -449,11 +449,10 @@
 "Booking requests come in by text and on Instagram, and you c",
 "Your bookkeeper sends the list of missing supplier invoices,",
 "You open your shop's orders in the morning and see the peopl",
-"Someone fills in your enquiry form late at night, and your q",
 "The phone rings after you lock up, and the caller books with",
 "A good customer's invoice goes past its due date, and you pu",
 "The admin job you hate most is the first one to take off you",
 "Put your team on payroll software from their first wage, ins"
 ],
-"at": "2026-12-27T10:24:39.009Z"
+"at": "2026-12-27T13:24:45.523Z"
 }
