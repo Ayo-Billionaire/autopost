@@ -1,24 +1,5 @@
 [
  {
-  "id": "w261126a21",
-  "lane": "builder",
-  "ok": true,
-  "why": [],
-  "size": 72,
-  "font": true,
-  "photo": 432,
-  "margin": 176,
-  "text": "When you summarise an AI agent's log by keeping only its text, you can lose every error it hit.\n\nTool output, errors included, is stored in separate result messages, so check where errors live before you write the summary.",
-  "at": 1796589735,
-  "reel": "w261126a21-reel.mp4",
-  "reel_sheet": "w261126a21-reel-sheet.jpg",
-  "reel_s": 7.0,
-  "audio_id": "1718120844886611",
-  "song": "Scott Dugdale - Bass Attack",
-  "reel_fb": "w261126a21-reel-fb.mp4",
-  "fb_music": "pulse"
- },
- {
   "id": "w261126b16",
   "lane": "lesson",
   "ok": true,
@@ -3147,6 +3128,25 @@
   "audio_id": "8919309684808763",
   "song": "Giulio Cercato - Keep On Moving",
   "reel_fb": "w261225c01-reel-fb.mp4",
+  "fb_music": "pulse"
+ },
+ {
+  "id": "w261226b07",
+  "lane": "fix",
+  "ok": true,
+  "why": [],
+  "size": 66,
+  "font": true,
+  "photo": 432,
+  "margin": 151,
+  "text": "The phone rings after you lock up, and the caller books with whoever answers next.\n\nAn AI receptionist can answer instead, put the booking in your calendar and send the confirmation by itself.\n\nHow often does a voicemail turn out to be a booking you lost?",
+  "at": 1798404158,
+  "reel": "w261226b07-reel.mp4",
+  "reel_sheet": "w261226b07-reel-sheet.jpg",
+  "reel_s": 7.0,
+  "audio_id": "1265237825249768",
+  "song": "Giulio Cercato - Make Me Feel So Good",
+  "reel_fb": "w261226b07-reel-fb.mp4",
   "fb_music": "pulse"
  }
 ]
