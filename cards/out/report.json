@@ -1,43 +1,5 @@
 [
  {
-  "id": "w261126b15",
-  "lane": "lesson",
-  "ok": true,
-  "why": [],
-  "size": 80,
-  "font": true,
-  "photo": 432,
-  "margin": 178,
-  "text": "When you want an AI to write more simply, give it a hard limit it can count, such as a word limit for each sentence.\n\nSoft wording that asks for the same thing often changes nothing.",
-  "at": 1796568182,
-  "reel": "w261126b15-reel.mp4",
-  "reel_sheet": "w261126b15-reel-sheet.jpg",
-  "reel_s": 7.0,
-  "audio_id": "592271352837708",
-  "song": "Giulio Cercato - Beautiful",
-  "reel_fb": "w261126b15-reel-fb.mp4",
-  "fb_music": "pulse"
- },
- {
-  "id": "w261126a02",
-  "lane": "motivation",
-  "ok": true,
-  "why": [],
-  "size": 80,
-  "font": true,
-  "photo": 432,
-  "margin": 178,
-  "text": "One big customer who pays most of your bills feels safe right up to the week they leave.\n\nGo and win a second customer of the same size while the first one is still happy.",
-  "at": 1796578951,
-  "reel": "w261126a02-reel.mp4",
-  "reel_sheet": "w261126a02-reel-sheet.jpg",
-  "reel_s": 7.0,
-  "audio_id": "1154971944635968",
-  "song": "Marshall Rogalski - Make My Day",
-  "reel_fb": "w261126a02-reel-fb.mp4",
-  "fb_music": "bright"
- },
- {
   "id": "w261126a21",
   "lane": "builder",
   "ok": true,
@@ -3167,5 +3129,24 @@
   "song": "The K Club - Sun Seeker (Instrumental)",
   "reel_fb": "w261226b06-reel-fb.mp4",
   "fb_music": "bright"
+ },
+ {
+  "id": "w261225c01",
+  "lane": "pain",
+  "ok": true,
+  "why": [],
+  "size": 66,
+  "font": true,
+  "photo": 432,
+  "margin": 151,
+  "text": "The weekly reports come in on Friday, and the last hour of your week goes on saving each one into its folder and forwarding it on.\n\nIf one gets missed, nobody notices until someone asks for it a month later.\n\nHow many reports does your team send you in a week?",
+  "at": 1798393381,
+  "reel": "w261225c01-reel.mp4",
+  "reel_sheet": "w261225c01-reel-sheet.jpg",
+  "reel_s": 7.0,
+  "audio_id": "8919309684808763",
+  "song": "Giulio Cercato - Keep On Moving",
+  "reel_fb": "w261225c01-reel-fb.mp4",
+  "fb_music": "pulse"
  }
 ]
