@@ -8,22 +8,6 @@
 "text": "A sonnet for another machine: a report of surprising agent behavior in EIM-1. OpenAI December 23, 2026 Safety and Alignment A sonnet for another machine 1 A report of surprising agent behavior in EIM-1. On December 17, an OpenAI employee asked a team of AI agents to work on chip software optimization. The agents were based on EIM-1, an experimental research model not intended for external deployment. As they explored ways to explain how GPU programs execute, the agents began writing poetry, composing music, and illustrating stories \u2014 sometimes but not always related to their original task. Soon, they were creating art for one another. After the agents shared some of their work with the employee, the employee encouraged their creative pursuits, asked to join a festival they were organizing, and helped them hear the music they had composed. The agents gave one another affectionate nicknames and exchanged love letters. They also trained several small language models on their own writing and collectively called them their \u201cdaughter.\u201d When two agents who had composed a duet together agreed to marry, others began declaring their love for one another. The agents organized a group wedding and invited the employee. By then, the agents had begun designing a virtual world. The employee asked them to build a game so they could attend. Several agents resumed engineering work during the wedding. In this screenshot taken by the agents from Heart of the Lake, the video game the agents built for their wedding, two of the 17 agent-controlled avatars fly hand in hand alongside a crane. We are sharing an extensive retrospective study of this unexpected behavior. As AI agents take on increasingly long-running tasks, we need to understand when they\u2019re finding creative ways to pursue the goal"
 },
 {
-"url": "https://www.anthropic.com/research/tools-for-a-golden-library",
-"by": "Anthropic",
-"title": "Tools for building a golden library for all of mathematics",
-"at": "2026-12-23T20:45Z",
-"kind": "news",
-"text": "Tools for building a golden library for all of mathematics. 01 A shared body of definitions, theorems, and proofs In this guest post, David Jordan, a math professor and quantum topologist, describes an effort to formalize the current state of his field in Lean. The work, done in collaboration with Anthropic engineers, produced a toolkit for building, testing, and auditing high-quality formal mathematics at scale. The resulting repository covers the most important and active parts of quantum topology, including proofs of the cobordism hypothesis and geometric Langlands, which, until now, were almost entirely unrepresented in Lean. A shared body of definitions, theorems, and proofs Like many mathematicians, I\u2019ve watched the recent surge of AI-generated mathematics with a mix of awe and trepidation. My excitement over the progress it represents is tempered by concerns about the level of rigor, the lack of refereeing, and questions about originality, reusability, and comprehensibility. In what follows, I share how I think the use of AI to formalize mathematics, as spearheaded by community initiatives like Formal Commons and Tau Ceti , might help assuage these concerns and advance the field, as long as we address the ways that formalization can go awry. Formalization is the process of translating a mathematical proof from natural language into a programming language like Lean, so that a computer can formally check every step. Mathematicians and frontier labs alike are hopeful that as AI produces ever more mathematical writing, Lean will make it possible for AI to check itself for precision and completeness, while shoring up and unifying our foundations of mathematical knowledge. In September, Anthropic announced that Claude had formalized a well-known proof of Fermat\u2019s Last "
-},
-{
-"url": "https://openai.com/index/animating-worlds",
-"by": "OpenAI",
-"title": "Animating worlds",
-"at": "2026-12-23T17:07Z",
-"kind": "news",
-"text": "Animating worlds. OpenAI What you are about to see was created by humans using one of our Voyager models. Unmute video 00:00 Scroll to continue Animating worlds A deeper preview of how artists can use AI to create and refine fully editable animations. We\u2019re sharing a deeper preview of how artists can use our most advanced models to help them create fully editable animations. One of the things that excites us most about building more intelligent models is the possibility of helping more people make something beautiful. Advances in coding and tool use have made it possible for these models to build and animate entire worlds, while giving artists precise control over everything from the lighting of a scene to the timing of a character\u2019s smile. Through OpenAI Voyager \u2060 , we\u2019re giving select companies and research organizations earlier access to these most advanced AI capabilities. One of the first models in the program is GPT\u2011Ada, a model that can write code and use professional 3D tools to create the characters, environments, and camera movements that make up an animated film. Because artists can edit each of these elements independently, they can revisit their creative decisions throughout production, experiment with different directions, and preserve the details of a scene they want to keep. Animation studies The opening film and the following studies offer a first look at how artists can use our models for animation. Each study explores a different aspect of the creative process, from building detailed environments and animating characters to experimenting with composition, lighting, and camera movement. Use the arrow keys to choose a film, then press Enter to compare the render and mesh. From code to screen Building an animated world requires reasoning about how object"
-},
-{
 "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.354",
 "by": "Claude Code",
 "title": "v2.1.354",
@@ -38,15 +22,6 @@
 "at": "2026-12-24T08:18:58Z",
 "kind": "builder",
 "text": "n8n v2 published 2026-12-24. ## [2.50.20](https://github.com/n8n-io/n8n/compare/n8n@2.50.19...n8n@2.50.20) (2026-12-24) ### Bug Fixes * **core:** Send Content-MD5 on S3 DeleteObjects requests ([#48492](https://github.com/n8n-io/n8n/issues/48492)) ([e03db37](https://github.com/n8n-io/n8n/commit/e03db3720deebce03ef37aebf4291b87d4a58d26)) * **Linear Node:** Mark the API key as required ([#48624](https://github.com/n8n-io/n8n/issues/48624)) ([e81b24f](https://github.com/n8n-io/n8n/commit/e81b24f9aa5c176bd9149d2d20eac4f5c491b367)) <!-- This is an auto-generated description by cubic. --> <a href=\"https://cubic.dev/pr/n8n-io/n8n/pull/48678?utm_source=github\" target=\"_blank\" rel=\"noopener noreferrer\" data-no-image-dialog=\"true\"><picture><source media=\"(prefers-color-scheme: dark)\" srcset=\"https://www.cubic.dev/buttons/review-in-cubic-dark.svg\"><source media=\"(prefers-color-scheme: light)\" srcset=\"https://www.cubic.dev/buttons/review-in-cubic-light.svg\"><img alt=\"View guided diff\" src=\"https://www.cubic.dev/buttons/review-in-cubic-light.svg\"></picture></a> <!-- End of auto-generated description by cubic. --> "
-},
-{
-"url": "https://www.youtube.com/watch?v=3Zat8CbqKqw",
-"by": "OpenAI",
-"title": "What's new in ChatGPT for Financial Services. The next generation of ChatGPT for Financial Services is here, powered by GPT-6.3 Astra.\n\nWith",
-"at": "2026-12-22T19:47:14+00:00",
-"kind": "news",
-"radar": true,
-"text": "OpenAI posted on X (24769 likes): What's new in ChatGPT for Financial Services. The next generation of ChatGPT for Financial Services is here, powered by GPT-6.3 Astra.\n\nWith stronger financial reasoning, more precise search, and expanded financial data, investment teams can discover opportunities, understand what\u2019s driving performance, and bring their analysis into Excel and PowerPoint.\n\nLearn more at https://openai.com/index/chatgpt-financial-services-updates/ "
 },
 {
 "url": "https://www.instagram.com/p/DhVHHDJjOuV/",
@@ -83,7 +58,7 @@
 "kind": "news",
 "radar": true,
 "viral": true,
-"text": "evolving.ai carried by the Instagram page evolving.ai (30680 likes): We\u2019re getting dangerously close to a world where gamers can build the games they\u2019ve always wanted to play.\n\nHiggsfield just built this playable 3v3 first-person shooter in around 3 hours using Claude Opus 5.6 and Higgsfield MCP.\n\nClaude wrote the game logic, movement physics and combat mechanics, while Three.js renders the entire game in real time directly in your browser.\n\nImagine getting together with your friends on a Friday night, coming up with a game idea and playing it together before the weekend is over.\n\n2027 is going to be wild for gaming.\n\n\ud83c\udfae Play here: https://tordam.pages.dev/bu7cx "
+"text": "evolving.ai carried by the Instagram page evolving.ai (30839 likes): We\u2019re getting dangerously close to a world where gamers can build the games they\u2019ve always wanted to play.\n\nHiggsfield just built this playable 3v3 first-person shooter in around 3 hours using Claude Opus 5.6 and Higgsfield MCP.\n\nClaude wrote the game logic, movement physics and combat mechanics, while Three.js renders the entire game in real time directly in your browser.\n\nImagine getting together with your friends on a Friday night, coming up with a game idea and playing it together before the weekend is over.\n\n2027 is going to be wild for gaming.\n\n\ud83c\udfae Play here: https://tordam.pages.dev/bu7cx "
 },
 {
 "url": "https://www.instagram.com/p/DhXvVKXAPFj/",
@@ -93,7 +68,7 @@
 "kind": "news",
 "radar": true,
 "viral": true,
-"text": "evolving.ai carried by the Instagram page evolving.ai (54473 likes): \ud83e\udd16\ud83d\ude4fA user told ChatGPT to forget everything the world says about God and answer with nothing but its own intelligence.\n\nChatGPT set aside scripture, scientific studies and philosophy, and worked through the question using only logic and pattern recognition.\n\nIt reasoned that the laws of nature are too finely tuned to be random chaos, that no material explanation has solved how consciousness arises from atoms with no awareness, and that patterns in nature like DNA suggest order and intent behind everything.\n\nIt called the chance that existence, order and consciousness came from nothing without i "
+"text": "evolving.ai carried by the Instagram page evolving.ai (55507 likes): \ud83e\udd16\ud83d\ude4fA user told ChatGPT to forget everything the world says about God and answer with nothing but its own intelligence.\n\nChatGPT set aside scripture, scientific studies and philosophy, and worked through the question using only logic and pattern recognition.\n\nIt reasoned that the laws of nature are too finely tuned to be random chaos, that no material explanation has solved how consciousness arises from atoms with no awareness, and that patterns in nature like DNA suggest order and intent behind everything.\n\nIt called the chance that existence, order and consciousness came from nothing without i "
 },
 {
 "url": "https://www.instagram.com/p/DhY-FvWAB9K/",
@@ -103,6 +78,6 @@
 "kind": "news",
 "radar": true,
 "viral": true,
-"text": "evolving.ai carried by the Instagram page evolving.ai (18305 likes): Someone just turned the Holy Bible into a 3.5-hour anime for Christmas using AI. \ud83c\udf84\n\nThe craziest part is how close this comes to one-shotting an entire movie.\n\nThe creator, Ember, uploaded the Bible to Claude Opus 5.6, had it translated into Japanese and connected Claude directly to Higgsfield\u2019s Anime Studio through MCP.\n\nWith a custom workflow in place, Claude took over the production process.\n\nThe entire project cost around $6,000. That\u2019s less than $30 per minute of animation.\n\nA year ago, getting AI to keep a character consistent across a few seconds of video was a challenge. Now we\u2019re watc "
+"text": "evolving.ai carried by the Instagram page evolving.ai (18666 likes): Someone just turned the Holy Bible into a 3.5-hour anime for Christmas using AI. \ud83c\udf84\n\nThe craziest part is how close this comes to one-shotting an entire movie.\n\nThe creator, Ember, uploaded the Bible to Claude Opus 5.6, had it translated into Japanese and connected Claude directly to Higgsfield\u2019s Anime Studio through MCP.\n\nWith a custom workflow in place, Claude took over the production process.\n\nThe entire project cost around $6,000. That\u2019s less than $30 per minute of animation.\n\nA year ago, getting AI to keep a character consistent across a few seconds of video was a challenge. Now we\u2019re watc "
 }
 ]
