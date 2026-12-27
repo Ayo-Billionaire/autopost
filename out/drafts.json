@@ -1,30 +1,5 @@
 [
  {
-  "id": "w261212a10",
-  "lane": "fix",
-  "text": "Offer to book the next appointment while the customer is still paying.\n\nTheir phone is already in their hand, and your diary fills further ahead instead of waiting for them to remember to message.\n\nHow far ahead do most of your customers book with you?",
-  "long": "When a customer is paying at the end of their visit, ask whether they would like to book the next one now.\n\nSuggest a date based on how often they usually come, so the choice is easy.\n\nTheir phone is already out for the payment, so it takes less than a minute.\n\nA customer who leaves without a booking means to message you, but life gets busy and the weeks slip by.\n\nBooking before they leave keeps your diary full further ahead and keeps your regulars on their normal routine.\n\nHow far ahead do most of your customers book with you?",
-  "means": "Asking customers to rebook at the counter secures future visits on the spot rather than relying on them to get in touch later.",
-  "at": "2026-12-12T04:44:34Z"
- },
- {
-  "id": "w261212a11",
-  "lane": "fix",
-  "text": "Put a coloured card on the shelf behind the last few of each best seller, and reorder the moment a sale uncovers it.\n\nThe new stock then has time to arrive while those last few are still selling, so the shelf is not empty while you wait.\n\nWhich item ran out on you most recently?",
-  "long": "Work out how many of each best seller you need to cover the time your supplier takes to deliver.\n\nPut a coloured card on the shelf, or a note in the box, at that point in the pile.\n\nWhen a sale uncovers the card, place the reorder that same day.\n\nThe new stock arrives while the last few are still selling, so buyers do not find an empty shelf or a sold out listing.\n\nIt works just as well for boxes, labels and tape, which always seem to run out at the worst moment.\n\nWhich item ran out on you most recently?",
-  "means": "A simple visual reminder in the stock tells the owner when to reorder, so popular items are restocked before they run out.",
-  "at": "2026-12-12T04:44:34Z"
- },
- {
-  "id": "w261212a12",
-  "lane": "news",
-  "url": "https://x.com/GoogleAI/status/2131399907919426034",
-  "text": "Pomelli, the AI marketing tool from Google Labs, can now make three new kinds of video, Google AI posted on X.\n\nThey are promo videos with several scenes, highlight reels and hands on product demos.\n\nSo a demo video of something you sell is now one more thing Pomelli can make.",
-  "long": "Google AI posted on X that Pomelli, the AI marketing tool made by Google Labs, now supports three new video formats.\n\nYou can now ask it for a promo video built from several scenes, or for a highlight reel.\n\nThe third format is a hands on product demo, the kind of clip that shows an item being used.\n\nFor a shop owner, that means a demo of one of your products is now something Pomelli can make for you.\n\nThe news came in Google AI's weekly round up of announcements, and the post did not mention a price.",
-  "means": "Google's marketing tool Pomelli adds new video types, so an owner can now ask it for promotional clips, highlight reels and product demonstration videos.",
-  "at": "2026-12-12T04:44:34Z"
- },
- {
   "id": "w261212b01",
   "lane": "pain",
   "text": "By half past three in December the daylight has gone, and the new stock is still waiting to be photographed.\n\nPhotos taken under the kitchen bulb come out yellow, so the listing stays unfinished for another day.\n\nWhen do you find time to photograph new stock in winter?",
@@ -1683,5 +1658,32 @@
   "long": "Put your team on payroll software from their very first wage, and stop paying them by bank transfer or cash at the end of the week.\n\nPaying by hand feels quicker when there is only one person, so it is easy to put the switch off.\n\nThen every Friday you are adding up hours from texts and timesheets and typing each amount into your banking app.\n\nWhen your accountant asks for the records, they are scattered across bank statements and messages.\n\nPayroll software works out the pay, keeps the payslips and holds every record in one place from the start.\n\nSetting it up for one person is far easier than moving a whole team over later.\n\nHow long does paying your team take you each week?",
   "means": "Use payroll software from the first hire so pay, payslips and records stay in one place instead of being worked out by hand.",
   "at": "2026-12-26T16:48:08Z"
+ },
+ {
+  "id": "w261227a01",
+  "lane": "fix",
+  "pain": "P07",
+  "text": "The customer says yes, and your evening goes on typing the job onto the board and writing out the materials list.\n\nInstead, an automation builds the job card and the materials list from the won deal, using the quote you already sent.\n\nHow long does a new job take you to set up?",
+  "long": "The customer says yes, and your evening goes on typing the job onto the board and writing out the materials list.\n\nEverything you need is already in the quote you sent, but it has to be typed again before anyone can start.\n\nAn automation takes that typing away, because the moment the deal is marked as won it creates the job card on your board.\n\nAt the same time it writes the materials list from the lines in the quote, so the order matches what the customer agreed to.\n\nYou go from a yes to a job that is ready to book in without opening a blank card.\n\nHow long does a new job take you to set up?",
+  "means": "When a quote is accepted, the job card and materials list can come straight from that quote, so nobody types the job a second time.",
+  "at": "2026-12-27T16:47:32Z"
+ },
+ {
+  "id": "w261227a02",
+  "lane": "pain",
+  "pain": "P08",
+  "text": "Before you can send the first invoice, you copy the new customer's details from your form into the accounting software.\n\nOne wrong letter in their email address, and the invoice goes nowhere while you wait to be paid.\n\nHow long does it take you to add one new customer?",
+  "long": "Before you can send the first invoice, you copy the new customer's details from your form into the accounting software.\n\nThey already typed their name, address and email into your website form, so you are typing the same words a second time.\n\nIt is the job you leave until the end of the day, which means the finished work waits another day before it is billed.\n\nA single slip in their email address sends the invoice nowhere, and you only find out when the payment never arrives.\n\nHow long does it take you to add one new customer?",
+  "means": "Retyping customer details from your form before billing delays payment and invites mistakes, so count the minutes each new customer costs you.",
+  "at": "2026-12-27T16:47:32Z"
+ },
+ {
+  "id": "w261227a03",
+  "lane": "fix",
+  "pain": "P09",
+  "text": "You build a project folder for every new roofing customer, then fill in a takeoff sheet and an estimate by hand.\n\nAdd the customer once, and an automation makes all three from your templates with their name and address already in.\n\nHow many hours a week does job setup take you?",
+  "long": "You build a project folder for every new roofing customer, then fill in a takeoff sheet and an estimate by hand.\n\nMost of it is copied from the last job, so the old customer's details have to be hunted out of every page.\n\nAn automation does that setup as soon as you add the new customer to your records.\n\nIt makes the folder from your templates and puts a fresh takeoff sheet and estimate inside, with the new name and address already filled in.\n\nYou open the folder on the day you measure the roof and start straight on the numbers.\n\nHow many hours a week does job setup take you?",
+  "means": "Adding a customer can create their folder, takeoff sheet and estimate from templates, so setup stops eating your evenings before each job.",
+  "at": "2026-12-27T16:47:32Z"
  }
 ]
