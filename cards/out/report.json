@@ -1,22 +1,5 @@
 [
  {
-  "id": "w261126a17",
-  "lane": "lesson",
-  "ok": true,
-  "why": [],
-  "size": 72,
-  "font": true,
-  "photo": 432,
-  "margin": 134,
-  "text": "Say the full date back whenever a customer books for next Wednesday, because next can mean this coming week or the one after.\n\nAn AI phone assistant needs the same rule, because it will choose one meaning on its own.",
-  "at": 1796535777,
-  "reel": "w261126a17-reel.mp4",
-  "reel_sheet": "w261126a17-reel-sheet.jpg",
-  "reel_s": 7.0,
-  "audio_id": "268459045824051",
-  "song": "Sleeping Lion - Pachelbel Canon In D Remix (Mike Block)"
- },
- {
   "id": "w261203b01",
   "lane": "news",
   "ok": true,
@@ -3169,6 +3152,25 @@
   "audio_id": "423124700418880",
   "song": "Giulio Cercato - Good Vibes",
   "reel_fb": "w261225e02-reel-fb.mp4",
+  "fb_music": "bright"
+ },
+ {
+  "id": "w261225b03",
+  "lane": "story",
+  "ok": true,
+  "why": [],
+  "size": 66,
+  "font": true,
+  "photo": 432,
+  "margin": 151,
+  "text": "My client's team never sets up a folder or channel for a new client, because the onboarding form starts it.\n\nMake.com matches the client to their record, then creates their Google Drive folder, Notion page and Slack channels.\n\nFree 15 minute call, link in bio.",
+  "at": 1798360969,
+  "reel": "w261225b03-reel.mp4",
+  "reel_sheet": "w261225b03-reel-sheet.jpg",
+  "reel_s": 7.0,
+  "audio_id": "671048416999482",
+  "song": "Gunnar Olsen - Calm Concrete",
+  "reel_fb": "w261225b03-reel-fb.mp4",
   "fb_music": "bright"
  }
 ]
