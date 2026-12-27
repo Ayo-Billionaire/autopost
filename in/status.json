@@ -3,12 +3,12 @@
 "pool": {
 "story": 1,
 "pain": 6,
-"opinion": 7,
+"opinion": 6,
 "fix": 3
 },
-"pool_total": 17,
+"pool_total": 16,
 "booked": 14,
-"next": "2026-12-27T03:00:00Z",
+"next": "2026-12-27T07:00:00Z",
 "missed": [],
 "problems": [],
 "rejected": [
@@ -290,7 +290,6 @@
 "https://openai.com/index/meet-skydive"
 ],
 "recent": [
-"Put your last order date for delivery before the holidays at",
 "Ask for a review at the moment the customer says thank you, ",
 "Keep a list of your regulars and roughly how often each of t",
 "A quiet afternoon in the shop turns into opening the sales a",
@@ -440,9 +439,9 @@
 "Consultants know the first morning with a new client goes on",
 "The customer loves the finished job, and the review link you",
 "The call went well, and the customer asked you to send over ",
+"Chase every quote that gets no reply before the week is out.",
 "My client's team never sets up a folder or channel for a new",
 "The weekly reports come in on Friday, and the last hour of y",
-"Chase every quote that gets no reply before the week is out.",
 "A quick job still costs you the drive, the parking and a slo",
 "Your next good hire is already friends with your best one.\n\n",
 "Give the price before you leave the driveway, while the cust",
@@ -458,5 +457,5 @@
 "The admin job you hate most is the first one to take off you",
 "Put your team on payroll software from their first wage, ins"
 ],
-"at": "2026-12-27T01:24:33.128Z"
+"at": "2026-12-27T04:24:41.717Z"
 }
