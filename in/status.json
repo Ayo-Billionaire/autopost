@@ -3,10 +3,10 @@
 "pool": {
 "opinion": 6,
 "pain": 6,
-"fix": 4
+"fix": 3
 },
-"pool_total": 16,
-"booked": 13,
+"pool_total": 15,
+"booked": 14,
 "next": "2026-12-27T23:00:00Z",
 "missed": [],
 "problems": [],
@@ -289,7 +289,6 @@
 "https://openai.com/index/meet-skydive"
 ],
 "recent": [
-"The shop closes, and the real work starts at the kitchen tab",
 "Another enquiry comes in for a job you priced last week, and",
 "Take a small deposit when someone books, and the no shows st",
 "Send every new customer a short message straight after they ",
@@ -439,6 +438,7 @@
 "My client's team never sets up a folder or channel for a new",
 "Someone fills in your enquiry form late at night, and your q",
 "The weekly reports come in on Friday, and the last hour of y",
+"The phone rings after you lock up, and the caller books with",
 "A quick job still costs you the drive, the parking and a slo",
 "Your next good hire is already friends with your best one.\n\n",
 "Give the price before you leave the driveway, while the cust",
@@ -448,7 +448,6 @@
 "Booking requests come in by text and on Instagram, and you c",
 "Your bookkeeper sends the list of missing supplier invoices,",
 "You open your shop's orders in the morning and see the peopl",
-"The phone rings after you lock up, and the caller books with",
 "A good customer's invoice goes past its due date, and you pu",
 "The admin job you hate most is the first one to take off you",
 "Put your team on payroll software from their first wage, ins",
@@ -456,5 +455,5 @@
 "Before you can send the first invoice, you copy the new cust",
 "You build a project folder for every new roofing customer, t"
 ],
-"at": "2026-12-27T19:24:44.698Z"
+"at": "2026-12-27T22:24:37.856Z"
 }
