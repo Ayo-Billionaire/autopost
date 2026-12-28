@@ -2,12 +2,12 @@
 "on": true,
 "pool": {
 "opinion": 7,
-"pain": 4,
+"pain": 3,
 "fix": 3
 },
-"pool_total": 14,
+"pool_total": 13,
 "booked": 14,
-"next": "2026-12-28T15:00:00Z",
+"next": "2026-12-28T19:00:00Z",
 "missed": [],
 "problems": [],
 "rejected": [
@@ -289,7 +289,6 @@
 "https://openai.com/index/meet-skydive"
 ],
 "recent": [
-"The shop closes, and the real work starts at the kitchen tab",
 "Pomelli, the AI marketing tool from Google Labs, can now mak",
 "Keep a list of your regulars and roughly how often each of t",
 "Send the invoice the same day you finish the job, while the ",
@@ -439,10 +438,10 @@
 "A quick job still costs you the drive, the parking and a slo",
 "On Monday you find a customer email from Thursday that nobod",
 "A good customer's invoice goes past its due date, and you pu",
+"Booking requests come in by text and on Instagram, and you c",
 "Your next good hire is already friends with your best one.\n\n",
 "Give the price before you leave the driveway, while the cust",
 "Give every regular customer their own day and time, and keep",
-"Booking requests come in by text and on Instagram, and you c",
 "Your bookkeeper sends the list of missing supplier invoices,",
 "You open your shop's orders in the morning and see the peopl",
 "The admin job you hate most is the first one to take off you",
@@ -454,5 +453,5 @@
 "Your team's rota belongs in a scheduling app on their phones",
 "Never tell a customer you will get back to them without givi"
 ],
-"at": "2026-12-28T13:24:33.805Z"
+"at": "2026-12-28T16:24:52.010Z"
 }
