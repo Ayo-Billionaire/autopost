@@ -2,11 +2,11 @@
 "on": true,
 "pool": {
 "opinion": 7,
-"pain": 5,
+"pain": 4,
 "fix": 4
 },
-"pool_total": 16,
-"booked": 13,
+"pool_total": 15,
+"booked": 14,
 "next": "2026-12-28T11:00:00Z",
 "missed": [],
 "problems": [],
@@ -289,7 +289,6 @@
 "https://openai.com/index/meet-skydive"
 ],
 "recent": [
-"Send every new customer a short message straight after they ",
 "Ask every new customer how they heard about you, and write t",
 "The shop closes, and the real work starts at the kitchen tab",
 "Pomelli, the AI marketing tool from Google Labs, can now mak",
@@ -439,10 +438,10 @@
 "The phone rings after you lock up, and the caller books with",
 "You finish on site, sit in the van and copy the day's new le",
 "A quick job still costs you the drive, the parking and a slo",
+"On Monday you find a customer email from Thursday that nobod",
 "Your next good hire is already friends with your best one.\n\n",
 "Give the price before you leave the driveway, while the cust",
 "Give every regular customer their own day and time, and keep",
-"On Monday you find a customer email from Thursday that nobod",
 "Booking requests come in by text and on Instagram, and you c",
 "Your bookkeeper sends the list of missing supplier invoices,",
 "You open your shop's orders in the morning and see the peopl",
@@ -456,5 +455,5 @@
 "Your team's rota belongs in a scheduling app on their phones",
 "Never tell a customer you will get back to them without givi"
 ],
-"at": "2026-12-28T07:24:52.771Z"
+"at": "2026-12-28T10:24:32.322Z"
 }
