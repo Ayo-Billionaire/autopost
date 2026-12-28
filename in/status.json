@@ -3,11 +3,11 @@
 "pool": {
 "opinion": 7,
 "pain": 4,
-"fix": 4
+"fix": 3
 },
-"pool_total": 15,
+"pool_total": 14,
 "booked": 14,
-"next": "2026-12-28T11:00:00Z",
+"next": "2026-12-28T15:00:00Z",
 "missed": [],
 "problems": [],
 "rejected": [
@@ -289,7 +289,6 @@
 "https://openai.com/index/meet-skydive"
 ],
 "recent": [
-"Ask every new customer how they heard about you, and write t",
 "The shop closes, and the real work starts at the kitchen tab",
 "Pomelli, the AI marketing tool from Google Labs, can now mak",
 "Keep a list of your regulars and roughly how often each of t",
@@ -439,13 +438,13 @@
 "You finish on site, sit in the van and copy the day's new le",
 "A quick job still costs you the drive, the parking and a slo",
 "On Monday you find a customer email from Thursday that nobod",
+"A good customer's invoice goes past its due date, and you pu",
 "Your next good hire is already friends with your best one.\n\n",
 "Give the price before you leave the driveway, while the cust",
 "Give every regular customer their own day and time, and keep",
 "Booking requests come in by text and on Instagram, and you c",
 "Your bookkeeper sends the list of missing supplier invoices,",
 "You open your shop's orders in the morning and see the peopl",
-"A good customer's invoice goes past its due date, and you pu",
 "The admin job you hate most is the first one to take off you",
 "Put your team on payroll software from their first wage, ins",
 "The customer says yes, and your evening goes on typing the j",
@@ -455,5 +454,5 @@
 "Your team's rota belongs in a scheduling app on their phones",
 "Never tell a customer you will get back to them without givi"
 ],
-"at": "2026-12-28T10:24:32.322Z"
+"at": "2026-12-28T13:24:33.805Z"
 }
