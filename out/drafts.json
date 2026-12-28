@@ -1,45 +1,5 @@
 [
  {
-  "id": "w261212b04",
-  "lane": "pain",
-  "text": "The phone rings while you are halfway through someone's colour, and you cannot pick it up with dye on your gloves.\n\nBy the time you ring back, the caller has already booked with whoever answered first.\n\nWhat happens to the calls you miss while you are with a customer?",
-  "long": "You are in the middle of an appointment, gloves on and colour going on.\n\nThe phone on the side starts ringing and you can see it is a number you do not know.\n\nStopping to answer would mean leaving the person in your chair, so you let it ring out.\n\nAn hour later you call back, but they have already booked somewhere else.\n\nThat was a new customer, and nobody will ever tell you how many others went the same way.\n\nWhat happens to the calls you miss while you are with a customer?",
-  "means": "Owners who work with their hands miss calls during appointments, and new callers simply book with whoever picks up first.",
-  "at": "2026-12-12T16:44:30Z"
- },
- {
-  "id": "w261212b05",
-  "lane": "pain",
-  "text": "A customer picks up two of your pieces at the stall and asks what you can do on the price.\n\nYou worked that price out carefully, but saying no to someone holding the money feels like turning the sale away.\n\nWhat do you say when someone asks for money off at the stall?",
-  "long": "Someone stops at your stall, picks up two of your pieces and turns them over in their hands.\n\nThen they smile and ask what you could do if they took both.\n\nYou know what the materials cost and how many evenings went into making them.\n\nYou also know the next stall sells something similar for less.\n\nSo you stand there doing sums in your head while they wait for an answer.\n\nWhat do you say when someone asks for money off at the stall?",
-  "means": "Being asked for a discount face to face puts makers on the spot, torn between a fair price and losing the sale.",
-  "at": "2026-12-12T16:44:30Z"
- },
- {
-  "id": "w261212b06",
-  "lane": "fix",
-  "text": "Save a ready reply in your messages app for the question you get asked most, such as how long delivery takes.\n\nNext time it comes in, you tap once and send a full, friendly answer instead of typing it all out again at the till.\n\nWhich question lands in your messages most often?",
-  "long": "Look back through last week's messages and find the question that came up again and again.\n\nFor most shops it is about delivery times, opening hours or whether something is in stock.\n\nWrite one clear, friendly answer to it, with everything the customer needs to know.\n\nSave that answer as a quick reply in the messages app you use for your shop.\n\nThe next time the question arrives, you pick the saved reply and send it in seconds.\n\nThe customer gets a proper answer straight away, and you get back to whatever you were doing.\n\nWhich question lands in your messages most often?",
-  "means": "A saved answer to the most common customer question lets an owner reply properly in seconds instead of typing it out every time.",
-  "at": "2026-12-12T16:44:30Z"
- },
- {
-  "id": "w261212b07",
-  "lane": "fix",
-  "text": "Pick one time each weekday to pack and post orders, and write that time on your shop page.\n\nBuyers know when their parcel will leave, and you stop dropping whatever you are doing every time a new order comes in.\n\nWhen in the day do your orders usually get packed?",
-  "long": "Choose one fixed time each weekday for packing and posting, such as straight after lunch.\n\nPut it on your shop page and in your order confirmation, so buyers know when their parcel goes out.\n\nWhen an order arrives in the morning, you leave it until packing time instead of stopping straight away.\n\nAt packing time you do the whole pile in one go, with the tape, boxes and labels already out.\n\nOne trip to the post office covers the day, and the rest of your hours are free for making and selling.\n\nWhen in the day do your orders usually get packed?",
-  "means": "Packing every order at one set time each day saves the owner constant interruptions and tells buyers exactly when parcels leave.",
-  "at": "2026-12-12T16:44:30Z"
- },
- {
-  "id": "w261212b08",
-  "lane": "fix",
-  "text": "Save every quote you send as a template named after the job, with your materials and price already filled in.\n\nWhen the same kind of enquiry arrives next month, you change the name and the date and send it within the hour.\n\nHow long does a quote take you to write at the moment?",
-  "long": "After you send a quote, save a copy of it straight away before you forget.\n\nName the copy after the kind of job, such as bathroom tiling or a full house clean.\n\nKeep the materials, the hours and your price in it, and only clear out the customer's details.\n\nWhen a similar enquiry comes in, open that copy instead of starting with a blank page.\n\nYou adjust what is different about this job, add the new name and send it while the customer is still keen.\n\nHow long does a quote take you to write at the moment?",
-  "means": "Keeping old quotes as ready templates lets an owner answer a repeat enquiry quickly, while the customer is still interested.",
-  "at": "2026-12-12T16:44:30Z"
- },
- {
   "id": "w261212b09",
   "lane": "fix",
   "text": "Print a payment link as a code customers can scan, and tape it to the front of your stall.\n\nWhen the card reader loses signal, people pay on their own phone instead of putting your things back on the table.\n\nWhere do you sell that has the worst signal?",
@@ -1687,5 +1647,50 @@
   "long": "Never tell a customer you will get back to them without giving a day.\n\nTo the customer, a promise with no day means they have no idea when to expect you.\n\nSo they wait, and after a few days they message you to ask what is happening.\n\nA customer who has to chase you once starts ringing round, and the next business that answers gets the job.\n\nSay Thursday afternoon instead, and then keep to it, even if all you can tell them on Thursday is that you need one more day.\n\nHow many customers are waiting to hear back from you right now?",
   "means": "Give every customer a clear day for your reply, so they never have to chase you or go looking for someone faster.",
   "at": "2026-12-28T05:05:00Z"
+ },
+ {
+  "id": "w261228b01",
+  "lane": "pain",
+  "pain": "P14",
+  "text": "You sit down on Sunday evening to write the monthly newsletter, and an hour later the page is still empty.\n\nSo it slips to next week, and the people who signed up at your shop's till hear nothing from you for another month.\n\nHow long does one newsletter take you to write?",
+  "long": "You sit down on Sunday evening to write the monthly newsletter, and an hour later the page is still empty.\n\nYou know what you want to tell people about the new stock and the days you are closed, but finding the words after a full week is another matter.\n\nSo it slips to next week, and then to the week after that.\n\nMeanwhile the customers who gave you their email at the till, because they wanted to hear from you, get nothing.\n\nNobody complains, but the people who never hear from you slowly stop thinking of you when they need what you sell.\n\nHow long does one newsletter take you to write?",
+  "means": "A newsletter that depends on a free Sunday rarely goes out, so count the hours it really costs you each month.",
+  "at": "2026-12-28T16:49:44Z"
+ },
+ {
+  "id": "w261228b02",
+  "lane": "pain",
+  "pain": "P15",
+  "text": "You send a proposal late at night, then spot the last customer's name still sitting in the second paragraph.\n\nEvery proposal starts as a copy of the old one, and you changed the prices and dates by hand but missed that line.\n\nHow many hours a week go on rebuilding proposals?",
+  "long": "You send a proposal late at night, then spot the last customer's name still sitting in the second paragraph.\n\nEvery proposal you write starts life as a copy of the one before, whether it is for a new kitchen or a set of solar panels.\n\nSo you go through it line by line, changing the name, the address, the prices and the dates.\n\nAfter a long day on site, sooner or later one line gets missed, and sometimes the customer finds it before you do.\n\nThat copy has also cost you an evening you could have spent on the next job or at home.\n\nHow many hours a week go on rebuilding proposals?",
+  "means": "Copying old proposals by hand eats evenings and lets mistakes through, so work out how much of your week it takes.",
+  "at": "2026-12-28T16:49:44Z"
+ },
+ {
+  "id": "w261228b03",
+  "lane": "fix",
+  "pain": "P12",
+  "text": "You answer the same WhatsApp questions each night, about your opening hours and what delivery costs.\n\nAn automated WhatsApp assistant can reply to those at once and pass the rest to you, so you only see the ones that need you.\n\nHow long do you spend on WhatsApp after you close?",
+  "long": "Every evening you answer the same WhatsApp questions about your opening hours and what delivery costs, one message at a time.\n\nEach answer takes a minute, but they keep arriving all evening, so your phone never really goes down.\n\nAn automated WhatsApp assistant can be set up with your own answers to the questions customers ask most.\n\nWhen one of those comes in, it replies at once, even late at night, and the customer has what they wanted.\n\nAnything it cannot answer, like a special order or a complaint, is passed straight to you.\n\nSo the messages left on your phone are the ones that really need a person.\n\nHow long do you spend on WhatsApp after you close?",
+  "means": "Hand the repeat questions to software that replies in seconds, and spend your evenings only on customers who need a real answer from a person.",
+  "at": "2026-12-28T16:49:44Z"
+ },
+ {
+  "id": "w261228b04",
+  "lane": "story",
+  "seed": "S01",
+  "text": "My client's team no longer types out what each person emailing their property business wants.\n\nMake.com picks out the beds, baths, budget, pets and location as each email arrives, then checks them against nearly 2,000 homes.\n\nFree 15 minute call, link in bio.",
+  "long": "My client's team no longer types out what each person emailing their property business wants.\n\nRequests for a home arrive by email, and every listing they have sits in one spreadsheet, nearly 2,000 of them.\n\nNow Make.com reads each email the moment it arrives and picks out the beds, baths, budget, pets and location without anyone typing them.\n\nIt then matches those details against the whole spreadsheet by itself.\n\nI fixed the email side in July, and they brought me back in October to repair the matching, because that first fix held.\n\nFree 15 minute call, link in bio.",
+  "means": "Emailed property requests can be read and matched to every listing automatically, so the team stops copying details out of each message.",
+  "at": "2026-12-28T16:49:44Z"
+ },
+ {
+  "id": "w261228b05",
+  "lane": "story",
+  "seed": "S02",
+  "text": "My client gets a weekly report from everyone at their interior design business, and none is filed by hand.\n\nSince August 2025, Make.com has checked each Friday report, saved it to Google Drive and sent it on to the team.\n\nFree 15 minute call, link in bio.",
+  "long": "My client gets a weekly report from every person at their interior design business, and none of them is filed by hand.\n\nThe reports come in every Friday, one from each member of the team.\n\nWhen each one lands, Make.com checks it, saves it into Google Drive and sends it on to the rest of the team.\n\nSo nobody spends Friday collecting reports and filing them one by one.\n\nIt has run like this since August 2025.\n\nFree 15 minute call, link in bio.",
+  "means": "Weekly team reports can file and forward themselves, so nobody loses Friday gathering them up by hand.",
+  "at": "2026-12-28T16:49:44Z"
  }
 ]
