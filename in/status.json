@@ -1,13 +1,13 @@
 {
 "on": true,
 "pool": {
-"opinion": 5,
+"opinion": 7,
 "pain": 5,
-"fix": 3
+"fix": 4
 },
-"pool_total": 13,
-"booked": 14,
-"next": "2026-12-28T07:00:00Z",
+"pool_total": 16,
+"booked": 13,
+"next": "2026-12-28T11:00:00Z",
 "missed": [],
 "problems": [],
 "rejected": [
@@ -451,7 +451,10 @@
 "Put your team on payroll software from their first wage, ins",
 "The customer says yes, and your evening goes on typing the j",
 "Before you can send the first invoice, you copy the new cust",
-"You build a project folder for every new roofing customer, t"
+"You build a project folder for every new roofing customer, t",
+"A customer complains, you pass it on by text, and a week lat",
+"Your team's rota belongs in a scheduling app on their phones",
+"Never tell a customer you will get back to them without givi"
 ],
-"at": "2026-12-28T04:24:55.255Z"
+"at": "2026-12-28T07:24:52.771Z"
 }
