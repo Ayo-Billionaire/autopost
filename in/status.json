@@ -3,11 +3,11 @@
 "pool": {
 "opinion": 7,
 "pain": 5,
-"fix": 4,
+"fix": 3,
 "story": 2
 },
-"pool_total": 18,
-"booked": 13,
+"pool_total": 17,
+"booked": 14,
 "next": "2026-12-28T23:00:00Z",
 "missed": [],
 "problems": [],
@@ -290,7 +290,6 @@
 "https://openai.com/index/meet-skydive"
 ],
 "recent": [
-"Pomelli, the AI marketing tool from Google Labs, can now mak",
 "Keep a list of your regulars and roughly how often each of t",
 "Send the invoice the same day you finish the job, while the ",
 "For one week, keep a note on your phone of every task you do",
@@ -440,6 +439,7 @@
 "On Monday you find a customer email from Thursday that nobod",
 "A good customer's invoice goes past its due date, and you pu",
 "Booking requests come in by text and on Instagram, and you c",
+"The customer says yes, and your evening goes on typing the j",
 "Your next good hire is already friends with your best one.\n\n",
 "Give the price before you leave the driveway, while the cust",
 "Give every regular customer their own day and time, and keep",
@@ -447,7 +447,6 @@
 "You open your shop's orders in the morning and see the peopl",
 "The admin job you hate most is the first one to take off you",
 "Put your team on payroll software from their first wage, ins",
-"The customer says yes, and your evening goes on typing the j",
 "Before you can send the first invoice, you copy the new cust",
 "You build a project folder for every new roofing customer, t",
 "A customer complains, you pass it on by text, and a week lat",
@@ -459,5 +458,5 @@
 "My client's team no longer types out what each person emaili",
 "My client gets a weekly report from everyone at their interi"
 ],
-"at": "2026-12-28T19:24:58.172Z"
+"at": "2026-12-28T22:24:30.521Z"
 }
