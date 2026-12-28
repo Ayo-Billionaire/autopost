@@ -2,12 +2,12 @@
 "on": true,
 "pool": {
 "opinion": 6,
-"pain": 6,
+"pain": 5,
 "fix": 3
 },
-"pool_total": 15,
+"pool_total": 14,
 "booked": 14,
-"next": "2026-12-27T23:00:00Z",
+"next": "2026-12-28T03:00:00Z",
 "missed": [],
 "problems": [],
 "rejected": [
@@ -289,7 +289,6 @@
 "https://openai.com/index/meet-skydive"
 ],
 "recent": [
-"Another enquiry comes in for a job you priced last week, and",
 "Take a small deposit when someone books, and the no shows st",
 "Send every new customer a short message straight after they ",
 "Ask every new customer how they heard about you, and write t",
@@ -439,11 +438,11 @@
 "Someone fills in your enquiry form late at night, and your q",
 "The weekly reports come in on Friday, and the last hour of y",
 "The phone rings after you lock up, and the caller books with",
+"You finish on site, sit in the van and copy the day's new le",
 "A quick job still costs you the drive, the parking and a slo",
 "Your next good hire is already friends with your best one.\n\n",
 "Give the price before you leave the driveway, while the cust",
 "Give every regular customer their own day and time, and keep",
-"You finish on site, sit in the van and copy the day's new le",
 "On Monday you find a customer email from Thursday that nobod",
 "Booking requests come in by text and on Instagram, and you c",
 "Your bookkeeper sends the list of missing supplier invoices,",
@@ -455,5 +454,5 @@
 "Before you can send the first invoice, you copy the new cust",
 "You build a project folder for every new roofing customer, t"
 ],
-"at": "2026-12-27T22:24:37.856Z"
+"at": "2026-12-28T01:24:41.764Z"
 }
