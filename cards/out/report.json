@@ -1,24 +1,5 @@
 [
  {
-  "id": "w261126b16",
-  "lane": "lesson",
-  "ok": true,
-  "why": [],
-  "size": 80,
-  "font": true,
-  "photo": 432,
-  "margin": 178,
-  "text": "Ignore the score out of 10 that an AI gives your writing.\n\nThe same letter got 8 from one AI judge and 6 from another, so ask it to list false claims and broken rules instead.",
-  "at": 1796622177,
-  "reel": "w261126b16-reel.mp4",
-  "reel_sheet": "w261126b16-reel-sheet.jpg",
-  "reel_s": 7.0,
-  "audio_id": "1326560949104401",
-  "song": "Giulio Cercato - Check This Out",
-  "reel_fb": "w261126b16-reel-fb.mp4",
-  "fb_music": "bright"
- },
- {
   "id": "w261126b17",
   "lane": "lesson",
   "ok": true,
@@ -3167,5 +3148,24 @@
   "song": "Ecklectic Music - Greasy Gears",
   "reel_fb": "w261226b01-reel-fb.mp4",
   "fb_music": "pulse"
+ },
+ {
+  "id": "w261225f01",
+  "lane": "opinion",
+  "ok": true,
+  "why": [],
+  "size": 60,
+  "font": true,
+  "photo": 432,
+  "margin": 224,
+  "text": "A quick job still costs you the drive, the parking and a slot that a bigger job could have filled.\n\nSo set a minimum charge for every visit, and tell the customer on the phone before you go.\n\nOnce they have heard the price before you arrive, nobody argues about it at the door.",
+  "at": 1798436571,
+  "reel": "w261225f01-reel.mp4",
+  "reel_sheet": "w261225f01-reel-sheet.jpg",
+  "reel_s": 7.0,
+  "audio_id": "316600080514131",
+  "song": "Alan Avry - Speed",
+  "reel_fb": "w261225f01-reel-fb.mp4",
+  "fb_music": "bright"
  }
 ]
