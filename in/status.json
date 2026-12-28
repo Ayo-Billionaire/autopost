@@ -2,12 +2,13 @@
 "on": true,
 "pool": {
 "opinion": 7,
-"pain": 3,
-"fix": 3
+"pain": 5,
+"fix": 4,
+"story": 2
 },
-"pool_total": 13,
-"booked": 14,
-"next": "2026-12-28T19:00:00Z",
+"pool_total": 18,
+"booked": 13,
+"next": "2026-12-28T23:00:00Z",
 "missed": [],
 "problems": [],
 "rejected": [
@@ -451,7 +452,12 @@
 "You build a project folder for every new roofing customer, t",
 "A customer complains, you pass it on by text, and a week lat",
 "Your team's rota belongs in a scheduling app on their phones",
-"Never tell a customer you will get back to them without givi"
+"Never tell a customer you will get back to them without givi",
+"You sit down on Sunday evening to write the monthly newslett",
+"You send a proposal late at night, then spot the last custom",
+"You answer the same WhatsApp questions each night, about you",
+"My client's team no longer types out what each person emaili",
+"My client gets a weekly report from everyone at their interi"
 ],
-"at": "2026-12-28T16:24:52.010Z"
+"at": "2026-12-28T19:24:58.172Z"
 }
