@@ -1,24 +1,5 @@
 [
  {
-  "id": "w261126a04",
-  "lane": "motivation",
-  "ok": true,
-  "why": [],
-  "size": 80,
-  "font": true,
-  "photo": 432,
-  "margin": 131,
-  "text": "Learn enough about your own bookkeeping to read the numbers, even if you pay someone else to keep them.\n\nYou cannot judge the person you hire for a job you do not understand at all.",
-  "at": 1796751946,
-  "reel": "w261126a04-reel.mp4",
-  "reel_sheet": "w261126a04-reel-sheet.jpg",
-  "reel_s": 7.0,
-  "audio_id": "973266493758189",
-  "song": "Jennah Bell - You Can Do It Too (Instrumental)",
-  "reel_fb": "w261126a04-reel-fb.mp4",
-  "fb_music": "bright"
- },
- {
   "id": "w261126b20",
   "lane": "builder",
   "ok": true,
@@ -3138,5 +3119,24 @@
   "song": "TrackTribe - Smooth Afternoon",
   "reel_fb": "w261226b05-reel-fb.mp4",
   "fb_music": "pulse"
+ },
+ {
+  "id": "w261228a01",
+  "lane": "fix",
+  "ok": true,
+  "why": [],
+  "size": 66,
+  "font": true,
+  "photo": 432,
+  "margin": 112,
+  "text": "A customer complains, you pass it on by text, and a week later they complain about the same thing again.\n\nAn automation logs each one from a short form, sends it to whoever covers that site and texts the customer once it is done.\n\nHow many complaints came in twice last month?",
+  "at": 1798576967,
+  "reel": "w261228a01-reel.mp4",
+  "reel_sheet": "w261228a01-reel-sheet.jpg",
+  "reel_s": 7.0,
+  "audio_id": "157334058355816",
+  "song": "Kiri T - Pretty Thing",
+  "reel_fb": "w261228a01-reel-fb.mp4",
+  "fb_music": "bright"
  }
 ]
