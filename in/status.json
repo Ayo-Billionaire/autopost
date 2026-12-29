@@ -1,14 +1,14 @@
 {
 "on": true,
 "pool": {
-"opinion": 7,
+"opinion": 6,
 "pain": 4,
 "fix": 3,
 "story": 2
 },
-"pool_total": 16,
+"pool_total": 15,
 "booked": 14,
-"next": "2026-12-29T03:00:00Z",
+"next": "2026-12-29T07:00:00Z",
 "missed": [],
 "problems": [],
 "rejected": [
@@ -290,7 +290,6 @@
 "https://openai.com/index/meet-skydive"
 ],
 "recent": [
-"Send the invoice the same day you finish the job, while the ",
 "For one week, keep a note on your phone of every task you do",
 "The tracking says delivered, and the buyer says nothing arri",
 "Keep a short list of customers who would happily come in soo",
@@ -457,5 +456,5 @@
 "My client's team no longer types out what each person emaili",
 "My client gets a weekly report from everyone at their interi"
 ],
-"at": "2026-12-29T01:24:32.714Z"
+"at": "2026-12-29T04:24:33.123Z"
 }
