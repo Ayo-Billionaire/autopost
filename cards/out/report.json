@@ -1,57 +1,5 @@
 [
  {
-  "id": "w261126b18",
-  "lane": "lesson",
-  "ok": true,
-  "why": [],
-  "size": 72,
-  "font": true,
-  "photo": 432,
-  "margin": 134,
-  "text": "Before you build a spreadsheet of leads for new software, open the import layout that software expects.\n\nOne list was built with a row per company when the importer wanted a row per person, so the whole layout was wrong.",
-  "at": 1796708595,
-  "reel": "w261126b18-reel.mp4",
-  "reel_sheet": "w261126b18-reel-sheet.jpg",
-  "reel_s": 7.0,
-  "audio_id": "762434402313350",
-  "song": "Ross Lara - Vice City (feat. My City Glory)",
-  "reel_fb": "w261126b18-reel-fb.mp4",
-  "fb_music": "bright"
- },
- {
-  "id": "w261203a03",
-  "ok": true,
-  "news": true,
-  "spec": "c581fcc7c9501ae7e67e4e167ae1aaf2e3174b11",
-  "slides": 4,
-  "images": [
-   "w261203a03-1.jpg",
-   "w261203a03-2.jpg",
-   "w261203a03-3.jpg",
-   "w261203a03-4.jpg"
-  ],
-  "why": [],
-  "cover": "news.py",
-  "text": "ElevenLabs Enterprise workspaces can now ask its API for their spend and billed usage, broken down day by day.\n\nElevenLabs says this new usage endpoint is more accurate and Enterprise workspaces must use it, so a workspace moving to Enterprise can switch early.",
-  "at": 1796716289,
-  "reel": "w261203a03-reel.mp4",
-  "reel_sheet": "w261203a03-reel-sheet.jpg",
-  "reel_s": 14.5,
-  "audio_id": "1108285910189784",
-  "song": "Adam Griffith - Knockout"
- },
- {
-  "id": "w261204b01",
-  "ok": false,
-  "news": true,
-  "held": true,
-  "why": [
-   "Only one short changelog paragraph and no on topic reaction, so two proof slides are impossible."
-  ],
-  "text": "ElevenLabs Studio can now design a voice from a written description, so you say what the voice should sound like and Studio makes it.\n\nThe new voice is saved to My Voices and can be picked for any speech in your project.",
-  "at": 1796717027
- },
- {
   "id": "w261127a12",
   "lane": "lesson",
   "ok": true,
@@ -3224,5 +3172,24 @@
   "song": "Giulio Cercato - Good Day",
   "reel_fb": "w261225f02-reel-fb.mp4",
   "fb_music": "pulse"
+ },
+ {
+  "id": "w261228b04",
+  "lane": "story",
+  "ok": true,
+  "why": [],
+  "size": 66,
+  "font": true,
+  "photo": 432,
+  "margin": 151,
+  "text": "My client's team no longer types out what each person emailing their property business wants.\n\nMake.com picks out the beds, baths, budget, pets and location as each email arrives, then checks them against nearly 2,000 homes.\n\nFree 15 minute call, link in bio.",
+  "at": 1798533756,
+  "reel": "w261228b04-reel.mp4",
+  "reel_sheet": "w261228b04-reel-sheet.jpg",
+  "reel_s": 7.0,
+  "audio_id": "1033455569449469",
+  "song": "LAVLO - Peace",
+  "reel_fb": "w261228b04-reel-fb.mp4",
+  "fb_music": "bright"
  }
 ]
