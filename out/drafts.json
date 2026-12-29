@@ -1,45 +1,5 @@
 [
  {
-  "id": "w261212b10",
-  "lane": "fix",
-  "text": "Update your opening hours for the holidays on your Google listing this week.\n\nPeople check it before they make the trip, and a listing that says open when the door is locked loses that customer for a lot longer than one day.\n\nWhich days will you close over the holidays?",
-  "long": "Open your Google Business Profile and find the section for special opening hours.\n\nAdd every day you will close or open late over the holidays, including the days after the new year.\n\nDo it now, because people start checking before they set off to buy presents.\n\nIf you post on social media, put the same hours there so the two never disagree.\n\nA customer who arrives at a locked door after Google said open rarely comes back to try again.\n\nWhich days will you close over the holidays?",
-  "means": "Putting holiday opening hours on Google now stops customers making a wasted trip and deciding not to bother with the shop again.",
-  "at": "2026-12-12T16:44:30Z"
- },
- {
-  "id": "w261212b11",
-  "lane": "fix",
-  "text": "Put your payment terms on the quote, so the customer agrees to when they pay before the work starts.\n\nThe invoice then holds no surprise, and chasing a late payment just reminds them of what they already agreed.\n\nWhen do your customers first hear how soon they need to pay?",
-  "long": "Add a short line about payment to every quote you send, not only to the invoice at the end.\n\nSay how many days they have to pay once the work is done, and how they can pay you.\n\nIf you take a deposit, say how much and when it is due in the same line.\n\nThe customer reads it before they say yes, so the terms are part of the deal from the start.\n\nWhen the invoice arrives, nothing on it is new to them.\n\nIf it still runs late, your reminder simply points back to the quote they accepted.\n\nWhen do your customers first hear how soon they need to pay?",
-  "means": "Stating payment terms on the quote means customers agree to them upfront, which makes invoices and late payment reminders far easier.",
-  "at": "2026-12-12T16:44:30Z"
- },
- {
-  "id": "w261213a01",
-  "lane": "pain",
-  "text": "A personalised order goes out spelt exactly as the buyer typed it, and days later they write to say the name is wrong.\n\nThe mistake is in their own order, but they still want a new one in time for the present.\n\nHow do you handle a mistake the customer made on their own order?",
-  "long": "A personalised order goes out spelt exactly the way the buyer typed it into the box.\n\nA few days later a message arrives saying the name on it is wrong.\n\nYou check the order, and the mistake is right there in their own typing.\n\nThey still want a new one in time to give it as a present, and they want it quickly.\n\nSo you either remake it at your own cost or risk an unhappy review in your busiest month.\n\nHow do you handle a mistake the customer made on their own order?",
-  "means": "Owners who make personalised items often pay twice when a buyer misspells a name, and this asks how they deal with it.",
-  "at": "2026-12-13T04:44:21Z"
- },
- {
-  "id": "w261213a02",
-  "lane": "pain",
-  "text": "You reach for another box at ten at night, and the shelf is empty with half the orders still to pack.\n\nThe packaging shop opens after your posting time, so parcels promised for today will leave a day late.\n\nWhere do you buy packaging when you run out in a hurry?",
-  "long": "You reach for another box at ten at night, and the shelf is empty with half the orders still to pack.\n\nEarlier in the week there seemed to be plenty, but December orders went through them faster than you counted.\n\nThe shop that sells them does not open until after your usual posting time tomorrow.\n\nSo parcels you promised would leave today will go out a day late, and some buyers will message to ask where they are.\n\nWhere do you buy packaging when you run out in a hurry?",
-  "means": "Running short of boxes during the busy season delays parcels already promised, so sellers should know where they can restock fast.",
-  "at": "2026-12-13T04:44:21Z"
- },
- {
-  "id": "w261213a03",
-  "lane": "pain",
-  "text": "December takings look healthy, and then the tax bill arrives in January, just as the shop goes quiet.\n\nThe busy month's money has already gone on stock and wages, so the bill gets paid from whatever comes in.\n\nHow do you plan for the quiet weeks after the holidays?",
-  "long": "December takings look healthy, and for once there is money sitting in the account.\n\nThen January arrives with the tax bill, in the same weeks the shop goes quiet.\n\nMost of the money from the busy month has already gone on restocking and paying for extra help.\n\nSo the bill gets paid from whatever trickles in, and the first weeks of the year feel tighter than the last weeks of the old one.\n\nHow do you plan for the quiet weeks straight after the holidays?",
-  "means": "A strong festive season can hide a cash squeeze, because the tax payment arrives just as sales slow down in the new year.",
-  "at": "2026-12-13T04:44:21Z"
- },
- {
   "id": "w261213a04",
   "lane": "pain",
   "text": "Your first customer of the day turns up twenty minutes late, and every appointment after theirs starts late too.\n\nBy the afternoon people are waiting in the doorway, and lunch is a biscuit between bookings.\n\nWhat do you do when the first booking of the day arrives late?",
@@ -1693,5 +1653,50 @@
   "long": "A new client signs, and the first morning goes on setup before you do any of the work they are paying for.\n\nYou make the Google Drive folder, open a chat channel for them and build the project page, typing the same name and details into each one.\n\nWith an automation, all of that starts the moment the client signs your onboarding form.\n\nThe form creates the folder, the channel and the page in the same minute, each with the client's details already filled in.\n\nNobody has to remember the setup steps, and nothing gets skipped because the day got busy.\n\nHow many new clients did you set up by hand last month?",
   "means": "Setting up every new client by hand costs a morning, so let the signed onboarding form build their folder, channel and page while you start the work.",
   "at": "2026-12-29T04:58:00Z"
+ },
+ {
+  "id": "w261229b01",
+  "lane": "pain",
+  "pain": "P04",
+  "text": "An email asks for a flat near the station with parking, and you scroll through every listing to find the ones that fit.\n\nBy the time you reply, they have already booked a viewing with another agent.\n\nHow long does a new request wait in your inbox before anyone matches it?",
+  "long": "An email asks for a flat near the station with parking, and the only way to answer it is to scroll through every listing yourself.\n\nEach request wants something a little different, so you read it, note what they are after and search again from the top.\n\nMeanwhile more requests land, and the pile from this morning is still waiting.\n\nBy the time your reply goes out with the places that fit, the person has already booked a viewing with another agent.\n\nThe right home was often on your books the whole time, and nobody had the hours to check it against their email.\n\nHow long does a new request wait in your inbox before anyone matches it?",
+  "means": "Matching each property email to your listings by eye is slow, and the people asking go to whichever agent answers with homes first.",
+  "at": "2026-12-29T16:43:39Z"
+ },
+ {
+  "id": "w261229b02",
+  "lane": "fix",
+  "pain": "P03",
+  "text": "Friday comes, and you are chasing the team for weekly reports and saving each one into its folder.\n\nAn automation can file each report in the right folder as it arrives and send it on to whoever reads it.\n\nHow many Fridays this year ended with you still sorting reports?",
+  "long": "Friday comes, and you are messaging the team for their weekly reports and saving each one into its folder by hand.\n\nSome arrive by email and some in the team chat, so you gather them up before anyone can read them.\n\nAn automation takes over the filing, putting every report in the right Google Drive folder the moment it arrives.\n\nIt then sends the report on to the people who need to read it, so nothing gets forwarded by hand.\n\nYour Friday afternoon stays on the work your customers pay for, and the reports are waiting where they belong.\n\nHow many Fridays this year ended with you still sorting reports?",
+  "means": "Weekly team reports can file and forward themselves as they come in, so the end of the week stops going on sorting them.",
+  "at": "2026-12-29T16:43:39Z"
+ },
+ {
+  "id": "w261229b03",
+  "lane": "fix",
+  "q": "bd7d1dd954",
+  "text": "You buy the materials before the job starts, and the customer pays you once it is finished.\n\nWhen they accept your quote, an automation can send the deposit invoice for the materials, and the job is booked once it is paid.\n\nHow much of your own money is in materials right now?",
+  "long": "You buy the materials before the job starts, and the customer only pays you once it is finished.\n\nSo your own money sits in timber, tiles or cable for the whole job, and sometimes for weeks after it.\n\nAsking for a deposit fixes that, but it only works if the request goes out every time and not just when you remember.\n\nWhen the customer accepts your quote, an automation can send the deposit invoice for the materials straight away.\n\nOnce it is paid, the job goes in the diary, so you only buy materials for work that is already covered.\n\nHow much of your own money is tied up in materials right now?",
+  "means": "Take a materials deposit on every job by having the accepted quote send the deposit invoice, so you stop paying for jobs before you are paid.",
+  "at": "2026-12-29T16:43:39Z"
+ },
+ {
+  "id": "w261229b04",
+  "lane": "story",
+  "seed": "S03",
+  "text": "My client's blog goes up on their Shopify store, and nobody on the team writes or uploads the posts.\n\nThey run a signage company, and Make.com has AI turn each row of their Google Sheets plan into a published post.\n\nFree 15 minute call, link in bio.",
+  "long": "My client's blog goes up on their Shopify store, and nobody on the team sits down to write or upload the posts.\n\nThey run a signage company, and every post begins as a row in a planning sheet in Google Sheets.\n\nMake.com, the automation platform, takes that row and has AI write the post from it.\n\nThen it publishes the finished post to the Shopify store, so the team only decides what the blog should cover.\n\nIt has been running like this since April 2025.\n\nFree 15 minute call, link in bio.",
+  "means": "A list of topics in a spreadsheet can be enough to keep a shop's blog going out, with the writing and publishing done for you.",
+  "at": "2026-12-29T16:43:39Z"
+ },
+ {
+  "id": "w261229b05",
+  "lane": "story",
+  "seed": "S04",
+  "text": "My client's new clients fill in one onboarding form, and that form starts their whole setup.\n\nMake.com finds their record and builds what they need in Google Drive, Notion and Slack, so nobody on the team does it by hand.\n\nFree 15 minute call, link in bio.",
+  "long": "My client's new clients fill in one onboarding form, and that form is all it takes to get them set up.\n\nThe business takes on new clients every month, and each one needs the same things made for them.\n\nMake.com, the automation platform, reads the form and matches the client to the right record.\n\nIt then creates a Google Drive folder and a Notion page for them and sets up their Slack channels.\n\nNobody on the team builds any of it by hand, and it has been running since March 2026.\n\nFree 15 minute call, link in bio.",
+  "means": "Every new client can arrive with their folder, notes page and chat channels ready, set off by the form they already fill in.",
+  "at": "2026-12-29T16:43:39Z"
  }
 ]
