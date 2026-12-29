@@ -1,13 +1,5 @@
 [
  {
-  "id": "w261212b09",
-  "lane": "fix",
-  "text": "Print a payment link as a code customers can scan, and tape it to the front of your stall.\n\nWhen the card reader loses signal, people pay on their own phone instead of putting your things back on the table.\n\nWhere do you sell that has the worst signal?",
-  "long": "Set up a payment link with your card provider, then turn it into a code that a phone can scan.\n\nPrint that code large enough to read from a step away and tape it to the front of your stall.\n\nKeep a second copy in your cash box in case the first one gets wet or torn.\n\nWhen the card reader starts spinning, point the customer to the code instead.\n\nTheir phone uses its own signal, so the sale goes through while your reader catches up.\n\nWhere do you sell that has the worst signal?",
-  "means": "A printed scan to pay code gives market customers another way to pay when the card reader drops its signal, so sales are not lost.",
-  "at": "2026-12-12T16:44:30Z"
- },
- {
   "id": "w261212b10",
   "lane": "fix",
   "text": "Update your opening hours for the holidays on your Google listing this week.\n\nPeople check it before they make the trip, and a listing that says open when the door is locked loses that customer for a lot longer than one day.\n\nWhich days will you close over the holidays?",
@@ -1692,5 +1684,14 @@
   "long": "My client gets a weekly report from every person at their interior design business, and none of them is filed by hand.\n\nThe reports come in every Friday, one from each member of the team.\n\nWhen each one lands, Make.com checks it, saves it into Google Drive and sends it on to the rest of the team.\n\nSo nobody spends Friday collecting reports and filing them one by one.\n\nIt has run like this since August 2025.\n\nFree 15 minute call, link in bio.",
   "means": "Weekly team reports can file and forward themselves, so nobody loses Friday gathering them up by hand.",
   "at": "2026-12-28T16:49:44Z"
+ },
+ {
+  "id": "w261229a01",
+  "lane": "fix",
+  "pain": "P02",
+  "text": "A new client signs, and your first morning goes on making their Google Drive folder, chat channel and project page.\n\nWith an automation, the signed form makes all three in the same minute, and you start on the work.\n\nHow many new clients did you set up by hand last month?",
+  "long": "A new client signs, and the first morning goes on setup before you do any of the work they are paying for.\n\nYou make the Google Drive folder, open a chat channel for them and build the project page, typing the same name and details into each one.\n\nWith an automation, all of that starts the moment the client signs your onboarding form.\n\nThe form creates the folder, the channel and the page in the same minute, each with the client's details already filled in.\n\nNobody has to remember the setup steps, and nothing gets skipped because the day got busy.\n\nHow many new clients did you set up by hand last month?",
+  "means": "Setting up every new client by hand costs a morning, so let the signed onboarding form build their folder, channel and page while you start the work.",
+  "at": "2026-12-29T04:58:00Z"
  }
 ]
