@@ -2,13 +2,13 @@
 "on": true,
 "pool": {
 "opinion": 7,
-"pain": 5,
+"pain": 4,
 "fix": 3,
 "story": 2
 },
-"pool_total": 17,
+"pool_total": 16,
 "booked": 14,
-"next": "2026-12-28T23:00:00Z",
+"next": "2026-12-29T03:00:00Z",
 "missed": [],
 "problems": [],
 "rejected": [
@@ -290,7 +290,6 @@
 "https://openai.com/index/meet-skydive"
 ],
 "recent": [
-"Keep a list of your regulars and roughly how often each of t",
 "Send the invoice the same day you finish the job, while the ",
 "For one week, keep a note on your phone of every task you do",
 "The tracking says delivered, and the buyer says nothing arri",
@@ -440,10 +439,10 @@
 "A good customer's invoice goes past its due date, and you pu",
 "Booking requests come in by text and on Instagram, and you c",
 "The customer says yes, and your evening goes on typing the j",
+"Your bookkeeper sends the list of missing supplier invoices,",
 "Your next good hire is already friends with your best one.\n\n",
 "Give the price before you leave the driveway, while the cust",
 "Give every regular customer their own day and time, and keep",
-"Your bookkeeper sends the list of missing supplier invoices,",
 "You open your shop's orders in the morning and see the peopl",
 "The admin job you hate most is the first one to take off you",
 "Put your team on payroll software from their first wage, ins",
@@ -458,5 +457,5 @@
 "My client's team no longer types out what each person emaili",
 "My client gets a weekly report from everyone at their interi"
 ],
-"at": "2026-12-28T22:24:30.521Z"
+"at": "2026-12-29T01:24:32.714Z"
 }
