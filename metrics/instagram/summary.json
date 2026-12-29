@@ -1,42 +1,42 @@
 {
- "at": "2026-12-28T17:11:11+00:00",
+ "at": "2026-12-29T15:23:22+00:00",
  "last_7_days": {
   "by_post_type": {
    "story": {
-    "posts": 1,
-    "median_views": 148,
-    "views": 148,
-    "reach": 82,
+    "posts": 2,
+    "median_views": 98.5,
+    "views": 197,
+    "reach": 124,
     "likes": 0,
     "comments": 0,
     "saves": 0,
     "shares": 0
    },
    "old": {
-    "posts": 2,
-    "median_views": 687.0,
-    "views": 1374,
-    "reach": 897,
+    "posts": 3,
+    "median_views": 167,
+    "views": 1542,
+    "reach": 1016,
     "likes": 3,
     "comments": 0,
     "saves": 0,
     "shares": 0
    },
    "pain": {
-    "posts": 5,
-    "median_views": 437,
-    "views": 4319,
-    "reach": 2588,
+    "posts": 7,
+    "median_views": 384,
+    "views": 5072,
+    "reach": 3068,
     "likes": 3,
     "comments": 0,
-    "saves": 0,
+    "saves": 1,
     "shares": 0
    },
    "fix": {
-    "posts": 4,
-    "median_views": 289.5,
-    "views": 2351,
-    "reach": 1483,
+    "posts": 6,
+    "median_views": 209.5,
+    "views": 2700,
+    "reach": 1717,
     "likes": 0,
     "comments": 0,
     "saves": 0,
@@ -44,10 +44,10 @@
    }
   },
   "account": {
-   "profile_views": 0,
+   "profile_views": 1,
    "profile_links_taps": 0,
-   "views": 17347,
-   "reach": 12070,
+   "views": 16219,
+   "reach": 11241,
    "followers_now": 62,
    "follower_change": 1,
    "days_logged": 7
@@ -56,10 +56,10 @@
  "last_28_days": {
   "by_post_type": {
    "story": {
-    "posts": 1,
-    "median_views": 148,
-    "views": 148,
-    "reach": 82,
+    "posts": 2,
+    "median_views": 98.5,
+    "views": 197,
+    "reach": 124,
     "likes": 0,
     "comments": 0,
     "saves": 0,
@@ -67,29 +67,29 @@
    },
    "old": {
     "posts": 3,
-    "median_views": 165,
-    "views": 1374,
-    "reach": 897,
+    "median_views": 167,
+    "views": 1542,
+    "reach": 1016,
     "likes": 3,
     "comments": 0,
     "saves": 0,
     "shares": 0
    },
    "pain": {
-    "posts": 5,
-    "median_views": 437,
-    "views": 4319,
-    "reach": 2588,
+    "posts": 7,
+    "median_views": 384,
+    "views": 5072,
+    "reach": 3068,
     "likes": 3,
     "comments": 0,
-    "saves": 0,
+    "saves": 1,
     "shares": 0
    },
    "fix": {
-    "posts": 4,
-    "median_views": 289.5,
-    "views": 2351,
-    "reach": 1483,
+    "posts": 6,
+    "median_views": 209.5,
+    "views": 2700,
+    "reach": 1717,
     "likes": 0,
     "comments": 0,
     "saves": 0,
@@ -97,10 +97,10 @@
    }
   },
   "account": {
-   "profile_views": 5,
+   "profile_views": 6,
    "profile_links_taps": 0,
-   "views": 53941,
-   "reach": 36024,
+   "views": 55250,
+   "reach": 36933,
    "followers_now": 62,
    "follower_change": 2,
    "days_logged": 28
