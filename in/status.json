@@ -2,13 +2,13 @@
 "on": true,
 "pool": {
 "opinion": 6,
-"pain": 3,
-"fix": 3,
-"story": 1
+"pain": 4,
+"fix": 5,
+"story": 3
 },
-"pool_total": 13,
-"booked": 14,
-"next": "2026-12-29T19:00:00Z",
+"pool_total": 18,
+"booked": 13,
+"next": "2026-12-29T23:00:00Z",
 "missed": [],
 "problems": [],
 "rejected": [
@@ -452,7 +452,12 @@
 "You send a proposal late at night, then spot the last custom",
 "You answer the same WhatsApp questions each night, about you",
 "My client gets a weekly report from everyone at their interi",
-"A new client signs, and your first morning goes on making th"
+"A new client signs, and your first morning goes on making th",
+"An email asks for a flat near the station with parking, and ",
+"Friday comes, and you are chasing the team for weekly report",
+"You buy the materials before the job starts, and the custome",
+"My client's blog goes up on their Shopify store, and nobody ",
+"My client's new clients fill in one onboarding form, and tha"
 ],
-"at": "2026-12-29T16:24:32.326Z"
+"at": "2026-12-29T19:24:44.317Z"
 }
