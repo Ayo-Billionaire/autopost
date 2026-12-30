@@ -2,13 +2,13 @@
 "on": true,
 "pool": {
 "opinion": 7,
-"pain": 7,
-"fix": 6,
+"pain": 9,
+"fix": 8,
 "story": 2
 },
-"pool_total": 22,
-"booked": 14,
-"next": "2026-12-30T19:00:00Z",
+"pool_total": 26,
+"booked": 13,
+"next": "2026-12-30T23:00:00Z",
 "missed": [],
 "problems": [],
 "rejected": [
@@ -461,7 +461,11 @@
 "Someone fills a basket in your online shop at lunchtime and ",
 "A customer's membership runs out, nobody reminds them, and t",
 "Paperwork after the real work is still part of your working ",
-"Put your prices up in January, and tell your regulars before"
+"Put your prices up in January, and tell your regulars before",
+"The customer said yes on Friday, but on Monday the job is st",
+"A new customer wants a roof price by Friday, but first you b",
+"Your new customer typed their details into your website form",
+"You finish the visit, send the invoice, then spend a fortnig"
 ],
-"at": "2026-12-30T16:24:28.250Z"
+"at": "2026-12-30T19:24:32.160Z"
 }
