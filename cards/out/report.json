@@ -1,24 +1,5 @@
 [
  {
-  "id": "w261126b21",
-  "lane": "builder",
-  "ok": true,
-  "why": [],
-  "size": 80,
-  "font": true,
-  "photo": 432,
-  "margin": 131,
-  "text": "Before you pay for a real test of an AI automation, run every step once with made up AI replies, which costs nothing.\n\nThen deploy it and check it live, and only after that spend money on the real test.",
-  "at": 1796848958,
-  "reel": "w261126b21-reel.mp4",
-  "reel_sheet": "w261126b21-reel-sheet.jpg",
-  "reel_s": 7.0,
-  "audio_id": "2354395608146627",
-  "song": "Sam Marshall - Black Knight",
-  "reel_fb": "w261126b21-reel-fb.mp4",
-  "fb_music": "bright"
- },
- {
   "id": "w261207a02",
   "ok": false,
   "news": true,
@@ -3134,6 +3115,25 @@
   "audio_id": "1440075050575812",
   "song": "Clark - Si Supieras (Instrumental)",
   "reel_fb": "w261228b01-reel-fb.mp4",
+  "fb_music": "pulse"
+ },
+ {
+  "id": "w261229a01",
+  "lane": "fix",
+  "ok": true,
+  "why": [],
+  "size": 66,
+  "font": true,
+  "photo": 432,
+  "margin": 151,
+  "text": "A new client signs, and your first morning goes on making their Google Drive folder, chat channel and project page.\n\nWith an automation, the signed form makes all three in the same minute, and you start on the work.\n\nHow many new clients did you set up by hand last month?",
+  "at": 1798663366,
+  "reel": "w261229a01-reel.mp4",
+  "reel_sheet": "w261229a01-reel-sheet.jpg",
+  "reel_s": 7.0,
+  "audio_id": "750168916679326",
+  "song": "Brent Bourgeois - Piano For A Fallen World",
+  "reel_fb": "w261229a01-reel-fb.mp4",
   "fb_music": "pulse"
  }
 ]
