@@ -3,12 +3,12 @@
 "pool": {
 "opinion": 7,
 "pain": 8,
-"fix": 7,
+"fix": 6,
 "story": 2
 },
-"pool_total": 24,
+"pool_total": 23,
 "booked": 14,
-"next": "2026-12-30T11:00:00Z",
+"next": "2026-12-30T15:00:00Z",
 "missed": [],
 "problems": [],
 "rejected": [
@@ -290,7 +290,6 @@
 "https://openai.com/index/meet-skydive"
 ],
 "recent": [
-"A message lands late at night asking if you have this in a s",
 "Put a few of your items that go well together into a ready m",
 "Offer to book the next appointment while the customer is sti",
 "Someone asks if they can pick your brain for five minutes, a",
@@ -440,6 +439,7 @@
 "Before you can send the first invoice, you copy the new cust",
 "Give the price before you leave the driveway, while the cust",
 "My client gets a weekly report from everyone at their interi",
+"You answer the same WhatsApp questions each night, about you",
 "Give every regular customer their own day and time, and keep",
 "The admin job you hate most is the first one to take off you",
 "Put your team on payroll software from their first wage, ins",
@@ -447,7 +447,6 @@
 "Never tell a customer you will get back to them without givi",
 "You sit down on Sunday evening to write the monthly newslett",
 "You send a proposal late at night, then spot the last custom",
-"You answer the same WhatsApp questions each night, about you",
 "A new client signs, and your first morning goes on making th",
 "An email asks for a flat near the station with parking, and ",
 "Friday comes, and you are chasing the team for weekly report",
@@ -465,5 +464,5 @@
 "Paperwork after the real work is still part of your working ",
 "Put your prices up in January, and tell your regulars before"
 ],
-"at": "2026-12-30T10:24:31.373Z"
+"at": "2026-12-30T13:24:41.622Z"
 }
