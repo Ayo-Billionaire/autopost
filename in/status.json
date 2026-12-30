@@ -1,14 +1,14 @@
 {
 "on": true,
 "pool": {
-"opinion": 6,
+"opinion": 5,
 "pain": 3,
 "fix": 4,
 "story": 3
 },
-"pool_total": 16,
+"pool_total": 15,
 "booked": 14,
-"next": "2026-12-30T03:00:00Z",
+"next": "2026-12-30T07:00:00Z",
 "missed": [],
 "problems": [],
 "rejected": [
@@ -290,7 +290,6 @@
 "https://openai.com/index/meet-skydive"
 ],
 "recent": [
-"Put a starting price for each service on your website and pr",
 "Take a photo of each order before you seal it, with the addr",
 "A message lands late at night asking if you have this in a s",
 "Put a few of your items that go well together into a ready m",
@@ -457,5 +456,5 @@
 "My client's blog goes up on their Shopify store, and nobody ",
 "My client's new clients fill in one onboarding form, and tha"
 ],
-"at": "2026-12-30T01:24:35.730Z"
+"at": "2026-12-30T04:24:39.613Z"
 }
