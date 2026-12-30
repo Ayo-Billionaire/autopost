@@ -4,10 +4,10 @@
 "opinion": 7,
 "pain": 8,
 "fix": 7,
-"story": 3
+"story": 2
 },
-"pool_total": 25,
-"booked": 13,
+"pool_total": 24,
+"booked": 14,
 "next": "2026-12-30T11:00:00Z",
 "missed": [],
 "problems": [],
@@ -290,7 +290,6 @@
 "https://openai.com/index/meet-skydive"
 ],
 "recent": [
-"Take a photo of each order before you seal it, with the addr",
 "A message lands late at night asking if you have this in a s",
 "Put a few of your items that go well together into a ready m",
 "Offer to book the next appointment while the customer is sti",
@@ -440,6 +439,7 @@
 "A customer complains, you pass it on by text, and a week lat",
 "Before you can send the first invoice, you copy the new cust",
 "Give the price before you leave the driveway, while the cust",
+"My client gets a weekly report from everyone at their interi",
 "Give every regular customer their own day and time, and keep",
 "The admin job you hate most is the first one to take off you",
 "Put your team on payroll software from their first wage, ins",
@@ -448,7 +448,6 @@
 "You sit down on Sunday evening to write the monthly newslett",
 "You send a proposal late at night, then spot the last custom",
 "You answer the same WhatsApp questions each night, about you",
-"My client gets a weekly report from everyone at their interi",
 "A new client signs, and your first morning goes on making th",
 "An email asks for a flat near the station with parking, and ",
 "Friday comes, and you are chasing the team for weekly report",
@@ -466,5 +465,5 @@
 "Paperwork after the real work is still part of your working ",
 "Put your prices up in January, and tell your regulars before"
 ],
-"at": "2026-12-30T07:24:39.109Z"
+"at": "2026-12-30T10:24:31.373Z"
 }

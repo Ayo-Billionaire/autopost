@@ -11,9 +11,9 @@
 "url": "https://github.com/n8n-io/n8n/releases/tag/v2",
 "by": "n8n",
 "title": "v2",
-"at": "2026-12-29T08:19:19Z",
+"at": "2026-12-30T08:18:20Z",
 "kind": "builder",
-"text": "n8n v2 published 2026-12-29. ## [2.50.21](https://github.com/n8n-io/n8n/compare/n8n@2.50.20...n8n@2.50.21) (2026-12-29) ### Features * **core:** Let pruning remove workflow versions saved over MCP ([#48857](https://github.com/n8n-io/n8n/issues/48857)) ([182104f](https://github.com/n8n-io/n8n/commit/182104f6fbb8e895467273adfc5c2ef99cb2ae77)) <!-- This is an auto-generated description by cubic. --> <a href=\"https://cubic.dev/pr/n8n-io/n8n/pull/48891?utm_source=github\" target=\"_blank\" rel=\"noopener noreferrer\" data-no-image-dialog=\"true\"><picture><source media=\"(prefers-color-scheme: dark)\" srcset=\"https://www.cubic.dev/buttons/review-in-cubic-dark.svg\"><source media=\"(prefers-color-scheme: light)\" srcset=\"https://www.cubic.dev/buttons/review-in-cubic-light.svg\"><img alt=\"View guided diff\" src=\"https://www.cubic.dev/buttons/review-in-cubic-light.svg\"></picture></a> <!-- End of auto-generated description by cubic. --> "
+"text": "n8n v2 published 2026-12-30. ## [2.50.22](https://github.com/n8n-io/n8n/compare/n8n@2.50.21...n8n@2.50.22) (2026-12-30) ### Bug Fixes * **core, editor:** Fix slow workflow lists that filter by trigger node type ([#48914](https://github.com/n8n-io/n8n/issues/48914)) ([4e405b0](https://github.com/n8n-io/n8n/commit/4e405b09e342ecd74e8b094dfb5dc25943437ee0)) * **editor:** Keep expressions when typing with an IME ([#48895](https://github.com/n8n-io/n8n/issues/48895)) ([48cc127](https://github.com/n8n-io/n8n/commit/48cc127030e34d928587f4fe9d82b4b8e915bf5a)) * **Microsoft SQL Node:** Update tedious to 20.6.0 ([#48588](https://github.com/n8n-io/n8n/issues/48588)) ([9e34c79](https://github.com/n8n-io/n8n/commit/9e34c798915567d228a7aef07ba00632f2611d53)) <!-- This is an auto-generated description by cubic. --> <a href=\"https://cubic.dev/pr/n8n-io/n8n/pull/48988?utm_source=github\" target=\"_blank\" rel=\"noopener noreferrer\" data-no-image-dialog=\"true\"><picture><source media=\"(prefers-color-scheme: dark)\" srcset=\"https://www.cubic.dev/buttons/review-in-cubic-dark.svg\"><source media=\"(prefers-color-scheme: light)\" srcset=\"https://www.cubic.dev/buttons/review-in-cubic-light.svg\"><img alt=\"View guided diff\" src=\"https://www.cubic.dev/buttons/review-in-cubic-light.svg\"></picture></a> <!-- End of auto-generated description by cubic. --> "
 },
 {
 "url": "https://www.instagram.com/p/Dhfk4c3AMWb/",
@@ -23,7 +23,7 @@
 "kind": "news",
 "radar": true,
 "viral": true,
-"text": "evolving.ai carried by the Instagram page evolving.ai (34313 likes): Claude Opus 5.6 just ran 2027 one million times, and it came back with spoilers for the whole year.\n\nKevin Xu, CEO of the AI finance app Alpha, says he had Claude Opus 5.6 spend seven hours on the simulations, then turned the results into a mock news broadcast.\n\nThe run produced 18 predictions with Claude\u2019s own odds, led by a Fed rate hike in January at 85% and a new S&P 500 record at 83%, while OpenAI going public by June 30 sits at 54% and the Pentagon confirming aliens gets just 1%.\n\nOther calls include Amazon cutting 10,000 or more jobs at 55%, Apple skipping straight to the iPhone 20 at 6 "
+"text": "evolving.ai carried by the Instagram page evolving.ai (34534 likes): Claude Opus 5.6 just ran 2027 one million times, and it came back with spoilers for the whole year.\n\nKevin Xu, CEO of the AI finance app Alpha, says he had Claude Opus 5.6 spend seven hours on the simulations, then turned the results into a mock news broadcast.\n\nThe run produced 18 predictions with Claude\u2019s own odds, led by a Fed rate hike in January at 85% and a new S&P 500 record at 83%, while OpenAI going public by June 30 sits at 54% and the Pentagon confirming aliens gets just 1%.\n\nOther calls include Amazon cutting 10,000 or more jobs at 55%, Apple skipping straight to the iPhone 20 at 6 "
 },
 {
 "url": "https://www.instagram.com/p/Dhfdgt_gLQM/",
@@ -32,17 +32,17 @@
 "at": "2026-12-28T11:40:26+0000",
 "kind": "news",
 "radar": true,
-"text": "evolving.ai carried by the Instagram page evolving.ai (13909 likes): PewDiePie\u2019s retirement hobby is building his own AI at home \ud83d\ude2d\n\nThe first solo YouTuber to reach 100 million subscribers moved to Japan in 2022, switched to Linux in 2025 and then wired 10 graphics cards with 424GB of video memory into one home computer.\n\nHe used it to build a chat app where a council of AI models votes on the best answer, and he later fine-tuned his own coding model, which he says beat ChatGPT on a coding test.\n\nOn May 31 he released Odysseus, a free and open-source AI workspace for chat, agents, research, email and documents that can run fully on your own hardware, and it has "
+"text": "evolving.ai carried by the Instagram page evolving.ai (14366 likes): PewDiePie\u2019s retirement hobby is building his own AI at home \ud83d\ude2d\n\nThe first solo YouTuber to reach 100 million subscribers moved to Japan in 2022, switched to Linux in 2025 and then wired 10 graphics cards with 424GB of video memory into one home computer.\n\nHe used it to build a chat app where a council of AI models votes on the best answer, and he later fine-tuned his own coding model, which he says beat ChatGPT on a coding test.\n\nOn May 31 he released Odysseus, a free and open-source AI workspace for chat, agents, research, email and documents that can run fully on your own hardware, and it has "
 },
 {
-"url": "https://www.instagram.com/reel/DhfmPpGgkrW/",
-"by": "evolving.ai",
-"title": "\ud83c\udfa8 This might be the most enjoyable art history lesson you\u2019ll ever sit through.\n\nA creator asked Claude Opus 5.6 for a walk through art histo",
-"at": "2026-12-28T14:41:39+0000",
+"url": "https://www.instagram.com/p/Dhfxi1iDGuq/",
+"by": "claudeai",
+"title": "Nolan Koblischke was searching for a missing planet. In November, the astrophysics PhD student asked Claude to look for Planet 9, a planet s",
+"at": "2026-12-28T15:00:02+0000",
 "kind": "news",
 "radar": true,
 "viral": true,
-"text": "evolving.ai carried by the Instagram page evolving.ai (12718 likes): \ud83c\udfa8 This might be the most enjoyable art history lesson you\u2019ll ever sit through.\n\nA creator asked Claude Opus 5.6 for a walk through art history, and it came up with a nearly 15-minute film starring a golden retriever named Sol.\n\nAs Sol runs along a coastal village road, every picture frame he passes through takes him into a different era of art.\n\nYou get to see how the Impressionists captured sunlight, how Pointillists built entire landscapes out of tiny dots of color and what happens when the same village enters a futuristic cyberpunk world.\n\nThere\u2019s even a little humor written into the journe "
+"text": "claudeai carried by the Instagram page claudeai (8009 likes): Nolan Koblischke was searching for a missing planet. In November, the astrophysics PhD student asked Claude to look for Planet 9, a planet some astronomers think is hiding out past Neptune.\n\nPlanet 9 is still missing. But in under five hours, Claude found a new dwarf planet candidate in our own solar system. Telescopes had been photographing it since 2010.\n\nNolan checked the result with specialists and submitted it. A team at MIT, running its own search, had found the same object.\n\nRead his full story at anthropic.com/research "
 },
 {
 "url": "https://www.instagram.com/p/Dhh-Z7VgG28/",
@@ -52,6 +52,6 @@
 "kind": "news",
 "radar": true,
 "viral": true,
-"text": "evolving.ai carried by the Instagram page evolving.ai (19808 likes): People are now building the games they always wanted thanks to AI \ud83c\udfae\n\nAnd we\u2019re already seeing the first signs of what this could mean for the gaming industry. Defilade, a real-time strategy game built by a solo developer with the help of AI, just hit #1 on Steam\u2019s global top sellers chart.\n\nMaking a game used to mean learning an engine, finding a team and spending months, sometimes years, on it.\n\nNow you can describe your idea and have something playable in days, hours or even minutes, even if you\u2019ve never built a game before.\n\nSomeone with zero game dev knowledge made a multiplayer Dune game  "
+"text": "evolving.ai carried by the Instagram page evolving.ai (20608 likes): People are now building the games they always wanted thanks to AI \ud83c\udfae\n\nAnd we\u2019re already seeing the first signs of what this could mean for the gaming industry. Defilade, a real-time strategy game built by a solo developer with the help of AI, just hit #1 on Steam\u2019s global top sellers chart.\n\nMaking a game used to mean learning an engine, finding a team and spending months, sometimes years, on it.\n\nNow you can describe your idea and have something playable in days, hours or even minutes, even if you\u2019ve never built a game before.\n\nSomeone with zero game dev knowledge made a multiplayer Dune game  "
 }
 ]
