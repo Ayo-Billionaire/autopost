@@ -1,35 +1,5 @@
 [
  {
-  "id": "w261205a01",
-  "ok": false,
-  "news": true,
-  "held": true,
-  "why": [
-   "Release notes give one line; no on topic post or second receipt for two honest proofs."
-  ],
-  "text": "Claude Code 2.1.337 lets you install a plugin, an add on for Claude Code, by pasting its git address after the /plugin install command in the terminal.\n\nThe plugin is ready to use straight away, and a GitHub owner and repository name also works as the address.",
-  "at": 1796784296
- },
- {
-  "id": "w261127a13",
-  "lane": "lesson",
-  "ok": true,
-  "why": [],
-  "size": 72,
-  "font": true,
-  "photo": 432,
-  "margin": 176,
-  "text": "When AI writes text that goes straight to your customers, read one finished example where customers will see it.\n\nAI sometimes hands back a list as one block of text, and a stray bracket can end up published under your name.",
-  "at": 1796793495,
-  "reel": "w261127a13-reel.mp4",
-  "reel_sheet": "w261127a13-reel-sheet.jpg",
-  "reel_s": 7.0,
-  "audio_id": "377300859387530",
-  "song": "Brent Bourgeois - Happy Birthday Piano",
-  "reel_fb": "w261127a13-reel-fb.mp4",
-  "fb_music": "pulse"
- },
- {
   "id": "w261207a01",
   "ok": false,
   "news": true,
@@ -3137,6 +3107,25 @@
   "audio_id": "1510916952374752",
   "song": "Tash - The Signs",
   "reel_fb": "w261227a02-reel-fb.mp4",
+  "fb_music": "bright"
+ },
+ {
+  "id": "w261226a01",
+  "lane": "opinion",
+  "ok": true,
+  "why": [],
+  "size": 72,
+  "font": true,
+  "photo": 432,
+  "margin": 112,
+  "text": "Give the price before you leave the driveway, while the customer is still standing there.\n\nFace to face you hear the one worry that would stop them saying yes, and you can answer it before you go.\n\nHow many of your quotes get a yes on the spot?",
+  "at": 1798609355,
+  "reel": "w261226a01-reel.mp4",
+  "reel_sheet": "w261226a01-reel-sheet.jpg",
+  "reel_s": 7.0,
+  "audio_id": "1440685156697944",
+  "song": "d.higgs - Proud (Instrumental)",
+  "reel_fb": "w261226a01-reel-fb.mp4",
   "fb_music": "bright"
  }
 ]
