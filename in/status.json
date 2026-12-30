@@ -1,14 +1,14 @@
 {
 "on": true,
 "pool": {
-"opinion": 5,
-"pain": 3,
-"fix": 4,
+"opinion": 7,
+"pain": 8,
+"fix": 7,
 "story": 3
 },
-"pool_total": 15,
-"booked": 14,
-"next": "2026-12-30T07:00:00Z",
+"pool_total": 25,
+"booked": 13,
+"next": "2026-12-30T11:00:00Z",
 "missed": [],
 "problems": [],
 "rejected": [
@@ -454,7 +454,17 @@
 "Friday comes, and you are chasing the team for weekly report",
 "You buy the materials before the job starts, and the custome",
 "My client's blog goes up on their Shopify store, and nobody ",
-"My client's new clients fill in one onboarding form, and tha"
+"My client's new clients fill in one onboarding form, and tha",
+"A lead from a quote website lands at nine, and you only see ",
+"An enquiry comes in halfway through a job, and you tell your",
+"Two of your team answer the same customer email, and each gi",
+"Your phone rings on Saturday afternoon while you are at a fa",
+"A customer turns up for a slot you already gave away, becaus",
+"Tax time comes, and you are searching your inbox for every r",
+"Someone fills a basket in your online shop at lunchtime and ",
+"A customer's membership runs out, nobody reminds them, and t",
+"Paperwork after the real work is still part of your working ",
+"Put your prices up in January, and tell your regulars before"
 ],
-"at": "2026-12-30T04:24:39.613Z"
+"at": "2026-12-30T07:24:39.109Z"
 }
