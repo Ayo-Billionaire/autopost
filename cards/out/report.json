@@ -1,24 +1,5 @@
 [
  {
-  "id": "w261127a14",
-  "lane": "lesson",
-  "ok": true,
-  "why": [],
-  "size": 72,
-  "font": true,
-  "photo": 432,
-  "margin": 134,
-  "text": "Before you start a campaign made with an AI image or video tool, pick the exact model version and keep it fixed.\n\nA tool that moves to a newer version halfway through can change the look of your campaign between the first week and the second.",
-  "at": 1796827334,
-  "reel": "w261127a14-reel.mp4",
-  "reel_sheet": "w261127a14-reel-sheet.jpg",
-  "reel_s": 7.0,
-  "audio_id": "1355218377988700",
-  "song": "Suvarna Tiwari - Shamak",
-  "reel_fb": "w261127a14-reel-fb.mp4",
-  "fb_music": "bright"
- },
- {
   "id": "w261126a05",
   "lane": "motivation",
   "ok": true,
@@ -3134,6 +3115,25 @@
   "audio_id": "392354088402489",
   "song": "Alex Blue - Dance With Me",
   "reel_fb": "w261228b05-reel-fb.mp4",
+  "fb_music": "pulse"
+ },
+ {
+  "id": "w261228b03",
+  "lane": "fix",
+  "ok": true,
+  "why": [],
+  "size": 66,
+  "font": true,
+  "photo": 432,
+  "margin": 112,
+  "text": "You answer the same WhatsApp questions each night, about your opening hours and what delivery costs.\n\nAn automated WhatsApp assistant can reply to those at once and pass the rest to you, so you only see the ones that need you.\n\nHow long do you spend on WhatsApp after you close?",
+  "at": 1798641761,
+  "reel": "w261228b03-reel.mp4",
+  "reel_sheet": "w261228b03-reel-sheet.jpg",
+  "reel_s": 7.0,
+  "audio_id": "307510742037619",
+  "song": "Yosi Mesbah - You Got My Back (Instrumental)",
+  "reel_fb": "w261228b03-reel-fb.mp4",
   "fb_music": "pulse"
  }
 ]
