@@ -1,37 +1,5 @@
 [
  {
-  "id": "w261213b03",
-  "lane": "pain",
-  "text": "You spent the busiest week of the year teaching a Saturday helper the till, and now they have messaged to say they are not coming back.\n\nThe weekend is fully booked, and there is no time left to teach someone new.\n\nHow do you train extra help in weeks with no time to spare?",
-  "long": "Taking on a Saturday helper for the busy season felt like the sensible thing to do.\n\nYou spent the first week showing them the till, the stockroom and how you like customers to be greeted.\n\nThen a message arrives on Friday night saying they will not be coming back.\n\nEvery slot this weekend is already booked, and nobody else knows where anything lives.\n\nStarting again with someone new means teaching it all over during the weeks you can least spare the time.\n\nHow do you train extra help in weeks with no time to spare?",
-  "means": "Training seasonal staff takes the owner's time in the busiest weeks, and losing them means starting over.",
-  "at": "2026-12-13T16:44:54Z"
- },
- {
-  "id": "w261213b04",
-  "lane": "pain",
-  "text": "The last week of the year goes on counting every jar on every shelf, and the total never matches what the till says you sold.\n\nBreakages, little extras for regulars and things that walked out all hide in that gap.\n\nWhen did your stock count last match the till?",
-  "long": "The shop is quiet between the holidays, so that is when the stock gets counted.\n\nYou go along every shelf with a clipboard, counting jars, cards and candles one by one.\n\nThen you hold the total up against what the till says went out of the door.\n\nThe two numbers never agree, and the difference is stock you paid for and never got money for.\n\nSome of it broke, some went to regulars as a little extra, and some may have left in a pocket, but nothing tells you which.\n\nWhen did your stock count last match the till?",
-  "means": "An end of year stock count often shows missing stock with no record of where it went.",
-  "at": "2026-12-13T16:44:54Z"
- },
- {
-  "id": "w261213b05",
-  "lane": "pain",
-  "text": "A parcel comes back marked not known at this address, and the buyer has stopped answering messages.\n\nYou already paid the postage once, and sending it again means paying twice on a sale that barely made anything.\n\nWhat do you do with a parcel that comes back undelivered?",
-  "long": "The parcel you posted last week turns up back at your door.\n\nThe sticker on the front says the address was not known, so it never reached the buyer.\n\nYou send a message asking them to check their address, and then another, and neither gets an answer.\n\nThe postage is already spent, and paying it again would wipe out most of what the sale was worth.\n\nRefunding them means the stock comes back to you, but the cost of posting it twice stays with you either way.\n\nWhat do you do with a parcel that comes back undelivered?",
-  "means": "A returned parcel with a silent buyer leaves the seller paying postage twice or refunding at a loss.",
-  "at": "2026-12-13T16:44:54Z"
- },
- {
-  "id": "w261213b06",
-  "lane": "fix",
-  "text": "Write the steps for opening up and cashing up on one sheet of paper, and pin it beside the till.\n\nAnyone covering the shop can read the sheet instead of ringing you, and you finally get a day off where the phone stays quiet.\n\nWhat do people ask you most when they cover the shop?",
-  "long": "Take a sheet of paper and write down exactly how you open the shop in the morning.\n\nUnderneath, write how you cash up when you close, step by step, in the order you really do it.\n\nAdd the little things you never think about, like where the spare till roll lives and which light switch is which.\n\nPin the sheet beside the till where anyone standing there can see it.\n\nThe next person who covers for you reads it instead of ringing you mid afternoon.\n\nWhat do people ask you most when they cover the shop?",
-  "means": "A written page of opening and closing steps by the till lets someone else run the shop without calling the owner.",
-  "at": "2026-12-13T16:44:54Z"
- },
- {
   "id": "w261213b07",
   "lane": "fix",
   "text": "Book jobs in the same part of town on the same day, so each day of the week covers one area.\n\nYou spend less time sitting in traffic between customers, and the time you get back can fit in another job.\n\nHow much of your week goes on driving between jobs?",
@@ -1708,5 +1676,41 @@
   "long": "Put your prices up in January, and tell your regular customers before their first visit of the year.\n\nPeople expect new prices at the start of a year, so a change then feels normal.\n\nThe same change halfway through the year feels sudden, and that is when customers start asking questions.\n\nTell them in a short message before they book, so nobody hears it for the first time at the till.\n\nWaiting for a better moment usually means another year at the old price while your own costs keep climbing.\n\nHow long has it been since you last put your prices up?",
   "means": "The start of the year is the easiest time to raise prices, as long as regular customers hear about it before they next come in.",
   "at": "2026-12-30T04:44:43Z"
+ },
+ {
+  "id": "w261230b01",
+  "lane": "pain",
+  "pain": "P07",
+  "text": "The customer said yes on Friday, but on Monday the job is still not on the board because nobody had time to type it up.\n\nSo your team rings asking what to load, and you read the materials off the quote on your phone.\n\nHow many won jobs are still waiting to go on your board?",
+  "long": "The customer said yes on Friday, and you meant to put the job on the board over the weekend.\n\nBy Monday morning it still is not there, because the quote lives in your email and the board needs every line typed again.\n\nYour team rings from the yard asking what to load, and you scroll to the quote on your phone and read the materials out one by one.\n\nEvery job you win goes through your hands twice, once to win it and once more to copy it across.\n\nHow many won jobs are still waiting to go on your board?",
+  "means": "Every accepted quote gets copied onto the job board by hand, so jobs sit unrecorded and the crew relies on you reading the materials aloud.",
+  "at": "2026-12-30T16:48:06Z"
+ },
+ {
+  "id": "w261230b02",
+  "lane": "pain",
+  "pain": "P09",
+  "text": "A new customer wants a roof price by Friday, but first you build their folder, takeoff sheet and estimate file from scratch.\n\nWorking out the price is the quick part, and the setup around it is what eats your evening.\n\nHow long does setup take before you can price a new job?",
+  "long": "A new customer wants a roof price by Friday, but before you can price anything you build their folder, takeoff sheet and estimate file from scratch.\n\nYou copy the last job's folder, rename every file and clear out the old measurements box by box.\n\nWorking out the price is the quick part, and the setup around it is what eats your evening.\n\nEvery new enquiry starts the same way, so the busier the diary gets, the later you finish.\n\nHow long does setup take before you can price a new job?",
+  "means": "Before any pricing starts, each new customer needs a folder, a takeoff sheet and an estimate built by hand, and that copying costs more time than the quote.",
+  "at": "2026-12-30T16:48:06Z"
+ },
+ {
+  "id": "w261230b03",
+  "lane": "fix",
+  "pain": "P08",
+  "text": "Your new customer typed their details into your website form, and now you type them again into the accounting software.\n\nAn automation can add them from the form itself, so the details are typed once, by the customer.\n\nHow many customers this month did you type in twice?",
+  "long": "Your new customer typed their details into your website form, and now you type them again into the accounting software.\n\nIt is the same name, address and email, and it is your evening spent copying them across.\n\nAn automation can read each form as it arrives and create the customer in your accounting software with exactly those details.\n\nSo when you sit down to bill them, they are already there, spelled the way they wrote it themselves.\n\nHow many customers this month did you type in twice?",
+  "means": "Let the website form create the customer record in your accounting software, so nobody retypes details the customer already entered.",
+  "at": "2026-12-30T16:48:06Z"
+ },
+ {
+  "id": "w261230b04",
+  "lane": "fix",
+  "q": "5f972e987e",
+  "text": "You finish the visit, send the invoice, then spend a fortnight checking who has paid.\n\nSave a card on file when the customer books, and your invoicing app can charge it automatically when you mark the job done.\n\nHow much is sitting in unpaid invoices right now?",
+  "long": "You finish the visit, send the invoice, then spend a fortnight checking who has paid.\n\nMost customers pay in the end, but you are the one keeping track and sending the nudges.\n\nSave a card on file when the customer books, and your invoicing app can charge it automatically when you mark the job done.\n\nThe receipt goes to the customer by email, and there is nothing left for you to chase.\n\nTell new customers this is how you take payment, so it is simply part of booking with you.\n\nHow much is sitting in unpaid invoices right now?",
+  "means": "Taking a card at booking and charging it automatically when the job is marked done removes the whole job of chasing payments after each visit.",
+  "at": "2026-12-30T16:48:06Z"
  }
 ]
