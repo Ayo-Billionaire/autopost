@@ -1,14 +1,14 @@
 {
 "on": true,
 "pool": {
-"opinion": 7,
+"opinion": 6,
 "pain": 8,
 "fix": 7,
 "story": 2
 },
-"pool_total": 24,
+"pool_total": 23,
 "booked": 14,
-"next": "2026-12-31T03:00:00Z",
+"next": "2026-12-31T07:00:00Z",
 "missed": [],
 "problems": [],
 "rejected": [
@@ -290,7 +290,6 @@
 "https://openai.com/index/meet-skydive"
 ],
 "recent": [
-"Put a coloured card on the shelf behind the last few of each",
 "Save a ready reply in your messages app for the question you",
 "Your lunch break goes on a post office queue that reaches th",
 "Pick one time each weekday to pack and post orders, and writ",
@@ -465,5 +464,5 @@
 "Your new customer typed their details into your website form",
 "You finish the visit, send the invoice, then spend a fortnig"
 ],
-"at": "2026-12-31T01:24:29.206Z"
+"at": "2026-12-31T04:24:37.856Z"
 }
