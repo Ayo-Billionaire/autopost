@@ -1,24 +1,5 @@
 [
  {
-  "id": "w261126b22",
-  "lane": "builder",
-  "ok": true,
-  "why": [],
-  "size": 72,
-  "font": true,
-  "photo": 432,
-  "margin": 134,
-  "text": "An AI voice agent named an office the caller never mentioned in 3 of 6 test chats, even with strict wording in its prompt.\n\nA code check that the office appears in the caller's own words, asking when it does not, fixed it in 3 out of 3 tests.",
-  "at": 1796935345,
-  "reel": "w261126b22-reel.mp4",
-  "reel_sheet": "w261126b22-reel-sheet.jpg",
-  "reel_s": 7.0,
-  "audio_id": "1579921342191993",
-  "song": "Giulio Cercato - Motive (Instrumental)",
-  "reel_fb": "w261126b22-reel-fb.mp4",
-  "fb_music": "pulse"
- },
- {
   "id": "w261208a01",
   "ok": false,
   "news": true,
@@ -3112,6 +3093,25 @@
   "audio_id": "158209132866603",
   "song": "Giulio Cercato - Are You Ready",
   "reel_fb": "w261229b01-reel-fb.mp4",
+  "fb_music": "bright"
+ },
+ {
+  "id": "w261229b03",
+  "lane": "fix",
+  "ok": true,
+  "why": [],
+  "size": 66,
+  "font": true,
+  "photo": 432,
+  "margin": 112,
+  "text": "You buy the materials before the job starts, and the customer pays you once it is finished.\n\nWhen they accept your quote, an automation can send the deposit invoice for the materials, and the job is booked once it is paid.\n\nHow much of your own money is in materials right now?",
+  "at": 1798749771,
+  "reel": "w261229b03-reel.mp4",
+  "reel_sheet": "w261229b03-reel-sheet.jpg",
+  "reel_s": 7.0,
+  "audio_id": "1347176186322399",
+  "song": "Tony Dark Eyes - Do Ma Thing",
+  "reel_fb": "w261229b03-reel-fb.mp4",
   "fb_music": "bright"
  }
 ]
