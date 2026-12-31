@@ -2,12 +2,12 @@
 "on": true,
 "pool": {
 "opinion": 6,
-"fix": 6,
 "story": 1,
-"pain": 8
+"pain": 8,
+"fix": 5
 },
-"pool_total": 21,
-"booked": 13,
+"pool_total": 20,
+"booked": 14,
 "next": "2026-12-31T23:00:00Z",
 "missed": [],
 "problems": [],
@@ -290,7 +290,6 @@
 "https://openai.com/index/meet-skydive"
 ],
 "recent": [
-"Save every quote you send as a template named after the job,",
 "Your best seller sells out in the middle of December, and th",
 "Print a payment link as a code customers can scan, and tape ",
 "Update your opening hours for the holidays on your Google li",
@@ -440,11 +439,11 @@
 "My client's blog goes up on their Shopify store, and nobody ",
 "Friday comes, and you are chasing the team for weekly report",
 "An email asks for a flat near the station with parking, and ",
+"You buy the materials before the job starts, and the custome",
 "The admin job you hate most is the first one to take off you",
 "Put your team on payroll software from their first wage, ins",
 "Your team's rota belongs in a scheduling app on their phones",
 "Never tell a customer you will get back to them without givi",
-"You buy the materials before the job starts, and the custome",
 "My client's new clients fill in one onboarding form, and tha",
 "A lead from a quote website lands at nine, and you only see ",
 "An enquiry comes in halfway through a job, and you tell your",
@@ -462,5 +461,5 @@
 "You finish the visit, send the invoice, then spend a fortnig",
 "You put your holiday hours on the door and the website, and "
 ],
-"at": "2026-12-31T19:24:28.364Z"
+"at": "2026-12-31T22:24:49.645Z"
 }
