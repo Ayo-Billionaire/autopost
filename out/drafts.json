@@ -1,13 +1,5 @@
 [
  {
-  "id": "w261213b07",
-  "lane": "fix",
-  "text": "Book jobs in the same part of town on the same day, so each day of the week covers one area.\n\nYou spend less time sitting in traffic between customers, and the time you get back can fit in another job.\n\nHow much of your week goes on driving between jobs?",
-  "long": "Look at the postcodes of the customers you visit most often.\n\nSplit them into areas, and give each area its own days of the week.\n\nWhen someone new books, offer them the day you are already working near them.\n\nMost people are happy to fit in once they know you will be in their street anyway.\n\nThe drive between jobs gets shorter, so you finish earlier or have room for one more booking.\n\nHow much of your week goes on driving between jobs?",
-  "means": "Cleaners and trades who group bookings by area spend less time driving and can fit more paid work into a day.",
-  "at": "2026-12-13T16:44:54Z"
- },
- {
   "id": "w261213b08",
   "lane": "fix",
   "text": "Move your best seller to the very first spot on your shop page, ahead of whatever you added last.\n\nA first time visitor then sees the thing other buyers already love, instead of something nobody has bought yet.\n\nWhich product would you put first?",
@@ -1712,5 +1704,14 @@
   "long": "You finish the visit, send the invoice, then spend a fortnight checking who has paid.\n\nMost customers pay in the end, but you are the one keeping track and sending the nudges.\n\nSave a card on file when the customer books, and your invoicing app can charge it automatically when you mark the job done.\n\nThe receipt goes to the customer by email, and there is nothing left for you to chase.\n\nTell new customers this is how you take payment, so it is simply part of booking with you.\n\nHow much is sitting in unpaid invoices right now?",
   "means": "Taking a card at booking and charging it automatically when the job is marked done removes the whole job of chasing payments after each visit.",
   "at": "2026-12-30T16:48:06Z"
+ },
+ {
+  "id": "w261231a01",
+  "lane": "pain",
+  "pain": "P12",
+  "text": "You put your holiday hours on the door and the website, and WhatsApp still fills up with people asking if you are open tomorrow.\n\nYou type the same answer to each of them, one by one, late into the evening.\n\nHow many WhatsApp messages did you answer after closing last week?",
+  "long": "Before a holiday you put the new opening hours on the shop door, on your website and on your Google listing.\n\nThen the WhatsApp messages start, and most of them ask whether you are open tomorrow or what time you close on the day.\n\nEvery answer is already written somewhere, but each customer still waits for you to type it out again.\n\nSo you reply one by one after the shop has shut, because the person who waits too long goes to whoever answered first.\n\nThe few messages that really need you, like a large order, sit underneath the ones about opening times.\n\nHow many WhatsApp messages did you answer after closing last week?",
+  "means": "The same opening hours question keeps arriving on WhatsApp after you close, and you are the one typing every reply by hand.",
+  "at": "2026-12-31T16:49:57Z"
  }
 ]
