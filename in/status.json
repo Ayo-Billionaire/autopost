@@ -2,13 +2,13 @@
 "on": true,
 "pool": {
 "opinion": 7,
-"pain": 9,
+"pain": 8,
 "fix": 7,
 "story": 2
 },
-"pool_total": 25,
+"pool_total": 24,
 "booked": 14,
-"next": "2026-12-30T23:00:00Z",
+"next": "2026-12-31T03:00:00Z",
 "missed": [],
 "problems": [],
 "rejected": [
@@ -290,7 +290,6 @@
 "https://openai.com/index/meet-skydive"
 ],
 "recent": [
-"Someone asks if they can pick your brain for five minutes, a",
 "Put a coloured card on the shelf behind the last few of each",
 "Save a ready reply in your messages app for the question you",
 "Your lunch break goes on a post office queue that reaches th",
@@ -440,12 +439,12 @@
 "You answer the same WhatsApp questions each night, about you",
 "You sit down on Sunday evening to write the monthly newslett",
 "A new client signs, and your first morning goes on making th",
+"You send a proposal late at night, then spot the last custom",
 "Give every regular customer their own day and time, and keep",
 "The admin job you hate most is the first one to take off you",
 "Put your team on payroll software from their first wage, ins",
 "Your team's rota belongs in a scheduling app on their phones",
 "Never tell a customer you will get back to them without givi",
-"You send a proposal late at night, then spot the last custom",
 "An email asks for a flat near the station with parking, and ",
 "Friday comes, and you are chasing the team for weekly report",
 "You buy the materials before the job starts, and the custome",
@@ -466,5 +465,5 @@
 "Your new customer typed their details into your website form",
 "You finish the visit, send the invoice, then spend a fortnig"
 ],
-"at": "2026-12-30T22:24:41.607Z"
+"at": "2026-12-31T01:24:29.206Z"
 }
