@@ -1,35 +1,5 @@
 [
  {
-  "id": "w261208a01",
-  "ok": false,
-  "news": true,
-  "held": true,
-  "why": [
-   "Only one on topic proof: changelog lines sit adjacent, the one reaction covers other fixes."
-  ],
-  "text": "Claude Code 2.1.339 now asks you before a conversation carries on under a different account or organisation than the one it started on.\n\nYou can exit, change your login or continue in a copy, so work for one business stays out of another business's account.",
-  "at": 1796957029
- },
- {
-  "id": "w261127b08",
-  "lane": "lesson",
-  "ok": true,
-  "why": [],
-  "size": 72,
-  "font": true,
-  "photo": 432,
-  "margin": 176,
-  "text": "Checking that the numbers in a report add up does not prove the report is right.\n\nOne audit checked 192 figures and 31 claims, but a false sentence got through because nobody read what the quoted standard actually covers.",
-  "at": 1796967758,
-  "reel": "w261127b08-reel.mp4",
-  "reel_sheet": "w261127b08-reel-sheet.jpg",
-  "reel_s": 7.0,
-  "audio_id": "1515990402427650",
-  "song": "Global Genius - Hopeful Ascent",
-  "reel_fb": "w261127b08-reel-fb.mp4",
-  "fb_music": "bright"
- },
- {
   "id": "w261211b03",
   "lane": "pain",
   "ok": true,
@@ -3131,6 +3101,25 @@
   "audio_id": "607917953812167",
   "song": "Dhruv Goel - The Simple Life",
   "reel_fb": "w261230a01-reel-fb.mp4",
+  "fb_music": "pulse"
+ },
+ {
+  "id": "w261226b09",
+  "lane": "opinion",
+  "ok": true,
+  "why": [],
+  "size": 66,
+  "font": true,
+  "photo": 432,
+  "margin": 151,
+  "text": "The admin job you hate most is the first one to take off your plate, whatever everyone else says.\n\nIt is the one still going round your head on your day off, and the one you always leave till last.\n\nWhich job is still on your mind when you are meant to be off?",
+  "at": 1798782151,
+  "reel": "w261226b09-reel.mp4",
+  "reel_sheet": "w261226b09-reel-sheet.jpg",
+  "reel_s": 7.0,
+  "audio_id": "939717763698418",
+  "song": "Brinda - Ummeed",
+  "reel_fb": "w261226b09-reel-fb.mp4",
   "fb_music": "pulse"
  }
 ]
