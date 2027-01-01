@@ -3,11 +3,11 @@
 "pool": {
 "opinion": 5,
 "pain": 7,
-"fix": 5
+"fix": 4
 },
-"pool_total": 17,
+"pool_total": 16,
 "booked": 14,
-"next": "2027-01-01T11:00:00Z",
+"next": "2027-01-01T15:00:00Z",
 "missed": [],
 "problems": [],
 "rejected": [
@@ -289,7 +289,6 @@
 "https://openai.com/index/meet-skydive"
 ],
 "recent": [
-"You arrive to clean the kitchen you quoted for, and the cust",
 "Claude can now build a widget for your phone's home screen f",
 "The card reader loses its signal at the market just as the q",
 "Offer to book the next appointment while the customer is sti",
@@ -439,6 +438,7 @@
 "A lead from a quote website lands at nine, and you only see ",
 "The admin job you hate most is the first one to take off you",
 "My client's new clients fill in one onboarding form, and tha",
+"Tax time comes, and you are searching your inbox for every r",
 "Put your team on payroll software from their first wage, ins",
 "Your team's rota belongs in a scheduling app on their phones",
 "Never tell a customer you will get back to them without givi",
@@ -446,7 +446,6 @@
 "Two of your team answer the same customer email, and each gi",
 "Your phone rings on Saturday afternoon while you are at a fa",
 "A customer turns up for a slot you already gave away, becaus",
-"Tax time comes, and you are searching your inbox for every r",
 "Someone fills a basket in your online shop at lunchtime and ",
 "A customer's membership runs out, nobody reminds them, and t",
 "Paperwork after the real work is still part of your working ",
@@ -457,5 +456,5 @@
 "You finish the visit, send the invoice, then spend a fortnig",
 "You put your holiday hours on the door and the website, and "
 ],
-"at": "2027-01-01T10:24:19.089Z"
+"at": "2027-01-01T13:24:35.921Z"
 }
