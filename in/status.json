@@ -1,14 +1,14 @@
 {
 "on": true,
 "pool": {
-"opinion": 6,
+"opinion": 5,
 "story": 1,
 "pain": 7,
 "fix": 5
 },
-"pool_total": 19,
+"pool_total": 18,
 "booked": 14,
-"next": "2027-01-01T03:00:00Z",
+"next": "2027-01-01T07:00:00Z",
 "missed": [],
 "problems": [],
 "rejected": [
@@ -290,7 +290,6 @@
 "https://openai.com/index/meet-skydive"
 ],
 "recent": [
-"Print a payment link as a code customers can scan, and tape ",
 "Update your opening hours for the holidays on your Google li",
 "You arrive to clean the kitchen you quoted for, and the cust",
 "Claude can now build a widget for your phone's home screen f",
@@ -460,5 +459,5 @@
 "You finish the visit, send the invoice, then spend a fortnig",
 "You put your holiday hours on the door and the website, and "
 ],
-"at": "2027-01-01T01:24:28.890Z"
+"at": "2027-01-01T04:24:26.916Z"
 }
