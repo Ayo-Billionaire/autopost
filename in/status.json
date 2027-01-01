@@ -1,13 +1,13 @@
 {
 "on": true,
 "pool": {
-"opinion": 5,
-"pain": 6,
-"fix": 4
+"opinion": 7,
+"pain": 7,
+"fix": 6
 },
-"pool_total": 15,
-"booked": 14,
-"next": "2027-01-01T19:00:00Z",
+"pool_total": 20,
+"booked": 13,
+"next": "2027-01-01T23:00:00Z",
 "missed": [],
 "problems": [],
 "rejected": [
@@ -453,7 +453,12 @@
 "A new customer wants a roof price by Friday, but first you b",
 "Your new customer typed their details into your website form",
 "You finish the visit, send the invoice, then spend a fortnig",
-"You put your holiday hours on the door and the website, and "
+"You put your holiday hours on the door and the website, and ",
+"A new client signs on Friday afternoon, and their folder, ch",
+"Your website's blog last changed during a slow week, and tha",
+"The customer asks for a proposal at the end of a good call, ",
+"Before you price a new contract, ask why they are leaving wh",
+"If you turn up for a booked job and cannot get in, the custo"
 ],
-"at": "2027-01-01T16:24:39.641Z"
+"at": "2027-01-01T19:24:50.236Z"
 }
