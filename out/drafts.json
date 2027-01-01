@@ -1,45 +1,5 @@
 [
  {
-  "id": "w261213b08",
-  "lane": "fix",
-  "text": "Move your best seller to the very first spot on your shop page, ahead of whatever you added last.\n\nA first time visitor then sees the thing other buyers already love, instead of something nobody has bought yet.\n\nWhich product would you put first?",
-  "long": "Open your shop page and look at what sits in the very first spot.\n\nOften it is simply the last thing you happened to upload, rather than the thing people buy most.\n\nFind the product that sells most, and pin it or drag it to the top.\n\nA new visitor then sees something with sales and reviews behind it before anything else.\n\nKeep the new items just below, where people who already know you will still find them.\n\nWhich product would you put first?",
-  "means": "Putting the proven product first means new visitors meet the item most likely to make them buy.",
-  "at": "2026-12-13T16:44:54Z"
- },
- {
-  "id": "w261213b09",
-  "lane": "fix",
-  "text": "Take a before and after photo of every job, once the customer is happy for you to share it.\n\nOn days with nothing new to post, you have a picture that shows exactly what you do, and it says more than a caption.\n\nWhich job this month would make the best before and after?",
-  "long": "Before you start a job, take one photo of how it looks when you arrive.\n\nWhen you finish, stand in the same spot and take a second one.\n\nAsk the customer if they mind you sharing them, and leave out anything that shows their address or their face.\n\nKeep the pairs in one album on your phone, so they are easy to find later.\n\nOn a quiet day for posting, pick a pair and say in one line what the job was.\n\nWhich job this month would make the best before and after?",
-  "means": "Photos taken at the start and end of each job give owners ready proof of their work to post on slow days.",
-  "at": "2026-12-13T16:44:54Z"
- },
- {
-  "id": "w261213b10",
-  "lane": "fix",
-  "text": "Answer every review, the good ones too, with a sentence that mentions what the person actually bought.\n\nPeople deciding whether to buy from you read the replies as well as the reviews, and a real answer shows them someone is behind the shop.\n\nWhich review are you proudest of?",
-  "long": "Go through your reviews and reply to each one, starting with the newest.\n\nThank the person by name and mention the thing they bought or the job you did for them.\n\nKeep it short and in your own words, the way you would talk to them at the counter.\n\nSomeone thinking about buying from you reads those replies to see who they would be dealing with.\n\nA shop that answers every review looks like a shop that will answer them too if something goes wrong.\n\nWhich review are you proudest of?",
-  "means": "Replying personally to every review shows future customers there is a real person who cares after the sale.",
-  "at": "2026-12-13T16:44:54Z"
- },
- {
-  "id": "w261213b11",
-  "lane": "fix",
-  "text": "Go through last month's bank statement with a highlighter and mark every payment that comes out each month.\n\nCancel the ones for apps you have not opened in weeks, because you can sign up again the day you actually need one.\n\nWhich monthly payment would you cancel first?",
-  "long": "Print last month's bank statement or open it on a big screen.\n\nHighlight every payment that goes out on the same date each month.\n\nNext to each one, write when you last opened that app or used that service.\n\nCancel anything you have not touched in weeks, even if it only costs a little.\n\nIf you need it again later, signing back up takes a few minutes, and you have saved the fee in the meantime.\n\nWhich monthly payment would you cancel first?",
-  "means": "Checking the bank statement for repeating payments finds forgotten app fees the owner can cancel straight away.",
-  "at": "2026-12-13T16:44:54Z"
- },
- {
-  "id": "w261214a01",
-  "lane": "pain",
-  "text": "A buyer's bank takes back the money for an order you posted weeks ago, and the buyer never messaged you first.\n\nNow you have to prove the parcel went out, while the bank holds the money and the stock is gone.\n\nWhat do you keep for each order in case a payment gets pulled back?",
-  "long": "An order went out weeks ago, and today the money for it has disappeared from your account.\n\nThe buyer went straight to their bank and asked for it back, without a word to you.\n\nThe bank holds the payment while you dig out the postage receipt and the tracking for that one parcel.\n\nThe thing you made or bought in is with the buyer, so you are down the stock and the money at the same time.\n\nWhat do you keep for each order in case a payment gets pulled back?",
-  "means": "When a buyer goes to their bank instead of the seller, the money is held and the owner has to prove the order was sent.",
-  "at": "2026-12-14T04:43:45Z"
- },
- {
   "id": "w261214a02",
   "lane": "pain",
   "text": "You turn up to clean at eight, and the key is not under the pot where the customer said it would be.\n\nThey are at work and not picking up, so you sit in the van while the start of your next job gets closer.\n\nWhat do you do when you cannot get into a customer's house?",
@@ -1713,5 +1673,50 @@
   "long": "Before a holiday you put the new opening hours on the shop door, on your website and on your Google listing.\n\nThen the WhatsApp messages start, and most of them ask whether you are open tomorrow or what time you close on the day.\n\nEvery answer is already written somewhere, but each customer still waits for you to type it out again.\n\nSo you reply one by one after the shop has shut, because the person who waits too long goes to whoever answered first.\n\nThe few messages that really need you, like a large order, sit underneath the ones about opening times.\n\nHow many WhatsApp messages did you answer after closing last week?",
   "means": "The same opening hours question keeps arriving on WhatsApp after you close, and you are the one typing every reply by hand.",
   "at": "2026-12-31T16:49:57Z"
+ },
+ {
+  "id": "w270101a01",
+  "lane": "pain",
+  "pain": "P02",
+  "text": "A new client signs on Friday afternoon, and their folder, chat channel and project page wait until you find an hour on Monday.\n\nSo the first thing they get from you, right after saying yes, is a quiet weekend.\n\nHow long does a new client wait before their setup is done?",
+  "long": "A new client signs on Friday afternoon, and you are already out of the door for the weekend.\n\nTheir Google Drive folder, their chat channel and their project page all have to be made by hand, so they wait until you find an hour on Monday.\n\nMeanwhile the client has questions and files to send, and nowhere to put either.\n\nSo the first thing they get from you, right after saying yes, is a quiet weekend.\n\nHow long does a new client wait before their setup is done?",
+  "means": "Setting up each new client by hand means they hear nothing after signing, and an automation can build their setup the moment the form is signed.",
+  "at": "2027-01-01T16:44:24Z"
+ },
+ {
+  "id": "w270101a02",
+  "lane": "fix",
+  "pain": "P14",
+  "text": "Your website's blog last changed during a slow week, and that was months ago.\n\nWrite your topics in a Google Sheet once, and an automation turns each row into a written post and publishes it, even in your busy weeks.\n\nHow long has it been since your last blog post?",
+  "long": "Your website's blog last changed during a slow week, and that was months ago.\n\nEvery busy week pushes the next post back, because writing it is the job nobody has time for.\n\nThe fix is to plan the topics in a Google Sheet once, one row for each post.\n\nAn automation then takes each row, writes the post from it and publishes it on your website.\n\nSo the blog keeps going out in the weeks when you are flat out with customers, and you never sit down to a blank page.\n\nHow long has it been since your last blog post went up?",
+  "means": "A blog stops when nobody has time to write, so plan topics in a sheet and let an automation write and publish each one.",
+  "at": "2027-01-01T16:44:24Z"
+ },
+ {
+  "id": "w270101a03",
+  "lane": "fix",
+  "pain": "P15",
+  "text": "The customer asks for a proposal at the end of a good call, and you know where your evening is going.\n\nInstead, an automation takes the name, prices and dates from the deal and fills in your proposal template, ready to send.\n\nHow many evenings last month went on proposals?",
+  "long": "The customer asks for a proposal at the end of a good call, and you already know where your evening is going.\n\nNormally you open the last one, save a copy and change every detail by hand, hoping nothing from the old customer is left in it.\n\nInstead, you set up one proposal template with spaces for the details that change.\n\nAn automation then takes the name, prices and dates from the deal in your customer list and fills them into that template.\n\nThe document is ready to send while the call is still fresh in the customer's mind, and your evening stays yours.\n\nHow many evenings last month went on proposals?",
+  "means": "Rebuilding every proposal by hand eats evenings, and an automation can fill your template from the deal so it is ready to send.",
+  "at": "2027-01-01T16:44:24Z"
+ },
+ {
+  "id": "w270101a04",
+  "lane": "opinion",
+  "q": "803efef68e",
+  "text": "Before you price a new contract, ask why they are leaving whoever does the job now.\n\nTheir answer is what they will judge you on from the first week, so build your quote and your walk round the site around putting it right.",
+  "long": "Before you price a new contract, ask why they are leaving whoever does the job now.\n\nMost people will tell you straight away, because it is the reason you were invited in.\n\nTheir answer is what they will judge you on from the first week.\n\nSo walk round the site with that problem in mind, and look hardest at the places and times where it happens.\n\nThen build your quote around putting it right, and say in the quote how you will do it.\n\nA price that answers their real complaint is easier to say yes to than one that only lists rooms.",
+  "means": "When you quote for a new contract, find out what went wrong with the last supplier and show in your quote how you will fix it.",
+  "at": "2027-01-01T16:44:24Z"
+ },
+ {
+  "id": "w270101a05",
+  "lane": "opinion",
+  "q": "5b9b884a1b",
+  "text": "If you turn up for a booked job and cannot get in, the customer still pays for the visit.\n\nYou kept that slot for them and turned other work away, so put the charge in your terms before the first booking and nobody is surprised.",
+  "long": "If you turn up for a booked job and cannot get in, the customer still pays for the visit.\n\nYou kept that slot for them, drove there and turned other work away to do it.\n\nSo write the charge into your terms before the first booking, in plain words the customer reads and agrees to.\n\nAsk on the booking how you will get in and who to ring if nobody answers the door.\n\nThen, when it happens, you ring that person, wait a fair time and send the charge without an argument, because it was agreed at the start.",
+  "means": "Being locked out of a booked job should still be paid for, as long as the charge is agreed in writing before the first visit.",
+  "at": "2027-01-01T16:44:24Z"
  }
 ]
