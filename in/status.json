@@ -2,12 +2,12 @@
 "on": true,
 "pool": {
 "opinion": 7,
-"pain": 7,
+"pain": 6,
 "fix": 5
 },
-"pool_total": 19,
+"pool_total": 18,
 "booked": 14,
-"next": "2027-01-01T23:00:00Z",
+"next": "2027-01-02T03:00:00Z",
 "missed": [],
 "problems": [],
 "rejected": [
@@ -289,7 +289,6 @@
 "https://openai.com/index/meet-skydive"
 ],
 "recent": [
-"Offer to book the next appointment while the customer is sti",
 "Put your payment terms on the quote, so the customer agrees ",
 "You have not had a proper day off in months, because nobody ",
 "OpenAI has launched Skydive, so you can tell your Mac what t",
@@ -439,10 +438,10 @@
 "Tax time comes, and you are searching your inbox for every r",
 "An enquiry comes in halfway through a job, and you tell your",
 "Someone fills a basket in your online shop at lunchtime and ",
+"Two of your team answer the same customer email, and each gi",
 "Put your team on payroll software from their first wage, ins",
 "Your team's rota belongs in a scheduling app on their phones",
 "Never tell a customer you will get back to them without givi",
-"Two of your team answer the same customer email, and each gi",
 "Your phone rings on Saturday afternoon while you are at a fa",
 "A customer turns up for a slot you already gave away, becaus",
 "A customer's membership runs out, nobody reminds them, and t",
@@ -459,5 +458,5 @@
 "Before you price a new contract, ask why they are leaving wh",
 "If you turn up for a booked job and cannot get in, the custo"
 ],
-"at": "2027-01-01T22:24:22.660Z"
+"at": "2027-01-02T01:24:39.840Z"
 }
