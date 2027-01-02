@@ -3,12 +3,12 @@
 "pool": {
 "opinion": 6,
 "pain": 11,
-"fix": 9,
+"fix": 8,
 "story": 1
 },
-"pool_total": 27,
+"pool_total": 26,
 "booked": 14,
-"next": "2027-01-02T11:00:00Z",
+"next": "2027-01-02T15:00:00Z",
 "missed": [],
 "problems": [],
 "rejected": [
@@ -290,7 +290,6 @@
 "https://openai.com/index/meet-skydive"
 ],
 "recent": [
-"OpenAI has launched Skydive, so you can tell your Mac what t",
 "Put a coloured card on the shelf behind the last few of each",
 "Before you start a personalised order, send the buyer the ex",
 "By half past three in December the daylight has gone, and th",
@@ -440,11 +439,11 @@
 "Two of your team answer the same customer email, and each gi",
 "Put your team on payroll software from their first wage, ins",
 "My client hired me again in October, because my July fix for",
+"A customer's membership runs out, nobody reminds them, and t",
 "Your team's rota belongs in a scheduling app on their phones",
 "Never tell a customer you will get back to them without givi",
 "Your phone rings on Saturday afternoon while you are at a fa",
 "A customer turns up for a slot you already gave away, becaus",
-"A customer's membership runs out, nobody reminds them, and t",
 "Paperwork after the real work is still part of your working ",
 "Put your prices up in January, and tell your regulars before",
 "The customer said yes on Friday, but on Monday the job is st",
@@ -468,5 +467,5 @@
 "Your client texts to move their appointment, and you change ",
 "My client's team at their interior design business sends a r"
 ],
-"at": "2027-01-02T10:24:22.756Z"
+"at": "2027-01-02T13:24:35.325Z"
 }
