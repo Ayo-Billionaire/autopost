@@ -1,13 +1,13 @@
 {
 "on": true,
 "pool": {
-"opinion": 7,
+"opinion": 6,
 "pain": 6,
 "fix": 5
 },
-"pool_total": 18,
+"pool_total": 17,
 "booked": 14,
-"next": "2027-01-02T03:00:00Z",
+"next": "2027-01-02T07:00:00Z",
 "missed": [],
 "problems": [],
 "rejected": [
@@ -289,7 +289,6 @@
 "https://openai.com/index/meet-skydive"
 ],
 "recent": [
-"Put your payment terms on the quote, so the customer agrees ",
 "You have not had a proper day off in months, because nobody ",
 "OpenAI has launched Skydive, so you can tell your Mac what t",
 "Put a coloured card on the shelf behind the last few of each",
@@ -458,5 +457,5 @@
 "Before you price a new contract, ask why they are leaving wh",
 "If you turn up for a booked job and cannot get in, the custo"
 ],
-"at": "2027-01-02T01:24:39.840Z"
+"at": "2027-01-02T04:24:20.779Z"
 }
